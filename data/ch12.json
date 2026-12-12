@@ -5,184 +5,916 @@
   "np": "सार्वजनिक यातायात",
   "words": [
     {
-      "ko": "대중교통",
-      "en": "Public Transportation",
-      "np": "सार्वजनिक यातायात",
-      "tag": "Topic"
+      "ko": "타다",
+      "en": "to ride / take",
+      "np": "चढ्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "마을버스",
+      "en": "local / village bus",
+      "np": "लोकल / टोल बस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "시내버스",
+      "en": "city bus",
+      "np": "सहरभित्रको बस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "시외버스",
+      "en": "intercity bus",
+      "np": "अन्तर-सहर बस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "고속버스",
+      "en": "express bus",
+      "np": "एक्सप्रेस बस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "택시",
+      "en": "taxi",
+      "np": "ट्याक्सी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "기차",
+      "en": "train",
+      "np": "रेल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "KTX(고속 열차)",
+      "en": "high-speed train (KTX)",
+      "np": "तीव्र गतिको रेल (KTX)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "지하철",
+      "en": "subway",
+      "np": "मेट्रो रेल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "비행기",
+      "en": "airplane",
+      "np": "हवाईजहाज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "배",
+      "en": "ship / boat",
+      "np": "पानीजहाज / डुङ्गा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "자전거",
+      "en": "bicycle",
+      "np": "साइकल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "오토바이",
+      "en": "motorcycle",
+      "np": "मोटरसाइकल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "버스 정류장",
+      "en": "bus stop",
+      "np": "बस बिसौनी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "버스 터미널",
+      "en": "bus terminal",
+      "np": "बस टर्मिनल / पार्क",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "기차역",
+      "en": "train station",
+      "np": "रेल स्टेशन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "지하철역",
+      "en": "subway station",
+      "np": "मेट्रो स्टेशन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "공항",
+      "en": "airport",
+      "np": "विमानस्थल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어떻게",
+      "en": "how",
+      "np": "कसरी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "번",
+      "en": "number / times",
+      "np": "नम्बर / पटक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "얼마나",
+      "en": "how much / how long",
+      "np": "कति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "걸리다",
+      "en": "to take (time)",
+      "np": "लाग्नु (समय)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "트럭",
+      "en": "truck",
+      "np": "ट्रक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쯤",
+      "en": "about / approximately",
+      "np": "जति / करिब",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "이동",
+      "en": "movement / travel",
+      "np": "आउजाउ / यात्रा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "타고 가다",
+      "en": "to go by (transport)",
+      "np": "चढेर जानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "타고 오다",
+      "en": "to come by (transport)",
+      "np": "चढेर आउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "걸어가다",
+      "en": "to go on foot / walk",
+      "np": "हिँडेर जानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "걸어오다",
+      "en": "to come on foot",
+      "np": "हिँडेर आउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "내리다",
+      "en": "to get off",
+      "np": "ओर्लनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "갈아타다",
+      "en": "to transfer (bus/subway)",
+      "np": "गाडी फेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "환승하다",
+      "en": "to transfer (transit)",
+      "np": "ट्रान्सफर गर्नु / फेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "지나다",
+      "en": "to pass (by)",
+      "np": "पार गर्नु / बित्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "걷다",
+      "en": "to walk",
+      "np": "हिँड्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "출근 시간",
+      "en": "work start time",
+      "np": "काममा जाने समय",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "퇴근 시간",
+      "en": "work end time",
+      "np": "कामबाट फर्कने समय",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "출퇴근 시간",
+      "en": "rush hour",
+      "np": "अफिस आउजाउको भिड समय",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "차가 막히다",
+      "en": "to have a traffic jam",
+      "np": "ट्राफिक जाम हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가깝다",
+      "en": "to be close / near",
+      "np": "नजिक हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "멀다",
+      "en": "to be far",
+      "np": "टाढा हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "늦다",
+      "en": "to be late",
+      "np": "ढिलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "미안하다",
+      "en": "to be sorry",
+      "np": "माफ गर्नु / दुःख लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "좀 천천히 말씀해 주세요",
+      "en": "please speak slowly",
+      "np": "कृपया अलि बिस्तारै बोलिदिनुहोस्",
+      "tag": "Expression"
+    },
+    {
+      "ko": "교통수단",
+      "en": "means of transportation",
+      "np": "यातायातको साधन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "노선",
+      "en": "route / line",
+      "np": "रुट / मार्ग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "심야",
+      "en": "late at night",
+      "np": "मध्यरात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "운행되다",
+      "en": "to be operated (vehicles)",
+      "np": "सञ्चालन हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "철도",
+      "en": "railroad / railway",
+      "np": "रेलमार्ग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "일반 열차",
+      "en": "regular train",
+      "np": "सामान्य रेल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "요금",
+      "en": "fare / fee",
+      "np": "भाडा / शुल्क",
+      "tag": "Culture"
+    },
+    {
+      "ko": "예매하다",
+      "en": "to book / reserve (tickets)",
+      "np": "टिकट बुकिङ गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "승차권",
+      "en": "train / bus ticket",
+      "np": "यात्रा टिकट",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "출발하다",
+      "en": "to depart",
+      "np": "प्रस्थान गर्नु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "도착하다",
+      "en": "to arrive",
+      "np": "पुग्नु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "목적지",
+      "en": "destination",
+      "np": "गन्तव्य",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "호차",
+      "en": "train car number",
+      "np": "रेलको डिब्बा नम्बर",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "좌석",
+      "en": "seat",
+      "np": "सिट",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "타는 곳",
+      "en": "boarding platform / gate",
+      "np": "चढ्ने ठाउँ",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "호선",
+      "en": "subway line number",
+      "np": "मेट्रो लाइन नम्बर",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "자동차",
+      "en": "car / automobile",
+      "np": "कार / गाडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스쿠터",
+      "en": "scooter",
+      "np": "स्कुटर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전동 킥보드",
+      "en": "electric scooter",
+      "np": "इलेक्ट्रिक स्कुटर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구급차",
+      "en": "ambulance",
+      "np": "एम्बुलेन्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소방차",
+      "en": "fire truck",
+      "np": "दमकल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "경찰차",
+      "en": "police car",
+      "np": "प्रहरीको गाडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공항버스",
+      "en": "airport limousine bus",
+      "np": "एयरपोर्ट बस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "셔틀버스",
+      "en": "shuttle bus",
+      "np": "सटल बस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통근버스",
+      "en": "commuter bus (company)",
+      "np": "कम्पनीको बस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "첫차",
+      "en": "first bus / train",
+      "np": "पहिलो बस/रेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "막차",
+      "en": "last bus / train",
+      "np": "अन्तिम बस/रेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배차 간격",
+      "en": "interval between buses/trains",
+      "np": "गाडी आउने समय अन्तराल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "교통카드",
+      "en": "transit card (T-money)",
+      "np": "यातायात कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "충전하다",
+      "en": "to recharge / top up",
+      "np": "रिचार्ज गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "찍다",
+      "en": "to tap (a transit card)",
+      "np": "कार्ड ट्याप गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환승 할인",
+      "en": "transfer discount",
+      "np": "गाडी फेर्दा पाइने छुट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "표",
+      "en": "ticket",
+      "np": "टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매표소",
+      "en": "ticket office",
+      "np": "टिकट काउन्टर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편도",
+      "en": "one-way (ticket)",
+      "np": "एकतर्फी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "왕복",
+      "en": "round-trip (ticket)",
+      "np": "दुईतर्फी (आउने-जाने)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "출구",
+      "en": "exit",
+      "np": "निस्कने बाटो (एक्जिट)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입구",
+      "en": "entrance",
+      "np": "प्रवेशद्वार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "승강장",
+      "en": "platform",
+      "np": "प्लेटफर्म",
+      "tag": "Extra"
+    },
+    {
+      "ko": "개찰구",
+      "en": "ticket gate",
+      "np": "टिकट गेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노선도",
+      "en": "route map (subway)",
+      "np": "मेट्रो रुट नक्सा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "종점",
+      "en": "last stop / terminus",
+      "np": "अन्तिम बिसौनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다음 역",
+      "en": "next station",
+      "np": "अर्को स्टेशन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이번 역",
+      "en": "this station",
+      "np": "यो स्टेशन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내리실 문",
+      "en": "doors for exiting",
+      "np": "ओर्लने ढोका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노약자석",
+      "en": "priority seating (elderly/disabled)",
+      "np": "वृद्ध/अशक्त सिट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "임산부 배려석",
+      "en": "seat for pregnant women",
+      "np": "गर्भवती महिला सिट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빈자리",
+      "en": "empty seat",
+      "np": "खाली सिट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손잡이",
+      "en": "hand strap / handle",
+      "np": "समात्ने ह्यान्डल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안전벨트",
+      "en": "seatbelt",
+      "np": "सिटबेल्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "헬멧",
+      "en": "helmet",
+      "np": "हेल्मेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도로",
+      "en": "road",
+      "np": "सडक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고속도로",
+      "en": "highway / expressway",
+      "np": "राजमार्ग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차도",
+      "en": "roadway (for cars)",
+      "np": "गाडी गुड्ने बाटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인도",
+      "en": "sidewalk / footpath",
+      "np": "पेटी / पैदल बाटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "횡단보도",
+      "en": "crosswalk",
+      "np": "जेब्रा क्रसिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "육교",
+      "en": "pedestrian overpass",
+      "np": "आकाशे पुल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지하도",
+      "en": "underpass",
+      "np": "भूमिगत बाटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신호등",
+      "en": "traffic light",
+      "np": "ट्राफिक बत्ती",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사거리",
+      "en": "four-way intersection",
+      "np": "चोक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼거리",
+      "en": "three-way intersection",
+      "np": "तीनदोबाटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다리",
+      "en": "bridge",
+      "np": "पुल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "터널",
+      "en": "tunnel",
+      "np": "सुरुङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "교통사고",
+      "en": "traffic accident",
+      "np": "सवारी दुर्घटना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운전면허증",
+      "en": "driver's license",
+      "np": "सवारी चालक अनुमतिपत्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주차하다",
+      "en": "to park",
+      "np": "पार्किङ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "놓치다",
+      "en": "to miss (a bus/train)",
+      "np": "छुटाउनु (गाडी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지연되다",
+      "en": "to be delayed",
+      "np": "ढिला हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "혼잡",
+      "en": "congestion / crowding",
+      "np": "भिडभाड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한산하다",
+      "en": "to be quiet / uncrowded",
+      "np": "सुनसान / खाली हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빠르다",
+      "en": "to be fast",
+      "np": "छिटो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "느리다",
+      "en": "to be slow",
+      "np": "ढिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안전하다",
+      "en": "to be safe",
+      "np": "सुरक्षित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "위험하다",
+      "en": "to be dangerous",
+      "np": "खतरनाक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "택시를 잡다",
+      "en": "to catch/hail a taxi",
+      "np": "ट्याक्सी रोक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "택시를 부르다",
+      "en": "to call a taxi",
+      "np": "ट्याक्सी बोलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세워 주다",
+      "en": "to pull over / stop (vehicle)",
+      "np": "गाडी रोकिदिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "거리가 멀다",
+      "en": "distance is far",
+      "np": "दूरी टाढा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "길",
+      "en": "road / way / path",
+      "np": "बाटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "길을 잃다",
+      "en": "to get lost",
+      "np": "बाटो हराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지도 앱",
+      "en": "map app",
+      "np": "नक्सा एप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비행 시간",
+      "en": "flight time",
+      "np": "उडान समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "탑승구",
+      "en": "boarding gate",
+      "np": "बोर्डिङ गेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "항구",
+      "en": "port / harbor",
+      "np": "बन्दरगाह",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여객선",
+      "en": "passenger ship / ferry",
+      "np": "यात्रुवाहक पानीजहाज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "급행",
+      "en": "express (train)",
+      "np": "द्रुत रेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "완행",
+      "en": "local / all-stop (train)",
+      "np": "सबै स्टेशनमा रोकिने रेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "승객",
+      "en": "passenger",
+      "np": "यात्रु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기사님",
+      "en": "driver (polite)",
+      "np": "ड्राइभर साहेब",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안내 방송",
+      "en": "announcement",
+      "np": "सूचना प्रसारण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정차하다",
+      "en": "to stop (vehicle)",
+      "np": "रोकिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "출발 시간",
+      "en": "departure time",
+      "np": "प्रस्थान समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도착 시간",
+      "en": "arrival time",
+      "np": "पुग्ने समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소요 시간",
+      "en": "required / travel time",
+      "np": "लाग्ने समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기본요금",
+      "en": "base fare",
+      "np": "न्यूनतम भाडा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추가 요금",
+      "en": "extra fare",
+      "np": "थप भाडा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영수증",
+      "en": "receipt",
+      "np": "रसिद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "카드 단말기",
+      "en": "card terminal / reader",
+      "np": "कार्ड रिडर मेसिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "하차",
+      "en": "getting off (vehicle)",
+      "np": "ओर्लने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "승차",
+      "en": "boarding (vehicle)",
+      "np": "चढ्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "양보하다",
+      "en": "to yield / give up (a seat)",
+      "np": "सिट छोडिदिनु / बाटो दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "줄을 서다",
+      "en": "to stand in line",
+      "np": "लाइनमा उभिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "앞문",
+      "en": "front door",
+      "np": "अगाडिको ढोका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뒷문",
+      "en": "back door",
+      "np": "पछाडिको ढोका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벨을 누르다",
+      "en": "to press the stop bell",
+      "np": "घण्टी थिच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안전거리",
+      "en": "safe distance",
+      "np": "सुरक्षित दूरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "속도",
+      "en": "speed",
+      "np": "गति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과속하다",
+      "en": "to speed (exceed limit)",
+      "np": "तीव्र गतिमा चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음주운전",
+      "en": "drunk driving",
+      "np": "मादक पदार्थ सेवन गरी सवारी चलाउने",
+      "tag": "Extra"
     }
-  ],
-  "culture": {
-    "title_ko": "한국의 대중교통 이용 예절",
-    "paragraphs": [
-      "버스나 지하철 같은 대중교통을 이용할 때는 교통카드를 미리 준비하고 줄을 서서 탑승합니다. 버스에서 내릴 때는 하차 벨을 누르고 정차한 뒤에 움직여야 안전합니다.",
-      "안에서는 큰소리로 통화하거나 떠들지 않고, 노약자석이나 임산부 배려석을 존중하는 것이 기본 예절입니다."
-    ],
-    "glossary": [
-      {
-        "ko": "버스나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "지하철",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "같은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "대중교통을",
-        "en": "Public Transportation (을)",
-        "np": "सार्वजनिक यातायात (을)"
-      },
-      {
-        "ko": "이용할",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "때는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "교통카드를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "미리",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "준비하고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "줄을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "서서",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "탑승합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "버스에서",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "내릴",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "하차",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "벨을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "누르고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "정차한",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "뒤에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "움직여야",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "안전합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "안에서는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "큰소리로",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "통화하거나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "떠들지",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "않고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "노약자석이나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "임산부",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "배려석을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "존중하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "것이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "기본",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "예절입니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      }
-    ]
-  }
+  ]
 }

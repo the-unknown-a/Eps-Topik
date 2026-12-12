@@ -6,163 +6,885 @@
   "words": [
     {
       "ko": "주말 활동",
-      "en": "Weekend Activities",
+      "en": "weekend activities",
       "np": "सप्ताहन्तका गतिविधि",
-      "tag": "Topic"
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "축구하다",
+      "en": "to play soccer",
+      "np": "फुटबल खेल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "헬스를 하다",
+      "en": "to work out (gym)",
+      "np": "जिम गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "탁구를 치다",
+      "en": "to play table tennis",
+      "np": "टेबल टेनिस खेल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "고향 사람을 만나다",
+      "en": "to meet hometown people",
+      "np": "गाउँले/स्वदेशी साथी भेट्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "고향 음식을 먹다",
+      "en": "to eat hometown food",
+      "np": "आफ्नो देशको खाना खानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "친구 집을 방문하다",
+      "en": "to visit a friend's house",
+      "np": "साथीको घरमा जानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "교회에 가다",
+      "en": "to go to church",
+      "np": "चर्च जानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "절에 가다",
+      "en": "to go to a temple",
+      "np": "गुम्बा/मन्दिर जानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "사원에 가다",
+      "en": "to go to a mosque",
+      "np": "मस्जिद जानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "기도를 하다",
+      "en": "to pray",
+      "np": "प्रार्थना गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "예불을 드리다",
+      "en": "to attend a Buddhist service",
+      "np": "बौद्ध पूजा गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "낮잠을 자다",
+      "en": "to take a nap",
+      "np": "दिउँसो सुत्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "피시방에서 게임을 하다",
+      "en": "to play games at a PC room",
+      "np": "पिसी बाङमा गेम खेल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "노래방에서 노래를 부르다",
+      "en": "to sing at a karaoke room",
+      "np": "नोरेबाङमा गीत गाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "운동장",
+      "en": "sports field",
+      "np": "खेलमैदान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "헬스장",
+      "en": "gym",
+      "np": "जिम हल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "탁구장",
+      "en": "table tennis hall",
+      "np": "टेबल टेनिस हल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "모임",
+      "en": "gathering / meeting",
+      "np": "भेला / जमघट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "종교 생활",
+      "en": "religious life",
+      "np": "धार्मिक जीवन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "시간이 있다",
+      "en": "to have time",
+      "np": "समय हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "시간이 없다",
+      "en": "to not have time",
+      "np": "समय नहुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "일이 많다",
+      "en": "to have a lot of work",
+      "np": "काम धेरै हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "일이 적다",
+      "en": "to have little work",
+      "np": "काम थोरै हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "약속이 있다",
+      "en": "to have an appointment",
+      "np": "भेटघाट/वाचा हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "약속이 없다",
+      "en": "to not have an appointment",
+      "np": "भेटघाट नहुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바쁘다",
+      "en": "to be busy",
+      "np": "व्यस्त हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "한가하다",
+      "en": "to be free / not busy",
+      "np": "फुर्सदिलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "기분이 좋다",
+      "en": "to feel good",
+      "np": "मन खुसी हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "기쁘다",
+      "en": "to be happy / glad",
+      "np": "खुसी हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "슬프다",
+      "en": "to be sad",
+      "np": "दुःखी हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "피곤하다",
+      "en": "to be tired",
+      "np": "थाक्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "재미없다",
+      "en": "to be boring / uninteresting",
+      "np": "नरमाइलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "즐겁다",
+      "en": "to be enjoyable",
+      "np": "रमाइलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "심심하다",
+      "en": "to be bored",
+      "np": "अल्छी लाग्नु / बोर हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "술",
+      "en": "alcohol / liquor",
+      "np": "रक्सी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "돼지고기",
+      "en": "pork",
+      "np": "बङ्गुरको मासु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "주말 잘 지내셨어요",
+      "en": "did you have a good weekend?",
+      "np": "सप्ताहन्त राम्रो बित्यो?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "종교",
+      "en": "religion",
+      "np": "धर्म",
+      "tag": "Culture"
+    },
+    {
+      "ko": "다종교 국가",
+      "en": "multi-religious country",
+      "np": "बहुधार्मिक देश",
+      "tag": "Culture"
+    },
+    {
+      "ko": "개신교",
+      "en": "Protestant Christianity",
+      "np": "प्रोटेस्टेन्ट क्रिश्चियन धर्म",
+      "tag": "Culture"
+    },
+    {
+      "ko": "불교",
+      "en": "Buddhism",
+      "np": "बौद्ध धर्म",
+      "tag": "Culture"
+    },
+    {
+      "ko": "천주교",
+      "en": "Catholicism",
+      "np": "क्याथोलिक धर्म",
+      "tag": "Culture"
+    },
+    {
+      "ko": "이슬람교",
+      "en": "Islam",
+      "np": "इस्लाम धर्म",
+      "tag": "Culture"
+    },
+    {
+      "ko": "힌두교",
+      "en": "Hinduism",
+      "np": "हिन्दु धर्म",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신자",
+      "en": "believer / follower",
+      "np": "अनुयायी / भक्त",
+      "tag": "Culture"
+    },
+    {
+      "ko": "믿다",
+      "en": "to believe",
+      "np": "विश्वास गर्नु / मान्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "예배를 드리다",
+      "en": "to attend church worship",
+      "np": "चर्चमा प्रार्थना गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "성당",
+      "en": "Catholic church / cathedral",
+      "np": "क्याथोलिक चर्च",
+      "tag": "Culture"
+    },
+    {
+      "ko": "미사를 드리다",
+      "en": "to attend Mass",
+      "np": "मिसा प्रार्थना गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "신앙생활",
+      "en": "religious / faith life",
+      "np": "धार्मिक आस्थाको जीवन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "비율",
+      "en": "ratio / proportion",
+      "np": "अनुपात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "행복하다",
+      "en": "to be happy",
+      "np": "सुखी / खुसी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우울하다",
+      "en": "to feel depressed / down",
+      "np": "उदास हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "짜증이 나다",
+      "en": "to be annoyed / irritated",
+      "np": "झर्को लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "답답하다",
+      "en": "to feel frustrated / stifled",
+      "np": "उकुसमुकुस हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신나다",
+      "en": "to be excited",
+      "np": "उत्साहित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설레다",
+      "en": "to feel fluttering / excited",
+      "np": "मन फुरुङ्ग हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "긴장되다",
+      "en": "to be nervous / tense",
+      "np": "नर्भस हुनु / तनाव हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "걱정되다",
+      "en": "to be worried",
+      "np": "चिन्ता लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안심하다",
+      "en": "to feel relieved",
+      "np": "ढुक्क हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만족하다",
+      "en": "to be satisfied",
+      "np": "सन्तुष्ट हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실망하다",
+      "en": "to be disappointed",
+      "np": "निराश हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "놀라다",
+      "en": "to be surprised",
+      "np": "छक्क पर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부끄럽다",
+      "en": "to be shy / embarrassed",
+      "np": "लाज लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편안하다",
+      "en": "to be comfortable / peaceful",
+      "np": "आरामदायी / शान्त हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지루하다",
+      "en": "to be boring / tedious",
+      "np": "अल्छीलाग्दो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "힘들다",
+      "en": "to be hard / tiring",
+      "np": "गाह्रो हुनु / थाक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아프다",
+      "en": "to be sick / hurt",
+      "np": "दुख्नु / बिरामी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "졸리다",
+      "en": "to be sleepy",
+      "np": "निद्रा लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기분이 나쁘다",
+      "en": "to feel bad / upset",
+      "np": "मन नराम्रो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스트레스를 풀다",
+      "en": "to relieve stress",
+      "np": "तनाव कम गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴식을 취하다",
+      "en": "to take a rest",
+      "np": "आराम गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "푹 쉬다",
+      "en": "to get plenty of rest",
+      "np": "मज्जाले आराम गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "늦잠",
+      "en": "sleeping in",
+      "np": "ढिलो सम्म सुत्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외출",
+      "en": "going out",
+      "np": "बाहिर घुम्न जाने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나들이",
+      "en": "outing / picnic",
+      "np": "वनभोज / घुमघाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소풍",
+      "en": "picnic",
+      "np": "पिकनिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "캠핑",
+      "en": "camping",
+      "np": "क्याम्पिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "낚시",
+      "en": "fishing",
+      "np": "माछा मार्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자전거를 타다",
+      "en": "to ride a bicycle",
+      "np": "साइकल चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배드민턴을 치다",
+      "en": "to play badminton",
+      "np": "ब्याडमिन्टन खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "농구를 하다",
+      "en": "to play basketball",
+      "np": "बास्केटबल खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "야구를 하다",
+      "en": "to play baseball",
+      "np": "बेसबल खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "볼링을 치다",
+      "en": "to go bowling",
+      "np": "बोलिङ खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당구를 치다",
+      "en": "to play billiards / pool",
+      "np": "स्नुकर/बिलियर्ड खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체스를 두다",
+      "en": "to play chess",
+      "np": "चेस खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기타를 치다",
+      "en": "to play the guitar",
+      "np": "गिटार बजाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영화를 보다",
+      "en": "to watch a movie",
+      "np": "फिल्म हेर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공연을 보다",
+      "en": "to watch a performance",
+      "np": "प्रस्तुति/शो हेर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "콘서트",
+      "en": "concert",
+      "np": "कन्सर्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전시회",
+      "en": "exhibition",
+      "np": "प्रदर्शनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "놀이공원",
+      "en": "amusement park",
+      "np": "मनोरञ्जन पार्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동물원",
+      "en": "zoo",
+      "np": "चिडियाखाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "찜질방",
+      "en": "Korean sauna / jjimjilbang",
+      "np": "कोरियन सौना (चिमजिलबाङ)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목욕탕",
+      "en": "public bathhouse",
+      "np": "सार्वजनिक स्नानगृह",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만화방",
+      "en": "comic book cafe",
+      "np": "कमिक्स पढ्ने ठाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "카페에 가다",
+      "en": "to go to a cafe",
+      "np": "क्याफे जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수다를 떨다",
+      "en": "to chat / gossip",
+      "np": "गफ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "술을 마시다",
+      "en": "to drink alcohol",
+      "np": "रक्सी पिउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노래를 부르다",
+      "en": "to sing a song",
+      "np": "गीत गाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동호회",
+      "en": "hobby club",
+      "np": "क्लब / समूह",
+      "tag": "Extra"
+    },
+    {
+      "ko": "봉사활동",
+      "en": "volunteer work",
+      "np": "स्वयंसेवा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한국어 수업",
+      "en": "Korean language class",
+      "np": "कोरियन भाषा कक्षा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "시험 공부",
+      "en": "studying for an exam",
+      "np": "परीक्षाको तयारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "밀린 일",
+      "en": "piled-up work / backlog",
+      "np": "बाँकी रहेको काम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약속을 지키다",
+      "en": "to keep a promise",
+      "np": "वाचा पूरा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약속을 취소하다",
+      "en": "to cancel an appointment",
+      "np": "भेटघाट रद्द गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약속을 미루다",
+      "en": "to postpone an appointment",
+      "np": "भेटघाट सार्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "초대받다",
+      "en": "to be invited",
+      "np": "निमन्त्रणा पाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어울리다",
+      "en": "to hang out / get along",
+      "np": "घुलमिल हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사진을 찍다",
+      "en": "to take photos",
+      "np": "फोटो खिच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추억",
+      "en": "memory",
+      "np": "सम्झना / याद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여유",
+      "en": "leisure / spare time",
+      "np": "फुर्सद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여가",
+      "en": "free time / leisure",
+      "np": "फुर्सदको समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목사님",
+      "en": "pastor",
+      "np": "पास्टर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신부님",
+      "en": "Catholic priest",
+      "np": "फादर (क्याथोलिक)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스님",
+      "en": "Buddhist monk",
+      "np": "भिक्षु / लामा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이맘",
+      "en": "Imam",
+      "np": "इमाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성경",
+      "en": "Bible",
+      "np": "बाइबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불경",
+      "en": "Buddhist scripture",
+      "np": "बौद्ध धर्मग्रन्थ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "코란",
+      "en": "Quran",
+      "np": "कुरान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "찬송가",
+      "en": "hymn",
+      "np": "भजन (क्रिश्चियन)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "헌금",
+      "en": "offering / donation",
+      "np": "दान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "명상",
+      "en": "meditation",
+      "np": "ध्यान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "절하다",
+      "en": "to bow deeply",
+      "np": "ढोग्नु / नमस्कार गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "할랄 음식",
+      "en": "halal food",
+      "np": "हलाल खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "채식",
+      "en": "vegetarian diet",
+      "np": "शाकाहारी खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "못하다",
+      "en": "to be unable to do",
+      "np": "गर्न नसक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "능력",
+      "en": "ability",
+      "np": "क्षमता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이유",
+      "en": "reason",
+      "np": "कारण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "핑계",
+      "en": "excuse",
+      "np": "बहाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다음 기회",
+      "en": "next opportunity / next time",
+      "np": "अर्को मौका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아쉽다",
+      "en": "to feel regrettable / sorry",
+      "np": "थकथकी लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기대하다",
+      "en": "to look forward to / expect",
+      "np": "अपेक्षा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "계획을 세우다",
+      "en": "to make a plan",
+      "np": "योजना बनाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실천하다",
+      "en": "to put into practice",
+      "np": "कार्यान्वयन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알차다",
+      "en": "to be fruitful / fulfilling",
+      "np": "सार्थक / उपयोगी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보람차다",
+      "en": "to be rewarding",
+      "np": "फलदायी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "충전",
+      "en": "recharging (energy)",
+      "np": "ऊर्जा पुनः प्राप्त गर्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재충전하다",
+      "en": "to recharge oneself",
+      "np": "आफूलाई ताजा बनाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주중",
+      "en": "during the week",
+      "np": "हप्ताको बिचमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불금",
+      "en": "TGIF / Friday night",
+      "np": "शुक्रबार साँझको रमाइलो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "월요병",
+      "en": "Monday blues",
+      "np": "सोमबारको अल्छीपन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연락",
+      "en": "contact",
+      "np": "सम्पर्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만남",
+      "en": "meeting / encounter",
+      "np": "भेटघाट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안부",
+      "en": "regards / well-being",
+      "np": "हालखबर",
+      "tag": "Extra"
     }
-  ],
-  "culture": {
-    "title_ko": "한국의 여가와 주말 나들이",
-    "paragraphs": [
-      "한국 사람들은 주말이나 휴일에 공원 산책, 등산, 영화 관람, 카페 방문 등 다양한 여가 활동을 즐깁니다.",
-      "근처 산이나 하천길을 걷는 등산과 산책은 건강을 관리하고 스트레스를 푸는 인기 있는 활동입니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "사람들은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "주말이나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "휴일에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "공원",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "산책",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "등산",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "영화",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "관람",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "카페",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "방문",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "등",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "다양한",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "여가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "활동을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "즐깁니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "근처",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "산이나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "하천길을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "걷는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "등산과",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "산책은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "건강을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "관리하고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "스트레스를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "푸는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "인기",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "있는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "활동입니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      }
-    ]
-  }
+  ]
 }
