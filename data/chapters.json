@@ -6,6 +6,7 @@
     "en": "Self Introduction",
     "np": "आत्मपरिचय",
     "file": "data/ch01.json",
+    "cultureFile": "data/culture/ch01.json",
     "available": true,
     "count": 214
   },
@@ -16,8 +17,9 @@
     "en": "Daily Necessities",
     "np": "दैनिक उपभोग्य सामान",
     "file": "data/ch02.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch02.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 3,
@@ -26,8 +28,9 @@
     "en": "Locations and Places",
     "np": "स्थान र ठेगाना",
     "file": "data/ch03.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch03.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 4,
@@ -36,8 +39,9 @@
     "en": "Actions and Objects",
     "np": "क्रिया र वस्तुहरू",
     "file": "data/ch04.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch04.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 5,
@@ -46,8 +50,9 @@
     "en": "Dates and Days of the Week",
     "np": "मिति र बार",
     "file": "data/ch05.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch05.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 6,
@@ -56,8 +61,9 @@
     "en": "Daily Routine",
     "np": "दैनिक तालिका",
     "file": "data/ch06.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch06.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 7,
@@ -66,8 +72,9 @@
     "en": "Seasons and the Weather",
     "np": "ऋतु र मौसम",
     "file": "data/ch07.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch07.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 8,
@@ -76,8 +83,9 @@
     "en": "Family and Friends",
     "np": "परिवार र साथी",
     "file": "data/ch08.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch08.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 9,
@@ -86,8 +94,9 @@
     "en": "Ordering Food",
     "np": "खाना अर्डर गर्ने",
     "file": "data/ch09.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch09.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 10,
@@ -96,8 +105,9 @@
     "en": "Shopping",
     "np": "सामान किनमेल",
     "file": "data/ch10.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch10.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 11,
@@ -106,8 +116,9 @@
     "en": "Household Chores",
     "np": "घरायसी काम",
     "file": "data/ch11.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch11.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 12,
@@ -116,8 +127,9 @@
     "en": "Public Transportation",
     "np": "सार्वजनिक यातायात",
     "file": "data/ch12.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch12.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 13,
@@ -126,8 +138,9 @@
     "en": "Weekend Activities",
     "np": "सप्ताहन्तका गतिविधि",
     "file": "data/ch13.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch13.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 14,
@@ -136,8 +149,9 @@
     "en": "Getting Directions",
     "np": "बाटो सोध्ने",
     "file": "data/ch14.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch14.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 15,
@@ -146,8 +160,9 @@
     "en": "Clothing",
     "np": "पहिरन",
     "file": "data/ch15.json",
-    "available": true,
-    "count": 1
+    "cultureFile": "data/culture/ch15.json",
+    "available": false,
+    "count": 0
   },
   {
     "id": 16,
@@ -156,6 +171,7 @@
     "en": "Finding a House",
     "np": "कोठा/घर खोज्ने",
     "file": "data/ch16.json",
+    "cultureFile": "data/culture/ch16.json",
     "available": true,
     "count": 150
   },
@@ -166,6 +182,7 @@
     "en": "Vacation",
     "np": "बिदा",
     "file": "data/ch17.json",
+    "cultureFile": "data/culture/ch17.json",
     "available": true,
     "count": 150
   },
@@ -176,6 +193,7 @@
     "en": "Hobbies",
     "np": "रुचि",
     "file": "data/ch18.json",
+    "cultureFile": "data/culture/ch18.json",
     "available": true,
     "count": 150
   },
@@ -186,6 +204,7 @@
     "en": "Cooking",
     "np": "खाना पकाउने",
     "file": "data/ch19.json",
+    "cultureFile": "data/culture/ch19.json",
     "available": true,
     "count": 147
   },
@@ -196,6 +215,7 @@
     "en": "The Internet and Smartphones",
     "np": "इन्टरनेट र स्मार्टफोन",
     "file": "data/ch20.json",
+    "cultureFile": "data/culture/ch20.json",
     "available": true,
     "count": 148
   },
@@ -206,6 +226,7 @@
     "en": "Hospital",
     "np": "अस्पताल",
     "file": "data/ch21.json",
+    "cultureFile": "data/culture/ch21.json",
     "available": true,
     "count": 149
   },
@@ -216,6 +237,7 @@
     "en": "Pharmacy",
     "np": "औषधि पसल",
     "file": "data/ch22.json",
+    "cultureFile": "data/culture/ch22.json",
     "available": true,
     "count": 148
   },
@@ -226,6 +248,7 @@
     "en": "Post Office",
     "np": "हुलाक कार्यालय",
     "file": "data/ch23.json",
+    "cultureFile": "data/culture/ch23.json",
     "available": true,
     "count": 148
   },
@@ -236,6 +259,7 @@
     "en": "Bank",
     "np": "बैंक",
     "file": "data/ch24.json",
+    "cultureFile": "data/culture/ch24.json",
     "available": true,
     "count": 150
   },
@@ -246,6 +270,7 @@
     "en": "Foreign Workers Support Center",
     "np": "विदेशी श्रमिक सहायता केन्द्र",
     "file": "data/ch25.json",
+    "cultureFile": "data/culture/ch25.json",
     "available": true,
     "count": 151
   },
@@ -256,6 +281,7 @@
     "en": "Korean Housing and Food Culture",
     "np": "कोरियाको आवास र खानपान संस्कृति",
     "file": "data/ch26.json",
+    "cultureFile": "data/culture/ch26.json",
     "available": true,
     "count": 148
   },
@@ -266,6 +292,7 @@
     "en": "Korean Commemorative Days",
     "np": "कोरियाका विशेष दिनहरू",
     "file": "data/ch27.json",
+    "cultureFile": "data/culture/ch27.json",
     "available": true,
     "count": 152
   },
@@ -276,6 +303,7 @@
     "en": "Korean Traditional Holidays",
     "np": "कोरियाका चाडपर्व",
     "file": "data/ch28.json",
+    "cultureFile": "data/culture/ch28.json",
     "available": true,
     "count": 141
   },
@@ -286,6 +314,7 @@
     "en": "Korean Etiquette",
     "np": "कोरियाको शिष्टाचार",
     "file": "data/ch29.json",
+    "cultureFile": "data/culture/ch29.json",
     "available": true,
     "count": 148
   },
@@ -296,6 +325,7 @@
     "en": "Korean Popular Culture",
     "np": "कोरियाको लोकप्रिय संस्कृति",
     "file": "data/ch30.json",
+    "cultureFile": "data/culture/ch30.json",
     "available": true,
     "count": 152
   },
@@ -306,6 +336,7 @@
     "en": "Attire and Work Attitude",
     "np": "पोशाक र कार्य व्यवहार",
     "file": "data/ch31.json",
+    "cultureFile": "data/culture/ch31.json",
     "available": false,
     "count": 0
   },
@@ -316,6 +347,7 @@
     "en": "Use of Company Facilities",
     "np": "कम्पनीको सुविधा प्रयोग",
     "file": "data/ch32.json",
+    "cultureFile": "data/culture/ch32.json",
     "available": false,
     "count": 0
   },
@@ -326,6 +358,7 @@
     "en": "Colleague Relationships",
     "np": "सहकर्मीसँगको सम्बन्ध",
     "file": "data/ch33.json",
+    "cultureFile": "data/culture/ch33.json",
     "available": false,
     "count": 0
   },
@@ -336,6 +369,7 @@
     "en": "Sexual Harassment Prevention",
     "np": "यौन दुर्व्यवहार रोकथाम",
     "file": "data/ch34.json",
+    "cultureFile": "data/culture/ch34.json",
     "available": false,
     "count": 0
   },
@@ -346,6 +380,7 @@
     "en": "Workplace Management",
     "np": "कार्यस्थल व्यवस्थापन",
     "file": "data/ch35.json",
+    "cultureFile": "data/culture/ch35.json",
     "available": false,
     "count": 0
   },
@@ -356,6 +391,7 @@
     "en": "Shipment Management",
     "np": "सामान पठाउने व्यवस्थापन",
     "file": "data/ch36.json",
+    "cultureFile": "data/culture/ch36.json",
     "available": false,
     "count": 0
   },
@@ -366,6 +402,7 @@
     "en": "Machine Processing",
     "np": "मेसिन प्रशोधन",
     "file": "data/ch37.json",
+    "cultureFile": "data/culture/ch37.json",
     "available": false,
     "count": 0
   },
@@ -376,6 +413,7 @@
     "en": "Machine Assembly",
     "np": "मेसिन जडान",
     "file": "data/ch38.json",
+    "cultureFile": "data/culture/ch38.json",
     "available": false,
     "count": 0
   },
@@ -386,6 +424,7 @@
     "en": "Metal Processing",
     "np": "धातु प्रशोधन",
     "file": "data/ch39.json",
+    "cultureFile": "data/culture/ch39.json",
     "available": false,
     "count": 0
   },
@@ -396,6 +435,7 @@
     "en": "Plastic and Rubber Molding",
     "np": "प्लास्टिक र रबर मोल्डिङ",
     "file": "data/ch40.json",
+    "cultureFile": "data/culture/ch40.json",
     "available": false,
     "count": 0
   },
@@ -406,6 +446,7 @@
     "en": "Textile Manufacturing",
     "np": "कपडा उत्पादन",
     "file": "data/ch41.json",
+    "cultureFile": "data/culture/ch41.json",
     "available": false,
     "count": 0
   },
@@ -416,6 +457,7 @@
     "en": "Furniture Making",
     "np": "फर्निचर निर्माण",
     "file": "data/ch42.json",
+    "cultureFile": "data/culture/ch42.json",
     "available": false,
     "count": 0
   },
@@ -426,6 +468,7 @@
     "en": "Building Construction",
     "np": "भवन निर्माण",
     "file": "data/ch43.json",
+    "cultureFile": "data/culture/ch43.json",
     "available": false,
     "count": 0
   },
@@ -436,6 +479,7 @@
     "en": "Civil Engineering",
     "np": "सिभिल इन्जिनियरिङ निर्माण",
     "file": "data/ch44.json",
+    "cultureFile": "data/culture/ch44.json",
     "available": false,
     "count": 0
   },
@@ -446,6 +490,7 @@
     "en": "Crop Cultivation",
     "np": "बाली खेती",
     "file": "data/ch45.json",
+    "cultureFile": "data/culture/ch45.json",
     "available": false,
     "count": 0
   },
@@ -456,6 +501,7 @@
     "en": "Livestock Management",
     "np": "पशुपालन व्यवस्थापन",
     "file": "data/ch46.json",
+    "cultureFile": "data/culture/ch46.json",
     "available": false,
     "count": 0
   },
@@ -466,6 +512,7 @@
     "en": "Coastal Fishing and Aquaculture",
     "np": "तटीय माछापालन",
     "file": "data/ch47.json",
+    "cultureFile": "data/culture/ch47.json",
     "available": false,
     "count": 0
   },
@@ -476,6 +523,7 @@
     "en": "Ship Hull Construction",
     "np": "पानीजहाज निर्माण",
     "file": "data/ch48.json",
+    "cultureFile": "data/culture/ch48.json",
     "available": false,
     "count": 0
   },
@@ -486,6 +534,7 @@
     "en": "Mineral Resource Production",
     "np": "खनिज स्रोत उत्पादन",
     "file": "data/ch49.json",
+    "cultureFile": "data/culture/ch49.json",
     "available": false,
     "count": 0
   },
@@ -496,6 +545,7 @@
     "en": "Forest Resource Management",
     "np": "वन स्रोत व्यवस्थापन",
     "file": "data/ch50.json",
+    "cultureFile": "data/culture/ch50.json",
     "available": false,
     "count": 0
   },
@@ -506,6 +556,7 @@
     "en": "Accommodation Services",
     "np": "आवास सेवा",
     "file": "data/ch51.json",
+    "cultureFile": "data/culture/ch51.json",
     "available": false,
     "count": 0
   },
@@ -516,6 +567,7 @@
     "en": "Food Preparation",
     "np": "खाना तयारी",
     "file": "data/ch52.json",
+    "cultureFile": "data/culture/ch52.json",
     "available": false,
     "count": 0
   },
@@ -526,6 +578,7 @@
     "en": "Industrial Safety and Health Signs",
     "np": "औद्योगिक सुरक्षा चिन्ह",
     "file": "data/ch53.json",
+    "cultureFile": "data/culture/ch53.json",
     "available": false,
     "count": 0
   },
@@ -536,6 +589,7 @@
     "en": "Industrial Safety Regulations",
     "np": "औद्योगिक सुरक्षा नियम",
     "file": "data/ch54.json",
+    "cultureFile": "data/culture/ch54.json",
     "available": false,
     "count": 0
   },
@@ -546,6 +600,7 @@
     "en": "Safety and Hygiene Equipment",
     "np": "सुरक्षा र सरसफाइ उपकरण",
     "file": "data/ch55.json",
+    "cultureFile": "data/culture/ch55.json",
     "available": false,
     "count": 0
   },
@@ -556,6 +611,7 @@
     "en": "Industrial Accidents and First Aid",
     "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
     "file": "data/ch56.json",
+    "cultureFile": "data/culture/ch56.json",
     "available": false,
     "count": 0
   },
@@ -566,6 +622,7 @@
     "en": "Employment Permit System",
     "np": "रोजगार अनुमति प्रणाली (EPS)",
     "file": "data/ch57.json",
+    "cultureFile": "data/culture/ch57.json",
     "available": false,
     "count": 0
   },
@@ -576,6 +633,7 @@
     "en": "Labor Standards Act",
     "np": "श्रम मापदण्ड ऐन",
     "file": "data/ch58.json",
+    "cultureFile": "data/culture/ch58.json",
     "available": false,
     "count": 0
   },
@@ -586,6 +644,7 @@
     "en": "Immigration Act",
     "np": "अध्यागमन ऐन",
     "file": "data/ch59.json",
+    "cultureFile": "data/culture/ch59.json",
     "available": false,
     "count": 0
   },
@@ -596,6 +655,7 @@
     "en": "Employment Insurance",
     "np": "श्रमिक बीमा",
     "file": "data/ch60.json",
+    "cultureFile": "data/culture/ch60.json",
     "available": false,
     "count": 0
   }
