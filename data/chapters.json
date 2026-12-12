@@ -17,7 +17,7 @@
     "np": "दैनिक उपभोग्य सामान",
     "file": "data/ch02.json",
     "available": true,
-    "count": 162
+    "count": 1
   },
   {
     "id": 3,
@@ -27,7 +27,7 @@
     "np": "स्थान र ठेगाना",
     "file": "data/ch03.json",
     "available": true,
-    "count": 160
+    "count": 1
   },
   {
     "id": 4,
@@ -37,7 +37,7 @@
     "np": "क्रिया र वस्तुहरू",
     "file": "data/ch04.json",
     "available": true,
-    "count": 162
+    "count": 1
   },
   {
     "id": 5,
@@ -47,7 +47,7 @@
     "np": "मिति र बार",
     "file": "data/ch05.json",
     "available": true,
-    "count": 169
+    "count": 1
   },
   {
     "id": 6,
@@ -57,7 +57,7 @@
     "np": "दैनिक तालिका",
     "file": "data/ch06.json",
     "available": true,
-    "count": 155
+    "count": 1
   },
   {
     "id": 7,
@@ -67,7 +67,7 @@
     "np": "ऋतु र मौसम",
     "file": "data/ch07.json",
     "available": true,
-    "count": 152
+    "count": 1
   },
   {
     "id": 8,
@@ -77,7 +77,7 @@
     "np": "परिवार र साथी",
     "file": "data/ch08.json",
     "available": true,
-    "count": 155
+    "count": 1
   },
   {
     "id": 9,
@@ -87,7 +87,7 @@
     "np": "खाना अर्डर गर्ने",
     "file": "data/ch09.json",
     "available": true,
-    "count": 148
+    "count": 1
   },
   {
     "id": 10,
@@ -97,7 +97,7 @@
     "np": "सामान किनमेल",
     "file": "data/ch10.json",
     "available": true,
-    "count": 153
+    "count": 1
   },
   {
     "id": 11,
@@ -107,7 +107,7 @@
     "np": "घरायसी काम",
     "file": "data/ch11.json",
     "available": true,
-    "count": 153
+    "count": 1
   },
   {
     "id": 12,
@@ -117,7 +117,7 @@
     "np": "सार्वजनिक यातायात",
     "file": "data/ch12.json",
     "available": true,
-    "count": 152
+    "count": 1
   },
   {
     "id": 13,
@@ -127,7 +127,7 @@
     "np": "सप्ताहन्तका गतिविधि",
     "file": "data/ch13.json",
     "available": true,
-    "count": 147
+    "count": 1
   },
   {
     "id": 14,
@@ -137,7 +137,7 @@
     "np": "बाटो सोध्ने",
     "file": "data/ch14.json",
     "available": true,
-    "count": 153
+    "count": 1
   },
   {
     "id": 15,
@@ -147,7 +147,7 @@
     "np": "पहिरन",
     "file": "data/ch15.json",
     "available": true,
-    "count": 153
+    "count": 1
   },
   {
     "id": 16,

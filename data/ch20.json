@@ -892,5 +892,149 @@
       "np": "निःशुल्क वाइफाइ",
       "tag": "Extra"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국의 인터넷과 스마트폰 생활",
+    "paragraphs": [
+      "한국에서는 스마트폰과 메신저 앱을 이용해 연락하고, 대중교통, 은행, 쇼핑, 공공 정보 등을 편리하게 확인합니다.",
+      "개인정보 보호와 보이스피싱, 스팸 문자에 주의하고 출처가 불분명한 링크는 누르지 않도록 조심해야 합니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국에서는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "스마트폰과",
+        "en": "smartphone (과)",
+        "np": "स्मार्टफोन (과)"
+      },
+      {
+        "ko": "메신저",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "앱을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "이용해",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "연락하고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "대중교통",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "은행",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "쇼핑",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "공공",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "정보",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "등을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "편리하게",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "확인합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "개인정보",
+        "en": "personal information",
+        "np": "व्यक्तिगत जानकारी"
+      },
+      {
+        "ko": "보호와",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "보이스피싱",
+        "en": "voice phishing (scam)",
+        "np": "फोन ठगी (भ्वाइस फिसिङ)"
+      },
+      {
+        "ko": "스팸",
+        "en": "spam",
+        "np": "स्प्याम"
+      },
+      {
+        "ko": "문자에",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "주의하고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "출처가",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "불분명한",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "링크는",
+        "en": "link / URL (는)",
+        "np": "लिङ्क (는)"
+      },
+      {
+        "ko": "누르지",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "않도록",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "조심해야",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      }
+    ]
+  }
 }

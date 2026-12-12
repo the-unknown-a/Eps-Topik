@@ -892,5 +892,219 @@
       "np": "तागत दिने खाना",
       "tag": "Extra"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국의 주거 문화와 음식 문화",
+    "paragraphs": [
+      "한국의 전통 가옥인 한옥에는 온돌과 마루가 있어 계절에 맞게 지내기 좋았고, 오늘날에는 아파트 같은 현대식 주거 형태가 많습니다. 실내에서는 신발을 벗고 생활하는 것이 일반적입니다.",
+      "한식은 밥과 국을 기본으로 여러 반찬을 함께 먹으며, 식사할 때는 숟가락과 젓가락을 사용하고 어른과 함께 식사할 때 예절을 지킵니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "전통",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "가옥인",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "한옥에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "온돌과",
+        "en": "ondol (floor heating) (과)",
+        "np": "ओन्दोल (भुइँ तताउने प्रणाली) (과)"
+      },
+      {
+        "ko": "마루가",
+        "en": "maru (wooden floor space) (가)",
+        "np": "काठको भुइँ (मारु) (가)"
+      },
+      {
+        "ko": "있어",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "계절에",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "맞게",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "지내기",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "좋았고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "오늘날에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "아파트",
+        "en": "apartment",
+        "np": "अपार्टमेन्ट"
+      },
+      {
+        "ko": "같은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "현대식",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "주거",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "형태가",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "많습니다",
+        "en": "formal statement ending",
+        "np": "औपचारिक वाक्यको अन्त्य"
+      },
+      {
+        "ko": "실내에서는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "신발을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "벗고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "생활하는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "것이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "일반적입니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "한식은",
+        "en": "Korean food (은)",
+        "np": "कोरियन खाना (은)"
+      },
+      {
+        "ko": "밥과",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "국을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "기본으로",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "여러",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "반찬을",
+        "en": "side dish (을)",
+        "np": "तरकारी / अचार (बान्छान) (을)"
+      },
+      {
+        "ko": "함께",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "먹으며",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "식사할",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "때는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "숟가락과",
+        "en": "spoon (과)",
+        "np": "चम्चा (과)"
+      },
+      {
+        "ko": "젓가락을",
+        "en": "chopsticks (을)",
+        "np": "चपस्टिक (을)"
+      },
+      {
+        "ko": "사용하고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "어른과",
+        "en": "elder / adult (과)",
+        "np": "ठूलाबडा (과)"
+      },
+      {
+        "ko": "때",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "예절을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "지킵니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      }
+    ]
+  }
 }

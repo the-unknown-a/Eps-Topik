@@ -892,5 +892,174 @@
       "np": "औषधिको मूल्य",
       "tag": "Extra"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국의 약국 이용과 의약품 구매",
+    "paragraphs": [
+      "한국의 약국에서는 감기약, 소화제, 진통제, 연고, 밴드 등 일반 의약품을 살 수 있으며, 처방전이 필요한 전문 의약품은 의사 처방 후에 구매합니다.",
+      "약사에게 증상이나 알레르기 여부를 말하면 알맞은 약과 복용 시간을 안내받을 수 있습니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "약국에서는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "감기약",
+        "en": "cold medicine",
+        "np": "रुघाखोकीको औषधि"
+      },
+      {
+        "ko": "소화제",
+        "en": "digestive medicine",
+        "np": "पाचन औषधि"
+      },
+      {
+        "ko": "진통제",
+        "en": "pain reliever / painkiller",
+        "np": "दुखाइ कम गर्ने औषधि"
+      },
+      {
+        "ko": "연고",
+        "en": "ointment",
+        "np": "मलम"
+      },
+      {
+        "ko": "밴드",
+        "en": "band-aid",
+        "np": "ब्यान्ड-एड / प्लास्टर"
+      },
+      {
+        "ko": "등",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "일반",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "의약품을",
+        "en": "medications / pharmaceuticals (을)",
+        "np": "औषधिहरू (을)"
+      },
+      {
+        "ko": "살",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "수",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "있으며",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "처방전이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "필요한",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "전문",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "의약품은",
+        "en": "medications / pharmaceuticals (은)",
+        "np": "औषधिहरू (은)"
+      },
+      {
+        "ko": "의사",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "처방",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "후에",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "구매합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "약사에게",
+        "en": "pharmacist (에게)",
+        "np": "फार्मासिस्ट (에게)"
+      },
+      {
+        "ko": "증상이나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "알레르기",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "여부를",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "말하면",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "알맞은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "약과",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "복용",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "시간을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "안내받을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "있습니다",
+        "en": "formal statement ending",
+        "np": "औपचारिक वाक्यको अन्त्य"
+      }
+    ]
+  }
 }

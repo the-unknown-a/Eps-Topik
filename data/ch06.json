@@ -5,934 +5,194 @@
   "np": "दैनिक तालिका",
   "words": [
     {
-      "ko": "오전",
-      "en": "AM / morning",
-      "np": "बिहान (AM)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "오후",
-      "en": "PM / afternoon",
-      "np": "दिउँसो/साँझ (PM)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "시",
-      "en": "hour / o'clock",
-      "np": "बजे / घण्टा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "분",
-      "en": "minute",
-      "np": "मिनेट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "반",
-      "en": "half (30 minutes)",
-      "np": "आधा / साढे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "한 시",
-      "en": "1 o'clock",
-      "np": "एक बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "두 시",
-      "en": "2 o'clock",
-      "np": "दुई बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "세 시",
-      "en": "3 o'clock",
-      "np": "तीन बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "네 시",
-      "en": "4 o'clock",
-      "np": "चार बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "다섯 시",
-      "en": "5 o'clock",
-      "np": "पाँच बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "여섯 시",
-      "en": "6 o'clock",
-      "np": "छ बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "일곱 시",
-      "en": "7 o'clock",
-      "np": "सात बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "여덟 시",
-      "en": "8 o'clock",
-      "np": "आठ बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "아홉 시",
-      "en": "9 o'clock",
-      "np": "नौ बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "열 시",
-      "en": "10 o'clock",
-      "np": "दश बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "열한 시",
-      "en": "11 o'clock",
-      "np": "एघार बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "열두 시",
-      "en": "12 o'clock",
-      "np": "बाह्र बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "아침",
-      "en": "morning / breakfast",
-      "np": "बिहान / बिहानको खाजा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "점심",
-      "en": "afternoon / lunch",
-      "np": "दिउँसो / दिउँसोको खाना",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "저녁",
-      "en": "evening / dinner",
-      "np": "साँझ / बेलुकाको खाना",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "새벽",
-      "en": "dawn",
-      "np": "बिहानीपख",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "낮",
-      "en": "daytime",
-      "np": "दिउँसो",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "밤",
-      "en": "night",
-      "np": "राति",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "몇 시",
-      "en": "what time",
-      "np": "कति बजे",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "보통",
-      "en": "usually",
-      "np": "सामान्यतया",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "요즘",
-      "en": "these days",
-      "np": "आजकल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "일과",
-      "en": "daily routine",
+      "ko": "하루 일과",
+      "en": "Daily Routine",
       "np": "दैनिक तालिका",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "일어나다",
-      "en": "to get up / wake up",
-      "np": "उठ्नु / ब्युँझनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "씻다",
-      "en": "to wash",
-      "np": "धुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "이를 닦다",
-      "en": "to brush one's teeth",
-      "np": "दाँत माझ्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "식사하다",
-      "en": "to have a meal",
-      "np": "खाना खानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "출근하다",
-      "en": "to go to work",
-      "np": "काममा जानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "퇴근하다",
-      "en": "to leave work",
-      "np": "कामबाट छुट्टी हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "게임하다",
-      "en": "to play a game",
-      "np": "गेम खेल्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "청소하다",
-      "en": "to clean",
-      "np": "सफा गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "장을 보다",
-      "en": "to go grocery shopping",
-      "np": "तरकारी/किराना किन्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "산책하다",
-      "en": "to take a walk",
-      "np": "घुमफिर गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "샤워하다",
-      "en": "to take a shower",
-      "np": "नुहाउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "친구를 만나다",
-      "en": "to meet a friend",
-      "np": "साथीलाई भेट्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "휴게실",
-      "en": "lounge / break room",
-      "np": "आराम कक्ष",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "매점",
-      "en": "snack bar / canteen",
-      "np": "खाजा पसल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "공원",
-      "en": "park",
-      "np": "पार्क / उद्यान",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "사다",
-      "en": "to buy",
-      "np": "किन्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "잘 먹겠습니다",
-      "en": "I will enjoy the meal",
-      "np": "मिठो मानेर खानेछु",
-      "tag": "Expression"
-    },
-    {
-      "ko": "많이 드세요",
-      "en": "please eat a lot / enjoy",
-      "np": "धेरै खानुहोस्",
-      "tag": "Expression"
-    },
-    {
-      "ko": "직장인",
-      "en": "office worker / employee",
-      "np": "जागिरे / कर्मचारी",
-      "tag": "Culture"
-    },
-    {
-      "ko": "하루",
-      "en": "one day",
-      "np": "एक दिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "대부분",
-      "en": "most / mostly",
-      "np": "अधिकांश",
-      "tag": "Culture"
-    },
-    {
-      "ko": "대중교통",
-      "en": "public transportation",
-      "np": "सार्वजनिक यातायात",
-      "tag": "Culture"
-    },
-    {
-      "ko": "지하철",
-      "en": "subway",
-      "np": "मेट्रो रेल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "버스",
-      "en": "bus",
-      "np": "बस",
-      "tag": "Culture"
-    },
-    {
-      "ko": "승용차",
-      "en": "private car",
-      "np": "निजी कार",
-      "tag": "Culture"
-    },
-    {
-      "ko": "이용하다",
-      "en": "to use / utilize",
-      "np": "प्रयोग गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "출퇴근 시간",
-      "en": "rush hour / commute time",
-      "np": "अफिस आउजाउ समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "혼잡하다",
-      "en": "to be congested / crowded",
-      "np": "भिडभाड हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "어려움",
-      "en": "difficulty",
-      "np": "कठिनाइ",
-      "tag": "Culture"
-    },
-    {
-      "ko": "구내식당",
-      "en": "company cafeteria",
-      "np": "कम्पनीको क्यान्टिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "부서",
-      "en": "department",
-      "np": "विभाग",
-      "tag": "Culture"
-    },
-    {
-      "ko": "업무",
-      "en": "work / task / duty",
-      "np": "काम / कार्य",
-      "tag": "Culture"
-    },
-    {
-      "ko": "점심시간",
-      "en": "lunchtime",
-      "np": "खाजा/लन्च समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "취미 활동",
-      "en": "hobby activity",
-      "np": "रुचिको गतिविधि",
-      "tag": "Culture"
-    },
-    {
-      "ko": "즐기다",
-      "en": "to enjoy",
-      "np": "रमाइलो गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "야근",
-      "en": "overtime / night shift work",
-      "np": "रात्रिकालीन काम / ओभरटाइम",
-      "tag": "Culture"
-    },
-    {
-      "ko": "피로",
-      "en": "fatigue / tiredness",
-      "np": "थकान",
-      "tag": "Culture"
-    },
-    {
-      "ko": "스트레스",
-      "en": "stress",
-      "np": "तनाव",
-      "tag": "Culture"
-    },
-    {
-      "ko": "풀다",
-      "en": "to relieve / untie",
-      "np": "हटाउनु / फुकाउनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "팀워크",
-      "en": "teamwork",
-      "np": "टिमवर्क / सहकार्य",
-      "tag": "Culture"
-    },
-    {
-      "ko": "상사",
-      "en": "boss / superior",
-      "np": "हाकिम / सिनियर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "회식",
-      "en": "company dinner",
-      "np": "कम्पनीको भोज (ह्वेसिक)",
-      "tag": "Culture"
-    },
-    {
-      "ko": "건강",
-      "en": "health",
-      "np": "स्वास्थ्य",
-      "tag": "Culture"
-    },
-    {
-      "ko": "자기 계발",
-      "en": "self-development",
-      "np": "आत्म-विकास",
-      "tag": "Culture"
-    },
-    {
-      "ko": "외국어",
-      "en": "foreign language",
-      "np": "विदेशी भाषा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "학원",
-      "en": "private academy / institute",
-      "np": "इन्स्टिच्युट / ट्युसन सेन्टर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "기상",
-      "en": "waking up",
-      "np": "उठ्ने समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "취침",
-      "en": "going to bed / sleeping",
-      "np": "सुत्ने समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "개인 시간",
-      "en": "free time / personal time",
-      "np": "व्यक्तिगत समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "초",
-      "en": "second (time)",
-      "np": "सेकेन्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정각",
-      "en": "sharp / on the hour",
-      "np": "ठ्याक्कै (समय)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정오",
-      "en": "noon (12 PM)",
-      "np": "मध्यान्ह १२ बजे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자정",
-      "en": "midnight (12 AM)",
-      "np": "मध्यरात १२ बजे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "한밤중",
-      "en": "middle of the night",
-      "np": "मध्यरात",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잠을 자다",
-      "en": "to sleep",
-      "np": "सुत्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잠이 오다",
-      "en": "to feel sleepy",
-      "np": "निद्रा लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "늦잠을 자다",
-      "en": "to oversleep",
-      "np": "ढिलो सम्म सुत्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "낮잠을 자다",
-      "en": "to take a nap",
-      "np": "दिउँसो सुत्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "눈을 뜨다",
-      "en": "to open one's eyes",
-      "np": "आँखा खोल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세수하다",
-      "en": "to wash one's face",
-      "np": "मुख धुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "머리를 감다",
-      "en": "to wash one's hair",
-      "np": "कपाल नुहाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "머리를 빗다",
-      "en": "to comb one's hair",
-      "np": "कपाल कोर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "면도하다",
-      "en": "to shave",
-      "np": "दारी काट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화장하다",
-      "en": "to put on makeup",
-      "np": "मेकअप गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옷을 입다",
-      "en": "to get dressed",
-      "np": "लुगा लगाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옷을 갈아입다",
-      "en": "to change clothes",
-      "np": "लुगा फेर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신발을 신다",
-      "en": "to put on shoes",
-      "np": "जुत्ता लगाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "집을 나서다",
-      "en": "to leave the house",
-      "np": "घरबाट निस्कनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출근",
-      "en": "commute to work",
-      "np": "काममा प्रस्थान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "퇴근",
-      "en": "leaving work",
-      "np": "कामबाट छुट्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근무하다",
-      "en": "to work / be on duty",
-      "np": "ड्युटी गर्नु / काम गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근무 시간",
-      "en": "working hours",
-      "np": "काम गर्ने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "쉬는 시간",
-      "en": "break time",
-      "np": "आराम गर्ने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴식 시간",
-      "en": "rest time",
-      "np": "विश्राम समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "회의하다",
-      "en": "to have a meeting",
-      "np": "बैठक बस्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보고하다",
-      "en": "to report",
-      "np": "रिपोर्ट गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "확인하다",
-      "en": "to check / confirm",
-      "np": "जाँच गर्नु / यकिन गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잔업",
-      "en": "overtime work",
-      "np": "ओभरटाइम काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "특근",
-      "en": "holiday/weekend work",
-      "np": "बिदाको दिनको काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교대 근무",
-      "en": "shift work",
-      "np": "सिफ्ट काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주간",
-      "en": "day shift / daytime",
-      "np": "दिउँसोको सिफ्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "야간",
-      "en": "night shift / nighttime",
-      "np": "रातिको सिफ्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지각하다",
-      "en": "to be late",
-      "np": "ढिलो पुग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "결근하다",
-      "en": "to be absent from work",
-      "np": "काममा अनुपस्थित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조퇴하다",
-      "en": "to leave work early",
-      "np": "छिट्टै छुट्टी लिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "외출하다",
-      "en": "to go out",
-      "np": "बाहिर निस्कनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "귀가하다",
-      "en": "to return home",
-      "np": "घर फर्कनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "돌아오다",
-      "en": "to come back",
-      "np": "फर्केर आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "들르다",
-      "en": "to stop by",
-      "np": "पस्नु / एकछिन भेट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아침을 먹다",
-      "en": "to eat breakfast",
-      "np": "बिहानको खाजा खानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "점심을 먹다",
-      "en": "to eat lunch",
-      "np": "दिउँसोको खाना खानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "저녁을 먹다",
-      "en": "to eat dinner",
-      "np": "बेलुकाको खाना खानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "간식",
-      "en": "snack",
-      "np": "खाजा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "야식",
-      "en": "late-night snack",
-      "np": "रातिको खाजा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "설거지",
-      "en": "dishwashing",
-      "np": "भाँडा माझ्ने काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "빨래",
-      "en": "laundry",
-      "np": "लुगा धुने काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "운동",
-      "en": "exercise",
-      "np": "व्यायाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조깅하다",
-      "en": "to jog",
-      "np": "जगिङ गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "헬스",
-      "en": "weight training / gym",
-      "np": "जिम / शारीरिक व्यायाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "독서하다",
-      "en": "to read books",
-      "np": "पुस्तक पढ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "일기를 쓰다",
-      "en": "to write a diary",
-      "np": "डायरी लेख्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "알람을 맞추다",
-      "en": "to set an alarm",
-      "np": "अलार्म लगाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "불을 끄다",
-      "en": "to turn off the light",
-      "np": "बत्ती निभाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "불을 켜다",
-      "en": "to turn on the light",
-      "np": "बत्ती बाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "문을 잠그다",
-      "en": "to lock the door",
-      "np": "ढोकामा ताला लगाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "습관",
-      "en": "habit",
-      "np": "बानी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "규칙적",
-      "en": "regular / routine",
-      "np": "नियमित",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바쁘다",
-      "en": "to be busy",
-      "np": "व्यस्त हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "한가하다",
-      "en": "to be free / not busy",
-      "np": "फुर्सदिलो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "피곤하다",
-      "en": "to be tired",
-      "np": "थाकेको हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "졸리다",
-      "en": "to be sleepy",
-      "np": "निद्रा लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상쾌하다",
-      "en": "to feel refreshed",
-      "np": "ताजा महसुस हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매일매일",
-      "en": "every single day",
-      "np": "दिनदिनै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시간표",
-      "en": "timetable / schedule",
-      "np": "समय तालिका",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출근 시간",
-      "en": "work start time",
-      "np": "काम सुरु हुने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "퇴근 시간",
-      "en": "work end time",
-      "np": "काम सकिने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오전 업무",
-      "en": "morning work",
-      "np": "बिहानको काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오후 업무",
-      "en": "afternoon work",
-      "np": "दिउँसोको काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잠깐",
-      "en": "for a moment",
-      "np": "एकछिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오래",
-      "en": "for a long time",
-      "np": "लामो समयसम्म",
-      "tag": "Extra"
-    },
-    {
-      "ko": "빨리",
-      "en": "quickly / fast",
-      "np": "छिटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "천천히",
-      "en": "slowly",
-      "np": "बिस्तारै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "열심히",
-      "en": "hard / diligently",
-      "np": "मेहेनतका साथ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "일찍 일어나다",
-      "en": "to wake up early",
-      "np": "बिहानै उठ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "늦게 자다",
-      "en": "to go to bed late",
-      "np": "ढिलो सुत्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잘 자다",
-      "en": "to sleep well",
-      "np": "राम्ररी सुत्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다니다",
-      "en": "to attend / commute regularly",
-      "np": "आउजाउ गर्नु / जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마치다",
-      "en": "to finish / complete",
-      "np": "सकाउनु",
-      "tag": "Extra"
+      "tag": "Topic"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국인의 하루 일과와 식사 시간",
+    "paragraphs": [
+      "한국에서는 보통 아침 일찍 일어나 출근하거나 등교하고, 낮 12시쯤 점심을 먹습니다. 직장인의 퇴근 시간은 보통 오후 6시쯤이며 저녁은 오후 6시에서 8시 사이에 많이 먹습니다.",
+      "야근이나 회식이 있는 날에는 퇴근 시간이 늦어질 수도 있으므로 약속 시간을 미리 맞추는 것이 좋습니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국에서는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "보통",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "아침",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "일찍",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "일어나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "출근하거나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "등교하고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "낮",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "12시쯤",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "점심을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "먹습니다",
+        "en": "formal statement ending",
+        "np": "औपचारिक वाक्यको अन्त्य"
+      },
+      {
+        "ko": "직장인의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "퇴근",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "시간은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "오후",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "6시쯤이며",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "저녁은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "6시에서",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "8시",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "사이에",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "많이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "야근이나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "회식이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "있는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "날에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "시간이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "늦어질",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "수도",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "있으므로",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "약속",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "시간을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "미리",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "맞추는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "것이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "좋습니다",
+        "en": "formal statement ending",
+        "np": "औपचारिक वाक्यको अन्त्य"
+      }
+    ]
+  }
 }

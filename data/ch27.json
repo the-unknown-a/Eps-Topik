@@ -916,5 +916,149 @@
       "np": "अप्रत्याशित",
       "tag": "Extra"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국의 국경일과 기념일",
+    "paragraphs": [
+      "한국에는 삼일절, 광복절, 개천절, 한글날 같은 국경일과 어린이날, 어버이날, 스승의 날 등 뜻깊은 기념일이 있습니다.",
+      "국경일에는 태극기를 달아 의미를 기리고, 기념일에는 가족이나 고마운 사람에게 감사의 마음을 전합니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "삼일절",
+        "en": "Independence Movement Day (Mar 1)",
+        "np": "स्वतन्त्रता आन्दोलन दिवस"
+      },
+      {
+        "ko": "광복절",
+        "en": "National Liberation Day (Aug 15)",
+        "np": "राष्ट्रिय मुक्ति दिवस"
+      },
+      {
+        "ko": "개천절",
+        "en": "National Foundation Day (Oct 3)",
+        "np": "राष्ट्रिय स्थापना दिवस"
+      },
+      {
+        "ko": "한글날",
+        "en": "Hangeul Day (Oct 9)",
+        "np": "हानगुल दिवस"
+      },
+      {
+        "ko": "같은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "국경일과",
+        "en": "national holiday (과)",
+        "np": "राष्ट्रिय पर्व (과)"
+      },
+      {
+        "ko": "어린이날",
+        "en": "Children's Day (May 5)",
+        "np": "बाल दिवस"
+      },
+      {
+        "ko": "어버이날",
+        "en": "Parents' Day (May 8)",
+        "np": "अभिभावक दिवस"
+      },
+      {
+        "ko": "스승의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "날",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "등",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "뜻깊은",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "기념일이",
+        "en": "commemorative day / anniversary (이)",
+        "np": "विशेष दिन / वार्षिकोत्सव (이)"
+      },
+      {
+        "ko": "있습니다",
+        "en": "formal statement ending",
+        "np": "औपचारिक वाक्यको अन्त्य"
+      },
+      {
+        "ko": "국경일에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "태극기를",
+        "en": "South Korean national flag (를)",
+        "np": "कोरियाको राष्ट्रिय झन्डा (를)"
+      },
+      {
+        "ko": "달아",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "의미를",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "기리고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "기념일에는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "가족이나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "고마운",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "사람에게",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "감사의",
+        "en": "gratitude / thanks (의)",
+        "np": "कृतज्ञता / धन्यवाद (의)"
+      },
+      {
+        "ko": "마음을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "전합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      }
+    ]
+  }
 }

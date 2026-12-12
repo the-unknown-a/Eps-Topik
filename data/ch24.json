@@ -904,5 +904,169 @@
       "np": "पासबुक हराउनु",
       "tag": "Extra"
     }
-  ]
+  ],
+  "culture": {
+    "title_ko": "한국의 은행 업무와 계좌 개설",
+    "paragraphs": [
+      "한국의 은행에서 계좌를 개설하거나 송금, 환전, 체크카드 발급 등의 업무를 볼 때는 신분증이나 외국인등록증 등 필요한 서류를 준비해야 합니다.",
+      "은행 영업시간을 확인하고, ATM 이용 시 수수료와 보안 수칙을 지키는 것이 안전합니다."
+    ],
+    "glossary": [
+      {
+        "ko": "한국의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "은행에서",
+        "en": "bank (에서)",
+        "np": "बैंक (에서)"
+      },
+      {
+        "ko": "계좌를",
+        "en": "bank account (를)",
+        "np": "बैंक खाता (를)"
+      },
+      {
+        "ko": "개설하거나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "송금",
+        "en": "money transfer / remittance",
+        "np": "पैसा पठाउने (रेमिट्यान्स)"
+      },
+      {
+        "ko": "환전",
+        "en": "currency exchange",
+        "np": "मुद्रा सटही"
+      },
+      {
+        "ko": "체크카드",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "발급",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "등의",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "업무를",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "볼",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "때는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "신분증이나",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "외국인등록증",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "등",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "필요한",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "서류를",
+        "en": "document (를)",
+        "np": "कागजात (를)"
+      },
+      {
+        "ko": "준비해야",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "은행",
+        "en": "bank",
+        "np": "बैंक"
+      },
+      {
+        "ko": "영업시간을",
+        "en": "banking / business hours (을)",
+        "np": "बैंक खुल्ने समय (을)"
+      },
+      {
+        "ko": "확인하고",
+        "en": "connecting clause (and / because)",
+        "np": "जोड्ने रूप (र / किनकि)"
+      },
+      {
+        "ko": "ATM",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "이용",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "시",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "수수료와",
+        "en": "fee / commission (와)",
+        "np": "शुल्क (와)"
+      },
+      {
+        "ko": "보안",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "수칙을",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "지키는",
+        "en": "descriptive / modifying form",
+        "np": "विशेषण/विवरण बनाउने रूप"
+      },
+      {
+        "ko": "것이",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      },
+      {
+        "ko": "안전합니다",
+        "en": "culture passage word",
+        "np": "संस्कृति पाठको शब्द"
+      }
+    ]
+  }
 }
