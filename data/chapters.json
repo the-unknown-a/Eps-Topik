@@ -106,8 +106,8 @@
     "en": "Household Chores",
     "np": "घरायसी काम",
     "file": "data/ch11.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 153
   },
   {
     "id": 12,
@@ -116,8 +116,8 @@
     "en": "Public Transportation",
     "np": "सार्वजनिक यातायात",
     "file": "data/ch12.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 152
   },
   {
     "id": 13,
@@ -126,8 +126,8 @@
     "en": "Weekend Activities",
     "np": "सप्ताहन्तका गतिविधि",
     "file": "data/ch13.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 147
   },
   {
     "id": 14,
@@ -136,8 +136,8 @@
     "en": "Getting Directions",
     "np": "बाटो सोध्ने",
     "file": "data/ch14.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 153
   },
   {
     "id": 15,
@@ -146,8 +146,8 @@
     "en": "Clothing",
     "np": "पहिरन",
     "file": "data/ch15.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 153
   },
   {
     "id": 16,
@@ -156,8 +156,8 @@
     "en": "Finding a House",
     "np": "कोठा/घर खोज्ने",
     "file": "data/ch16.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 150
   },
   {
     "id": 17,
@@ -166,8 +166,8 @@
     "en": "Vacation",
     "np": "बिदा",
     "file": "data/ch17.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 150
   },
   {
     "id": 18,
@@ -176,8 +176,8 @@
     "en": "Hobbies",
     "np": "रुचि",
     "file": "data/ch18.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 150
   },
   {
     "id": 19,
@@ -186,8 +186,8 @@
     "en": "Cooking",
     "np": "खाना पकाउने",
     "file": "data/ch19.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 147
   },
   {
     "id": 20,
@@ -196,8 +196,8 @@
     "en": "The Internet and Smartphones",
     "np": "इन्टरनेट र स्मार्टफोन",
     "file": "data/ch20.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 21,
@@ -206,8 +206,8 @@
     "en": "Hospital",
     "np": "अस्पताल",
     "file": "data/ch21.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 149
   },
   {
     "id": 22,
@@ -216,8 +216,8 @@
     "en": "Pharmacy",
     "np": "औषधि पसल",
     "file": "data/ch22.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 23,
@@ -226,8 +226,8 @@
     "en": "Post Office",
     "np": "हुलाक कार्यालय",
     "file": "data/ch23.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 24,
@@ -236,8 +236,8 @@
     "en": "Bank",
     "np": "बैंक",
     "file": "data/ch24.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 150
   },
   {
     "id": 25,
@@ -246,8 +246,8 @@
     "en": "Foreign Workers Support Center",
     "np": "विदेशी श्रमिक सहायता केन्द्र",
     "file": "data/ch25.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 151
   },
   {
     "id": 26,
@@ -256,8 +256,8 @@
     "en": "Korean Housing and Food Culture",
     "np": "कोरियाको आवास र खानपान संस्कृति",
     "file": "data/ch26.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 27,
@@ -266,8 +266,8 @@
     "en": "Korean Commemorative Days",
     "np": "कोरियाका विशेष दिनहरू",
     "file": "data/ch27.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 152
   },
   {
     "id": 28,
@@ -276,8 +276,8 @@
     "en": "Korean Traditional Holidays",
     "np": "कोरियाका चाडपर्व",
     "file": "data/ch28.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 141
   },
   {
     "id": 29,
@@ -286,8 +286,8 @@
     "en": "Korean Etiquette",
     "np": "कोरियाको शिष्टाचार",
     "file": "data/ch29.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 30,
@@ -296,8 +296,8 @@
     "en": "Korean Popular Culture",
     "np": "कोरियाको लोकप्रिय संस्कृति",
     "file": "data/ch30.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 152
   },
   {
     "id": 31,

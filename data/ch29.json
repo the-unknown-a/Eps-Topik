@@ -1,0 +1,896 @@
+{
+  "id": 29,
+  "ko": "한국의 예절",
+  "en": "Korean Etiquette",
+  "np": "कोरियाको शिष्टाचार",
+  "words": [
+    {
+      "ko": "예절",
+      "en": "etiquette / manners",
+      "np": "शिष्टाचार",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "공공장소",
+      "en": "public place",
+      "np": "सार्वजनिक स्थान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "떠들다",
+      "en": "to make noise / chatter loudly",
+      "np": "हल्ला गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "뛰어다니다",
+      "en": "to run around",
+      "np": "दौडधुप गर्नु / यताउति दौडनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "새치기하다",
+      "en": "to cut in line",
+      "np": "लाइन मिच्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "침을 뱉다",
+      "en": "to spit",
+      "np": "थुक्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "담배를 피우다",
+      "en": "to smoke (a cigarette)",
+      "np": "चुरोट पिउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "담배꽁초를 버리다",
+      "en": "to toss cigarette butts",
+      "np": "चुरोटको ठुटो फाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "무단 횡단을 하다",
+      "en": "to jaywalk",
+      "np": "जथाभावी बाटो काट्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "신호를 위반하다",
+      "en": "to violate traffic signals",
+      "np": "ट्राफिक नियम उल्लङ्घन गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주차하다",
+      "en": "to park",
+      "np": "पार्किङ गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "음식물을 반입하다",
+      "en": "to bring in food or drinks",
+      "np": "खानेकुरा भित्र लैजानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "전시품을 만지다",
+      "en": "to touch exhibits",
+      "np": "प्रदर्शनीका वस्तु छुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "도서관",
+      "en": "library",
+      "np": "पुस्तकालय",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "박물관",
+      "en": "museum",
+      "np": "सङ्ग्रहालय",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "흡연 구역",
+      "en": "smoking area",
+      "np": "धूम्रपान क्षेत्र",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "금연 구역",
+      "en": "non-smoking area",
+      "np": "धूम्रपान निषेधित क्षेत्र",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주차 금지 구역",
+      "en": "no-parking zone",
+      "np": "पार्किङ निषेधित क्षेत्र",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "손을 흔들다",
+      "en": "to wave one's hand",
+      "np": "हात हल्लाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "반말을 하다",
+      "en": "to speak in banmal (non-honorific)",
+      "np": "अनौपचारिक भाषा बोल्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다리를 꼬고 앉다",
+      "en": "to sit cross-legged",
+      "np": "खुट्टा खप्ट्याएर बस्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이름을 부르다",
+      "en": "to call by name",
+      "np": "नाम बोलाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "한 손으로 물건을 주다",
+      "en": "to give things with one hand",
+      "np": "एक हातले सामान दिनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "소리를 내다",
+      "en": "to make noise",
+      "np": "आवाज निकाल्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밥그릇을 들고 먹다",
+      "en": "to hold the rice bowl while eating",
+      "np": "कचौरा उचालेर खानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "코를 풀다",
+      "en": "to blow one's nose",
+      "np": "सिँगान फाल्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "수저를 같이 들다",
+      "en": "to hold spoon and chopsticks together",
+      "np": "चम्चा र चपस्टिक सँगै समात्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "어른보다 먼저 식사하다",
+      "en": "to start eating before elders",
+      "np": "ठूलाबडाभन्दा पहिले खानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "인사하다",
+      "en": "to greet",
+      "np": "अभिवादन गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "실수",
+      "en": "mistake",
+      "np": "गल्ती",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "지키다",
+      "en": "to follow / obey",
+      "np": "पालना गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "자리",
+      "en": "seat / place",
+      "np": "सिट / ठाउँ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "그동안 잘 지내셨어요",
+      "en": "how have you been?",
+      "np": "यतिन्जेल सन्चै हुनुहुन्थ्यो?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "피해를 주다",
+      "en": "to cause harm / inconvenience",
+      "np": "असर पुर्याउनु / दुःख दिनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "조화롭게",
+      "en": "harmoniously",
+      "np": "मेलमिलापपूर्वक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "교통 약자",
+      "en": "transportation vulnerable (elderly/disabled)",
+      "np": "यातायातमा प्राथमिकता पाउने वर्ग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "지정되다",
+      "en": "to be designated",
+      "np": "तोकिएको हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "다리를 벌리고 앉다",
+      "en": "to sit with legs spread out",
+      "np": "खुट्टा फट्टाएर बस्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "공동 주택",
+      "en": "shared / multi-unit housing",
+      "np": "सामूहिक आवास",
+      "tag": "Culture"
+    },
+    {
+      "ko": "이웃",
+      "en": "neighbor",
+      "np": "छिमेकी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "신경을 쓰다",
+      "en": "to pay attention / be mindful",
+      "np": "ध्यान दिनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "차례를 지키다",
+      "en": "to wait one's turn",
+      "np": "पालो मिच्नु हुँदैन / पालो कुर्नुपर्छ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "줄을 서다",
+      "en": "to stand in line",
+      "np": "लाइनमा बस्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "어르신",
+      "en": "elder / senior citizen",
+      "np": "ज्येष्ठ नागरिक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "임산부",
+      "en": "pregnant woman",
+      "np": "गर्भवती महिला",
+      "tag": "Culture"
+    },
+    {
+      "ko": "과태료",
+      "en": "fine / penalty",
+      "np": "जरिवाना",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "두 손으로 드리다",
+      "en": "to give with both hands",
+      "np": "दुवै हातले दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "두 손으로 받다",
+      "en": "to receive with both hands",
+      "np": "दुवै हातले लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고개를 돌리다",
+      "en": "to turn one's head away (drinking)",
+      "np": "टाउको घुमाउनु (रक्सी पिउँदा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "술을 따르다",
+      "en": "to pour alcohol",
+      "np": "रक्सी खन्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예의 바르다",
+      "en": "to be polite / well-mannered",
+      "np": "शिष्ट / सभ्य हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예의가 없다",
+      "en": "to be rude / impolite",
+      "np": "अशिष्ट हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무례하다",
+      "en": "to be rude",
+      "np": "अशिष्ट / अभद्र हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공손하다",
+      "en": "to be respectful / polite",
+      "np": "विनम्र हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정중하다",
+      "en": "to be courteous",
+      "np": "मर्यादित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "질서",
+      "en": "order / discipline",
+      "np": "अनुशासन / व्यवस्था",
+      "tag": "Extra"
+    },
+    {
+      "ko": "질서를 지키다",
+      "en": "to keep order",
+      "np": "अनुशासन पालना गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "규칙을 지키다",
+      "en": "to follow rules",
+      "np": "नियम पालना गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "위반하다",
+      "en": "to violate / break",
+      "np": "उल्लङ्घन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금지",
+      "en": "prohibition / banned",
+      "np": "निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "촬영 금지",
+      "en": "no photography",
+      "np": "फोटो खिच्न निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음식물 반입 금지",
+      "en": "no outside food/drinks",
+      "np": "खानेकुरा भित्र लैजान निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "출입 금지",
+      "en": "no entry",
+      "np": "प्रवेश निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "접근 금지",
+      "en": "keep out / do not approach",
+      "np": "नजिक जान निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주차 금지",
+      "en": "no parking",
+      "np": "पार्किङ निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금연",
+      "en": "no smoking",
+      "np": "धूम्रपान निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정숙",
+      "en": "silence / be quiet",
+      "np": "शान्त रहनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴대폰 진동",
+      "en": "phone on vibrate",
+      "np": "मोबाइल भाइब्रेसनमा राख्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이어폰을 끼다",
+      "en": "to wear earphones",
+      "np": "इयरफोन लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "볼륨을 줄이다",
+      "en": "to turn down the volume",
+      "np": "आवाज सानो पार्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소음을 줄이다",
+      "en": "to reduce noise",
+      "np": "हल्ला कम गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자리를 양보하다",
+      "en": "to give up one's seat",
+      "np": "सिट छोडिदिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장애인",
+      "en": "person with a disability",
+      "np": "अपाङ्गता भएको व्यक्ति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노약자",
+      "en": "elderly and weak",
+      "np": "वृद्ध तथा अशक्त",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문을 잡아 주다",
+      "en": "to hold the door open",
+      "np": "ढोका समातिदिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노크하다",
+      "en": "to knock (on a door)",
+      "np": "ढोका ढकढक्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "허락을 구하다",
+      "en": "to ask for permission",
+      "np": "अनुमति माग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사과하다",
+      "en": "to apologize",
+      "np": "माफी माग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "용서하다",
+      "en": "to forgive",
+      "np": "क्षमा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불쾌감",
+      "en": "discomfort / unpleasantness",
+      "np": "असहजता / नराम्रो अनुभूति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불편을 끼치다",
+      "en": "to cause inconvenience",
+      "np": "असुविधा पुर्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "방해하다",
+      "en": "to disturb / interrupt",
+      "np": "बाधा पुर्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "민폐",
+      "en": "nuisance / trouble to others",
+      "np": "अरूलाई दिने दुःख",
+      "tag": "Extra"
+    },
+    {
+      "ko": "에티켓",
+      "en": "etiquette",
+      "np": "शिष्टाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매너",
+      "en": "manners",
+      "np": "आचरण / म्यानर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매너 모드",
+      "en": "manner / silent mode",
+      "np": "साइलेन्ट मोड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손가락질하다",
+      "en": "to point a finger at someone",
+      "np": "औँला ठड्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쳐다보다",
+      "en": "to stare at",
+      "np": "घुरेर हेर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비웃다",
+      "en": "to laugh at / mock",
+      "np": "गिल्ला गर्नु / खिस्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무시하다",
+      "en": "to ignore",
+      "np": "बेवास्ता गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "욕하다",
+      "en": "to swear / curse",
+      "np": "गाली गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다투다",
+      "en": "to argue / quarrel",
+      "np": "झगडा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쓰레기를 아무 데나 버리다",
+      "en": "to litter anywhere",
+      "np": "जथाभावी फोहोर फाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "낙서하다",
+      "en": "to scribble / do graffiti",
+      "np": "भित्तामा कोर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "훼손하다",
+      "en": "to damage / vandalize",
+      "np": "क्षति पुर्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공중화장실",
+      "en": "public restroom",
+      "np": "सार्वजनिक शौचालय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물을 내리다",
+      "en": "to flush the toilet",
+      "np": "फ्लस गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깨끗이 쓰다",
+      "en": "to use cleanly",
+      "np": "सफासँग प्रयोग गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반납하다",
+      "en": "to return (borrowed item)",
+      "np": "फिर्ता गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대출하다",
+      "en": "to borrow (a book)",
+      "np": "पुस्तक सापटी लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미술관",
+      "en": "art gallery",
+      "np": "कला सङ्ग्रहालय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공연장",
+      "en": "concert hall / theater",
+      "np": "प्रस्तुति हल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영화관",
+      "en": "movie theater",
+      "np": "सिनेमा हल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "박수를 치다",
+      "en": "to clap / applaud",
+      "np": "ताली बजाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "늦지 않다",
+      "en": "to not be late",
+      "np": "ढिलो नगर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "시간을 지키다",
+      "en": "to be punctual",
+      "np": "समयको पालना गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "복장",
+      "en": "attire / dress code",
+      "np": "पोशाक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "단정하게",
+      "en": "neatly",
+      "np": "सफा र चिटिक्क गरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벌금",
+      "en": "fine (criminal/legal)",
+      "np": "जरिवाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부과하다",
+      "en": "to impose (a fine)",
+      "np": "जरिवाना लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "단속하다",
+      "en": "to crack down / enforce",
+      "np": "निगरानी / कारबाही गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to be cautious / careful",
+      "np": "सावधान हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조심하다",
+      "en": "to be careful",
+      "np": "होसियार हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼가다",
+      "en": "to refrain from",
+      "np": "नगर्नु / टाढा रहनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지켜야 할 것",
+      "en": "things to follow",
+      "np": "पालना गर्नुपर्ने कुरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "하면 안 되는 것",
+      "en": "things not to do",
+      "np": "गर्न नहुने कुरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "허용되다",
+      "en": "to be allowed",
+      "np": "अनुमति हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불가능하다",
+      "en": "to be impossible",
+      "np": "असम्भव हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가능하다",
+      "en": "to be possible",
+      "np": "सम्भव हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실수하다",
+      "en": "to make a mistake",
+      "np": "गल्ती गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고치다",
+      "en": "to correct / fix (a habit)",
+      "np": "सुधार्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "익숙해지다",
+      "en": "to get used to",
+      "np": "बानी पर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문화 차이",
+      "en": "cultural difference",
+      "np": "सांस्कृतिक भिन्नता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이해심",
+      "en": "understanding / empathy",
+      "np": "समझदारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배려심",
+      "en": "consideration for others",
+      "np": "अरूको ख्याल राख्ने भावना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "존댓말",
+      "en": "polite language",
+      "np": "आदरार्थी भाषा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "호칭",
+      "en": "title / form of address",
+      "np": "सम्बोधन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "윗사람",
+      "en": "superior / elder",
+      "np": "आफूभन्दा ठूला / सिनियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고개를 숙이다",
+      "en": "to bow one's head",
+      "np": "टाउको झुकाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈을 마주치다",
+      "en": "to make eye contact",
+      "np": "आँखा जुधाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "악수하다",
+      "en": "to shake hands",
+      "np": "हात मिलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "명함을 건네다",
+      "en": "to hand over a business card",
+      "np": "भिजिटिङ कार्ड दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전화 예절",
+      "en": "phone etiquette",
+      "np": "फोन गर्ने शिष्टाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "직장 예절",
+      "en": "workplace etiquette",
+      "np": "कार्यस्थलको शिष्टाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공공 예절",
+      "en": "public etiquette",
+      "np": "सार्वजनिक शिष्टाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기본 예절",
+      "en": "basic manners",
+      "np": "आधारभूत शिष्टाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지나치다",
+      "en": "to be excessive",
+      "np": "अत्यधिक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "적당히",
+      "en": "moderately / appropriately",
+      "np": "ठिक्क मात्रामा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조용히",
+      "en": "quietly",
+      "np": "शान्तसँग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차례대로",
+      "en": "in order / one by one",
+      "np": "पालैपालो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "먼저",
+      "en": "first",
+      "np": "पहिले",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나중에",
+      "en": "later",
+      "np": "पछि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "함부로",
+      "en": "carelessly / recklessly",
+      "np": "जथाभावी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "몰랐다",
+      "en": "didn't know",
+      "np": "थाहा थिएन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알았다",
+      "en": "understood / knew",
+      "np": "थाहा भयो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고맙다",
+      "en": "to be thankful",
+      "np": "धन्यवाद हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미안하다",
+      "en": "to be sorry",
+      "np": "माफ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "괜찮다",
+      "en": "to be okay / fine",
+      "np": "ठिकै छ",
+      "tag": "Extra"
+    }
+  ]
+}

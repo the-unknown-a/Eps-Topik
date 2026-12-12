@@ -1,0 +1,902 @@
+{
+  "id": 21,
+  "ko": "병원",
+  "en": "Hospital",
+  "np": "अस्पताल",
+  "words": [
+    {
+      "ko": "병원",
+      "en": "hospital",
+      "np": "अस्पताल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "접수를 하다",
+      "en": "to register",
+      "np": "नाम दर्ता गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "기다리다",
+      "en": "to wait",
+      "np": "पर्खनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "체온을 재다",
+      "en": "to take one's temperature",
+      "np": "ज्वरो / तापक्रम नाप्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "진료를 하다",
+      "en": "to provide a medical consultation",
+      "np": "उपचार/जाँच गर्नु (डाक्टरले)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "진료를 받다",
+      "en": "to receive a medical consultation",
+      "np": "स्वास्थ्य जाँच गराउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "치료를 하다",
+      "en": "to provide treatment",
+      "np": "उपचार गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "치료를 받다",
+      "en": "to receive treatment",
+      "np": "उपचार गराउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "엑스레이를 찍다",
+      "en": "to take an X-ray",
+      "np": "एक्स-रे खिच्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주사를 놓다",
+      "en": "to give an injection",
+      "np": "सुई लगाइदिनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주사를 맞다",
+      "en": "to get an injection",
+      "np": "सुई लगाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "수술을 하다",
+      "en": "to perform surgery",
+      "np": "शल्यक्रिया गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "수술을 받다",
+      "en": "to undergo surgery",
+      "np": "शल्यक्रिया गराउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "처방을 하다",
+      "en": "to prescribe",
+      "np": "औषधि सिफारिस गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "처방을 받다",
+      "en": "to receive a prescription",
+      "np": "औषधिको पुर्जा लिनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "약",
+      "en": "medicine",
+      "np": "औषधि",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "신분증",
+      "en": "identification card",
+      "np": "परिचयपत्र",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "처방전",
+      "en": "prescription",
+      "np": "डाक्टरको पुर्जा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "보호자",
+      "en": "guardian",
+      "np": "अभिभावक / संरक्षक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "진료실",
+      "en": "consultation room",
+      "np": "जाँच कक्ष",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "부르다",
+      "en": "to call",
+      "np": "बोलाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "신체",
+      "en": "body / body parts",
+      "np": "शरीर / अङ्ग",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "증상",
+      "en": "symptom",
+      "np": "लक्षण",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "머리",
+      "en": "head",
+      "np": "टाउको",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "귀",
+      "en": "ear",
+      "np": "कान",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "눈",
+      "en": "eye",
+      "np": "आँखा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "코",
+      "en": "nose",
+      "np": "नाक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "입",
+      "en": "mouth",
+      "np": "मुख",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "얼굴",
+      "en": "face",
+      "np": "अनुहार",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이",
+      "en": "tooth",
+      "np": "दाँत",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "어깨",
+      "en": "shoulder",
+      "np": "काँध",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "팔",
+      "en": "arm",
+      "np": "पाखुरा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "손",
+      "en": "hand",
+      "np": "हात",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "손목",
+      "en": "wrist",
+      "np": "नाडी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "손가락",
+      "en": "finger",
+      "np": "हातको औँला",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가슴",
+      "en": "chest",
+      "np": "छाती",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "배",
+      "en": "stomach / belly",
+      "np": "पेट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "허리",
+      "en": "waist / lower back",
+      "np": "कम्मर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "몸",
+      "en": "body",
+      "np": "शरीर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다리",
+      "en": "leg",
+      "np": "खुट्टा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "무릎",
+      "en": "knee",
+      "np": "घुँडा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "발목",
+      "en": "ankle",
+      "np": "गोलीगाँठो",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "발",
+      "en": "foot",
+      "np": "पाइताला / खुट्टा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "감기에 걸리다",
+      "en": "to catch a cold",
+      "np": "रुघाखोकी लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "머리가 아프다",
+      "en": "to have a headache",
+      "np": "टाउको दुख्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "배가 아프다",
+      "en": "to have a stomachache",
+      "np": "पेट दुख्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다리를 다치다",
+      "en": "to injure one's leg",
+      "np": "खुट्टामा चोट लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "눈병이 나다",
+      "en": "to get an eye infection",
+      "np": "आँखा पाक्नु / रोग लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "환자",
+      "en": "patient",
+      "np": "बिरामी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "차다",
+      "en": "to be cold (food/water)",
+      "np": "चिसो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "푹 쉬세요",
+      "en": "get plenty of rest",
+      "np": "मज्जाले आराम गर्नुहोस्",
+      "tag": "Expression"
+    },
+    {
+      "ko": "의료 체계",
+      "en": "medical system",
+      "np": "स्वास्थ्य उपचार प्रणाली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "의료기관",
+      "en": "medical institution",
+      "np": "स्वास्थ्य संस्था",
+      "tag": "Culture"
+    },
+    {
+      "ko": "의원",
+      "en": "clinic",
+      "np": "क्लिनिक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "보건소",
+      "en": "public health center",
+      "np": "स्वास्थ्य चौकी / जनस्वास्थ्य केन्द्र",
+      "tag": "Culture"
+    },
+    {
+      "ko": "종합병원",
+      "en": "general hospital",
+      "np": "ठूलो / सामान्य अस्पताल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "진료 의뢰서",
+      "en": "medical referral letter",
+      "np": "उपचार सिफारिस पत्र",
+      "tag": "Culture"
+    },
+    {
+      "ko": "의료비",
+      "en": "medical expenses",
+      "np": "उपचार खर्च",
+      "tag": "Culture"
+    },
+    {
+      "ko": "건강보험증",
+      "en": "health insurance card",
+      "np": "स्वास्थ्य बीमा कार्ड",
+      "tag": "Culture"
+    },
+    {
+      "ko": "내과",
+      "en": "internal medicine",
+      "np": "अन्तरङ्ग विभाग (मेडिसिन)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "이비인후과",
+      "en": "ENT (ear, nose, throat)",
+      "np": "नाक, कान, घाँटी विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "치과",
+      "en": "dentistry",
+      "np": "दन्त विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "산부인과",
+      "en": "obstetrics and gynecology",
+      "np": "प्रसूति तथा स्त्रीरोग विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "정형외과",
+      "en": "orthopedics",
+      "np": "हाडजोर्नी विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "피부과",
+      "en": "dermatology",
+      "np": "छाला रोग विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "안과",
+      "en": "ophthalmology",
+      "np": "आँखा विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "성형외과",
+      "en": "plastic surgery",
+      "np": "प्लास्टिक सर्जरी विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "소아청소년과",
+      "en": "pediatrics",
+      "np": "बालरोग विभाग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "한의원",
+      "en": "Korean traditional medicine clinic",
+      "np": "कोरियन आयुर्वेद क्लिनिक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "외과",
+      "en": "surgery department",
+      "np": "शल्यक्रिया विभाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신경외과",
+      "en": "neurosurgery",
+      "np": "नसा तथा मस्तिष्क विभाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정신건강의학과",
+      "en": "psychiatry",
+      "np": "मानसिक रोग विभाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "응급실",
+      "en": "emergency room (ER)",
+      "np": "आकस्मिक कक्ष",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입원하다",
+      "en": "to be hospitalized",
+      "np": "अस्पताल भर्ना हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "퇴원하다",
+      "en": "to be discharged from hospital",
+      "np": "अस्पतालबाट डिस्चार्ज हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "병실",
+      "en": "hospital room / ward",
+      "np": "बिरामी राख्ने कोठा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "병문안",
+      "en": "visiting a sick person",
+      "np": "बिरामी भेट्न जाने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건강 검진",
+      "en": "health checkup",
+      "np": "स्वास्थ्य परीक्षण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정밀검사",
+      "en": "detailed examination",
+      "np": "विस्तृत जाँच",
+      "tag": "Extra"
+    },
+    {
+      "ko": "혈액 검사",
+      "en": "blood test",
+      "np": "रगत जाँच",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소변 검사",
+      "en": "urine test",
+      "np": "पिसाब जाँच",
+      "tag": "Extra"
+    },
+    {
+      "ko": "혈압",
+      "en": "blood pressure",
+      "np": "रक्तचाप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "혈압을 재다",
+      "en": "to measure blood pressure",
+      "np": "रक्तचाप नाप्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체온계",
+      "en": "thermometer",
+      "np": "थर्मोमिटर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "청진기",
+      "en": "stethoscope",
+      "np": "स्टेथोस्कोप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주사기",
+      "en": "syringe",
+      "np": "सुई / सिरिन्ज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "링거",
+      "en": "IV drip",
+      "np": "सलाइन पानी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예방 접종",
+      "en": "vaccination",
+      "np": "खोप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "진단서",
+      "en": "medical certificate / diagnosis",
+      "np": "मेडिकल रिपोर्ट / प्रमाणपत्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소견서",
+      "en": "doctor's opinion letter",
+      "np": "डाक्टरको राय पत्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "진료비",
+      "en": "consultation / medical fee",
+      "np": "जाँच शुल्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수납",
+      "en": "payment (at hospital)",
+      "np": "बिल भुक्तानी (अस्पतालमा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예약하다",
+      "en": "to make an appointment",
+      "np": "अपोइन्टमेन्ट लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "진료 시간",
+      "en": "clinic / consultation hours",
+      "np": "उपचार समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴진",
+      "en": "clinic closed",
+      "np": "उपचार बन्द",
+      "tag": "Extra"
+    },
+    {
+      "ko": "야간 진료",
+      "en": "night clinic",
+      "np": "रात्रिकालीन उपचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구급차",
+      "en": "ambulance",
+      "np": "एम्बुलेन्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "119",
+      "en": "emergency number (fire/ambulance)",
+      "np": "आपत्कालीन नम्बर (११९)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목",
+      "en": "neck / throat",
+      "np": "घाँटी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "등",
+      "en": "back (body)",
+      "np": "ढाड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "팔꿈치",
+      "en": "elbow",
+      "np": "कुहिना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "발가락",
+      "en": "toe",
+      "np": "खुट्टाको औँला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손바닥",
+      "en": "palm of the hand",
+      "np": "हत्केला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손톱",
+      "en": "fingernail",
+      "np": "नङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이마",
+      "en": "forehead",
+      "np": "निधार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "턱",
+      "en": "chin / jaw",
+      "np": "चिउँडो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "볼",
+      "en": "cheek",
+      "np": "गाला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입술",
+      "en": "lips",
+      "np": "ओठ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "혀",
+      "en": "tongue",
+      "np": "जिब्रो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "심장",
+      "en": "heart",
+      "np": "मुटु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폐",
+      "en": "lungs",
+      "np": "फोक्सो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "위",
+      "en": "stomach (organ)",
+      "np": "आमाशय / पेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "간",
+      "en": "liver",
+      "np": "कलेजो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뼈",
+      "en": "bone",
+      "np": "हड्डी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피",
+      "en": "blood",
+      "np": "रगत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피가 나다",
+      "en": "to bleed",
+      "np": "रगत बग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "상처",
+      "en": "wound / cut",
+      "np": "घाउ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "멍이 들다",
+      "en": "to get a bruise",
+      "np": "नीलडाम बस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "붓다",
+      "en": "to swell",
+      "np": "सुन्निनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삐다",
+      "en": "to sprain",
+      "np": "मर्कनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화상을 입다",
+      "en": "to get a burn",
+      "np": "पोल्नु / आगोले पोल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통증",
+      "en": "pain / ache",
+      "np": "दुखाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "두통",
+      "en": "headache",
+      "np": "टाउको दुखाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치통",
+      "en": "toothache",
+      "np": "दाँत दुखाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "복통",
+      "en": "stomachache",
+      "np": "पेट दुखाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "근육통",
+      "en": "muscle pain",
+      "np": "मांसपेशी दुखाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "몸살",
+      "en": "body ache / fatigue",
+      "np": "जीउ दुख्ने / थकान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알레르기",
+      "en": "allergy",
+      "np": "एलर्जी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "염증",
+      "en": "inflammation / infection",
+      "np": "सुन्निने / सङ्क्रमण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "충치",
+      "en": "cavity / tooth decay",
+      "np": "दाँतमा कीरा लाग्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "낫다",
+      "en": "to recover / get better",
+      "np": "निको हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "회복하다",
+      "en": "to recover",
+      "np": "स्वास्थ्य लाभ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "악화되다",
+      "en": "to get worse",
+      "np": "अझ बिग्रनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금식하다",
+      "en": "to fast (no food before test)",
+      "np": "खाली पेट बस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금주하다",
+      "en": "to abstain from alcohol",
+      "np": "रक्सी नपिउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금연하다",
+      "en": "to quit smoking",
+      "np": "धूम्रपान नगर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안정",
+      "en": "rest / stability",
+      "np": "आराम / स्थिरता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물리치료",
+      "en": "physical therapy",
+      "np": "फिजियोथेरापी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깁스",
+      "en": "plaster cast",
+      "np": "प्लास्टर (हड्डी भाँचिँदा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목발",
+      "en": "crutches",
+      "np": "बैसाखी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휠체어",
+      "en": "wheelchair",
+      "np": "ह्विलचेयर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "의사 선생님",
+      "en": "doctor (polite)",
+      "np": "डाक्टर साहेब",
+      "tag": "Extra"
+    },
+    {
+      "ko": "간호사",
+      "en": "nurse",
+      "np": "नर्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈물이 나다",
+      "en": "to tear up / eyes water",
+      "np": "आँसु आउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빨갛다",
+      "en": "to be red (e.g., red eyes)",
+      "np": "रातो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "심하다",
+      "en": "to be severe",
+      "np": "कडा / गम्भीर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가볍다",
+      "en": "to be mild (symptom)",
+      "np": "सामान्य / हल्का हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다치다",
+      "en": "to get hurt / injured",
+      "np": "चोट लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조심하다",
+      "en": "to be careful",
+      "np": "होसियार हुनु",
+      "tag": "Extra"
+    }
+  ]
+}

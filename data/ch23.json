@@ -1,0 +1,896 @@
+{
+  "id": 23,
+  "ko": "우체국",
+  "en": "Post Office",
+  "np": "हुलाक कार्यालय",
+  "words": [
+    {
+      "ko": "우체국",
+      "en": "post office",
+      "np": "हुलाक कार्यालय",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우편",
+      "en": "postal mail",
+      "np": "हुलाक सेवा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "편지 봉투",
+      "en": "letter envelope",
+      "np": "चिठीको खाम",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "보내는 사람",
+      "en": "sender",
+      "np": "पठाउने व्यक्ति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "발신인",
+      "en": "sender (formal)",
+      "np": "प्रेषक / पठाउने व्यक्ति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "받는 사람",
+      "en": "recipient",
+      "np": "पाउने व्यक्ति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "수취인",
+      "en": "recipient (formal)",
+      "np": "प्रापक / पाउने व्यक्ति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주소",
+      "en": "address",
+      "np": "ठेगाना",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우편번호",
+      "en": "postal / zip code",
+      "np": "हुलाक कोड",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우표",
+      "en": "postage stamp",
+      "np": "हुलाक टिकट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우편물",
+      "en": "mail / postal item",
+      "np": "हुलाक सामग्री",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "일반 우편",
+      "en": "standard / regular mail",
+      "np": "साधारण हुलाक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "등기 우편",
+      "en": "registered mail",
+      "np": "दर्ता हुलाक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "국내 소포",
+      "en": "domestic package",
+      "np": "आन्तरिक पार्सल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "국제 우편",
+      "en": "international mail",
+      "np": "अन्तर्राष्ट्रिय हुलाक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우체통",
+      "en": "mailbox / postbox",
+      "np": "पत्रमञ्जुषा / मेलबक्स",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "택배",
+      "en": "package delivery / courier",
+      "np": "कुरियर / पार्सल सेवा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "등기 소포",
+      "en": "registered package",
+      "np": "दर्ता पार्सल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "익일 특급",
+      "en": "next-day express delivery",
+      "np": "भोलिपल्टै पुग्ने द्रुत सेवा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "일반 소포",
+      "en": "regular package",
+      "np": "साधारण पार्सल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "항공 우편",
+      "en": "air mail",
+      "np": "हवाई हुलाक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "선박 우편",
+      "en": "surface / sea mail",
+      "np": "पानीजहाज हुलाक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "국제 특급 우편(EMS)",
+      "en": "Express Mail Service (EMS)",
+      "np": "अन्तर्राष्ट्रिय द्रुत हुलाक (EMS)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "부치다",
+      "en": "to send / mail",
+      "np": "हुलाकबाट पठाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "주소를 쓰다",
+      "en": "to write an address",
+      "np": "ठेगाना लेख्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to pack / wrap",
+      "np": "प्याक गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "저울에 올리다",
+      "en": "to place on a scale",
+      "np": "तराजुमा राख्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "무게를 재다",
+      "en": "to weigh",
+      "np": "तौल नाप्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "킬로그램(kg)",
+      "en": "kilogram (kg)",
+      "np": "किलोग्राम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "요금을 내다",
+      "en": "to pay a fee",
+      "np": "शुल्क तिर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "배송하다",
+      "en": "to deliver",
+      "np": "डेलिभरी गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "받다",
+      "en": "to receive",
+      "np": "प्राप्त गर्नु / लिनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "오랜만이에요",
+      "en": "long time no see",
+      "np": "धेरै समयपछि भेट भयो",
+      "tag": "Expression"
+    },
+    {
+      "ko": "그동안 잘 지냈어요",
+      "en": "how have you been?",
+      "np": "यतिन्जेल सन्चै हुनुहुन्थ्यो?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "문서",
+      "en": "document",
+      "np": "कागजात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "배달 상황",
+      "en": "delivery status",
+      "np": "डेलिभरीको अवस्था",
+      "tag": "Culture"
+    },
+    {
+      "ko": "조회하다",
+      "en": "to look up / track / inquire",
+      "np": "खोजी गर्नु / ट्र्याक गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "동식물",
+      "en": "animals and plants",
+      "np": "पशुपन्छी र बोटबिरुवा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "인화성 물질",
+      "en": "flammable materials",
+      "np": "आगो लाग्ने पदार्थ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "폭발물",
+      "en": "explosives",
+      "np": "विस्फोटक पदार्थ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "고가",
+      "en": "high price / expensive",
+      "np": "महँगो / उच्च मूल्यको",
+      "tag": "Culture"
+    },
+    {
+      "ko": "수령 확인",
+      "en": "receipt confirmation",
+      "np": "प्राप्तिको पुष्टि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "서명하다",
+      "en": "to sign",
+      "np": "हस्ताक्षर गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "계좌를 개설하다",
+      "en": "to open a bank account",
+      "np": "खाता खोल्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "적금",
+      "en": "installment savings",
+      "np": "मासिक बचत खाता",
+      "tag": "Culture"
+    },
+    {
+      "ko": "공과금을 납부하다",
+      "en": "to pay utility bills",
+      "np": "बिल भुक्तानी गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "발송하다",
+      "en": "to dispatch / send out",
+      "np": "पठाउनु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "배송 조회",
+      "en": "delivery tracking",
+      "np": "पार्सल ट्र्याकिङ",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "배송 방법",
+      "en": "delivery method",
+      "np": "डेलिभरी तरिका",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "배송 비용",
+      "en": "delivery cost",
+      "np": "डेलिभरी खर्च",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "소포",
+      "en": "parcel / package",
+      "np": "पार्सल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편지",
+      "en": "letter",
+      "np": "चिठी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "엽서",
+      "en": "postcard",
+      "np": "पोस्टकार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서류 봉투",
+      "en": "document envelope",
+      "np": "कागजातको खाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우표를 붙이다",
+      "en": "to put on a stamp",
+      "np": "टिकट टाँस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운송장",
+      "en": "waybill / shipping label",
+      "np": "पार्सल स्लिप / बिल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운송장 번호",
+      "en": "tracking number",
+      "np": "ट्र्याकिङ नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "송장",
+      "en": "invoice / shipping slip",
+      "np": "पार्सल बिल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세관 신고서",
+      "en": "customs declaration form",
+      "np": "भन्सार घोषणा फारम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "관세",
+      "en": "customs duty / tariff",
+      "np": "भन्सार शुल्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통관",
+      "en": "customs clearance",
+      "np": "भन्सार जाँचपास",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금지 품목",
+      "en": "prohibited items",
+      "np": "निषेधित वस्तुहरू",
+      "tag": "Extra"
+    },
+    {
+      "ko": "제한 품목",
+      "en": "restricted items",
+      "np": "सीमित वस्तुहरू",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깨지기 쉬운 물건",
+      "en": "fragile item",
+      "np": "फुट्न सक्ने सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "취급 주의",
+      "en": "handle with care",
+      "np": "सावधानीपूर्वक चलाउनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "완충재",
+      "en": "cushioning material / bubble wrap",
+      "np": "सुरक्षा सामग्री / बबल र्याप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뽁뽁이",
+      "en": "bubble wrap",
+      "np": "बबल र्याप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "박스 테이프",
+      "en": "packing tape",
+      "np": "प्याकिङ टेप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "밀봉하다",
+      "en": "to seal",
+      "np": "सिल गर्नु / टाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "저울",
+      "en": "scale (weighing)",
+      "np": "तराजु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "그램(g)",
+      "en": "gram (g)",
+      "np": "ग्राम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부피",
+      "en": "volume / bulk",
+      "np": "आयतन / आकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무게 제한",
+      "en": "weight limit",
+      "np": "तौलको सीमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우편 요금",
+      "en": "postage fee",
+      "np": "हुलाक शुल्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선불",
+      "en": "prepaid (shipping)",
+      "np": "पहिले नै तिर्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "착불",
+      "en": "cash on delivery (COD)",
+      "np": "सामान पाएपछि तिर्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당일 배송",
+      "en": "same-day delivery",
+      "np": "उही दिन डेलिभरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "새벽 배송",
+      "en": "early-morning delivery",
+      "np": "बिहान सबेरै डेलिभरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무인 택배함",
+      "en": "unmanned parcel locker",
+      "np": "पार्सल लकर बक्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우편함",
+      "en": "home mailbox",
+      "np": "घरको चिठी बाकस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "집배원",
+      "en": "mail carrier / postman",
+      "np": "हुलाकी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "택배 기사",
+      "en": "delivery driver",
+      "np": "डेलिभरी चालक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반송되다",
+      "en": "to be returned (mail)",
+      "np": "फिर्ता आउनु (हुलाक)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "분실되다",
+      "en": "to be lost (in transit)",
+      "np": "हराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "파손되다",
+      "en": "to be damaged / broken",
+      "np": "टुटफुट हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배상하다",
+      "en": "to compensate (for loss)",
+      "np": "क्षतिपूर्ति दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "접수하다",
+      "en": "to submit / accept (mail)",
+      "np": "दर्ता गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수령하다",
+      "en": "to receive / collect",
+      "np": "बुझ्नु / प्राप्त गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부재중",
+      "en": "absent / not at home",
+      "np": "घरमा नभएको अवस्था",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문 앞",
+      "en": "in front of the door",
+      "np": "ढोकाअगाडि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "경비실에 맡기다",
+      "en": "to leave at the security office",
+      "np": "गार्ड कक्षमा छोड्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "방문 접수",
+      "en": "in-person drop-off",
+      "np": "स्वयं गएर बुझाउने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "방문 수거",
+      "en": "home pickup (parcel)",
+      "np": "घरमै आएर सामान उठाउने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편의점 택배",
+      "en": "convenience store parcel",
+      "np": "सुविधा पसल कुरियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "국제 택배",
+      "en": "international courier",
+      "np": "अन्तर्राष्ट्रिय कुरियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "항공편",
+      "en": "by air / airmail",
+      "np": "हवाई मार्ग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선편",
+      "en": "by sea / surface mail",
+      "np": "जलमार्ग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배송 기간",
+      "en": "delivery time / period",
+      "np": "डेलिभरी अवधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영업일",
+      "en": "business day",
+      "np": "कार्यदिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주말 배송",
+      "en": "weekend delivery",
+      "np": "सप्ताहन्त डेलिभरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도착 예정",
+      "en": "expected arrival",
+      "np": "पुग्ने अनुमानित समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배송 완료",
+      "en": "delivery completed",
+      "np": "डेलिभरी सम्पन्न",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배송 준비 중",
+      "en": "preparing for shipment",
+      "np": "पठाउन तयारी हुँदै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영문 주소",
+      "en": "English address",
+      "np": "अङ्ग्रेजी ठेगाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연락처",
+      "en": "contact number",
+      "np": "सम्पर्क नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내용물",
+      "en": "contents (of a package)",
+      "np": "भित्र राखिएको सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "품명",
+      "en": "item name",
+      "np": "सामानको नाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수량",
+      "en": "quantity",
+      "np": "परिमाण / संख्या",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가격",
+      "en": "value / price",
+      "np": "मूल्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안전하게",
+      "en": "safely",
+      "np": "सुरक्षित रूपमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빠르게",
+      "en": "quickly",
+      "np": "छिटो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정확하게",
+      "en": "accurately",
+      "np": "सटीक रूपमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to confirm / check",
+      "np": "पुष्टि गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "작성하다",
+      "en": "to fill out (a form)",
+      "np": "फारम भर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "창구",
+      "en": "counter / window",
+      "np": "काउन्टर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "번호표",
+      "en": "waiting ticket number",
+      "np": "पालो नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우체국 예금",
+      "en": "post office savings",
+      "np": "हुलाक बचत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우체국 보험",
+      "en": "post office insurance",
+      "np": "हुलाक बीमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우체국 쇼핑",
+      "en": "post office shopping",
+      "np": "हुलाक सपिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "해외 송금",
+      "en": "overseas remittance",
+      "np": "विदेश पैसा पठाउने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환율",
+      "en": "exchange rate",
+      "np": "विनिमय दर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수수료",
+      "en": "commission / service fee",
+      "np": "सेवा शुल्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "현금",
+      "en": "cash",
+      "np": "नगद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "옷",
+      "en": "clothes",
+      "np": "लुगा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화장품",
+      "en": "cosmetics",
+      "np": "सौन्दर्य सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선물",
+      "en": "gift",
+      "np": "उपहार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "책",
+      "en": "book",
+      "np": "किताब",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서류",
+      "en": "documents",
+      "np": "कागजात",
+      "tag": "Extra"
+    },
+    {
+      "ko": "하루",
+      "en": "one day",
+      "np": "एक दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이틀",
+      "en": "two days",
+      "np": "दुई दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사흘",
+      "en": "three days",
+      "np": "तीन दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나흘",
+      "en": "four days",
+      "np": "चार दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일주일",
+      "en": "one week",
+      "np": "एक हप्ता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보름",
+      "en": "two weeks / 15 days",
+      "np": "पन्ध्र दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한 달",
+      "en": "one month",
+      "np": "एक महिना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "걸리다",
+      "en": "to take (time)",
+      "np": "समय लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도착하다",
+      "en": "to arrive",
+      "np": "पुग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보내다",
+      "en": "to send",
+      "np": "पठाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전달하다",
+      "en": "to deliver / hand over",
+      "np": "पुर्याउनु / हस्तान्तरण गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "싸다",
+      "en": "to wrap / be cheap",
+      "np": "प्याक गर्नु / सस्तो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비싸다",
+      "en": "to be expensive",
+      "np": "महँगो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무겁다",
+      "en": "to be heavy",
+      "np": "गरुङ्गो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가볍다",
+      "en": "to be light",
+      "np": "हलुका हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "상자",
+      "en": "box",
+      "np": "बाकस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우체국 직원",
+      "en": "post office clerk",
+      "np": "हुलाक कर्मचारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배송지",
+      "en": "delivery address",
+      "np": "डेलिभरी ठेगाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수취 확인",
+      "en": "confirmation of receipt",
+      "np": "पाएको पुष्टि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추적하다",
+      "en": "to track",
+      "np": "पछ्याउनु / ट्र्याक गर्नु",
+      "tag": "Extra"
+    }
+  ]
+}

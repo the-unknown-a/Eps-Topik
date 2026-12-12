@@ -1,0 +1,896 @@
+{
+  "id": 22,
+  "ko": "약국",
+  "en": "Pharmacy",
+  "np": "औषधि पसल",
+  "words": [
+    {
+      "ko": "약국",
+      "en": "pharmacy",
+      "np": "औषधि पसल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "열이 나다",
+      "en": "to have a fever",
+      "np": "ज्वरो आउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "열이 있다",
+      "en": "to have a fever",
+      "np": "ज्वरो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "콧물이 나다",
+      "en": "to have a runny nose",
+      "np": "सिँगान बग्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "목이 붓다",
+      "en": "to have a sore/swollen throat",
+      "np": "घाँटी सुन्निनु / दुख्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "기침을 하다",
+      "en": "to cough",
+      "np": "खोक्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어지럽다",
+      "en": "to feel dizzy",
+      "np": "रिँगटा लाग्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "가렵다",
+      "en": "to feel itchy",
+      "np": "चिलाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "소화가 안 되다",
+      "en": "to have indigestion",
+      "np": "अपच हुनु / खाना नपच्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "배탈이 나다",
+      "en": "to have an upset stomach",
+      "np": "पेट बिग्रनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "설사를 하다",
+      "en": "to have diarrhea",
+      "np": "पखाला लाग्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "토하다",
+      "en": "to vomit",
+      "np": "बान्ता गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "뼈가 부러지다",
+      "en": "to have a broken bone",
+      "np": "हड्डी भाँचिनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "손이 베이다",
+      "en": "to cut one's hand",
+      "np": "हात काटिनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "마스크",
+      "en": "mask",
+      "np": "मास्क",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "비상약",
+      "en": "emergency medicine",
+      "np": "आपत्कालीन औषधि",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "졸리다",
+      "en": "to feel drowsy / sleepy",
+      "np": "निद्रा लाग्नु / झुल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store / keep",
+      "np": "भण्डारण गर्नु / सुरक्षित राख्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "의약품",
+      "en": "medications / pharmaceuticals",
+      "np": "औषधिहरू",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "치료법",
+      "en": "treatment method",
+      "np": "उपचार विधि",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "알약",
+      "en": "pill / tablet",
+      "np": "चक्की औषधि",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "영양제",
+      "en": "nutritional supplements",
+      "np": "भिटामिन / पोषक औषधि",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "붕대",
+      "en": "gauze bandage",
+      "np": "पट्टी / ब्यान्डेज",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "연고",
+      "en": "ointment",
+      "np": "मलम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "파스",
+      "en": "pain relief patch",
+      "np": "दुखाइ कम गर्ने टाँस्ने पट्टी (पासु)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밴드",
+      "en": "band-aid",
+      "np": "ब्यान्ड-एड / प्लास्टर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "반창고",
+      "en": "adhesive plaster",
+      "np": "टाँस्ने पट्टी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "소독약",
+      "en": "disinfectant / antiseptic",
+      "np": "घाउ सफा गर्ने औषधि",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "약을 먹다",
+      "en": "to take medicine",
+      "np": "औषधि खानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "약을 뿌리다",
+      "en": "to spray medicine",
+      "np": "औषधि छर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "소독을 하다",
+      "en": "to disinfect",
+      "np": "घाउ सफा गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "연고를 바르다",
+      "en": "to apply ointment",
+      "np": "मलम लगाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밴드를 붙이다",
+      "en": "to apply a band-aid",
+      "np": "ब्यान्ड-एड टाँस्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "파스를 붙이다",
+      "en": "to apply a pain relief patch",
+      "np": "पासु टाँस्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "찜질을 하다",
+      "en": "to apply a hot/cold compress",
+      "np": "सेक्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "붕대를 감다",
+      "en": "to wrap a bandage",
+      "np": "पट्टी बाँध्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "뭘 도와드릴까요",
+      "en": "how can I help you?",
+      "np": "के सहयोग गरूँ?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "약사",
+      "en": "pharmacist",
+      "np": "फार्मासिस्ट",
+      "tag": "Culture"
+    },
+    {
+      "ko": "조제하다",
+      "en": "to prepare/dispense medicine",
+      "np": "औषधि तयार पार्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "약 봉투",
+      "en": "medicine envelope / bag",
+      "np": "औषधिको खाम/पोका",
+      "tag": "Culture"
+    },
+    {
+      "ko": "복용법",
+      "en": "dosage / how to take medicine",
+      "np": "औषधि खाने तरिका",
+      "tag": "Culture"
+    },
+    {
+      "ko": "복용하다",
+      "en": "to take (medication)",
+      "np": "सेवन गर्नु (औषधि)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "주의사항",
+      "en": "precautions",
+      "np": "सावधानीका कुराहरू",
+      "tag": "Culture"
+    },
+    {
+      "ko": "휴일지킴이약국",
+      "en": "holiday/late-night pharmacy",
+      "np": "बिदाको दिन खुल्ने औषधि पसल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "안전상비의약품",
+      "en": "over-the-counter (OTC) medicine",
+      "np": "सामान्य घरेलु औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "해열제",
+      "en": "fever reducer",
+      "np": "ज्वरो घटाउने औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "진통제",
+      "en": "pain reliever / painkiller",
+      "np": "दुखाइ कम गर्ने औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "감기약",
+      "en": "cold medicine",
+      "np": "रुघाखोकीको औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "소화제",
+      "en": "digestive medicine",
+      "np": "पाचन औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "지사제",
+      "en": "anti-diarrheal medicine",
+      "np": "पखाला रोक्ने औषधि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "기침약",
+      "en": "cough medicine",
+      "np": "खोकीको औषधि",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "콧물약",
+      "en": "runny nose medicine",
+      "np": "सिँगानको औषधि",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "식전",
+      "en": "before meals",
+      "np": "खाना खानुअघि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "식후",
+      "en": "after meals",
+      "np": "खाना खाएपछि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "취침 전",
+      "en": "before bedtime",
+      "np": "सुत्नुअघि",
+      "tag": "Culture"
+    },
+    {
+      "ko": "일분",
+      "en": "days' supply (of medicine)",
+      "np": "दिनको मात्रा",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "내복약",
+      "en": "oral medicine",
+      "np": "खाने औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외용약",
+      "en": "external-use medicine",
+      "np": "बाहिर लगाउने औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가루약",
+      "en": "powdered medicine",
+      "np": "धुलो औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물약",
+      "en": "liquid medicine / syrup",
+      "np": "झोल औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "캡슐",
+      "en": "capsule",
+      "np": "क्याप्सुल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안약",
+      "en": "eye drops",
+      "np": "आँखाको औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "두통약",
+      "en": "headache medicine",
+      "np": "टाउको दुखेको औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "멀미약",
+      "en": "motion sickness medicine",
+      "np": "गाडी लाग्दा खाने औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수면제",
+      "en": "sleeping pill",
+      "np": "निद्रा लाग्ने औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "항생제",
+      "en": "antibiotic",
+      "np": "एन्टिबायोटिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소염제",
+      "en": "anti-inflammatory",
+      "np": "सुन्निने घटाउने औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비타민",
+      "en": "vitamin",
+      "np": "भिटामिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유산균",
+      "en": "probiotics",
+      "np": "प्रोबायोटिक्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피로회복제",
+      "en": "energy / fatigue recovery drink",
+      "np": "थकान मेटाउने पेय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구급함",
+      "en": "first-aid kit",
+      "np": "प्राथमिक उपचार बाकस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "거즈",
+      "en": "gauze",
+      "np": "गौज / जाली पट्टी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "탈지면",
+      "en": "absorbent cotton",
+      "np": "कपास",
+      "tag": "Extra"
+    },
+    {
+      "ko": "핀셋",
+      "en": "tweezers",
+      "np": "चिम्टी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "의료용 가위",
+      "en": "medical scissors",
+      "np": "मेडिकल कैँची",
+      "tag": "Extra"
+    },
+    {
+      "ko": "얼음찜질",
+      "en": "cold / ice compress",
+      "np": "बरफले सेक्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "온찜질",
+      "en": "warm / hot compress",
+      "np": "तातोले सेक्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부작용",
+      "en": "side effect",
+      "np": "साइड इफेक्ट / नकारात्मक असर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "효과",
+      "en": "effect / efficacy",
+      "np": "असर / प्रभाव",
+      "tag": "Extra"
+    },
+    {
+      "ko": "효능",
+      "en": "efficacy / benefits",
+      "np": "गुण / फाइदा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성분",
+      "en": "ingredient / component",
+      "np": "तत्त्व / सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "용법",
+      "en": "directions for use",
+      "np": "प्रयोग विधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "용량",
+      "en": "dosage / amount",
+      "np": "मात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "1일 3회",
+      "en": "3 times a day",
+      "np": "दिनको ३ पटक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "식후 30분",
+      "en": "30 minutes after meals",
+      "np": "खाना खाएको ३० मिनेटपछि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공복",
+      "en": "empty stomach",
+      "np": "खाली पेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미지근한 물",
+      "en": "lukewarm water",
+      "np": "मनतातो पानी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼키다",
+      "en": "to swallow",
+      "np": "निल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "씹다",
+      "en": "to chew",
+      "np": "चपाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "녹이다",
+      "en": "to dissolve / melt",
+      "np": "घुलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바르다",
+      "en": "to apply / spread (cream)",
+      "np": "दल्नु / लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "붙이다",
+      "en": "to stick / apply (patch)",
+      "np": "टाँस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감다",
+      "en": "to wrap / wind",
+      "np": "बेर्नु / बाँध्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냉장 보관",
+      "en": "keep refrigerated",
+      "np": "फ्रिजमा राख्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실온 보관",
+      "en": "store at room temperature",
+      "np": "सामान्य तापक्रममा राख्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "직사광선",
+      "en": "direct sunlight",
+      "np": "प्रत्यक्ष घाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피하다",
+      "en": "to avoid",
+      "np": "बच्नु / टाढा राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사용 기한",
+      "en": "expiration date (medicine)",
+      "np": "प्रयोग म्याद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재채기",
+      "en": "sneezing",
+      "np": "हाच्छिउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가래",
+      "en": "phlegm",
+      "np": "खकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "코막힘",
+      "en": "stuffy nose",
+      "np": "नाक बन्द हुने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오한",
+      "en": "chills",
+      "np": "कम्प / जाडो हुने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고열",
+      "en": "high fever",
+      "np": "उच्च ज्वरो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미열",
+      "en": "mild fever",
+      "np": "हल्का ज्वरो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "속쓰림",
+      "en": "heartburn / acid reflux",
+      "np": "छाती/पेट पोल्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체하다",
+      "en": "to have an upset stomach / indigestion",
+      "np": "खाना नपच्नु / अजीर्ण हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "변비",
+      "en": "constipation",
+      "np": "कब्जियत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "두드러기",
+      "en": "hives / rash",
+      "np": "डाबर आउनु / चिलाउने खटिरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "발진",
+      "en": "skin rash",
+      "np": "छालामा रातो दाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여드름",
+      "en": "acne / pimple",
+      "np": "डन्डीफोर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무좀",
+      "en": "athlete's foot",
+      "np": "खुट्टाको काप पाक्ने रोग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벌레에 물리다",
+      "en": "to be bitten by an insect",
+      "np": "कीराले टोक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모기",
+      "en": "mosquito",
+      "np": "लामखुट्टे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "근육",
+      "en": "muscle",
+      "np": "मांसपेशी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "관절",
+      "en": "joint",
+      "np": "जोर्नी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과식",
+      "en": "overeating",
+      "np": "धेरै खानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과로",
+      "en": "overwork",
+      "np": "अत्यधिक कामको थकान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수면 부족",
+      "en": "lack of sleep",
+      "np": "निद्राको कमी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "탈수",
+      "en": "dehydration",
+      "np": "शरीरमा पानीको कमी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수분 섭취",
+      "en": "fluid / water intake",
+      "np": "पानी पिउने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금지",
+      "en": "prohibition",
+      "np": "निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운전 금지",
+      "en": "do not drive",
+      "np": "गाडी नचलाउनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음주 금지",
+      "en": "no alcohol",
+      "np": "रक्सी निषेध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "임산부",
+      "en": "pregnant woman",
+      "np": "गर्भवती महिला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어린이",
+      "en": "child",
+      "np": "बालबालिका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성인",
+      "en": "adult",
+      "np": "वयस्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약국을 찾다",
+      "en": "to look for a pharmacy",
+      "np": "औषधि पसल खोज्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "처방전 없이",
+      "en": "without a prescription",
+      "np": "पुर्जा बिना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편의점 약",
+      "en": "convenience store medicine",
+      "np": "सुविधा पसलको औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "증상이 심하다",
+      "en": "symptoms are severe",
+      "np": "लक्षण गम्भीर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가라앉다",
+      "en": "to subside (fever/swelling)",
+      "np": "कम हुनु / घट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "호전되다",
+      "en": "to improve (condition)",
+      "np": "सुधार हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치료",
+      "en": "treatment",
+      "np": "उपचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예방",
+      "en": "prevention",
+      "np": "रोकथाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손을 씻다",
+      "en": "to wash hands",
+      "np": "हात धुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "양치질",
+      "en": "brushing teeth",
+      "np": "दाँत माझ्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가글하다",
+      "en": "to gargle",
+      "np": "कुल्ला गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환부",
+      "en": "affected area (of body)",
+      "np": "घाउ वा दुखेको भाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폐의약품",
+      "en": "expired / unused medicine",
+      "np": "म्याद गुज्रेको औषधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문의하다",
+      "en": "to inquire / ask",
+      "np": "सोधपुछ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "상담하다",
+      "en": "to consult",
+      "np": "परामर्श लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "따뜻한 차",
+      "en": "warm tea",
+      "np": "तातो चिया",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안정되다",
+      "en": "to stabilize / calm down",
+      "np": "स्थिर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴식",
+      "en": "rest",
+      "np": "आराम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빨리 낫다",
+      "en": "to recover quickly",
+      "np": "छिट्टै निको हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "몸조리하다",
+      "en": "to take care of one's health",
+      "np": "स्वास्थ्यको ख्याल राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감기 기운",
+      "en": "slight cold symptoms",
+      "np": "रुघा लाग्न खोजेको अवस्था",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약값",
+      "en": "cost of medicine",
+      "np": "औषधिको मूल्य",
+      "tag": "Extra"
+    }
+  ]
+}

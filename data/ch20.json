@@ -1,0 +1,896 @@
+{
+  "id": 20,
+  "ko": "인터넷과 스마트폰",
+  "en": "The Internet and Smartphones",
+  "np": "इन्टरनेट र स्मार्टफोन",
+  "words": [
+    {
+      "ko": "인터넷",
+      "en": "internet",
+      "np": "इन्टरनेट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "웹사이트",
+      "en": "website",
+      "np": "वेबसाइट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "홈페이지",
+      "en": "homepage",
+      "np": "होमपेज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "블로그",
+      "en": "blog",
+      "np": "ब्लग",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "이메일",
+      "en": "email",
+      "np": "इमेल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "검색",
+      "en": "search",
+      "np": "खोजी (सर्च)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "채팅",
+      "en": "chatting",
+      "np": "च्याटिङ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "화상 채팅",
+      "en": "video chat",
+      "np": "भिडियो कल / च्याट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "회원 가입",
+      "en": "sign up / registration",
+      "np": "सदस्य दर्ता (साइन अप)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "회원 탈퇴",
+      "en": "delete one's account",
+      "np": "सदस्यता खारेज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "아이디",
+      "en": "ID / username",
+      "np": "आइडी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "비밀번호",
+      "en": "password",
+      "np": "पासवर्ड",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "로그인",
+      "en": "log in",
+      "np": "लग-इन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "로그아웃",
+      "en": "log out",
+      "np": "लग-आउट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "인터넷 카페",
+      "en": "online community / internet cafe",
+      "np": "अनलाइन कम्युनिटी / क्याफे",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "글",
+      "en": "post / writing / text",
+      "np": "लेख / पोस्ट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to write",
+      "np": "लेख्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "보내다",
+      "en": "to send",
+      "np": "पठाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "스마트폰",
+      "en": "smartphone",
+      "np": "स्मार्टफोन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "애플리케이션(앱)",
+      "en": "phone application (app)",
+      "np": "एप / एप्लिकेसन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "에스엔에스(SNS)",
+      "en": "social media (SNS)",
+      "np": "सामाजिक सञ्जाल (SNS)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "모바일 메신저",
+      "en": "mobile messenger",
+      "np": "मोबाइल मेसेन्जर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이모티콘",
+      "en": "emoticon / emoji",
+      "np": "इमोजी / इमोटिकन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "와이파이",
+      "en": "Wi-Fi",
+      "np": "वाइफाइ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "메시지를 보내다",
+      "en": "to send a message",
+      "np": "म्यासेज पठाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "메시지를 확인하다",
+      "en": "to check a message",
+      "np": "म्यासेज हेर्नु / जाँच गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "댓글을 달다",
+      "en": "to post a comment",
+      "np": "कमेन्ट गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "올리다",
+      "en": "to upload / post",
+      "np": "अपलोड गर्नु / राख्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "업로드하다",
+      "en": "to upload",
+      "np": "अपलोड गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "내려받다",
+      "en": "to download",
+      "np": "डाउनलोड गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다운로드하다",
+      "en": "to download",
+      "np": "डाउनलोड गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "저장하다",
+      "en": "to save",
+      "np": "सेभ गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "맛집",
+      "en": "famous restaurant",
+      "np": "प्रसिद्ध रेस्टुरेन्ट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가르치다",
+      "en": "to teach / tell",
+      "np": "सिकाउनु / बताउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "보이다",
+      "en": "to show / be seen",
+      "np": "देखाउनु / देखिनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이야기하다",
+      "en": "to talk",
+      "np": "कुराकानी गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "여기 있습니다",
+      "en": "here it is",
+      "np": "यहाँ छ / लिनुहोस्",
+      "tag": "Expression"
+    },
+    {
+      "ko": "배달 앱",
+      "en": "delivery app",
+      "np": "डेलिभरी एप",
+      "tag": "Culture"
+    },
+    {
+      "ko": "배달시키다",
+      "en": "to order delivery",
+      "np": "डेलिभरी मगाउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "평점",
+      "en": "rating / score",
+      "np": "रेटिङ / अङ्क",
+      "tag": "Culture"
+    },
+    {
+      "ko": "리뷰",
+      "en": "review",
+      "np": "समीक्षा / रिभ्यु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "참고하다",
+      "en": "to refer to",
+      "np": "सन्दर्भ लिनु / हेर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "간편 결제",
+      "en": "quick / simple payment",
+      "np": "सरल भुक्तानी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "혜택",
+      "en": "benefit / perk",
+      "np": "सुविधा / फाइदा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "실시간",
+      "en": "real-time",
+      "np": "तत्काल / रियल-टाइम",
+      "tag": "Culture"
+    },
+    {
+      "ko": "조리 중",
+      "en": "being cooked",
+      "np": "पकाउँदै गरेको",
+      "tag": "Culture"
+    },
+    {
+      "ko": "배달 중",
+      "en": "out for delivery",
+      "np": "डेलिभरी हुँदै गरेको",
+      "tag": "Culture"
+    },
+    {
+      "ko": "접속하다",
+      "en": "to connect / access (online)",
+      "np": "जडान हुनु / लग-इन गर्नु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "문자 메시지",
+      "en": "text message (SMS)",
+      "np": "टेक्स्ट म्यासेज",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "데이터",
+      "en": "mobile data",
+      "np": "मोबाइल डाटा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통신사",
+      "en": "telecom carrier",
+      "np": "टेलिकम कम्पनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "요금제",
+      "en": "phone plan / rate plan",
+      "np": "मोबाइल प्याकेज/योजना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유심(USIM)",
+      "en": "SIM card",
+      "np": "सिम कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "개통하다",
+      "en": "to activate (a phone/SIM)",
+      "np": "सिम/फोन सुचारु गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선불폰",
+      "en": "prepaid phone",
+      "np": "प्रिपेड फोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "후불폰",
+      "en": "postpaid phone",
+      "np": "पोस्टपेड फोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배터리",
+      "en": "battery",
+      "np": "ब्याट्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "충전하다",
+      "en": "to charge",
+      "np": "चार्ज गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "방전되다",
+      "en": "to run out of battery",
+      "np": "ब्याट्री सकिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화면",
+      "en": "screen / display",
+      "np": "स्क्रिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "터치하다",
+      "en": "to touch / tap",
+      "np": "छुनु / ट्याप गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "클릭하다",
+      "en": "to click",
+      "np": "क्लिक गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입력하다",
+      "en": "to enter / type in",
+      "np": "टाइप गर्नु / प्रविष्ट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삭제하다",
+      "en": "to delete",
+      "np": "मेटाउनु / डिलिट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수정하다",
+      "en": "to edit / modify",
+      "np": "सच्याउनु / एडिट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "복사하다",
+      "en": "to copy",
+      "np": "कपी गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "붙여넣기",
+      "en": "paste",
+      "np": "पेस्ट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공유하다",
+      "en": "to share",
+      "np": "सेयर गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전송하다",
+      "en": "to transmit / send",
+      "np": "पठाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "첨부하다",
+      "en": "to attach (a file)",
+      "np": "फाइल संलग्न गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설치하다",
+      "en": "to install",
+      "np": "इन्स्टल गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "업데이트하다",
+      "en": "to update",
+      "np": "अपडेट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실행하다",
+      "en": "to run / launch (an app)",
+      "np": "चलाउनु (एप)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "종료하다",
+      "en": "to close / exit (an app)",
+      "np": "बन्द गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설정",
+      "en": "settings",
+      "np": "सेटिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알림",
+      "en": "notification",
+      "np": "सूचना / नोटिफिकेसन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "진동",
+      "en": "vibration",
+      "np": "भाइब्रेसन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무음",
+      "en": "silent mode",
+      "np": "साइलेन्ट मोड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벨소리",
+      "en": "ringtone",
+      "np": "रिङटोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "볼륨",
+      "en": "volume",
+      "np": "आवाजको स्तर (भोल्युम)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통화하다",
+      "en": "to talk on the phone",
+      "np": "फोनमा कुरा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전화를 걸다",
+      "en": "to make a phone call",
+      "np": "फोन लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전화를 받다",
+      "en": "to answer the phone",
+      "np": "फोन उठाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전화를 끊다",
+      "en": "to hang up",
+      "np": "फोन काट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부재중 전화",
+      "en": "missed call",
+      "np": "मिस्ड कल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연락처",
+      "en": "contacts / phone number",
+      "np": "सम्पर्क नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차단하다",
+      "en": "to block (number/user)",
+      "np": "ब्लक गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인증번호",
+      "en": "verification code (OTP)",
+      "np": "प्रमाणिकरण कोड (OTP)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "본인 인증",
+      "en": "identity verification",
+      "np": "पहिचान प्रमाणिकरण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "계정",
+      "en": "account",
+      "np": "खाता / अकाउन्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "프로필",
+      "en": "profile",
+      "np": "प्रोफाइल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "팔로우하다",
+      "en": "to follow",
+      "np": "फलो गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구독하다",
+      "en": "to subscribe",
+      "np": "सब्स्क्राइब गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "좋아요",
+      "en": "like (social media)",
+      "np": "लाइक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조회수",
+      "en": "view count",
+      "np": "भ्यूज संख्या",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동영상",
+      "en": "video",
+      "np": "भिडियो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스트리밍",
+      "en": "streaming",
+      "np": "स्ट्रिमिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "캡처하다",
+      "en": "to take a screenshot",
+      "np": "स्क्रिनसट लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "링크",
+      "en": "link / URL",
+      "np": "लिङ्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "검색창",
+      "en": "search bar",
+      "np": "सर्च बार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "검색어",
+      "en": "search keyword",
+      "np": "खोजी शब्द",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포털 사이트",
+      "en": "portal site",
+      "np": "पोर्टल साइट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "브라우저",
+      "en": "web browser",
+      "np": "ब्राउजर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인터넷 뱅킹",
+      "en": "internet banking",
+      "np": "इन्टरनेट बैंकिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모바일 뱅킹",
+      "en": "mobile banking",
+      "np": "मोबाइल बैंकिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "온라인 쇼핑",
+      "en": "online shopping",
+      "np": "अनलाइन किनमेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "번역기",
+      "en": "translator app",
+      "np": "अनुवादक एप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "블루투스",
+      "en": "Bluetooth",
+      "np": "ब्लुटुथ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "핫스팟",
+      "en": "hotspot",
+      "np": "हटस्पट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "속도가 빠르다",
+      "en": "speed is fast",
+      "np": "गति छिटो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "느리다",
+      "en": "to be slow",
+      "np": "ढिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "끊기다",
+      "en": "to disconnect / cut off",
+      "np": "जडान टुट्नु / काटिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연결하다",
+      "en": "to connect",
+      "np": "जडान गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오류",
+      "en": "error",
+      "np": "त्रुटि / इरर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "해킹",
+      "en": "hacking",
+      "np": "ह्याकिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바이러스",
+      "en": "virus",
+      "np": "भाइरस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보안",
+      "en": "security",
+      "np": "सुरक्षा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "개인정보",
+      "en": "personal information",
+      "np": "व्यक्तिगत जानकारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스팸",
+      "en": "spam",
+      "np": "स्प्याम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보이스피싱",
+      "en": "voice phishing (scam)",
+      "np": "फोन ठगी (भ्वाइस फिसिङ)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "중독",
+      "en": "addiction",
+      "np": "लत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "태블릿",
+      "en": "tablet PC",
+      "np": "ट्याब्लेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스마트워치",
+      "en": "smartwatch",
+      "np": "स्मार्टवाच",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무선 이어폰",
+      "en": "wireless earphones",
+      "np": "वायरलेस इयरफोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "케이블",
+      "en": "cable",
+      "np": "केबल / तार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "저장 공간",
+      "en": "storage space",
+      "np": "स्टोरेज / मेमोरी ठाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "용량",
+      "en": "capacity / file size",
+      "np": "क्षमता / साइज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "파일",
+      "en": "file",
+      "np": "फाइल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폴더",
+      "en": "folder",
+      "np": "फोल्डर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "백업하다",
+      "en": "to back up",
+      "np": "ब्याकअप गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "초기화하다",
+      "en": "to reset (factory reset)",
+      "np": "रिसेट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재부팅하다",
+      "en": "to reboot / restart",
+      "np": "रिस्टार्ट गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전원을 켜다",
+      "en": "to turn on power",
+      "np": "पावर अन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전원을 끄다",
+      "en": "to turn off power",
+      "np": "पावर अफ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "액정",
+      "en": "LCD screen",
+      "np": "मोबाइलको स्क्रिन/सिसा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깨지다",
+      "en": "to crack / break",
+      "np": "फुट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서비스센터",
+      "en": "service center",
+      "np": "सर्भिस सेन्टर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수리비",
+      "en": "repair cost",
+      "np": "मर्मत खर्च",
+      "tag": "Extra"
+    },
+    {
+      "ko": "QR코드",
+      "en": "QR code",
+      "np": "क्युआर कोड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인공지능(AI)",
+      "en": "artificial intelligence (AI)",
+      "np": "कृत्रिम बुद्धिमत्ता (AI)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "댓글",
+      "en": "comment",
+      "np": "कमेन्ट / टिप्पणी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "답장하다",
+      "en": "to reply",
+      "np": "जवाफ फर्काउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "읽음",
+      "en": "read (message status)",
+      "np": "पढिसकेको",
+      "tag": "Extra"
+    },
+    {
+      "ko": "단체 채팅방",
+      "en": "group chat room",
+      "np": "ग्रुप च्याट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음성 메시지",
+      "en": "voice message",
+      "np": "भ्वाइस म्यासेज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화질",
+      "en": "video / image quality",
+      "np": "भिडियो/फोटोको गुणस्तर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음질",
+      "en": "sound quality",
+      "np": "आवाजको गुणस्तर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무료 와이파이",
+      "en": "free Wi-Fi",
+      "np": "निःशुल्क वाइफाइ",
+      "tag": "Extra"
+    }
+  ]
+}

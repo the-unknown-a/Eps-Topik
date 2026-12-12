@@ -1,0 +1,920 @@
+{
+  "id": 30,
+  "ko": "한국의 대중문화",
+  "en": "Korean Popular Culture",
+  "np": "कोरियाको लोकप्रिय संस्कृति",
+  "words": [
+    {
+      "ko": "대중문화",
+      "en": "popular culture",
+      "np": "लोकप्रिय संस्कृति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "경기장",
+      "en": "stadium",
+      "np": "रङ्गशाला",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "관람하다",
+      "en": "to watch (a game/show)",
+      "np": "हेर्नु / अवलोकन गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "관중",
+      "en": "spectator",
+      "np": "दर्शक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "관중석",
+      "en": "spectator seats / stands",
+      "np": "दर्शक दीर्घा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "프로 팀",
+      "en": "professional team",
+      "np": "व्यावसायिक टोली",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "응원단",
+      "en": "cheering squad",
+      "np": "हौसला दिने समूह",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "응원가",
+      "en": "cheering song / chant",
+      "np": "हौसला गीत",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "응원하다",
+      "en": "to cheer",
+      "np": "हौसला दिनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "유니폼",
+      "en": "uniform / jersey",
+      "np": "युनिफर्म / जर्सी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "팬클럽",
+      "en": "fan club",
+      "np": "फ्यान क्लब",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "입장권",
+      "en": "entry ticket",
+      "np": "प्रवेश टिकट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "예매하다",
+      "en": "to reserve / book (tickets)",
+      "np": "टिकट बुकिङ गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "인기",
+      "en": "popularity",
+      "np": "लोकप्रियता",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "한류",
+      "en": "Hallyu (the Korean Wave)",
+      "np": "हाल्यु (कोरियन लहर)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-팝",
+      "en": "K-pop",
+      "np": "के-पप",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-댄스",
+      "en": "K-dance",
+      "np": "के-डान्स",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-드라마",
+      "en": "K-drama",
+      "np": "के-ड्रामा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-푸드",
+      "en": "K-food",
+      "np": "के-फुड",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-뷰티",
+      "en": "K-beauty",
+      "np": "के-ब्युटी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-웹툰",
+      "en": "K-webtoon",
+      "np": "के-वेबटुन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "K-예능",
+      "en": "K-variety show",
+      "np": "के-मनोरञ्जन कार्यक्रम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가수",
+      "en": "singer",
+      "np": "गायक / गायिका",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "아이돌",
+      "en": "K-pop idol",
+      "np": "आइडल (पप स्टार)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "배우",
+      "en": "actor / actress",
+      "np": "अभिनेता / अभिनेत्री",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "인기를 끌다",
+      "en": "to gain popularity",
+      "np": "लोकप्रियता कमाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "영향을 주다",
+      "en": "to influence",
+      "np": "प्रभाव पार्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "따라 추다",
+      "en": "to dance along",
+      "np": "हेरेर सँगै नाच्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "따라 부르다",
+      "en": "to sing along",
+      "np": "सुनेर सँगै गाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가사",
+      "en": "lyrics",
+      "np": "गीतको शब्द",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "단체",
+      "en": "group / team",
+      "np": "समूह",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다음에 뵙겠습니다",
+      "en": "see you next time (formal)",
+      "np": "अर्को पटक भेटौँला",
+      "tag": "Expression"
+    },
+    {
+      "ko": "콘텐츠",
+      "en": "content",
+      "np": "सामग्री (कन्टेन्ट)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "매력",
+      "en": "charm / appeal",
+      "np": "आकर्षण",
+      "tag": "Culture"
+    },
+    {
+      "ko": "장르",
+      "en": "genre",
+      "np": "विधा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "안무",
+      "en": "choreography",
+      "np": "नृत्य निर्देशन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "무대",
+      "en": "stage",
+      "np": "मञ्च",
+      "tag": "Culture"
+    },
+    {
+      "ko": "해외",
+      "en": "overseas / abroad",
+      "np": "विदेश",
+      "tag": "Culture"
+    },
+    {
+      "ko": "흥미진진하다",
+      "en": "to be exciting / thrilling",
+      "np": "अत्यन्तै रोचक हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "연기",
+      "en": "acting",
+      "np": "अभिनय",
+      "tag": "Culture"
+    },
+    {
+      "ko": "영상",
+      "en": "video / cinematography",
+      "np": "भिडियो / दृश्य",
+      "tag": "Culture"
+    },
+    {
+      "ko": "작품",
+      "en": "work (of art / drama / film)",
+      "np": "कृति / चलचित्र",
+      "tag": "Culture"
+    },
+    {
+      "ko": "메이크업",
+      "en": "makeup",
+      "np": "मेकअप",
+      "tag": "Culture"
+    },
+    {
+      "ko": "트렌드",
+      "en": "trend",
+      "np": "ट्रेन्ड / चलन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "스킨케어",
+      "en": "skincare",
+      "np": "छालाको हेरचाह",
+      "tag": "Culture"
+    },
+    {
+      "ko": "속상하다",
+      "en": "to be upset / disappointed",
+      "np": "मन दुख्नु / निराश हुनु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "연예인",
+      "en": "celebrity / entertainer",
+      "np": "कलाकार / सेलिब्रिटी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "탤런트",
+      "en": "TV actor",
+      "np": "टिभी कलाकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영화배우",
+      "en": "movie star / film actor",
+      "np": "चलचित्र कलाकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "개그맨",
+      "en": "comedian",
+      "np": "हास्य कलाकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모델",
+      "en": "model",
+      "np": "मोडेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감독",
+      "en": "director / coach",
+      "np": "निर्देशक / प्रशिक्षक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "작가",
+      "en": "writer / author",
+      "np": "लेखक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "팬",
+      "en": "fan",
+      "np": "प्रशंसक / फ्यान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "팬미팅",
+      "en": "fan meeting",
+      "np": "फ्यान मिटिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사인회",
+      "en": "autograph session",
+      "np": "अटोग्राफ कार्यक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "콘서트",
+      "en": "concert",
+      "np": "कन्सर्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공연",
+      "en": "performance / show",
+      "np": "प्रस्तुति / शो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "페스티벌",
+      "en": "festival",
+      "np": "महोत्सव",
+      "tag": "Extra"
+    },
+    {
+      "ko": "앨범",
+      "en": "album",
+      "np": "एल्बम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신곡",
+      "en": "new song",
+      "np": "नयाँ गीत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뮤직비디오",
+      "en": "music video",
+      "np": "म्युजिक भिडियो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음원",
+      "en": "digital music track",
+      "np": "डिजिटल गीत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차트",
+      "en": "music chart",
+      "np": "म्युजिक चार्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "데뷔하다",
+      "en": "to debut",
+      "np": "डेब्यु / सुरुवात गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "컴백하다",
+      "en": "to make a comeback",
+      "np": "कमब्याक गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "방송",
+      "en": "broadcast / TV show",
+      "np": "प्रसारण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생방송",
+      "en": "live broadcast",
+      "np": "प्रत्यक्ष प्रसारण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재방송",
+      "en": "rerun / replay",
+      "np": "पुनः प्रसारण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예능 프로그램",
+      "en": "variety show",
+      "np": "मनोरञ्जनात्मक कार्यक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다큐멘터리",
+      "en": "documentary",
+      "np": "वृत्तचित्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자막",
+      "en": "subtitles",
+      "np": "सबटाइटल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "더빙",
+      "en": "dubbing",
+      "np": "डबिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주인공",
+      "en": "main character / protagonist",
+      "np": "मुख्य पात्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "줄거리",
+      "en": "plot / storyline",
+      "np": "कथावस्तु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "결말",
+      "en": "ending (of a story)",
+      "np": "अन्त्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감동적이다",
+      "en": "to be touching / moving",
+      "np": "हृदयस्पर्शी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인상적이다",
+      "en": "to be impressive",
+      "np": "प्रभावशाली हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재미있다",
+      "en": "to be fun / interesting",
+      "np": "रमाइलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "웃기다",
+      "en": "to be funny",
+      "np": "हँसाउने हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "슬프다",
+      "en": "to be sad",
+      "np": "दुःखद हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무섭다",
+      "en": "to be scary",
+      "np": "डरलाग्दो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "로맨스",
+      "en": "romance",
+      "np": "रोमान्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "액션",
+      "en": "action",
+      "np": "एक्सन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "코미디",
+      "en": "comedy",
+      "np": "कमेडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공포",
+      "en": "horror",
+      "np": "डरलाग्दो (हरर)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "판타지",
+      "en": "fantasy",
+      "np": "काल्पनिक (फ्यान्टासी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "프로 야구",
+      "en": "professional baseball",
+      "np": "व्यावसायिक बेसबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "프로 축구",
+      "en": "professional soccer",
+      "np": "व्यावसायिक फुटबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "프로 농구",
+      "en": "professional basketball",
+      "np": "व्यावसायिक बास्केटबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "프로 배구",
+      "en": "professional volleyball",
+      "np": "व्यावसायिक भलिबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "올림픽",
+      "en": "Olympics",
+      "np": "ओलम्पिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "월드컵",
+      "en": "World Cup",
+      "np": "विश्वकप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "국가대표",
+      "en": "national team player",
+      "np": "राष्ट्रिय खेलाडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "금메달",
+      "en": "gold medal",
+      "np": "स्वर्ण पदक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "은메달",
+      "en": "silver medal",
+      "np": "रजत पदक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동메달",
+      "en": "bronze medal",
+      "np": "कांस्य पदक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "홈런",
+      "en": "home run",
+      "np": "होम रन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "골",
+      "en": "goal",
+      "np": "गोल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "승리하다",
+      "en": "to win / be victorious",
+      "np": "विजयी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "패배하다",
+      "en": "to lose / be defeated",
+      "np": "पराजित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "결승전",
+      "en": "final match",
+      "np": "फाइनल खेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "티켓",
+      "en": "ticket",
+      "np": "टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매표소",
+      "en": "ticket office",
+      "np": "टिकट काउन्टर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지정석",
+      "en": "reserved seat",
+      "np": "आरक्षित सिट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자유석",
+      "en": "unreserved seat",
+      "np": "खुला सिट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "응원 도구",
+      "en": "cheering gear / lightstick",
+      "np": "हौसला दिने सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "응원봉",
+      "en": "lightstick",
+      "np": "लाइटस्टिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "함성",
+      "en": "cheers / roar (of crowd)",
+      "np": "हुटिङ / हर्षोल्लास",
+      "tag": "Extra"
+    },
+    {
+      "ko": "열기",
+      "en": "enthusiasm / heat (of crowd)",
+      "np": "उत्साह / जोश",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치맥",
+      "en": "chicken and beer",
+      "np": "चिकेन र बियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화장품",
+      "en": "cosmetics",
+      "np": "सौन्दर्य सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마스크팩",
+      "en": "sheet face mask",
+      "np": "फेस मास्क प्याक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성분",
+      "en": "ingredients (cosmetics)",
+      "np": "सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유명하다",
+      "en": "to be famous",
+      "np": "प्रसिद्ध हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인기가 많다",
+      "en": "to be very popular",
+      "np": "धेरै लोकप्रिय हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세계적",
+      "en": "worldwide / global",
+      "np": "विश्वव्यापी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전 세계",
+      "en": "all over the world",
+      "np": "संसारभरि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사랑받다",
+      "en": "to be loved",
+      "np": "माया पाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알리다",
+      "en": "to promote / let know",
+      "np": "परिचित गराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "열풍",
+      "en": "craze / boom",
+      "np": "लहर / क्रेज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "관심",
+      "en": "interest",
+      "np": "चासो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유행",
+      "en": "trend / fashion",
+      "np": "चलन / फेसन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "멋있다",
+      "en": "to be cool",
+      "np": "आकर्षक / कुल हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화려하다",
+      "en": "to be dazzling / splendid",
+      "np": "भव्य / झिलिमिली हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "실감 나다",
+      "en": "to feel realistic",
+      "np": "वास्तविक जस्तो लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다양성",
+      "en": "diversity",
+      "np": "विविधता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소비되다",
+      "en": "to be consumed",
+      "np": "उपभोग हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "역할",
+      "en": "role",
+      "np": "भूमिका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "중심",
+      "en": "center / core",
+      "np": "केन्द्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이끌다",
+      "en": "to lead",
+      "np": "नेतृत्व गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "필수품",
+      "en": "must-have item",
+      "np": "अत्यावश्यक वस्तु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "관광",
+      "en": "tourism",
+      "np": "पर्यटन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "촬영지",
+      "en": "filming location",
+      "np": "सुटिङ स्थल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기념품",
+      "en": "souvenir / merch",
+      "np": "चिनो / उपहार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "굿즈",
+      "en": "merchandise (goods)",
+      "np": "फ्यान सामान (गुड्स)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포토카드",
+      "en": "photocard",
+      "np": "फोटोकार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스트리밍",
+      "en": "streaming",
+      "np": "स्ट्रिमिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오티티(OTT)",
+      "en": "OTT streaming platform",
+      "np": "ओटिटी प्लेटफर्म",
+      "tag": "Extra"
+    },
+    {
+      "ko": "웹드라마",
+      "en": "web drama",
+      "np": "वेब ड्रामा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만화",
+      "en": "comic / cartoon",
+      "np": "कमिक्स",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구독자",
+      "en": "subscriber",
+      "np": "सब्स्क्राइबर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조회수",
+      "en": "views",
+      "np": "भ्यूज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화제",
+      "en": "hot topic",
+      "np": "चर्चाको विषय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신드롬",
+      "en": "syndrome / phenomenon",
+      "np": "लहर / सिन्ड्रोम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "열광하다",
+      "en": "to go wild for / be crazy about",
+      "np": "अत्यधिक उत्साहित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추천하다",
+      "en": "to recommend",
+      "np": "सिफारिस गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공감하다",
+      "en": "to empathize / relate to",
+      "np": "सहानुभूति / महसुस गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "즐기다",
+      "en": "to enjoy",
+      "np": "आनन्द लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편하다",
+      "en": "to be convenient / easy",
+      "np": "सजिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쉽다",
+      "en": "to be easy",
+      "np": "सजिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어렵다",
+      "en": "to be difficult",
+      "np": "गाह्रो हुनु",
+      "tag": "Extra"
+    }
+  ]
+}

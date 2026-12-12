@@ -1,0 +1,908 @@
+{
+  "id": 17,
+  "ko": "휴가",
+  "en": "Vacation",
+  "np": "बिदा",
+  "words": [
+    {
+      "ko": "휴가",
+      "en": "vacation / holiday",
+      "np": "बिदा / छुट्टी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "여행",
+      "en": "trip / travel",
+      "np": "यात्रा / भ्रमण",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "여행을 계획하다",
+      "en": "to plan a trip",
+      "np": "यात्राको योजना बनाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "숙소를 예약하다",
+      "en": "to book accommodation",
+      "np": "बासस्थान बुकिङ गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "표를 사다",
+      "en": "to buy tickets",
+      "np": "टिकट किन्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "짐을 싸다",
+      "en": "to pack luggage",
+      "np": "सामान प्याक गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "출발하다",
+      "en": "to depart",
+      "np": "प्रस्थान गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "도착하다",
+      "en": "to arrive",
+      "np": "पुग्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "짐을 풀다",
+      "en": "to unpack luggage",
+      "np": "सामान खोल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "묵다",
+      "en": "to stay (overnight)",
+      "np": "बास बस्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "숙소",
+      "en": "accommodation / lodging",
+      "np": "बासस्थान / लज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "호텔",
+      "en": "hotel",
+      "np": "होटल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "콘도",
+      "en": "condominium / resort",
+      "np": "कन्डो / रिसोर्ट",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "민박",
+      "en": "homestay / B&B",
+      "np": "होमस्टे",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "펜션",
+      "en": "pension / cottage",
+      "np": "पेन्सन / कटेज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "유스 호스텔",
+      "en": "youth hostel",
+      "np": "युथ होस्टेल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "이번",
+      "en": "this time",
+      "np": "यस पटक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "그래요?",
+      "en": "really? / is that so?",
+      "np": "हो र?",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "여행지",
+      "en": "travel destination",
+      "np": "भ्रमण स्थल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "산",
+      "en": "mountain",
+      "np": "पहाड / हिमाल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "호수",
+      "en": "lake",
+      "np": "ताल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "강",
+      "en": "river",
+      "np": "नदी / खोला",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바다",
+      "en": "sea / ocean",
+      "np": "समुद्र",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "섬",
+      "en": "island",
+      "np": "टापु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "온천",
+      "en": "hot spring",
+      "np": "तातो पानीको कुण्ड",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "유적지",
+      "en": "historic site",
+      "np": "ऐतिहासिक स्थल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "민속촌",
+      "en": "folk village",
+      "np": "लोक ग्राम / सांस्कृतिक गाउँ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "놀이공원",
+      "en": "amusement park",
+      "np": "मनोरञ्जन पार्क",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "해수욕장",
+      "en": "beach (for swimming)",
+      "np": "समुद्री किनार",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "아름답다",
+      "en": "to be beautiful",
+      "np": "सुन्दर हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "유명하다",
+      "en": "to be famous",
+      "np": "प्रसिद्ध हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "경치가 좋다",
+      "en": "to be scenic / have a nice view",
+      "np": "दृश्य राम्रो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "관람하다",
+      "en": "to view / watch (museum/show)",
+      "np": "अवलोकन गर्नु / हेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "구경하다",
+      "en": "to sightsee / look around",
+      "np": "घुमेर हेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "아주",
+      "en": "very",
+      "np": "धेरै / एकदमै",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "등산",
+      "en": "hiking / mountain climbing",
+      "np": "पहाड चढ्ने / हाइकिङ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다음",
+      "en": "next",
+      "np": "अर्को",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "꼭",
+      "en": "definitely / surely",
+      "np": "पक्कै पनि / अवश्य",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이따가 전화 드릴게요",
+      "en": "I'll call you later",
+      "np": "म एकछिनपछि फोन गर्नेछु",
+      "tag": "Expression"
+    },
+    {
+      "ko": "문화유산",
+      "en": "cultural heritage",
+      "np": "सांस्कृतिक सम्पदा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "역사",
+      "en": "history",
+      "np": "इतिहास",
+      "tag": "Culture"
+    },
+    {
+      "ko": "수도",
+      "en": "capital city",
+      "np": "राजधानी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "경복궁",
+      "en": "Gyeongbokgung Palace",
+      "np": "ग्योङबोकगुङ दरबार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "창덕궁",
+      "en": "Changdeokgung Palace",
+      "np": "छाङदोकगुङ दरबार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "궁궐",
+      "en": "royal palace",
+      "np": "राजदरबार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "보존되다",
+      "en": "to be preserved",
+      "np": "संरक्षित हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "정원",
+      "en": "garden",
+      "np": "बगैँचा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "경주",
+      "en": "Gyeongju (historic city)",
+      "np": "ग्योङजु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "불국사",
+      "en": "Bulguksa Temple",
+      "np": "बुलगुक्सा मन्दिर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "석굴암",
+      "en": "Seokguram Grotto",
+      "np": "सक्गुराम गुफा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "불상",
+      "en": "Buddha statue",
+      "np": "बुद्धको मूर्ति",
+      "tag": "Culture"
+    },
+    {
+      "ko": "안동",
+      "en": "Andong",
+      "np": "आन्दोङ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "하회마을",
+      "en": "Hahoe Folk Village",
+      "np": "हाह्वे गाउँ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "전통 가옥",
+      "en": "traditional house",
+      "np": "परम्परागत घर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "제주도",
+      "en": "Jeju Island",
+      "np": "जेजु टापु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "한라산",
+      "en": "Hallasan Mountain",
+      "np": "हल्लासान हिमाल",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "속초",
+      "en": "Sokcho",
+      "np": "सोक्छो",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "강릉",
+      "en": "Gangneung",
+      "np": "गाङनुङ",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "여행사",
+      "en": "travel agency",
+      "np": "ट्राभल एजेन्सी",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "박물관",
+      "en": "museum",
+      "np": "सङ्ग्रहालय",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "여름휴가",
+      "en": "summer vacation",
+      "np": "गर्मी बिदा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "겨울휴가",
+      "en": "winter vacation",
+      "np": "जाडो बिदा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연차",
+      "en": "annual leave",
+      "np": "वार्षिक बिदा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "병가",
+      "en": "sick leave",
+      "np": "बिरामी बिदा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴가를 내다",
+      "en": "to take a vacation / apply for leave",
+      "np": "बिदा लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴가를 보내다",
+      "en": "to spend a vacation",
+      "np": "बिदा बिताउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "국내 여행",
+      "en": "domestic travel",
+      "np": "आन्तरिक यात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "해외 여행",
+      "en": "overseas travel",
+      "np": "विदेश यात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자유 여행",
+      "en": "independent travel",
+      "np": "स्वतन्त्र यात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "패키지 여행",
+      "en": "package tour",
+      "np": "प्याकेज टुर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당일치기",
+      "en": "day trip",
+      "np": "एकदिने यात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "1박 2일",
+      "en": "1 night, 2 days",
+      "np": "१ रात २ दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "2박 3일",
+      "en": "2 nights, 3 days",
+      "np": "२ रात ३ दिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "게스트하우스",
+      "en": "guesthouse",
+      "np": "गेस्टहाउस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "리조트",
+      "en": "resort",
+      "np": "रिसोर्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모텔",
+      "en": "motel",
+      "np": "मोटेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "캠핑장",
+      "en": "campsite",
+      "np": "क्याम्पिङ स्थल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "텐트",
+      "en": "tent",
+      "np": "टेन्ट / पाल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체크인",
+      "en": "check-in",
+      "np": "चेक-इन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체크아웃",
+      "en": "check-out",
+      "np": "चेक-आउट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조식",
+      "en": "breakfast (at hotel)",
+      "np": "बिहानको खाजा (होटलको)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예약 확인",
+      "en": "reservation confirmation",
+      "np": "बुकिङ पुष्टि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예약 취소",
+      "en": "reservation cancellation",
+      "np": "बुकिङ रद्द",
+      "tag": "Extra"
+    },
+    {
+      "ko": "항공권",
+      "en": "flight ticket",
+      "np": "हवाई टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비행기 표",
+      "en": "airplane ticket",
+      "np": "जहाजको टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기차표",
+      "en": "train ticket",
+      "np": "रेलको टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "버스표",
+      "en": "bus ticket",
+      "np": "बसको टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입장권",
+      "en": "admission ticket",
+      "np": "प्रवेश टिकट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여권",
+      "en": "passport",
+      "np": "पासपोर्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비자",
+      "en": "visa",
+      "np": "भिसा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환전하다",
+      "en": "to exchange currency",
+      "np": "मुद्रा सटही गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여행자 보험",
+      "en": "travel insurance",
+      "np": "यात्रा बीमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수하물",
+      "en": "baggage / luggage",
+      "np": "लगेज / सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "출국",
+      "en": "departure from a country",
+      "np": "देश छोड्ने (प्रस्थान)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입국",
+      "en": "entry into a country",
+      "np": "देश प्रवेश (आगमन)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "면세점",
+      "en": "duty-free shop",
+      "np": "करमुक्त पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기념품",
+      "en": "souvenir",
+      "np": "चिनो / उपहार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "특산물",
+      "en": "local specialty product",
+      "np": "स्थानीय विशेष उत्पादन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "맛집",
+      "en": "famous / delicious restaurant",
+      "np": "प्रसिद्ध मिठो रेस्टुरेन्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "관광지",
+      "en": "tourist attraction",
+      "np": "पर्यटकीय स्थल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "명소",
+      "en": "famous spot / landmark",
+      "np": "प्रसिद्ध ठाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "국립공원",
+      "en": "national park",
+      "np": "राष्ट्रिय निकुञ्ज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폭포",
+      "en": "waterfall",
+      "np": "झरना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동굴",
+      "en": "cave",
+      "np": "गुफा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "들판",
+      "en": "field / plain",
+      "np": "फाँट / मैदान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전망대",
+      "en": "observatory / viewpoint",
+      "np": "भ्यू टावर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "케이블카",
+      "en": "cable car",
+      "np": "केबलकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유람선",
+      "en": "cruise ship / excursion boat",
+      "np": "भ्रमण डुङ्गा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수족관",
+      "en": "aquarium",
+      "np": "एक्वेरियम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "식물원",
+      "en": "botanical garden",
+      "np": "वनस्पति उद्यान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "야경",
+      "en": "night view",
+      "np": "रातिको दृश्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일출",
+      "en": "sunrise",
+      "np": "सूर्योदय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일몰",
+      "en": "sunset",
+      "np": "सूर्यास्त",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사진을 찍다",
+      "en": "to take pictures",
+      "np": "फोटो खिच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추억을 만들다",
+      "en": "to make memories",
+      "np": "सम्झना बनाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "경험",
+      "en": "experience",
+      "np": "अनुभव",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가이드",
+      "en": "tour guide",
+      "np": "गाइड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안내 책자",
+      "en": "guidebook / brochure",
+      "np": "निर्देशिका पुस्तिका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일정표",
+      "en": "itinerary / schedule",
+      "np": "यात्रा तालिका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "경비",
+      "en": "travel expenses",
+      "np": "यात्रा खर्च",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예산",
+      "en": "budget",
+      "np": "बजेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성수기",
+      "en": "peak season",
+      "np": "मुख्य सिजन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비수기",
+      "en": "off-season",
+      "np": "अफ सिजन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "렌터카",
+      "en": "rental car",
+      "np": "भाडाको कार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운전",
+      "en": "driving",
+      "np": "ड्राइभिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "휴게소",
+      "en": "highway rest area",
+      "np": "राजमार्ग विश्राम स्थल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피서",
+      "en": "escaping the summer heat",
+      "np": "गर्मी छल्ने यात्रा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물놀이",
+      "en": "playing in the water",
+      "np": "पानीमा खेल्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "래프팅",
+      "en": "rafting",
+      "np": "र्याफ्टिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서핑",
+      "en": "surfing",
+      "np": "सर्फिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스노클링",
+      "en": "snorkeling",
+      "np": "स्नोर्कलिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바비큐",
+      "en": "barbecue",
+      "np": "बार्बेक्यु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모닥불",
+      "en": "campfire",
+      "np": "आगो ताप्ने (क्याम्पफायर)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한옥마을",
+      "en": "hanok village",
+      "np": "हानोक गाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "남산타워",
+      "en": "Namsan Seoul Tower",
+      "np": "नामसान टावर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한강",
+      "en": "Han River",
+      "np": "हान नदी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설악산",
+      "en": "Seoraksan Mountain",
+      "np": "सराक्सान पहाड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인상적이다",
+      "en": "to be impressive",
+      "np": "प्रभावशाली हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신기하다",
+      "en": "to be amazing / fascinating",
+      "np": "अचम्मको / रोचक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "평화롭다",
+      "en": "to be peaceful",
+      "np": "शान्तिमय हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "붐비다",
+      "en": "to be crowded",
+      "np": "भिडभाड हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한적하다",
+      "en": "to be quiet / secluded",
+      "np": "शान्त र एकान्त हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잊지 못하다",
+      "en": "to be unforgettable",
+      "np": "बिर्सन नसक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다녀오다",
+      "en": "to go and come back",
+      "np": "गएर फर्कनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "떠나다",
+      "en": "to leave / depart",
+      "np": "प्रस्थान गर्नु / छोड्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "머무르다",
+      "en": "to stay",
+      "np": "बस्नु / रहनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추천하다",
+      "en": "to recommend",
+      "np": "सिफारिस गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체험하다",
+      "en": "to experience hands-on",
+      "np": "प्रत्यक्ष अनुभव गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기억에 남다",
+      "en": "to remain in one's memory",
+      "np": "सम्झनामा रहनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재미있게 보내다",
+      "en": "to have a fun time",
+      "np": "रमाइलो गरी बिताउनु",
+      "tag": "Extra"
+    }
+  ]
+}

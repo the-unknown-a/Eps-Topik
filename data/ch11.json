@@ -1,0 +1,926 @@
+{
+  "id": 11,
+  "ko": "집안일",
+  "en": "Household Chores",
+  "np": "घरायसी काम",
+  "words": [
+    {
+      "ko": "일반쓰레기",
+      "en": "general waste",
+      "np": "सामान्य फोहोर",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "음식물쓰레기",
+      "en": "food waste",
+      "np": "खाद्य फोहोर",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "재활용품",
+      "en": "recyclable materials",
+      "np": "पुनः प्रयोग गर्न मिल्ने वस्तु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "유리",
+      "en": "glass",
+      "np": "सिसा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "종이",
+      "en": "paper",
+      "np": "कागज",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "캔",
+      "en": "can",
+      "np": "क्यान / टिनको बट्टा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "플라스틱",
+      "en": "plastic",
+      "np": "प्लास्टिक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "헌 옷",
+      "en": "old clothes",
+      "np": "पुराना लुगा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쓰레기봉투에 넣다",
+      "en": "to put in a trash bag",
+      "np": "फोहोरको झोलामा हाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "음식물 쓰레기통에 버리다",
+      "en": "to throw away in the food waste bin",
+      "np": "खाद्य फोहोरको भाँडोमा फाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "따로 버리다",
+      "en": "to throw away separately",
+      "np": "छुट्टै फाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "수거함에 버리다",
+      "en": "to throw in a collection bin",
+      "np": "सङ्कलन बाकसमा फाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "음식물 쓰레기봉투에 넣다",
+      "en": "to put in a food waste bag",
+      "np": "खाद्य फोहोरको झोलामा हाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쓰레기를 버리다",
+      "en": "to throw away trash",
+      "np": "फोहोर फाल्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "같이",
+      "en": "together",
+      "np": "सँगै",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "일",
+      "en": "work / task",
+      "np": "काम",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "시작하다",
+      "en": "to start",
+      "np": "सुरु गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "그래서",
+      "en": "so / therefore",
+      "np": "त्यसैले",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "집안일",
+      "en": "household chores",
+      "np": "घरायसी काम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "빨래",
+      "en": "laundry",
+      "np": "लुगा धुने काम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "세탁기를 돌리다",
+      "en": "to run the washing machine",
+      "np": "वासिङ मेसिन चलाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "빨래를 널다",
+      "en": "to hang the laundry",
+      "np": "लुगा सुकाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "빨래를 걷다",
+      "en": "to take down the laundry",
+      "np": "सुकेको लुगा उठाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다리미",
+      "en": "iron",
+      "np": "आइरन / इस्त्री",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "옷을 다리다",
+      "en": "to iron clothes",
+      "np": "लुगामा आइरन लगाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "옷을 개다",
+      "en": "to fold clothes",
+      "np": "लुगा पट्याउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "청소",
+      "en": "cleaning",
+      "np": "सरसफाइ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "먼지를 털다",
+      "en": "to dust off",
+      "np": "धुलो झार्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "정리하다",
+      "en": "to organize / arrange",
+      "np": "मिलाउनु / व्यवस्थित गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "빗자루",
+      "en": "broom",
+      "np": "कुचो",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "쓸다",
+      "en": "to sweep",
+      "np": "बढार्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "청소기를 돌리다",
+      "en": "to run the vacuum cleaner",
+      "np": "भ्याकुम क्लिनर चलाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "걸레",
+      "en": "cleaning cloth / rag",
+      "np": "पुछ्ने कपडा / टालो",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "닦다",
+      "en": "to wipe",
+      "np": "पुछ्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "요리",
+      "en": "cooking",
+      "np": "खाना पकाउने काम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밥솥",
+      "en": "rice cooker",
+      "np": "भात पकाउने भाँडो",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "냄비",
+      "en": "pot",
+      "np": "डेक्ची",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밥을 하다",
+      "en": "to cook rice",
+      "np": "भात पकाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "밥을 짓다",
+      "en": "to cook rice",
+      "np": "भात पकाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "음식을 만들다",
+      "en": "to make food",
+      "np": "खाना बनाउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "설거지를 하다",
+      "en": "to wash the dishes",
+      "np": "भाँडा माझ्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "전기밥솥",
+      "en": "electric rice cooker",
+      "np": "विद्युतीय राइस कुकर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "프라이팬",
+      "en": "frying pan",
+      "np": "फ्राइङ प्यान / तावा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "세탁 세제",
+      "en": "laundry detergent",
+      "np": "लुगा धुने सर्फ/डिटर्जेन्ट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "주방 세제",
+      "en": "dish soap",
+      "np": "भाँडा माझ्ने झोल/साबुन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바닥",
+      "en": "floor",
+      "np": "भुइँ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "창문",
+      "en": "window",
+      "np": "झ्याल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "갑자기",
+      "en": "suddenly",
+      "np": "अचानक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "왜",
+      "en": "why",
+      "np": "किन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "도와주다",
+      "en": "to help",
+      "np": "सहयोग गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "그러면",
+      "en": "then / in that case",
+      "np": "त्यसो भए",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "천천히",
+      "en": "slowly",
+      "np": "बिस्तारै",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "조심해서 들어가세요",
+      "en": "have a safe trip home",
+      "np": "होसियारीपूर्वक घर जानुहोस्",
+      "tag": "Expression"
+    },
+    {
+      "ko": "쓰레기 분리배출",
+      "en": "waste separation and disposal",
+      "np": "फोहोर वर्गीकरण र विसर्जन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "종류",
+      "en": "type / kind",
+      "np": "प्रकार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "분리하다",
+      "en": "to separate",
+      "np": "छुट्याउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "대형 쓰레기",
+      "en": "large / bulky waste",
+      "np": "ठूलो आकारको फोहोर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "종량제 봉투",
+      "en": "volume-rate garbage bag",
+      "np": "तोकिएको फोहोर फाल्ने झोला",
+      "tag": "Culture"
+    },
+    {
+      "ko": "물기",
+      "en": "moisture / water",
+      "np": "पानी / ओसिलोपन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "제거하다",
+      "en": "to remove",
+      "np": "हटाउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "닭 뼈",
+      "en": "chicken bone",
+      "np": "कुखुराको हड्डी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "달걀 껍데기",
+      "en": "eggshell",
+      "np": "अण्डाको बोक्रा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "동물",
+      "en": "animal",
+      "np": "जनावर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "비닐",
+      "en": "vinyl / plastic wrap",
+      "np": "प्लास्टिक झोला / भिनाइल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "빈 병",
+      "en": "empty bottle",
+      "np": "खाली बोतल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "의류 수거함",
+      "en": "clothing collection bin",
+      "np": "पुराना लुगा राख्ने बाकस",
+      "tag": "Culture"
+    },
+    {
+      "ko": "행정복지센터",
+      "en": "community service center",
+      "np": "वडा/सामुदायिक सेवा केन्द्र",
+      "tag": "Culture"
+    },
+    {
+      "ko": "주택가",
+      "en": "residential area",
+      "np": "आवासीय क्षेत्र",
+      "tag": "Culture"
+    },
+    {
+      "ko": "골목",
+      "en": "alley",
+      "np": "गल्ली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "폐기물 스티커",
+      "en": "waste disposal sticker",
+      "np": "फोहोर विसर्जन स्टिकर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "비용",
+      "en": "cost / fee",
+      "np": "खर्च / शुल्क",
+      "tag": "Culture"
+    },
+    {
+      "ko": "무게",
+      "en": "weight",
+      "np": "तौल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "쓰레받기",
+      "en": "dustpan",
+      "np": "फोहोर उठाउने पाता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대걸레",
+      "en": "mop",
+      "np": "मप / भुइँ पुछ्ने लामो कपडा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물걸레",
+      "en": "wet rag / wet mop",
+      "np": "भिजेको पुछ्ने कपडा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "먼지떨이",
+      "en": "duster",
+      "np": "धुलो झार्ने कुचो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "솔",
+      "en": "brush (scrubbing)",
+      "np": "ब्रस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "양동이",
+      "en": "bucket",
+      "np": "बाल्टिन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바가지",
+      "en": "dipper / gourd",
+      "np": "मग / कचौरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빨래 바구니",
+      "en": "laundry basket",
+      "np": "लुगा राख्ने टोकरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건조대",
+      "en": "drying rack",
+      "np": "लुगा सुकाउने स्ट्यान्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빨랫줄",
+      "en": "clothesline",
+      "np": "लुगा सुकाउने डोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다리미판",
+      "en": "ironing board",
+      "np": "आइरन गर्ने बोर्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세탁",
+      "en": "washing / laundry",
+      "np": "धुलाइ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손빨래",
+      "en": "hand washing (clothes)",
+      "np": "हातले लुगा धुने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "탈수",
+      "en": "spin-drying",
+      "np": "पानी निचोर्ने (मेसिनमा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건조",
+      "en": "drying",
+      "np": "सुकाउने कार्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "헹구다",
+      "en": "to rinse",
+      "np": "पखाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "짜다",
+      "en": "to wring / squeeze",
+      "np": "निचोर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "얼룩",
+      "en": "stain",
+      "np": "दाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구겨지다",
+      "en": "to be wrinkled",
+      "np": "खुम्चिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "펴다",
+      "en": "to smooth out / unfold",
+      "np": "फिँजाउनु / सिधा पार्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "걸다",
+      "en": "to hang",
+      "np": "झुण्ड्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "개켜 두다",
+      "en": "to fold and put away",
+      "np": "पट्याएर राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "हावा खेल्न दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소독하다",
+      "en": "to disinfect",
+      "np": "कीटाणुनाशक छर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문지르다",
+      "en": "to scrub / rub",
+      "np": "माझ्नु / रगड्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "털다",
+      "en": "to shake off (dust)",
+      "np": "झार्नु / टक्टक्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쌓이다",
+      "en": "to pile up",
+      "np": "थुप्रिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지저분하다",
+      "en": "to be messy / untidy",
+      "np": "फोहोर / अव्यवस्थित हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깔끔하다",
+      "en": "to be neat / tidy",
+      "np": "सफासुग्घर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쾌적하다",
+      "en": "to be pleasant / fresh",
+      "np": "रमाइलो र सफा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냄새가 나다",
+      "en": "to smell / have an odor",
+      "np": "गन्ध आउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "악취",
+      "en": "bad smell / stench",
+      "np": "दुर्गन्ध",
+      "tag": "Extra"
+    },
+    {
+      "ko": "곰팡이",
+      "en": "mold / mildew",
+      "np": "ढुसी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벌레",
+      "en": "bug / insect",
+      "np": "कीरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "싱크대",
+      "en": "kitchen sink",
+      "np": "भाँडा माझ्ने सिङ्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수도꼭지",
+      "en": "faucet / tap",
+      "np": "धाराको टुटी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배수구",
+      "en": "drain",
+      "np": "पानी जाने नाली/प्वाल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가스",
+      "en": "gas",
+      "np": "ग्यास",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전기",
+      "en": "electricity",
+      "np": "बिजुली",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수도",
+      "en": "tap water / water supply",
+      "np": "खानेपानी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전구",
+      "en": "light bulb",
+      "np": "बल्ब / चिम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "교체하다",
+      "en": "to replace",
+      "np": "फेर्नु / बदल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수리하다",
+      "en": "to repair",
+      "np": "मर्मत गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "막히다",
+      "en": "to be clogged / blocked",
+      "np": "थुनिनु / जाम हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "새다",
+      "en": "to leak",
+      "np": "चुहिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고장",
+      "en": "breakdown / malfunction",
+      "np": "खराबी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장보기",
+      "en": "grocery shopping",
+      "np": "किराना/तरकारी किनमेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "식재료",
+      "en": "food ingredients",
+      "np": "खाद्य सामग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store / keep",
+      "np": "भण्डारण गर्नु / राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냉장",
+      "en": "refrigeration",
+      "np": "चिसोमा राख्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냉동",
+      "en": "freezing",
+      "np": "फ्रिजरमा राख्ने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이불을 개다",
+      "en": "to fold the blanket",
+      "np": "सिरक पट्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이불을 펴다",
+      "en": "to spread the bedding",
+      "np": "ओछ्यान लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화분에 물을 주다",
+      "en": "to water the plants",
+      "np": "गमलामा पानी हाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반려동물",
+      "en": "pet",
+      "np": "घरपालुवा जनावर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "돌보다",
+      "en": "to take care of",
+      "np": "हेरचाह गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "분담하다",
+      "en": "to divide / share (tasks)",
+      "np": "काम बाँडफाँड गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차례",
+      "en": "turn / order",
+      "np": "पालो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당번",
+      "en": "person on duty",
+      "np": "ड्युटी परेको व्यक्ति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "규칙",
+      "en": "rule",
+      "np": "नियम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지키다",
+      "en": "to follow / obey",
+      "np": "पालना गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어기다",
+      "en": "to break (a rule)",
+      "np": "उल्लङ्घन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과태료",
+      "en": "fine / penalty",
+      "np": "जरिवाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "페트병",
+      "en": "PET plastic bottle",
+      "np": "प्लास्टिकको बोतल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "라벨",
+      "en": "label",
+      "np": "लेबल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "떼다",
+      "en": "to peel off / detach",
+      "np": "उप्काउनु / हटाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "압축하다",
+      "en": "to compress / crush",
+      "np": "चेप्ट्याउनु / थिच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "박스",
+      "en": "cardboard box",
+      "np": "कार्टुन बाकस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "접다",
+      "en": "to fold",
+      "np": "पट्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "묶다",
+      "en": "to tie",
+      "np": "बाँध्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배출하다",
+      "en": "to dispose / discharge",
+      "np": "विसर्जन गर्नु / निकाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수거하다",
+      "en": "to collect (waste)",
+      "np": "सङ्कलन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환경",
+      "en": "environment",
+      "np": "वातावरण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보호하다",
+      "en": "to protect",
+      "np": "संरक्षण गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "절약하다",
+      "en": "to save / conserve",
+      "np": "बचत गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재활용",
+      "en": "recycling",
+      "np": "पुनः प्रयोग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일회용품",
+      "en": "disposable items",
+      "np": "एक पटक प्रयोग हुने सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "줄이다",
+      "en": "to reduce",
+      "np": "घटाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정돈하다",
+      "en": "to tidy up",
+      "np": "मिलाएर राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "제자리",
+      "en": "proper / original place",
+      "np": "आफ्नै ठाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치워 놓다",
+      "en": "to clean up and leave tidy",
+      "np": "सफा गरेर राख्नु",
+      "tag": "Extra"
+    }
+  ]
+}
