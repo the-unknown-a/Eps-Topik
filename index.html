@@ -181,6 +181,10 @@
           <button class="pill-btn" data-lang="np">नेपाली</button>
           <button class="pill-btn active" data-lang="both">Both</button>
         </div>
+        <div class="pill-group" id="voiceToggle" title="Switch audio engine if no sound">
+          <button class="pill-btn active" data-voice="online">🔊 Online</button>
+          <button class="pill-btn" data-voice="device">📱 Device</button>
+        </div>
       </div>
     </header>
 
@@ -331,9 +335,12 @@
     const STORAGE_KEY = 'eps_topik_master_v1';
     let state = {
       lang: 'both',
+      voiceMode: 'online', // 'online' (works everywhere) or 'device' (offline TTS)
       mastered: {},   // { "한국": true }
       mistakes: {}    // { "한국": { ko, en, np, ch, streak: 0 } }
     };
+    let currentAudio = null;
+    let koVoice = null;
 
     let chaptersData = [];
     let currentVol = 1;
@@ -371,6 +378,28 @@
       document.querySelectorAll('#langToggle .pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.lang === state.lang);
       });
+      document.querySelectorAll('#voiceToggle .pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.voice === (state.voiceMode || 'online'));
+      });
+    }
+
+    document.querySelectorAll('#voiceToggle .pill-btn').forEach(btn => {
+      btn.onclick = () => {
+        state.voiceMode = btn.dataset.voice;
+        saveState();
+        updateLangButtons();
+        speakText('안녕하세요', 1.0);
+      };
+    });
+
+    function loadKoVoice() {
+      if (!('speechSynthesis' in window)) return;
+      const voices = window.speechSynthesis.getVoices();
+      koVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko')) || null;
+    }
+    if ('speechSynthesis' in window) {
+      loadKoVoice();
+      window.speechSynthesis.onvoiceschanged = loadKoVoice;
     }
 
     // Round size toggle
@@ -675,13 +704,49 @@
     function speakCurrent(rate) {
       if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, rate);
     }
-    function speakText(text, rate = 1.0) {
-      if (!('speechSynthesis' in window)) return;
+
+    function playDeviceTTS(text, rate) {
+      if (!('speechSynthesis' in window)) return false;
+      loadKoVoice();
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'ko-KR';
+      if (koVoice) u.voice = koVoice;
       u.rate = rate;
       window.speechSynthesis.speak(u);
+      return true;
+    }
+
+    function playOnlineTTS(text, rate) {
+      try {
+        if (currentAudio) {
+          currentAudio.pause();
+          currentAudio = null;
+        }
+        // Clean parenthetical hints like "1월 (일월)" -> "일월" or main Korean text
+        const cleanText = text.replace(/\s*\([^)]*\)/g, '').trim() || text;
+        const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
+        const audio = new Audio(url);
+        audio.playbackRate = rate;
+        currentAudio = audio;
+        const playPromise = audio.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(() => {
+            // Fallback to device TTS if online audio is blocked or offline
+            playDeviceTTS(cleanText, rate);
+          });
+        }
+      } catch (e) {
+        playDeviceTTS(text, rate);
+      }
+    }
+
+    function speakText(text, rate = 1.0) {
+      if (state.voiceMode === 'device') {
+        playDeviceTTS(text, rate);
+      } else {
+        playOnlineTTS(text, rate);
+      }
     }
 
     function exportBackup() {
