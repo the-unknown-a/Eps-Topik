@@ -203,6 +203,12 @@
       border: 1px solid #334155; border-radius: 6px;
       padding: 2px 7px; font-size: 10px; font-weight: 600; cursor: pointer;
     }
+    .culture-sentence {
+      border-radius: 8px; padding: 2px 4px; transition: background 0.15s;
+    }
+    .culture-sentence.speaking-now {
+      background: rgba(59, 130, 246, 0.22);
+    }
 
     .hidden { display: none !important; }
     .footer-tools { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
@@ -215,7 +221,7 @@
 <body>
   <div class="container">
     <header>
-      <div class="brand" onclick="goHome()">
+      <div class="brand" onclick="stopAllAudio(); goHome()">
         <div class="brand-badge">한</div>
         <div>
           <h1>EPS-TOPIK Master</h1>
@@ -227,6 +233,11 @@
           <button class="pill-btn" data-lang="en">EN</button>
           <button class="pill-btn" data-lang="np">नेपाली</button>
           <button class="pill-btn active" data-lang="both">Both</button>
+        </div>
+        <div class="pill-group" id="speedToggle" title="Voice speed">
+          <button class="pill-btn" data-speed="0.5">0.5x</button>
+          <button class="pill-btn active" data-speed="0.65">0.65x</button>
+          <button class="pill-btn" data-speed="0.8">0.8x</button>
         </div>
       </div>
     </header>
@@ -277,7 +288,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
           <span class="ch-num" id="setupChNum">Chapter 1</span>
-          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); goHome()">← Back</button>
         </div>
         <h2 id="setupTitle" style="margin:6px 0 4px;"></h2>
         <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
@@ -322,7 +333,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
           <strong id="studyHeader">Chapter Word List</strong>
-          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
         </div>
         <input type="text" class="search-input" id="studySearch" placeholder="Search Korean, English, or Nepali..." oninput="renderStudyList()" />
         <div id="studyListContainer"></div>
@@ -335,10 +346,11 @@
       <div class="card">
         <div class="culture-toolbar">
           <span class="ch-num" id="cultureChBadge">Ch 1 · 문화와 정보</span>
-          <div style="display:flex; gap:6px; align-items:center;">
-            <button class="audio-btn" onclick="speakCulturePassage(0.8)">🔊 Listen</button>
-            <button class="audio-btn" onclick="speakCulturePassage(0.55)">🐢 Slow</button>
-            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
+          <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+            <button class="audio-btn" onclick="speakCulturePassage()">🔊 Listen</button>
+            <button class="audio-btn" onclick="speakCulturePassage(0.45)">🐢 Slow</button>
+            <button class="audio-btn" style="background:rgba(220,38,38,0.25); color:#fca5a5;" onclick="stopAllAudio()">⏹ Stop</button>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
           </div>
         </div>
         <div style="font-size:12px; color:var(--muted); margin-bottom:12px;">
@@ -354,7 +366,7 @@
       <div class="quiz-top">
         <span id="quizMeta">Ch 1 · 1 / 25</span>
         <span id="quizScore">Score: 0</span>
-        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">Quit</button>
+        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); goHome()">Quit</button>
       </div>
       <div class="progress-bar" style="margin-bottom:16px;">
         <div class="progress-fill" id="quizProgress"></div>
@@ -364,8 +376,8 @@
         <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
         <div class="ko-word" id="koPrompt">한국</div>
         <div class="audio-row">
-          <button class="audio-btn" onclick="speakCurrent(0.8)">🔊 Listen</button>
-          <button class="audio-btn" onclick="speakCurrent(0.55)">🐢 Slow</button>
+          <button class="audio-btn" onclick="speakCurrent()">🔊 Listen</button>
+          <button class="audio-btn" onclick="speakCurrent(0.45)">🐢 Slow</button>
         </div>
       </div>
 
@@ -384,7 +396,7 @@
         <div style="color:var(--muted); margin-bottom:16px;" id="resSub"></div>
         <div style="display:flex; gap:10px;">
           <button class="btn full" onclick="launchSession()">Practice Again</button>
-          <button class="btn secondary full" onclick="goHome()">Chapters</button>
+          <button class="btn secondary full" onclick="stopAllAudio(); goHome()">Chapters</button>
         </div>
       </div>
 
@@ -402,9 +414,12 @@
     const STORAGE_KEY = 'eps_topik_master_v1';
     let state = {
       lang: 'both',
+      speed: 0.65,
       mastered: {},   // { "한국": true }
       mistakes: {}    // { "한국": { ko, en, np, ch, streak: 0 } }
     };
+    let activeAudio = null;
+    let speechCancelToken = 0;
 
     let chaptersData = [];
     let currentVol = 1;
@@ -444,7 +459,20 @@
       document.querySelectorAll('#langToggle .pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.lang === state.lang);
       });
+      const spd = String(state.speed || 0.65);
+      document.querySelectorAll('#speedToggle .pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.speed === spd);
+      });
     }
+
+    document.querySelectorAll('#speedToggle .pill-btn').forEach(btn => {
+      btn.onclick = () => {
+        state.speed = parseFloat(btn.dataset.speed);
+        saveState();
+        updateLangButtons();
+        speakText('안녕하세요', state.speed);
+      };
+    });
 
     // Round size toggle
     document.querySelectorAll('#roundSizeGroup .pill-btn').forEach(btn => {
@@ -456,6 +484,7 @@
     });
 
     function showView(id) {
+      stopAllAudio();
       ['homeView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
         document.getElementById(v).classList.toggle('hidden', v !== id);
       });
@@ -631,23 +660,44 @@
       }
     });
 
+    let cultureSentencesList = [];
+
     function renderCultureView() {
+      stopAllAudio();
       closeWordBubble();
       if (!currentChapterCulture) return;
       document.getElementById('cultureChBadge').textContent = `Ch ${currentChapterMeta.id} · 문화와 정보`;
       document.getElementById('cultureHeadingKo').textContent = currentChapterCulture.title_ko || '문화와 정보';
 
+      cultureSentencesList = [];
+      if (currentChapterCulture.title_ko) {
+        cultureSentencesList.push({ id: 'cs_title', text: currentChapterCulture.title_ko });
+      }
+
       const container = document.getElementById('cultureBodyContainer');
       const paragraphs = currentChapterCulture.paragraphs || [];
+      let sCounter = 0;
+
       container.innerHTML = paragraphs.map((para, pIdx) => {
-        const tokens = para.split(/(\s+)/);
-        const inner = tokens.map((tok, tIdx) => {
-          if (/^\s+$/.test(tok)) return tok;
-          const clean = normalizeKoWord(tok);
-          if (!clean) return tok;
-          return `<span class="tap-word" id="cw_${pIdx}_${tIdx}" data-raw="${tok.replace(/"/g, '&quot;')}" onclick="toggleWordBubble(event, '${pIdx}_${tIdx}')">${tok}</span>`;
-        }).join('');
-        return `<p class="culture-paragraph">${inner}</p>`;
+        // Split paragraph into sentences keeping ending punctuation
+        const sentences = para.match(/[^.!?]+[.!?]+["”’']?|[^.!?]+$/g) || [para];
+        const sentHtml = sentences.map((sent) => {
+          const sId = 'cs_' + (sCounter++);
+          const trimmedSent = sent.trim();
+          if (trimmedSent) {
+            cultureSentencesList.push({ id: sId, text: trimmedSent });
+          }
+          const tokens = sent.split(/(\s+)/);
+          const inner = tokens.map((tok, tIdx) => {
+            if (/^\s+$/.test(tok)) return tok;
+            const clean = normalizeKoWord(tok);
+            if (!clean) return tok;
+            const uid = `${pIdx}_${sId}_${tIdx}`;
+            return `<span class="tap-word" id="cw_${uid}" data-raw="${tok.replace(/"/g, '&quot;')}" onclick="toggleWordBubble(event, '${uid}')">${tok}</span>`;
+          }).join('');
+          return `<span class="culture-sentence" id="${sId}">${inner}</span>`;
+        }).join(' ');
+        return `<p class="culture-paragraph">${sentHtml}</p>`;
       }).join('');
     }
 
@@ -673,15 +723,132 @@
       bubble.innerHTML = `
         <div class="bubble-np">${npText}</div>
         <div class="bubble-en">${enText}</div>
-        <button class="bubble-audio" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}', 0.75);">🔊 ${clean}</button>
+        <button class="bubble-audio" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}');">🔊 ${clean}</button>
       `;
       span.appendChild(bubble);
     }
 
-    function speakCulturePassage(rate) {
-      if (!currentChapterCulture || !currentChapterCulture.paragraphs) return;
-      const fullText = [currentChapterCulture.title_ko, ...currentChapterCulture.paragraphs].filter(Boolean).join('. ');
-      speakText(fullText, rate);
+    window.addEventListener('pagehide', stopAllAudio);
+    window.addEventListener('beforeunload', stopAllAudio);
+    window.addEventListener('popstate', stopAllAudio);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) stopAllAudio();
+    });
+
+    let activeResolve = null;
+
+    function stopAllAudio() {
+      speechCancelToken++;
+      if (activeAudio) {
+        try {
+          activeAudio.onended = null;
+          activeAudio.onerror = null;
+          activeAudio.onplaying = null;
+          activeAudio.pause();
+          activeAudio.removeAttribute('src');
+          activeAudio.load();
+        } catch (e) {}
+        activeAudio = null;
+      }
+      if (activeResolve) {
+        try { activeResolve(); } catch (e) {}
+        activeResolve = null;
+      }
+      if ('speechSynthesis' in window) {
+        try {
+          window.speechSynthesis.pause();
+          window.speechSynthesis.cancel();
+        } catch (e) {}
+      }
+      document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+    }
+
+    function playSingleChunk(text, rate, token) {
+      return new Promise((resolve) => {
+        if (token !== speechCancelToken) return resolve();
+        const cleanText = text.replace(/\s*\([^)]*\)/g, '').trim() || text;
+        if (!cleanText) return resolve();
+        activeResolve = resolve;
+
+        try {
+          const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
+          const audio = new Audio(url);
+          audio.defaultPlaybackRate = rate;
+          audio.playbackRate = rate;
+          audio.onloadedmetadata = () => { audio.playbackRate = rate; };
+          audio.onplaying = () => { audio.playbackRate = rate; };
+          audio.onended = () => { activeAudio = null; activeResolve = null; resolve(); };
+          audio.onerror = () => {
+            activeAudio = null;
+            if (token !== speechCancelToken) { activeResolve = null; return resolve(); }
+            fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
+          };
+          activeAudio = audio;
+          const p = audio.play();
+          if (p !== undefined) {
+            p.catch(() => {
+              activeAudio = null;
+              if (token !== speechCancelToken) { activeResolve = null; return resolve(); }
+              fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
+            });
+          }
+        } catch (e) {
+          fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
+        }
+      });
+    }
+
+    function fallbackDeviceChunk(text, rate, token) {
+      return new Promise((resolve) => {
+        if (token !== speechCancelToken || !('speechSynthesis' in window)) return resolve();
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'ko-KR';
+        const voices = window.speechSynthesis.getVoices();
+        const koV = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
+        if (koV) u.voice = koV;
+        u.rate = rate;
+        u.onend = () => resolve();
+        u.onerror = () => resolve();
+        window.speechSynthesis.speak(u);
+      });
+    }
+
+    function waitMs(ms, token) {
+      return new Promise((resolve) => {
+        setTimeout(() => resolve(token === speechCancelToken), ms);
+      });
+    }
+
+    async function speakCulturePassage(overrideRate) {
+      if (!cultureSentencesList.length) return;
+      stopAllAudio();
+      const token = speechCancelToken;
+      const rate = overrideRate || state.speed || 0.65;
+
+      for (let i = 0; i < cultureSentencesList.length; i++) {
+        if (token !== speechCancelToken) break;
+        const item = cultureSentencesList[i];
+        document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+        const el = document.getElementById(item.id);
+        if (el) {
+          el.classList.add('speaking-now');
+          el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        // Split long sentences at commas/conjunctions so each phrase has a natural breathing pause
+        const subPhrases = item.text.split(/(?<=,)\s+/).filter(Boolean);
+        for (let j = 0; j < subPhrases.length; j++) {
+          if (token !== speechCancelToken) break;
+          await playSingleChunk(subPhrases[j], rate, token);
+          if (j < subPhrases.length - 1) {
+            await waitMs(400, token);
+          }
+        }
+        // Clear 750ms pause between sentences so they never blur together
+        await waitMs(750, token);
+      }
+      document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     }
 
 
@@ -751,7 +918,7 @@
       if (selectedMode === 'listening') {
         promptEl.textContent = '🎧 Listen carefully...';
         promptEl.style.fontSize = '24px';
-        speakText(item.ko, 0.8);
+        speakText(item.ko);
       } else {
         promptEl.textContent = item.ko;
         promptEl.style.fontSize = '36px';
@@ -841,7 +1008,7 @@
               <div class="study-ko">${w.ko}</div>
               <div class="study-mean">${w.en} · ${w.np}</div>
             </div>
-            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.8)">🔊</button>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
           </div>
         `).join('');
       }
@@ -861,22 +1028,20 @@
               <div class="study-ko">${w.ko}</div>
               <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
             </div>
-            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.8)">🔊</button>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
           </div>
         `;
       }).join('');
     }
 
-    function speakCurrent(rate) {
-      if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, rate);
+    function speakCurrent(overrideRate) {
+      if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, overrideRate);
     }
-    function speakText(text, rate = 0.8) {
-      if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'ko-KR';
-      u.rate = rate;
-      window.speechSynthesis.speak(u);
+    function speakText(text, overrideRate) {
+      stopAllAudio();
+      const token = speechCancelToken;
+      const rate = overrideRate || state.speed || 0.65;
+      playSingleChunk(text, rate, token);
     }
 
     function exportBackup() {
