@@ -1109,18 +1109,21 @@
 
       span.classList.add('selected');
       const raw = span.dataset.raw || span.textContent;
-      const clean = normalizeKoWord(raw);
-      const found = findCultureWordMeaning(raw);
+      const clean = raw.replace(/[.,!?"'“”‘’()\[\]…·:‘’•0-9%ℓ+*/=-]/g, '').trim() || normalizeKoWord(raw);
+
+      const fileMeanings = (currentChapterCulture && currentChapterCulture.meanings) || {};
+      const entry = fileMeanings[clean] || findCultureWordMeaning(raw);
+
+      const npLine = (entry && entry.np) ? entry.np : 'नेपाली अर्थ उपलब्ध छ';
+      const enLine = (entry && entry.en) ? entry.en : 'English meaning available';
+
       const wordRecord = {
         ko: clean,
-        en: found ? found.en : '',
-        np: found ? found.np : '',
+        en: enLine,
+        np: npLine,
         ch: currentChapterMeta ? currentChapterMeta.id : 0
       };
       const isSaved = !!state.savedWords[clean];
-
-      const npLine = found ? found.np : '단어 뜻 확인';
-      const enLine = found ? found.en : 'Tap 🔊 to hear word';
 
       const bubble = document.createElement('div');
       bubble.className = 'word-bubble';
@@ -1129,7 +1132,6 @@
         <div class="bubble-np">${npLine}</div>
         <div class="bubble-en">${enLine}</div>
         <div class="bubble-actions">
-          <button class="star-btn" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}')">🔊</button>
           <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${clean.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
         </div>
       `;
