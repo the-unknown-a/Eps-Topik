@@ -18,7 +18,7 @@
     "np": "दैनिक उपभोग्य सामान",
     "file": "data/ch02.json",
     "cultureFile": "data/culture/ch02.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -29,7 +29,7 @@
     "np": "स्थान र ठेगाना",
     "file": "data/ch03.json",
     "cultureFile": "data/culture/ch03.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -40,7 +40,7 @@
     "np": "क्रिया र वस्तुहरू",
     "file": "data/ch04.json",
     "cultureFile": "data/culture/ch04.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -51,7 +51,7 @@
     "np": "मिति र बार",
     "file": "data/ch05.json",
     "cultureFile": "data/culture/ch05.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -62,7 +62,7 @@
     "np": "दैनिक तालिका",
     "file": "data/ch06.json",
     "cultureFile": "data/culture/ch06.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -73,7 +73,7 @@
     "np": "ऋतु र मौसम",
     "file": "data/ch07.json",
     "cultureFile": "data/culture/ch07.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -84,7 +84,7 @@
     "np": "परिवार र साथी",
     "file": "data/ch08.json",
     "cultureFile": "data/culture/ch08.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -95,7 +95,7 @@
     "np": "खाना अर्डर गर्ने",
     "file": "data/ch09.json",
     "cultureFile": "data/culture/ch09.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -106,7 +106,7 @@
     "np": "सामान किनमेल",
     "file": "data/ch10.json",
     "cultureFile": "data/culture/ch10.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -117,7 +117,7 @@
     "np": "घरायसी काम",
     "file": "data/ch11.json",
     "cultureFile": "data/culture/ch11.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -128,7 +128,7 @@
     "np": "सार्वजनिक यातायात",
     "file": "data/ch12.json",
     "cultureFile": "data/culture/ch12.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -139,7 +139,7 @@
     "np": "सप्ताहन्तका गतिविधि",
     "file": "data/ch13.json",
     "cultureFile": "data/culture/ch13.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -150,7 +150,7 @@
     "np": "बाटो सोध्ने",
     "file": "data/ch14.json",
     "cultureFile": "data/culture/ch14.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
@@ -161,7 +161,7 @@
     "np": "पहिरन",
     "file": "data/ch15.json",
     "cultureFile": "data/culture/ch15.json",
-    "available": false,
+    "available": true,
     "count": 0
   },
   {
