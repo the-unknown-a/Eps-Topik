@@ -1,0 +1,17 @@
+{
+  "name": "EPS-TOPIK Master (60 Chapters)",
+  "short_name": "EPS-TOPIK",
+  "description": "Lightweight EPS-TOPIK Korean vocabulary & listening trainer with English & Nepali meanings.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

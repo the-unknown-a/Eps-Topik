@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#2563eb" />
+  <title>EPS-TOPIK Master (Ch 1–60)</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-dark: #2563eb;
+      --green: #16a34a;
+      --green-bg: rgba(22, 163, 74, 0.18);
+      --red: #dc2626;
+      --red-bg: rgba(220, 38, 38, 0.18);
+      --amber: #f59e0b;
+      --border: #334155;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Noto Sans Devanagari", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .container { max-width: 720px; margin: 0 auto; padding: 16px 16px 80px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 0 18px; border-bottom: 1px solid var(--border); margin-bottom: 18px;
+      gap: 10px; flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+    .brand-badge {
+      width: 40px; height: 40px; border-radius: 12px; background: var(--primary);
+      display: grid; place-items: center; font-weight: 800; font-size: 20px;
+    }
+    .brand h1 { font-size: 18px; margin: 0; line-height: 1.2; }
+    .brand small { color: var(--muted); font-size: 12px; }
+
+    .controls-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill-group {
+      display: inline-flex; background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 3px;
+    }
+    .pill-btn {
+      background: transparent; color: var(--muted); border: none; padding: 7px 12px;
+      border-radius: 9px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .pill-btn.active { background: var(--primary); color: #fff; }
+
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px; margin-bottom: 16px;
+    }
+    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+    .stat-box {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 12px; text-align: center;
+    }
+    .stat-num { font-size: 22px; font-weight: 800; color: var(--primary); }
+    .stat-num.red { color: #f87171; }
+    .stat-num.green { color: #4ade80; }
+    .stat-label { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--primary); color: #fff; border: none; border-radius: 12px;
+      padding: 12px 16px; font-size: 15px; font-weight: 700; cursor: pointer;
+      transition: transform 0.08s ease, opacity 0.15s;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn.secondary { background: var(--card-2); color: var(--text); }
+    .btn.danger { background: rgba(220,38,38,0.2); color: #fca5a5; border: 1px solid rgba(220,38,38,0.4); }
+    .btn.full { width: 100%; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .vol-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+    .vol-tab {
+      flex: 1; padding: 10px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-weight: 700; cursor: pointer;
+    }
+    .vol-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    .chapter-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 560px) { .chapter-list { grid-template-columns: 1fr 1fr; } }
+    .chapter-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px; cursor: pointer; transition: border-color 0.15s, transform 0.1s;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .chapter-card:hover { border-color: var(--primary); }
+    .chapter-card.locked { opacity: 0.5; cursor: not-allowed; }
+    .ch-top { display: flex; justify-content: space-between; align-items: center; }
+    .ch-num { font-size: 12px; font-weight: 700; color: #93c5fd; background: rgba(59,130,246,0.15); padding: 3px 8px; border-radius: 8px; }
+    .ch-badge { font-size: 11px; padding: 3px 8px; border-radius: 8px; background: var(--card-2); color: var(--muted); }
+    .ch-badge.ready { background: var(--green-bg); color: #4ade80; }
+    .ch-ko { font-size: 17px; font-weight: 700; }
+    .ch-sub { font-size: 13px; color: var(--muted); }
+    .progress-bar { height: 6px; background: var(--card-2); border-radius: 99px; overflow: hidden; margin-top: 4px; }
+    .progress-fill { height: 100%; background: var(--green); width: 0%; transition: width 0.3s; }
+
+    /* Setup Modal / Screen */
+    .mode-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 16px; }
+    .mode-card {
+      background: var(--bg); border: 2px solid var(--border); border-radius: 12px;
+      padding: 12px 8px; text-align: center; cursor: pointer;
+    }
+    .mode-card.active { border-color: var(--primary); background: rgba(59,130,246,0.12); }
+    .mode-icon { font-size: 22px; margin-bottom: 4px; }
+    .mode-title { font-size: 13px; font-weight: 700; }
+
+    /* Quiz View */
+    .quiz-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 14px; color: var(--muted); }
+    .word-stage {
+      text-align: center; padding: 28px 16px; background: var(--bg);
+      border-radius: 16px; border: 1px solid var(--border); margin-bottom: 16px; position: relative;
+    }
+    .review-tag {
+      position: absolute; top: 10px; right: 10px; font-size: 11px; font-weight: 700;
+      background: rgba(245,158,11,0.2); color: #fbbf24; padding: 4px 8px; border-radius: 8px;
+    }
+    .ko-word { font-size: 36px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 12px; }
+    .audio-row { display: flex; justify-content: center; gap: 8px; }
+    .audio-btn {
+      background: var(--card-2); color: #fff; border: none; border-radius: 10px;
+      padding: 8px 14px; font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .options { display: grid; gap: 10px; }
+    .opt-btn {
+      width: 100%; text-align: left; background: var(--card); color: var(--text);
+      border: 2px solid var(--border); border-radius: 14px; padding: 15px 16px;
+      font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.12s;
+      display: flex; flex-direction: column; gap: 3px;
+    }
+    .opt-btn:hover:not(:disabled) { border-color: var(--primary); }
+    .opt-btn.correct { background: var(--green-bg); border-color: var(--green); color: #86efac; }
+    .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); color: #fca5a5; }
+    .opt-sub { font-size: 14px; color: var(--muted); font-weight: 500; }
+    .opt-btn.correct .opt-sub { color: #bbf7d0; }
+    .opt-btn.wrong .opt-sub { color: #fecaca; }
+
+    /* Study List */
+    .study-item {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 12px 14px; border-bottom: 1px solid var(--border); gap: 10px;
+    }
+    .study-item:last-child { border-bottom: none; }
+    .study-ko { font-size: 18px; font-weight: 700; }
+    .study-mean { font-size: 14px; color: var(--muted); margin-top: 2px; }
+
+    .hidden { display: none !important; }
+    .footer-tools { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
+    .search-input {
+      width: 100%; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 15px; margin-bottom: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" onclick="goHome()">
+        <div class="brand-badge">한</div>
+        <div>
+          <h1>EPS-TOPIK Master</h1>
+          <small>Chapters 1–60 · Online & Offline</small>
+        </div>
+      </div>
+      <div class="controls-row">
+        <div class="pill-group" id="langToggle">
+          <button class="pill-btn" data-lang="en">EN</button>
+          <button class="pill-btn" data-lang="np">नेपाली</button>
+          <button class="pill-btn active" data-lang="both">Both</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HOME VIEW -->
+    <section id="homeView">
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-num green" id="statMastered">0</div>
+          <div class="stat-label">Mastered</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num red" id="statMistakes">0</div>
+          <div class="stat-label">Mistakes Pool</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" id="statReady">0/60</div>
+          <div class="stat-label">Chapters Ready</div>
+        </div>
+      </div>
+
+      <div class="card" id="mistakesBanner" style="display:none; border-color: rgba(245,158,11,0.45);">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+          <div>
+            <strong style="color:#fbbf24;">Smart Review Active</strong>
+            <div style="font-size:13px; color:var(--muted);" id="mistakesBannerText"></div>
+          </div>
+          <button class="btn" style="background:#d97706;" onclick="startMistakesQuiz()">Review Mistakes Only</button>
+        </div>
+      </div>
+
+      <div class="vol-tabs">
+        <button class="vol-tab active" id="tabVol1" onclick="switchVol(1)">Volume 1 (Ch 1–30)</button>
+        <button class="vol-tab" id="tabVol2" onclick="switchVol(2)">Volume 2 (Ch 31–60)</button>
+      </div>
+
+      <div id="chapterList" class="chapter-list">Loading chapters...</div>
+
+      <div class="footer-tools">
+        <button class="btn secondary" onclick="exportBackup()">Export Progress</button>
+        <button class="btn secondary" onclick="document.getElementById('importFile').click()">Import Progress</button>
+        <input type="file" id="importFile" accept=".json" class="hidden" onchange="importBackup(event)" />
+      </div>
+    </section>
+
+    <!-- CHAPTER SETUP VIEW -->
+    <section id="setupView" class="hidden">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <span class="ch-num" id="setupChNum">Chapter 1</span>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+        </div>
+        <h2 id="setupTitle" style="margin:6px 0 4px;"></h2>
+        <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
+
+        <label style="font-size:13px; color:var(--muted); font-weight:700;">CHOOSE MODE</label>
+        <div class="mode-grid" id="modeGrid">
+          <div class="mode-card active" data-mode="reading" onclick="selectMode('reading')">
+            <div class="mode-icon">📖</div>
+            <div class="mode-title">Reading Quiz</div>
+          </div>
+          <div class="mode-card" data-mode="listening" onclick="selectMode('listening')">
+            <div class="mode-icon">🎧</div>
+            <div class="mode-title">Listening Quiz</div>
+          </div>
+          <div class="mode-card" data-mode="study" onclick="selectMode('study')">
+            <div class="mode-icon">📚</div>
+            <div class="mode-title">Word List</div>
+          </div>
+        </div>
+
+        <div id="quizOptionsWrap">
+          <label style="font-size:13px; color:var(--muted); font-weight:700;">WORDS PER ROUND</label>
+          <div class="pill-group" style="display:flex; margin:8px 0 16px;" id="roundSizeGroup">
+            <button class="pill-btn" style="flex:1" data-size="15">15</button>
+            <button class="pill-btn active" style="flex:1" data-size="25">25</button>
+            <button class="pill-btn" style="flex:1" data-size="50">50</button>
+            <button class="pill-btn" style="flex:1" data-size="999">All</button>
+          </div>
+          <div style="font-size:13px; color:var(--muted); margin-bottom:16px;" id="mixNotice"></div>
+        </div>
+
+        <button class="btn full" onclick="launchSession()">Start Now</button>
+      </div>
+    </section>
+
+    <!-- STUDY LIST VIEW -->
+    <section id="studyView" class="hidden">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <strong id="studyHeader">Chapter Word List</strong>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
+        </div>
+        <input type="text" class="search-input" id="studySearch" placeholder="Search Korean, English, or Nepali..." oninput="renderStudyList()" />
+        <div id="studyListContainer"></div>
+      </div>
+    </section>
+
+    <!-- QUIZ VIEW -->
+    <section id="quizView" class="hidden">
+      <div class="quiz-top">
+        <span id="quizMeta">Ch 1 · 1 / 25</span>
+        <span id="quizScore">Score: 0</span>
+        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">Quit</button>
+      </div>
+      <div class="progress-bar" style="margin-bottom:16px;">
+        <div class="progress-fill" id="quizProgress"></div>
+      </div>
+
+      <div class="word-stage">
+        <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
+        <div class="ko-word" id="koPrompt">한국</div>
+        <div class="audio-row">
+          <button class="audio-btn" onclick="speakCurrent(1.0)">🔊 Listen</button>
+          <button class="audio-btn" onclick="speakCurrent(0.65)">🐢 Slow</button>
+        </div>
+      </div>
+
+      <div class="options" id="optionsContainer"></div>
+
+      <div style="margin-top:16px;">
+        <button class="btn full hidden" id="nextBtn" onclick="nextQuestion()">Next Word →</button>
+      </div>
+    </section>
+
+    <!-- RESULTS VIEW -->
+    <section id="resultsView" class="hidden">
+      <div class="card" style="text-align:center;">
+        <h2 style="margin:0 0 6px;">Round Complete!</h2>
+        <div style="font-size:42px; font-weight:800; color:var(--primary);" id="resScore">0 / 0</div>
+        <div style="color:var(--muted); margin-bottom:16px;" id="resSub"></div>
+        <div style="display:flex; gap:10px;">
+          <button class="btn full" onclick="launchSession()">Practice Again</button>
+          <button class="btn secondary full" onclick="goHome()">Chapters</button>
+        </div>
+      </div>
+
+      <div class="card" id="wrongListCard">
+        <h3 style="margin:0 0 6px; color:#f87171;">Words You Missed</h3>
+        <p style="margin:0 0 12px; font-size:13px; color:var(--muted);">
+          Saved automatically! These will randomly appear in future chapters until you answer them right 2 times in a row.
+        </p>
+        <div id="wrongListContainer"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'eps_topik_master_v1';
+    let state = {
+      lang: 'both',
+      mastered: {},   // { "한국": true }
+      mistakes: {}    // { "한국": { ko, en, np, ch, streak: 0 } }
+    };
+
+    let chaptersData = [];
+    let currentVol = 1;
+    let currentChapterMeta = null;
+    let currentChapterWords = [];
+    let selectedMode = 'reading';
+    let roundSize = 25;
+
+    let quizQueue = [];
+    let quizIndex = 0;
+    let quizScore = 0;
+    let sessionWrong = [];
+    let answered = false;
+
+    function loadState() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) state = Object.assign(state, JSON.parse(saved));
+      } catch (e) {}
+    }
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    }
+
+    // Language toggle
+    document.querySelectorAll('#langToggle .pill-btn').forEach(btn => {
+      btn.onclick = () => {
+        state.lang = btn.dataset.lang;
+        saveState();
+        updateLangButtons();
+        if (!document.getElementById('studyView').classList.contains('hidden')) renderStudyList();
+      };
+    });
+    function updateLangButtons() {
+      document.querySelectorAll('#langToggle .pill-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.lang === state.lang);
+      });
+    }
+
+    // Round size toggle
+    document.querySelectorAll('#roundSizeGroup .pill-btn').forEach(btn => {
+      btn.onclick = () => {
+        roundSize = parseInt(btn.dataset.size, 10);
+        document.querySelectorAll('#roundSizeGroup .pill-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      };
+    });
+
+    function showView(id) {
+      ['homeView', 'setupView', 'studyView', 'quizView', 'resultsView'].forEach(v => {
+        document.getElementById(v).classList.toggle('hidden', v !== id);
+      });
+      window.scrollTo(0, 0);
+    }
+
+    function goHome() {
+      updateHomeStats();
+      renderChapters();
+      showView('homeView');
+    }
+
+    function switchVol(v) {
+      currentVol = v;
+      document.getElementById('tabVol1').classList.toggle('active', v === 1);
+      document.getElementById('tabVol2').classList.toggle('active', v === 2);
+      renderChapters();
+    }
+
+    function updateHomeStats() {
+      const mCount = Object.keys(state.mastered).length;
+      const errCount = Object.keys(state.mistakes).length;
+      const readyCount = chaptersData.filter(c => c.available).length;
+      document.getElementById('statMastered').textContent = mCount;
+      document.getElementById('statMistakes').textContent = errCount;
+      document.getElementById('statReady').textContent = `${readyCount}/60`;
+
+      const banner = document.getElementById('mistakesBanner');
+      if (errCount > 0) {
+        banner.style.display = 'block';
+        document.getElementById('mistakesBannerText').textContent =
+          `${errCount} missed word${errCount > 1 ? 's' : ''} saved. They will automatically mix into any chapter you practice.`;
+      } else {
+        banner.style.display = 'none';
+      }
+    }
+
+    function renderChapters() {
+      const list = document.getElementById('chapterList');
+      const filtered = chaptersData.filter(c => c.vol === currentVol);
+      list.innerHTML = filtered.map(c => {
+        const readyClass = c.available ? 'ready' : '';
+        const badgeText = c.available ? `${c.count} words` : 'Coming Soon';
+        return `
+          <div class="chapter-card ${c.available ? '' : 'locked'}" onclick="${c.available ? `loadChapter(${c.id})` : ''}">
+            <div class="ch-top">
+              <span class="ch-num">Chapter ${c.id}</span>
+              <span class="ch-badge ${readyClass}">${badgeText}</span>
+            </div>
+            <div class="ch-ko">${c.ko}</div>
+            <div class="ch-sub">${c.en} · ${c.np}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    async function loadChapter(id) {
+      const meta = chaptersData.find(c => c.id === id);
+      if (!meta || !meta.available) return;
+      try {
+        const res = await fetch(`./${meta.file}`);
+        if (!res.ok) throw new Error('Failed to load');
+        const data = await res.json();
+        currentChapterMeta = meta;
+        currentChapterWords = data.words || [];
+        openChapterSetup(meta);
+      } catch (e) {
+        alert('Could not load chapter file yet. Make sure you are opening this on your GitHub Pages link!');
+      }
+    }
+
+    function openChapterSetup(meta) {
+      document.getElementById('setupChNum').textContent = `Chapter ${meta.id} · ${currentChapterWords.length} Words`;
+      document.getElementById('setupTitle').textContent = `${meta.ko} — ${meta.en}`;
+      document.getElementById('setupSubtitle').textContent = meta.np;
+
+      const otherMistakes = Object.values(state.mistakes).filter(m => m.ch !== meta.id);
+      const notice = document.getElementById('mixNotice');
+      if (otherMistakes.length > 0) {
+        notice.textContent = `🔁 Smart Review: Up to ${Math.min(5, otherMistakes.length)} missed words from other chapters will be mixed in randomly.`;
+      } else {
+        notice.textContent = 'Tip: Any word you miss here will automatically appear in future chapters.';
+      }
+      showView('setupView');
+    }
+
+    function selectMode(mode) {
+      selectedMode = mode;
+      document.querySelectorAll('#modeGrid .mode-card').forEach(c => {
+        c.classList.toggle('active', c.dataset.mode === mode);
+      });
+      document.getElementById('quizOptionsWrap').classList.toggle('hidden', mode === 'study');
+    }
+
+    function launchSession() {
+      if (selectedMode === 'study') {
+        document.getElementById('studyHeader').textContent = `Ch ${currentChapterMeta.id}: ${currentChapterMeta.ko} (${currentChapterWords.length})`;
+        document.getElementById('studySearch').value = '';
+        renderStudyList();
+        showView('studyView');
+        return;
+      }
+      buildQuizQueue(false);
+      showView('quizView');
+      renderQuestion();
+    }
+
+    function startMistakesQuiz() {
+      const list = Object.values(state.mistakes);
+      if (!list.length) return;
+      currentChapterMeta = { id: 0, ko: '오답 복습', en: 'Mistakes Review', np: 'गल्ती अभ्यास' };
+      currentChapterWords = list;
+      selectedMode = 'reading';
+      buildQuizQueue(true);
+      showView('quizView');
+      renderQuestion();
+    }
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function buildQuizQueue(mistakesOnly) {
+      quizIndex = 0;
+      quizScore = 0;
+      sessionWrong = [];
+
+      if (mistakesOnly) {
+        quizQueue = shuffle(Object.values(state.mistakes)).map(w => ({ ...w, isReview: true }));
+        return;
+      }
+
+      // Prioritize unmastered words in this chapter
+      const unmastered = shuffle(currentChapterWords.filter(w => !state.mastered[w.ko]));
+      const mastered = shuffle(currentChapterWords.filter(w => state.mastered[w.ko]));
+      const ordered = [...unmastered, ...mastered];
+
+      // Mix in up to 20% (max 5) past mistakes from other chapters
+      const otherMistakes = shuffle(Object.values(state.mistakes).filter(m => m.ch !== currentChapterMeta.id));
+      const targetSize = Math.min(roundSize, ordered.length);
+      const reviewCount = Math.min(5, Math.floor(targetSize * 0.2), otherMistakes.length);
+
+      const mainCount = Math.max(1, targetSize - reviewCount);
+      const selectedMain = ordered.slice(0, mainCount).map(w => ({ ...w, ch: currentChapterMeta.id, isReview: false }));
+      const selectedReview = otherMistakes.slice(0, reviewCount).map(w => ({ ...w, isReview: true }));
+
+      quizQueue = shuffle([...selectedMain, ...selectedReview]);
+    }
+
+    function formatMeaning(w) {
+      if (state.lang === 'en') return { main: w.en, sub: '' };
+      if (state.lang === 'np') return { main: w.np, sub: '' };
+      return { main: w.en, sub: w.np };
+    }
+
+    function renderQuestion() {
+      answered = false;
+      const item = quizQueue[quizIndex];
+      document.getElementById('quizMeta').textContent = `${currentChapterMeta.id ? 'Ch ' + currentChapterMeta.id : 'Review'} · ${quizIndex + 1} / ${quizQueue.length}`;
+      document.getElementById('quizScore').textContent = `Score: ${quizScore}`;
+      document.getElementById('quizProgress').style.width = `${((quizIndex) / quizQueue.length) * 100}%`;
+      document.getElementById('reviewTag').classList.toggle('hidden', !item.isReview);
+      document.getElementById('nextBtn').classList.add('hidden');
+
+      const promptEl = document.getElementById('koPrompt');
+      if (selectedMode === 'listening') {
+        promptEl.textContent = '🎧 Listen carefully...';
+        promptEl.style.fontSize = '24px';
+        speakText(item.ko, 0.95);
+      } else {
+        promptEl.textContent = item.ko;
+        promptEl.style.fontSize = '36px';
+      }
+
+      // Build 4 options
+      const pool = currentChapterWords.length >= 4 ? currentChapterWords : [...currentChapterWords, ...Object.values(state.mistakes)];
+      const distractors = shuffle(pool.filter(w => w.ko !== item.ko)).slice(0, 3);
+      const options = shuffle([item, ...distractors]);
+
+      const container = document.getElementById('optionsContainer');
+      container.innerHTML = options.map((opt, idx) => {
+        const m = formatMeaning(opt);
+        return `
+          <button class="opt-btn" data-ko="${opt.ko.replace(/"/g, '&quot;')}" onclick="checkAnswer(this, '${opt.ko.replace(/'/g, "\'")}')">
+            <span>${m.main}</span>
+            ${m.sub ? `<span class="opt-sub">${m.sub}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function checkAnswer(btn, chosenKo) {
+      if (answered) return;
+      answered = true;
+      const item = quizQueue[quizIndex];
+      const isCorrect = chosenKo === item.ko;
+
+      if (selectedMode === 'listening') {
+        const promptEl = document.getElementById('koPrompt');
+        promptEl.textContent = item.ko;
+        promptEl.style.fontSize = '36px';
+      }
+
+      document.querySelectorAll('#optionsContainer .opt-btn').forEach(b => {
+        b.disabled = true;
+        if (b.dataset.ko === item.ko) b.classList.add('correct');
+      });
+
+      if (isCorrect) {
+        quizScore++;
+        state.mastered[item.ko] = true;
+        if (state.mistakes[item.ko]) {
+          state.mistakes[item.ko].streak = (state.mistakes[item.ko].streak || 0) + 1;
+          if (state.mistakes[item.ko].streak >= 2) {
+            delete state.mistakes[item.ko];
+          }
+        }
+      } else {
+        btn.classList.add('wrong');
+        sessionWrong.push(item);
+        delete state.mastered[item.ko];
+        state.mistakes[item.ko] = {
+          ko: item.ko, en: item.en, np: item.np,
+          ch: item.ch || currentChapterMeta.id,
+          streak: 0
+        };
+      }
+      saveState();
+      document.getElementById('quizScore').textContent = `Score: ${quizScore}`;
+      document.getElementById('nextBtn').classList.remove('hidden');
+    }
+
+    function nextQuestion() {
+      quizIndex++;
+      if (quizIndex >= quizQueue.length) {
+        showResults();
+      } else {
+        renderQuestion();
+      }
+    }
+
+    function showResults() {
+      const pct = Math.round((quizScore / quizQueue.length) * 100);
+      document.getElementById('resScore').textContent = `${quizScore} / ${quizQueue.length}`;
+      document.getElementById('resSub').textContent = `${pct}% accuracy`;
+
+      const wrongCard = document.getElementById('wrongListCard');
+      const wrongBox = document.getElementById('wrongListContainer');
+      if (sessionWrong.length === 0) {
+        wrongCard.classList.add('hidden');
+      } else {
+        wrongCard.classList.remove('hidden');
+        wrongBox.innerHTML = sessionWrong.map(w => `
+          <div class="study-item">
+            <div>
+              <div class="study-ko">${w.ko}</div>
+              <div class="study-mean">${w.en} · ${w.np}</div>
+            </div>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.9)">🔊</button>
+          </div>
+        `).join('');
+      }
+      showView('resultsView');
+    }
+
+    function renderStudyList() {
+      const q = document.getElementById('studySearch').value.trim().toLowerCase();
+      const filtered = currentChapterWords.filter(w =>
+        w.ko.toLowerCase().includes(q) || w.en.toLowerCase().includes(q) || w.np.toLowerCase().includes(q)
+      );
+      document.getElementById('studyListContainer').innerHTML = filtered.map(w => {
+        const m = formatMeaning(w);
+        return `
+          <div class="study-item">
+            <div>
+              <div class="study-ko">${w.ko}</div>
+              <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
+            </div>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.9)">🔊</button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function speakCurrent(rate) {
+      if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, rate);
+    }
+    function speakText(text, rate = 1.0) {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = 'ko-KR';
+      u.rate = rate;
+      window.speechSynthesis.speak(u);
+    }
+
+    function exportBackup() {
+      const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'eps-topik-progress-backup.json';
+      a.click();
+    }
+    function importBackup(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(reader.result);
+          state = Object.assign(state, parsed);
+          saveState();
+          goHome();
+          alert('Progress restored!');
+        } catch { alert('Invalid backup file.'); }
+      };
+      reader.readAsText(file);
+    }
+
+    // Boot
+    async function init() {
+      loadState();
+      updateLangButtons();
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      }
+      try {
+        const res = await fetch('./data/chapters.json');
+        chaptersData = await res.json();
+      } catch (e) {
+        document.getElementById('chapterList').innerHTML =
+          '<div class="card">Upload this folder to GitHub Pages to load chapters online!</div>';
+        return;
+      }
+      goHome();
+    }
+    init();
+  </script>
+</body>
+</html>

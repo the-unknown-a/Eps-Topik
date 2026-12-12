@@ -1,0 +1,1292 @@
+{
+  "id": 1,
+  "ko": "자기소개",
+  "en": "Self Introduction",
+  "np": "आत्मपरिचय",
+  "words": [
+    {
+      "ko": "한국",
+      "en": "Republic of Korea",
+      "np": "दक्षिण कोरिया",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "네팔",
+      "en": "Nepal",
+      "np": "नेपाल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "동티모르",
+      "en": "East Timor",
+      "np": "पूर्वी टिमोर",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "라오스",
+      "en": "Laos",
+      "np": "लाओस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "몽골",
+      "en": "Mongolia",
+      "np": "मङ्गोलिया",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "미얀마",
+      "en": "Myanmar",
+      "np": "म्यानमार",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "방글라데시",
+      "en": "Bangladesh",
+      "np": "बङ्गलादेश",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "베트남",
+      "en": "Vietnam",
+      "np": "भियतनाम",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "스리랑카",
+      "en": "Sri Lanka",
+      "np": "श्रीलङ्का",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우즈베키스탄",
+      "en": "Uzbekistan",
+      "np": "उज्बेकिस्तान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "인도네시아",
+      "en": "Indonesia",
+      "np": "इन्डोनेसिया",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "중국",
+      "en": "China",
+      "np": "चीन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "캄보디아",
+      "en": "Cambodia",
+      "np": "कम्बोडिया",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "키르기스스탄",
+      "en": "Kyrgyzstan",
+      "np": "किर्गिस्तान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "타지키스탄",
+      "en": "Tajikistan",
+      "np": "ताजिकिस्तान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "태국",
+      "en": "Thailand",
+      "np": "थाइल्याण्ड",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "파키스탄",
+      "en": "Pakistan",
+      "np": "पाकिस्तान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "필리핀",
+      "en": "The Philippines",
+      "np": "फिलिपिन्स",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어느",
+      "en": "which",
+      "np": "कुन",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "사람",
+      "en": "person",
+      "np": "मानिस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "이름",
+      "en": "name",
+      "np": "नाम",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "국적",
+      "en": "nationality",
+      "np": "राष्ट्रियता",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "누구",
+      "en": "who",
+      "np": "को",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "학생",
+      "en": "student",
+      "np": "विद्यार्थी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "선생님",
+      "en": "teacher (honorific)",
+      "np": "शिक्षक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "회사원",
+      "en": "company employee",
+      "np": "कम्पनी कर्मचारी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "근로자",
+      "en": "worker / laborer",
+      "np": "श्रमिक / कामदार",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "경찰관",
+      "en": "police officer",
+      "np": "प्रहरी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "소방관",
+      "en": "firefighter",
+      "np": "अग्नि नियन्त्रक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "공무원",
+      "en": "public official",
+      "np": "सरकारी कर्मचारी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "점원",
+      "en": "clerk / shop assistant",
+      "np": "पसले / कर्मचारी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "의사",
+      "en": "doctor",
+      "np": "डाक्टर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "간호사",
+      "en": "nurse",
+      "np": "नर्स",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "요리사",
+      "en": "cook / chef",
+      "np": "भान्से / कुक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "운전기사",
+      "en": "driver",
+      "np": "चालक / ड्राइभर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "기술자",
+      "en": "technician",
+      "np": "प्राविधिक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "목수",
+      "en": "carpenter",
+      "np": "सिकर्मी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "농부",
+      "en": "farmer",
+      "np": "किसान",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "어부",
+      "en": "fisherperson",
+      "np": "माझी / मछुवारा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "씨",
+      "en": "Mr. / Ms.",
+      "np": "जी / श्री / सुश्री",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "저",
+      "en": "I (humble)",
+      "np": "म (आदरार्थी)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "아니요",
+      "en": "no",
+      "np": "होइन / अहँ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "네",
+      "en": "yes",
+      "np": "हजुर / हो",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "인사",
+      "en": "greeting",
+      "np": "अभिवादन / नमस्कार",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "안녕하세요",
+      "en": "hello (polite)",
+      "np": "नमस्ते",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "안녕하십니까",
+      "en": "hello (formal)",
+      "np": "नमस्कार (औपचारिक)",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "안녕",
+      "en": "hi / bye (casual)",
+      "np": "हाइ / बाइ (अनौपचारिक)",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "안녕히 계세요",
+      "en": "goodbye (to someone staying)",
+      "np": "राम्ररी बस्नुहोस्",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "안녕히 가세요",
+      "en": "goodbye (to someone leaving)",
+      "np": "राम्ररी जानुहोस्",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "죄송합니다",
+      "en": "I am sorry (formal)",
+      "np": "माफ गर्नुहोस्",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "괜찮습니다",
+      "en": "it is okay",
+      "np": "ठिकै छ / केही छैन",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "감사합니다",
+      "en": "thank you (formal)",
+      "np": "धन्यवाद",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "고맙습니다",
+      "en": "thank you",
+      "np": "धन्यवाद",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "아닙니다",
+      "en": "you're welcome / it's not",
+      "np": "केही छैन / होइन",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "처음 뵙겠습니다",
+      "en": "nice to meet you (first time)",
+      "np": "पहिलो पटक भेटेर खुसी लाग्यो",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "만나서 반갑습니다",
+      "en": "nice to meet you",
+      "np": "भेटेर खुसी लाग्यो",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "주말 잘 보내세요",
+      "en": "have a great weekend",
+      "np": "सप्ताहन्त राम्रो बितोस्",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "실례합니다",
+      "en": "excuse me",
+      "np": "माफ गर्नुहोला / यता सुन्नुहोस्",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "잘 부탁드립니다",
+      "en": "please take care of me / nice to work with you",
+      "np": "राम्रो सहयोगको अपेक्षा गर्दछु",
+      "tag": "Greeting"
+    },
+    {
+      "ko": "자기소개",
+      "en": "self-introduction",
+      "np": "आत्मपरिचय",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "나라",
+      "en": "country",
+      "np": "देश",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "직업",
+      "en": "occupation / job",
+      "np": "पेशा / काम",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "남자",
+      "en": "man / male",
+      "np": "पुरुष",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "여자",
+      "en": "woman / female",
+      "np": "महिला",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "나이",
+      "en": "age",
+      "np": "उमेर",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "성별",
+      "en": "gender / sex",
+      "np": "लिङ्ग",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "고향",
+      "en": "hometown",
+      "np": "जन्मथलो / गृहजिल्ला",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "생일",
+      "en": "birthday",
+      "np": "जन्मदिन",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "외국인 등록증",
+      "en": "residence card (alien registration card)",
+      "np": "विदेशी दर्ता परिचयपत्र",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "성명",
+      "en": "full name",
+      "np": "पूरा नाम",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "국가",
+      "en": "nation / state",
+      "np": "राष्ट्र / देश",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "체류자격",
+      "en": "visa status / status of stay",
+      "np": "बसोबासको योग्यता (भिसा प्रकार)",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "비전문취업",
+      "en": "non-professional employment (E-9)",
+      "np": "गैर-व्यावसायिक रोजगारी (E-9)",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "발급일자",
+      "en": "date of issue",
+      "np": "जारी मिति",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "예절",
+      "en": "etiquette / manners",
+      "np": "शिष्टाचार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "상대",
+      "en": "the other person / counterpart",
+      "np": "अर्को व्यक्ति",
+      "tag": "Culture"
+    },
+    {
+      "ko": "방식",
+      "en": "way / method",
+      "np": "तरिका / शैली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "다르다",
+      "en": "to be different",
+      "np": "फरक हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "자신",
+      "en": "oneself",
+      "np": "आफू",
+      "tag": "Culture"
+    },
+    {
+      "ko": "지위",
+      "en": "status / position",
+      "np": "पद / ओहोदा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "높다",
+      "en": "to be high",
+      "np": "उच्च हुनु / अग्लो हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "많다",
+      "en": "to be many / much",
+      "np": "धेरै हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "고개",
+      "en": "head / neck",
+      "np": "टाउको",
+      "tag": "Culture"
+    },
+    {
+      "ko": "숙이다",
+      "en": "to bow (one's head)",
+      "np": "झुकाउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "허리",
+      "en": "waist",
+      "np": "कम्मर",
+      "tag": "Culture"
+    },
+    {
+      "ko": "굽히다",
+      "en": "to bend",
+      "np": "निहुरिनु / बङ्ग्याउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "존경",
+      "en": "respect",
+      "np": "सम्मान",
+      "tag": "Culture"
+    },
+    {
+      "ko": "나타내다",
+      "en": "to express / show",
+      "np": "व्यक्त गर्नु / देखाउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "어리다",
+      "en": "to be young",
+      "np": "सानो / कम उमेरको हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "친하다",
+      "en": "to be close (friendly)",
+      "np": "घनिष्ठ / मिल्ने हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "손",
+      "en": "hand",
+      "np": "हात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "가볍게",
+      "en": "lightly",
+      "np": "हल्का रूपमा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "들다",
+      "en": "to raise / lift / hold",
+      "np": "उठाउनु / समात्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "흔들다",
+      "en": "to wave / shake",
+      "np": "हल्लाउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "반가움",
+      "en": "gladness / delight",
+      "np": "खुसी / प्रसन्नता",
+      "tag": "Culture"
+    },
+    {
+      "ko": "시간",
+      "en": "time",
+      "np": "समय",
+      "tag": "Culture"
+    },
+    {
+      "ko": "아침",
+      "en": "morning",
+      "np": "बिहान",
+      "tag": "Culture"
+    },
+    {
+      "ko": "점심",
+      "en": "lunch / noon",
+      "np": "दिउँसो / खाजा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "저녁",
+      "en": "evening / dinner",
+      "np": "साँझ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "언제든지",
+      "en": "anytime",
+      "np": "जहिलेसुकै",
+      "tag": "Culture"
+    },
+    {
+      "ko": "사용하다",
+      "en": "to use",
+      "np": "प्रयोग गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "공적",
+      "en": "public / official",
+      "np": "सार्वजनिक / औपचारिक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "상황",
+      "en": "situation",
+      "np": "अवस्था / परिस्थिति",
+      "tag": "Culture"
+    },
+    {
+      "ko": "주로",
+      "en": "mainly / usually",
+      "np": "मुख्यतया",
+      "tag": "Culture"
+    },
+    {
+      "ko": "악수",
+      "en": "handshake",
+      "np": "हात मिलाउने कार्य",
+      "tag": "Culture"
+    },
+    {
+      "ko": "왼손",
+      "en": "left hand",
+      "np": "बायाँ हात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "오른손",
+      "en": "right hand",
+      "np": "दायाँ हात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "오른팔",
+      "en": "right arm",
+      "np": "दायाँ पाखुरा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "받치다",
+      "en": "to support (underneath)",
+      "np": "अडान दिनु / थाम्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "예의",
+      "en": "courtesy / politeness",
+      "np": "शिष्टाचार / मर्यादा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "친구",
+      "en": "friend",
+      "np": "साथी",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "외국인",
+      "en": "foreigner",
+      "np": "विदेशी नागरिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한국인",
+      "en": "Korean person",
+      "np": "कोरियन नागरिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생산직",
+      "en": "production worker",
+      "np": "उत्पादन क्षेत्रको कामदार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사무직",
+      "en": "office worker",
+      "np": "कार्यालय कर्मचारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "제조업",
+      "en": "manufacturing industry",
+      "np": "उत्पादन उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건설업",
+      "en": "construction industry",
+      "np": "निर्माण उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "농업",
+      "en": "agriculture",
+      "np": "कृषि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어업",
+      "en": "fishery / fishing industry",
+      "np": "माछापालन उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "축산업",
+      "en": "livestock industry",
+      "np": "पशुपालन उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조선업",
+      "en": "shipbuilding industry",
+      "np": "पानीजहाज निर्माण उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "임업",
+      "en": "forestry",
+      "np": "वन उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "광업",
+      "en": "mining industry",
+      "np": "खानी उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서비스업",
+      "en": "service industry",
+      "np": "सेवा उद्योग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사장님",
+      "en": "company president / boss",
+      "np": "साहुजी / कम्पनी प्रमुख",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반장님",
+      "en": "team leader / foreman",
+      "np": "टिम लिडर / नाइके",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과장님",
+      "en": "department manager",
+      "np": "प्रबन्धक / म्यानेजर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동료",
+      "en": "colleague / coworker",
+      "np": "सहकर्मी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "직원",
+      "en": "employee / staff",
+      "np": "कर्मचारी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주부",
+      "en": "homemaker / housewife",
+      "np": "गृहिणी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대학생",
+      "en": "university student",
+      "np": "विश्वविद्यालयको विद्यार्थी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가수",
+      "en": "singer",
+      "np": "गायक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배우",
+      "en": "actor / actress",
+      "np": "अभिनेता / अभिनेत्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약사",
+      "en": "pharmacist",
+      "np": "फार्मासिस्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기자",
+      "en": "reporter / journalist",
+      "np": "पत्रकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "변호사",
+      "en": "lawyer",
+      "np": "वकिल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "엔지니어",
+      "en": "engineer",
+      "np": "इन्जिनियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통역사",
+      "en": "interpreter",
+      "np": "दोभाषे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나",
+      "en": "I / me (casual)",
+      "np": "म",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우리",
+      "en": "we / our",
+      "np": "हामी / हाम्रो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "저희",
+      "en": "we / our (humble)",
+      "np": "हामी (विनम्र)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당신",
+      "en": "you (formal/polite)",
+      "np": "तपाईँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여러분",
+      "en": "everyone / ladies and gentlemen",
+      "np": "तपाईँहरू सबै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이분",
+      "en": "this person (honorific)",
+      "np": "यी व्यक्ति (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "그분",
+      "en": "that person (honorific)",
+      "np": "ती व्यक्ति (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "저분",
+      "en": "that person over there (honorific)",
+      "np": "उहाँ (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성함",
+      "en": "name (honorific)",
+      "np": "शुभनाम (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연세",
+      "en": "age (honorific)",
+      "np": "उमेर (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "살",
+      "en": "years old (counter)",
+      "np": "वर्ष (उमेर गन्ने एकाइ)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세",
+      "en": "years old (formal counter)",
+      "np": "वर्ष (औपचारिक)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "명",
+      "en": "person (counter)",
+      "np": "जना (मानिस गन्ने एकाइ)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "분",
+      "en": "person (honorific counter)",
+      "np": "जना (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소개하다",
+      "en": "to introduce",
+      "np": "परिचय गराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인사하다",
+      "en": "to greet",
+      "np": "अभिवादन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만나다",
+      "en": "to meet",
+      "np": "भेट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반갑다",
+      "en": "to be glad to meet",
+      "np": "भेटेर खुसी लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일하다",
+      "en": "to work",
+      "np": "काम गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "살다",
+      "en": "to live",
+      "np": "बस्नु / जिउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오다",
+      "en": "to come",
+      "np": "आउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가다",
+      "en": "to go",
+      "np": "जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "묻다",
+      "en": "to ask",
+      "np": "सोध्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대답하다",
+      "en": "to answer",
+      "np": "जवाफ दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "말하다",
+      "en": "to speak / say",
+      "np": "बोल्नु / भन्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "듣다",
+      "en": "to listen / hear",
+      "np": "सुन्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "읽다",
+      "en": "to read",
+      "np": "पढ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to write",
+      "np": "लेख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알다",
+      "en": "to know",
+      "np": "थाहा पाउनु / चिन्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모르다",
+      "en": "to not know",
+      "np": "थाहा नपाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "좋다",
+      "en": "to be good",
+      "np": "राम्रो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "있다",
+      "en": "to exist / have",
+      "np": "हुनु / रहनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "없다",
+      "en": "to not exist / not have",
+      "np": "नहुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무엇",
+      "en": "what",
+      "np": "के",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어디",
+      "en": "where",
+      "np": "कहाँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "언제",
+      "en": "when",
+      "np": "कहिले",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한국어",
+      "en": "Korean language",
+      "np": "कोरियन भाषा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "네팔어",
+      "en": "Nepali language",
+      "np": "नेपाली भाषा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영어",
+      "en": "English language",
+      "np": "अङ्ग्रेजी भाषा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "회사",
+      "en": "company",
+      "np": "कम्पनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공장",
+      "en": "factory",
+      "np": "कारखाना / फ्याक्ट्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "학교",
+      "en": "school",
+      "np": "विद्यालय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "병원",
+      "en": "hospital",
+      "np": "अस्पताल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "식당",
+      "en": "restaurant",
+      "np": "रेस्टुरेन्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "집",
+      "en": "house / home",
+      "np": "घर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기숙사",
+      "en": "dormitory",
+      "np": "होस्टेल / क्वाटर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도시",
+      "en": "city",
+      "np": "सहर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서울",
+      "en": "Seoul",
+      "np": "सोल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부산",
+      "en": "Busan",
+      "np": "बुसान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대구",
+      "en": "Daegu",
+      "np": "देगु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인천",
+      "en": "Incheon",
+      "np": "इन्चन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주소",
+      "en": "address",
+      "np": "ठेगाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전화번호",
+      "en": "phone number",
+      "np": "फोन नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여권",
+      "en": "passport",
+      "np": "राहदानी / पासपोर्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비자",
+      "en": "visa",
+      "np": "भिसा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신분증",
+      "en": "ID card",
+      "np": "परिचयपत्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "명함",
+      "en": "business card",
+      "np": "भिजिटिङ कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미안합니다",
+      "en": "I'm sorry",
+      "np": "माफ गर्नुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잠시만요",
+      "en": "just a moment",
+      "np": "एकछिन है",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어서 오세요",
+      "en": "welcome",
+      "np": "स्वागत छ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수고하세요",
+      "en": "keep up the good work",
+      "np": "राम्ररी काम गर्नुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수고하셨습니다",
+      "en": "thank you for your hard work",
+      "np": "धेरै मेहेनत गर्नुभयो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잘 지내세요",
+      "en": "take care / stay well",
+      "np": "सन्चै रहनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "또 만나요",
+      "en": "see you again",
+      "np": "फेरि भेटौँला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내일 봐요",
+      "en": "see you tomorrow",
+      "np": "भोलि भेटौँला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환영합니다",
+      "en": "welcome (formal)",
+      "np": "हार्दिक स्वागत छ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "축하합니다",
+      "en": "congratulations",
+      "np": "बधाई छ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부탁합니다",
+      "en": "please / I ask a favor",
+      "np": "कृपया अनुरोध छ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "알겠습니다",
+      "en": "understood / got it",
+      "np": "बुझेँ / हस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모르겠습니다",
+      "en": "I don't know / don't understand",
+      "np": "थाहा भएन / बुझिनँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정말",
+      "en": "really / truly",
+      "np": "साँच्चै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아주",
+      "en": "very",
+      "np": "धेरै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조금",
+      "en": "a little",
+      "np": "अलिकति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모두",
+      "en": "all / everyone",
+      "np": "सबै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "함께",
+      "en": "together",
+      "np": "सँगै",
+      "tag": "Extra"
+    },
+    {
+      "ko": "처음",
+      "en": "first time",
+      "np": "पहिलो पटक",
+      "tag": "Extra"
+    }
+  ]
+}
