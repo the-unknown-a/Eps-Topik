@@ -1,0 +1,926 @@
+{
+  "id": 10,
+  "ko": "물건 구입",
+  "en": "Shopping",
+  "np": "सामान किनमेल",
+  "words": [
+    {
+      "ko": "크다",
+      "en": "to be big",
+      "np": "ठूलो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "작다",
+      "en": "to be small",
+      "np": "सानो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "싱싱하다",
+      "en": "to be fresh",
+      "np": "ताजा हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "상하다",
+      "en": "to be spoiled / rotten",
+      "np": "सड्नु / बिग्रनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "많다",
+      "en": "to be many / much",
+      "np": "धेरै हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "적다",
+      "en": "to be few / little",
+      "np": "थोरै हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "싸다",
+      "en": "to be cheap / to wrap",
+      "np": "सस्तो हुनु / पोको पार्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "비싸다",
+      "en": "to be expensive",
+      "np": "महँगो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "가볍다",
+      "en": "to be light (weight)",
+      "np": "हलुका हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "무겁다",
+      "en": "to be heavy",
+      "np": "गरुङ्गो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "길다",
+      "en": "to be long",
+      "np": "लामो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "짧다",
+      "en": "to be short",
+      "np": "छोटो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "과일",
+      "en": "fruit",
+      "np": "फलफूल",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "수박",
+      "en": "watermelon",
+      "np": "खरबुजा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "딸기",
+      "en": "strawberry",
+      "np": "स्ट्रबेरी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "오렌지",
+      "en": "orange",
+      "np": "सुन्तला",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "상자",
+      "en": "box",
+      "np": "बाकस",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "원",
+      "en": "won (Korean currency)",
+      "np": "वोन (कोरियन मुद्रा)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "화폐",
+      "en": "currency / money",
+      "np": "मुद्रा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "돈",
+      "en": "money",
+      "np": "पैसा",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "지폐",
+      "en": "banknote / bill",
+      "np": "कागजी नोट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "동전",
+      "en": "coin",
+      "np": "सिक्का",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "현금",
+      "en": "cash",
+      "np": "नगद",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "신용카드",
+      "en": "credit card",
+      "np": "क्रेडिट कार्ड",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "상품권",
+      "en": "gift certificate / voucher",
+      "np": "उपहार भौचर",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "값",
+      "en": "price",
+      "np": "मूल्य / दाम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "가격",
+      "en": "price",
+      "np": "मूल्य",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "값을 깎다",
+      "en": "to bargain / discount",
+      "np": "भाउ घटाउनु / मोलमोलाइ गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "계산하다",
+      "en": "to pay / calculate",
+      "np": "पैसा तिर्नु / हिसाब गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "넣다",
+      "en": "to put in",
+      "np": "राख्नु / हाल्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to wrap up / package",
+      "np": "प्याक गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바꾸다",
+      "en": "to exchange / change",
+      "np": "साट्नु / फेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "교환하다",
+      "en": "to exchange",
+      "np": "साटासाट गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "환불하다",
+      "en": "to refund",
+      "np": "पैसा फिर्ता गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바지",
+      "en": "pants",
+      "np": "पाइन्ट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "들다",
+      "en": "to hold / lift",
+      "np": "समात्नु / बोक्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "어지럽다",
+      "en": "to be messy / dizzy",
+      "np": "लथालिङ्ग हुनु / रिँगटा लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "함께",
+      "en": "together",
+      "np": "सँगै",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "신발",
+      "en": "shoes",
+      "np": "जुत्ता",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "닫다",
+      "en": "to close",
+      "np": "बन्द गर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "종이 가방",
+      "en": "paper bag",
+      "np": "कागजको झोला",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "이건 한국말로 뭐예요",
+      "en": "what is this in Korean?",
+      "np": "यसलाई कोरियनमा के भनिन्छ?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "얼마예요",
+      "en": "how much is it?",
+      "np": "कति पर्छ?",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "무인 판매점",
+      "en": "unmanned store",
+      "np": "कर्मचारीबिनाको पसल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "자동화",
+      "en": "automation",
+      "np": "स्वचालित प्रणाली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "시스템",
+      "en": "system",
+      "np": "प्रणाली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "고객",
+      "en": "customer",
+      "np": "ग्राहक",
+      "tag": "Culture"
+    },
+    {
+      "ko": "운영되다",
+      "en": "to be operated / run",
+      "np": "सञ्चालन हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "스캔하다",
+      "en": "to scan",
+      "np": "स्क्यान गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "사전 결제",
+      "en": "prepayment",
+      "np": "अग्रिम भुक्तानी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "무인 결제기",
+      "en": "self-checkout machine",
+      "np": "स्वयं भुक्तानी मेसिन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "장점",
+      "en": "advantage / merit",
+      "np": "फाइदा / सबल पक्ष",
+      "tag": "Culture"
+    },
+    {
+      "ko": "언어 장벽",
+      "en": "language barrier",
+      "np": "भाषाको अवरोध",
+      "tag": "Culture"
+    },
+    {
+      "ko": "자유롭다",
+      "en": "to be free",
+      "np": "स्वतन्त्र हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "운동화",
+      "en": "sneakers",
+      "np": "स्पोर्ट्स जुत्ता",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "티셔츠",
+      "en": "t-shirt",
+      "np": "टिसर्ट",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "색깔",
+      "en": "color",
+      "np": "रङ",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "보여 주다",
+      "en": "to show",
+      "np": "देखाइदिनु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "구입",
+      "en": "purchase",
+      "np": "खरिद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구매",
+      "en": "buying / purchase",
+      "np": "खरिद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "판매",
+      "en": "sale / selling",
+      "np": "बिक्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쇼핑",
+      "en": "shopping",
+      "np": "किनमेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장바구니",
+      "en": "shopping basket / cart",
+      "np": "किनमेलको टोकरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "카트",
+      "en": "shopping cart",
+      "np": "सपिङ कार्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비닐봉지",
+      "en": "plastic bag",
+      "np": "प्लास्टिकको झोला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "계산대",
+      "en": "checkout counter / cashier",
+      "np": "काउन्टर / क्यासियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "거스름돈",
+      "en": "change (money back)",
+      "np": "फिर्ता आउने पैसा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잔돈",
+      "en": "small change / loose coins",
+      "np": "खुद्रा पैसा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가격표",
+      "en": "price tag",
+      "np": "मूल्य सूची / ट्याग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바코드",
+      "en": "barcode",
+      "np": "बारकोड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세일",
+      "en": "sale",
+      "np": "सेल / छुट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "할인율",
+      "en": "discount rate",
+      "np": "छुट दर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정가",
+      "en": "fixed / regular price",
+      "np": "निर्धारित मूल्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "특가",
+      "en": "special price",
+      "np": "विशेष मूल्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "공짜",
+      "en": "free (colloquial)",
+      "np": "सित्तैमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "체크카드",
+      "en": "debit card",
+      "np": "डेबिट कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "할부",
+      "en": "installment payment",
+      "np": "किस्ताबन्दी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일시불",
+      "en": "lump-sum payment",
+      "np": "एकमुष्ट भुक्तानी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "취소하다",
+      "en": "to cancel",
+      "np": "रद्द गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반품하다",
+      "en": "to return (goods)",
+      "np": "सामान फिर्ता गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고르다",
+      "en": "to choose / pick",
+      "np": "छान्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구경하다",
+      "en": "to browse / look around",
+      "np": "अवलोकन गर्नु / हेर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입어 보다",
+      "en": "to try on (clothes)",
+      "np": "लगाएर हेर्नु (लुगा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신어 보다",
+      "en": "to try on (shoes)",
+      "np": "लगाएर हेर्नु (जुत्ता)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어울리다",
+      "en": "to suit / match well",
+      "np": "सुहाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "맞다",
+      "en": "to fit / be right",
+      "np": "मिल्नु / ठिक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사이즈",
+      "en": "size",
+      "np": "साइज / आकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치수",
+      "en": "size / measurement",
+      "np": "नाप / साइज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "크기",
+      "en": "size",
+      "np": "आकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "디자인",
+      "en": "design",
+      "np": "डिजाइन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "품질",
+      "en": "quality",
+      "np": "गुणस्तर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유통기한",
+      "en": "expiration date",
+      "np": "म्याद सकिने मिति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "원산지",
+      "en": "country of origin",
+      "np": "उत्पादन भएको देश",
+      "tag": "Extra"
+    },
+    {
+      "ko": "국산",
+      "en": "domestic product",
+      "np": "स्वदेशी उत्पादन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수입산",
+      "en": "imported product",
+      "np": "आयातित उत्पादन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "품절",
+      "en": "sold out",
+      "np": "बिक्री भइसक्यो / सकियो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "재고",
+      "en": "stock / inventory",
+      "np": "स्टक / मौज्दात",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신상품",
+      "en": "new arrival / new product",
+      "np": "नयाँ सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인기 상품",
+      "en": "popular product",
+      "np": "लोकप्रिय सामान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마음에 들다",
+      "en": "to like (something)",
+      "np": "मन पर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "두껍다",
+      "en": "to be thick",
+      "np": "बाक्लो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "얇다",
+      "en": "to be thin",
+      "np": "पातलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "높다",
+      "en": "to be high / tall",
+      "np": "अग्लो / उच्च हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "낮다",
+      "en": "to be low",
+      "np": "होचो / कम हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "새롭다",
+      "en": "to be new",
+      "np": "नयाँ हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오래되다",
+      "en": "to be old (objects)",
+      "np": "पुरानो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깨끗하다",
+      "en": "to be clean",
+      "np": "सफा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "튼튼하다",
+      "en": "to be durable / sturdy",
+      "np": "बलियो / टिकाउ हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부드럽다",
+      "en": "to be soft",
+      "np": "नरम हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "딱딱하다",
+      "en": "to be hard / stiff",
+      "np": "सारो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편하다",
+      "en": "to be comfortable",
+      "np": "आरामदायी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "불편하다",
+      "en": "to be uncomfortable",
+      "np": "असहज हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고장 나다",
+      "en": "to break down / malfunction",
+      "np": "बिग्रनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깨지다",
+      "en": "to break / shatter",
+      "np": "फुट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "찢어지다",
+      "en": "to be torn",
+      "np": "च्यातिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배",
+      "en": "pear",
+      "np": "नासपाती",
+      "tag": "Extra"
+    },
+    {
+      "ko": "복숭아",
+      "en": "peach",
+      "np": "आरु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "귤",
+      "en": "tangerine",
+      "np": "सुन्तला (सानो)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "참외",
+      "en": "Korean melon",
+      "np": "खरबुजा प्रजातिको फल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감",
+      "en": "persimmon",
+      "np": "हलुवाबेद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "망고",
+      "en": "mango",
+      "np": "आँप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "토마토",
+      "en": "tomato",
+      "np": "गोलभेँडा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오이",
+      "en": "cucumber",
+      "np": "काँक्रो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "양파",
+      "en": "onion",
+      "np": "प्याज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감자",
+      "en": "potato",
+      "np": "आलु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고구마",
+      "en": "sweet potato",
+      "np": "सखरखण्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당근",
+      "en": "carrot",
+      "np": "गाजर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마늘",
+      "en": "garlic",
+      "np": "लसुन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "파",
+      "en": "green onion",
+      "np": "हरियो प्याज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배추",
+      "en": "napa cabbage",
+      "np": "चाइनिज बन्दा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무",
+      "en": "radish",
+      "np": "मूला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오만 원",
+      "en": "50,000 won",
+      "np": "पचास हजार वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만 원",
+      "en": "10,000 won",
+      "np": "दश हजार वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오천 원",
+      "en": "5,000 won",
+      "np": "पाँच हजार वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "천 원",
+      "en": "1,000 won",
+      "np": "एक हजार वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오백 원",
+      "en": "500 won",
+      "np": "पाँच सय वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "백 원",
+      "en": "100 won",
+      "np": "एक सय वोन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매장",
+      "en": "store / shop",
+      "np": "स्टोर / पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "전통 시장",
+      "en": "traditional market",
+      "np": "परम्परागत बजार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문구점",
+      "en": "stationery store",
+      "np": "स्टेसनरी पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과일 가게",
+      "en": "fruit shop",
+      "np": "फलफूल पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "옷 가게",
+      "en": "clothing store",
+      "np": "कपडा पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신발 가게",
+      "en": "shoe store",
+      "np": "जुत्ता पसल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배송비",
+      "en": "shipping / delivery fee",
+      "np": "डेलिभरी शुल्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무료 배송",
+      "en": "free shipping",
+      "np": "निःशुल्क डेलिभरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "결제 수단",
+      "en": "payment method",
+      "np": "भुक्तानी माध्यम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포인트",
+      "en": "reward points",
+      "np": "पोइन्ट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "적립하다",
+      "en": "to accumulate / earn points",
+      "np": "जम्मा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영업시간",
+      "en": "business hours",
+      "np": "पसल खुल्ने समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "24시간",
+      "en": "24 hours",
+      "np": "२४ घण्टा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "직접",
+      "en": "directly / in person",
+      "np": "प्रत्यक्ष रूपमा / आफैँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "단점",
+      "en": "disadvantage",
+      "np": "बेफाइदा / कमजोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편리하다",
+      "en": "to be convenient",
+      "np": "सुविधाजनक हुनु",
+      "tag": "Extra"
+    }
+  ]
+}

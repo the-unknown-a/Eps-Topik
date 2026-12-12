@@ -56,8 +56,8 @@
     "en": "Daily Routine",
     "np": "दैनिक तालिका",
     "file": "data/ch06.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 155
   },
   {
     "id": 7,
@@ -66,8 +66,8 @@
     "en": "Seasons and the Weather",
     "np": "ऋतु र मौसम",
     "file": "data/ch07.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 152
   },
   {
     "id": 8,
@@ -76,8 +76,8 @@
     "en": "Family and Friends",
     "np": "परिवार र साथी",
     "file": "data/ch08.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 155
   },
   {
     "id": 9,
@@ -86,8 +86,8 @@
     "en": "Ordering Food",
     "np": "खाना अर्डर गर्ने",
     "file": "data/ch09.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 148
   },
   {
     "id": 10,
@@ -96,8 +96,8 @@
     "en": "Shopping",
     "np": "सामान किनमेल",
     "file": "data/ch10.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 153
   },
   {
     "id": 11,

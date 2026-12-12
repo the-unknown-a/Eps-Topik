@@ -1,0 +1,920 @@
+{
+  "id": 7,
+  "ko": "계절과 날씨",
+  "en": "Seasons and the Weather",
+  "np": "ऋतु र मौसम",
+  "words": [
+    {
+      "ko": "계절",
+      "en": "season",
+      "np": "ऋतु / मौसम",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "봄",
+      "en": "spring",
+      "np": "वसन्त ऋतु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "여름",
+      "en": "summer",
+      "np": "ग्रीष्म ऋतु / गर्मी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "가을",
+      "en": "fall / autumn",
+      "np": "शरद ऋतु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "겨울",
+      "en": "winter",
+      "np": "हिउँद / जाडो",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "따뜻하다",
+      "en": "to be warm",
+      "np": "न्यानो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "덥다",
+      "en": "to be hot (weather)",
+      "np": "गर्मी हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "시원하다",
+      "en": "to be cool / refreshing",
+      "np": "शीतल हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "춥다",
+      "en": "to be cold (weather)",
+      "np": "जाडो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쉽다",
+      "en": "to be easy",
+      "np": "सजिलो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어렵다",
+      "en": "to be difficult",
+      "np": "गाह्रो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "차갑다",
+      "en": "to be cold (to touch)",
+      "np": "चिसो हुनु (छुँदा)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "뜨겁다",
+      "en": "to be hot (to touch)",
+      "np": "तातो हुनु (छुँदा)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "너무",
+      "en": "too (much) / very",
+      "np": "धेरै / अति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "조금",
+      "en": "a little",
+      "np": "अलिकति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어때요",
+      "en": "how is it?",
+      "np": "कस्तो छ?",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "날씨",
+      "en": "weather",
+      "np": "मौसम",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "날씨가 좋다",
+      "en": "to have good weather",
+      "np": "मौसम राम्रो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "날씨가 나쁘다",
+      "en": "to have bad weather",
+      "np": "मौसम खराब हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "바람이 불다",
+      "en": "to be windy",
+      "np": "हावा चल्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "맑다",
+      "en": "to be clear / sunny",
+      "np": "सफा हुनु (आकाश)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "흐리다",
+      "en": "to be cloudy",
+      "np": "बादल लाग्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "비가 오다",
+      "en": "to rain",
+      "np": "पानी पर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "비가 그치다",
+      "en": "to stop raining",
+      "np": "पानी पर्न रोकिनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "눈이 오다",
+      "en": "to snow",
+      "np": "हिउँ पर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "눈이 그치다",
+      "en": "to stop snowing",
+      "np": "हिउँ पर्न रोकिनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "많이",
+      "en": "many / much / a lot",
+      "np": "धेरै",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "정말",
+      "en": "really / truly",
+      "np": "साँच्चै",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "별로",
+      "en": "not really (with negative)",
+      "np": "खासै (नकारात्मक)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "여보세요",
+      "en": "hello? (on the phone)",
+      "np": "हेलो (फोनमा)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "그게 좋겠어요",
+      "en": "that sounds good",
+      "np": "त्यो राम्रो हुनेछ",
+      "tag": "Expression"
+    },
+    {
+      "ko": "사계절",
+      "en": "four seasons",
+      "np": "चार ऋतु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "뚜렷하다",
+      "en": "to be distinct / clear",
+      "np": "स्पष्ट हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "벚꽃",
+      "en": "cherry blossoms",
+      "np": "चेरीको फूल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "꽃이 피다",
+      "en": "flowers bloom",
+      "np": "फूल फुल्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "꽃구경",
+      "en": "flower viewing",
+      "np": "फूल हेर्ने भ्रमण",
+      "tag": "Culture"
+    },
+    {
+      "ko": "경치",
+      "en": "scenery / landscape",
+      "np": "दृश्य",
+      "tag": "Culture"
+    },
+    {
+      "ko": "장마",
+      "en": "monsoon / rainy season",
+      "np": "वर्षायाम / मनसुन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "무더위",
+      "en": "sweltering heat",
+      "np": "अत्यधिक गर्मी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "계곡",
+      "en": "valley",
+      "np": "उपत्यका / खोलाको किनार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "열대야",
+      "en": "tropical night (hot night)",
+      "np": "गर्मी रात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "단풍",
+      "en": "autumn foliage / maple leaves",
+      "np": "शरद ऋतुको रङ्गीन पात",
+      "tag": "Culture"
+    },
+    {
+      "ko": "축제",
+      "en": "festival",
+      "np": "महोत्सव / उत्सव",
+      "tag": "Culture"
+    },
+    {
+      "ko": "행사",
+      "en": "event",
+      "np": "कार्यक्रम",
+      "tag": "Culture"
+    },
+    {
+      "ko": "영하",
+      "en": "below zero (temperature)",
+      "np": "शून्य डिग्रीभन्दा तल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "내려가다",
+      "en": "to go down / drop",
+      "np": "तल झर्नु / घट्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "얼다",
+      "en": "to freeze",
+      "np": "जम्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "스키",
+      "en": "skiing",
+      "np": "स्की",
+      "tag": "Culture"
+    },
+    {
+      "ko": "스노보드",
+      "en": "snowboarding",
+      "np": "स्नोबोर्ड",
+      "tag": "Culture"
+    },
+    {
+      "ko": "삼한사온",
+      "en": "3 cold days, 4 warm days",
+      "np": "तीन दिन जाडो चार दिन न्यानो",
+      "tag": "Culture"
+    },
+    {
+      "ko": "이상 기온",
+      "en": "abnormal temperature",
+      "np": "अस्वाभाविक तापक्रम",
+      "tag": "Culture"
+    },
+    {
+      "ko": "일기예보",
+      "en": "weather forecast",
+      "np": "मौसम पूर्वानुमान",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "수영하다",
+      "en": "to swim",
+      "np": "पौडी खेल्नु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "계속",
+      "en": "continuously",
+      "np": "निरन्तर",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "비",
+      "en": "rain",
+      "np": "वर्षा / पानी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈",
+      "en": "snow",
+      "np": "हिउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바람",
+      "en": "wind",
+      "np": "हावा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "구름",
+      "en": "cloud",
+      "np": "बादल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "하늘",
+      "en": "sky",
+      "np": "आकाश",
+      "tag": "Extra"
+    },
+    {
+      "ko": "해",
+      "en": "sun",
+      "np": "सूर्य / घाम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "햇빛",
+      "en": "sunlight",
+      "np": "घामको किरण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "달",
+      "en": "moon",
+      "np": "चन्द्रमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "별",
+      "en": "star",
+      "np": "तारा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "안개",
+      "en": "fog / mist",
+      "np": "कुहिरो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "태풍",
+      "en": "typhoon",
+      "np": "आँधीबेहरी / टाइफुन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "번개",
+      "en": "lightning",
+      "np": "चट्याङ / बिजुली",
+      "tag": "Extra"
+    },
+    {
+      "ko": "천둥",
+      "en": "thunder",
+      "np": "मेघ गर्जन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소나기",
+      "en": "rain shower",
+      "np": "झरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폭우",
+      "en": "heavy rain / downpour",
+      "np": "भारी वर्षा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "폭설",
+      "en": "heavy snow",
+      "np": "भारी हिमपात",
+      "tag": "Extra"
+    },
+    {
+      "ko": "황사",
+      "en": "yellow dust",
+      "np": "पहेँलो धुलो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미세먼지",
+      "en": "fine dust / air pollution",
+      "np": "सूक्ष्म धुलो / प्रदूषण",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무지개",
+      "en": "rainbow",
+      "np": "इन्द्रेणी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이슬",
+      "en": "dew",
+      "np": "शीत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서리",
+      "en": "frost",
+      "np": "तुसारो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "얼음",
+      "en": "ice",
+      "np": "बरफ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "홍수",
+      "en": "flood",
+      "np": "बाढी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가뭄",
+      "en": "drought",
+      "np": "खडेरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "지진",
+      "en": "earthquake",
+      "np": "भूकम्प",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기온",
+      "en": "air temperature",
+      "np": "तापक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "온도",
+      "en": "temperature",
+      "np": "तापक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영상",
+      "en": "above zero (temperature)",
+      "np": "शून्य डिग्रीभन्दा माथि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도",
+      "en": "degree (temperature)",
+      "np": "डिग्री",
+      "tag": "Extra"
+    },
+    {
+      "ko": "습도",
+      "en": "humidity",
+      "np": "आर्द्रता / ओसिलोपन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "습하다",
+      "en": "to be humid",
+      "np": "ओसिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건조하다",
+      "en": "to be dry",
+      "np": "सुक्खा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쌀쌀하다",
+      "en": "to be chilly",
+      "np": "चिसो-चिसो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선선하다",
+      "en": "to be cool and pleasant",
+      "np": "शीतल र रमाइलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포근하다",
+      "en": "to be mild and cozy",
+      "np": "न्यानो र आरामदायी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "후덥지근하다",
+      "en": "to be muggy / sultry",
+      "np": "उकुसमुकुस गर्मी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화창하다",
+      "en": "to be bright and sunny",
+      "np": "घमाइलो र सफा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우중충하다",
+      "en": "to be gloomy (weather)",
+      "np": "धमिलो / उदास मौसम हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미끄럽다",
+      "en": "to be slippery",
+      "np": "चिप्लो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "녹다",
+      "en": "to melt",
+      "np": "पग्लनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "젖다",
+      "en": "to get wet",
+      "np": "भिज्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마르다",
+      "en": "to dry",
+      "np": "सुक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비가 내리다",
+      "en": "rain falls",
+      "np": "वर्षा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈이 내리다",
+      "en": "snow falls",
+      "np": "हिउँ पर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈사람",
+      "en": "snowman",
+      "np": "हिउँको मान्छे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우산을 쓰다",
+      "en": "to use an umbrella",
+      "np": "छाता ओढ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장화",
+      "en": "rain boots",
+      "np": "बर्सादी जुत्ता / गमबुट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "에어컨을 켜다",
+      "en": "to turn on the AC",
+      "np": "एसी चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "난방을 켜다",
+      "en": "to turn on the heating",
+      "np": "हिटर चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "환절기",
+      "en": "change of seasons",
+      "np": "मौसम परिवर्तनको समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감기",
+      "en": "cold (illness)",
+      "np": "रुघाखोकी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가볍다",
+      "en": "to be light (weight)",
+      "np": "हलुका हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무겁다",
+      "en": "to be heavy",
+      "np": "गरुङ्गो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "맵다",
+      "en": "to be spicy",
+      "np": "पिरो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "싱겁다",
+      "en": "to be bland",
+      "np": "अल्नु हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가깝다",
+      "en": "to be close / near",
+      "np": "नजिक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아름답다",
+      "en": "to be beautiful",
+      "np": "सुन्दर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "귀엽다",
+      "en": "to be cute",
+      "np": "प्यारो / क्युट हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "무섭다",
+      "en": "to be scary",
+      "np": "डरलाग्दो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어지럽다",
+      "en": "to be dizzy / messy",
+      "np": "रिँगटा लाग्नु / लथालिङ्ग हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부럽다",
+      "en": "to be envious",
+      "np": "डाहा लाग्नु / लोभ लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고맙다",
+      "en": "to be thankful",
+      "np": "कृतज्ञ / धन्यवाद हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반갑다",
+      "en": "to be glad",
+      "np": "खुसी लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "즐겁다",
+      "en": "to be enjoyable / fun",
+      "np": "रमाइलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외롭다",
+      "en": "to be lonely",
+      "np": "एक्लो महसुस हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "그립다",
+      "en": "to miss (someone/home)",
+      "np": "याद आउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "시끄럽다",
+      "en": "to be noisy",
+      "np": "हल्ला हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "더럽다",
+      "en": "to be dirty",
+      "np": "फोहोर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "좁다",
+      "en": "to be narrow",
+      "np": "साँघुरो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "넓다",
+      "en": "to be wide / spacious",
+      "np": "फराकिलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나무",
+      "en": "tree",
+      "np": "रुख",
+      "tag": "Extra"
+    },
+    {
+      "ko": "꽃",
+      "en": "flower",
+      "np": "फूल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잎",
+      "en": "leaf",
+      "np": "पात",
+      "tag": "Extra"
+    },
+    {
+      "ko": "숲",
+      "en": "forest",
+      "np": "जङ्गल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자연",
+      "en": "nature",
+      "np": "प्रकृति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기후",
+      "en": "climate",
+      "np": "जलवायु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "변화",
+      "en": "change",
+      "np": "परिवर्तन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "야외 활동",
+      "en": "outdoor activity",
+      "np": "बाहिरी गतिविधि",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여행을 떠나다",
+      "en": "to go on a trip",
+      "np": "यात्रामा निस्कनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "등산",
+      "en": "mountain climbing / hiking",
+      "np": "पहाड चढ्ने / हाइकिङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "땀이 나다",
+      "en": "to sweat",
+      "np": "पसिना आउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "그늘",
+      "en": "shade",
+      "np": "छायाँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일교차",
+      "en": "daily temperature range",
+      "np": "दिन र रातको तापक्रमको अन्तर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기상청",
+      "en": "weather agency",
+      "np": "मौसम विज्ञान विभाग",
+      "tag": "Extra"
+    },
+    {
+      "ko": "맑음",
+      "en": "clear (forecast)",
+      "np": "सफा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "흐림",
+      "en": "cloudy (forecast)",
+      "np": "बदली",
+      "tag": "Extra"
+    },
+    {
+      "ko": "최고 기온",
+      "en": "highest temperature",
+      "np": "अधिकतम तापक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "최저 기온",
+      "en": "lowest temperature",
+      "np": "न्यूनतम तापक्रम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "우산",
+      "en": "umbrella",
+      "np": "छाता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장갑",
+      "en": "gloves",
+      "np": "पञ्जा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목도리",
+      "en": "scarf",
+      "np": "मफलर / गलबन्दी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "패딩",
+      "en": "padded jacket",
+      "np": "डाउन ज्याकेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "반팔",
+      "en": "short sleeves",
+      "np": "हाफ बाहुला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "긴팔",
+      "en": "long sleeves",
+      "np": "फुल बाहुला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바다",
+      "en": "sea / beach",
+      "np": "समुद्र",
+      "tag": "Extra"
+    },
+    {
+      "ko": "깜짝 놀라다",
+      "en": "to be startled / surprised",
+      "np": "छक्क पर्नु / तर्सनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "경험하다",
+      "en": "to experience",
+      "np": "अनुभव गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "항상",
+      "en": "always",
+      "np": "सधैँ",
+      "tag": "Extra"
+    }
+  ]
+}

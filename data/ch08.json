@@ -1,0 +1,938 @@
+{
+  "id": 8,
+  "ko": "가족과 친구",
+  "en": "Family and Friends",
+  "np": "परिवार र साथी",
+  "words": [
+    {
+      "ko": "가족",
+      "en": "family",
+      "np": "परिवार",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "할아버지",
+      "en": "grandfather",
+      "np": "हजुरबुबा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "할머니",
+      "en": "grandmother",
+      "np": "हजुरआमा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "아버지",
+      "en": "father",
+      "np": "बुबा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "아빠",
+      "en": "dad",
+      "np": "बाबा / ड्याडी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "어머니",
+      "en": "mother",
+      "np": "आमा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "엄마",
+      "en": "mom",
+      "np": "ममी / आमा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "부모님",
+      "en": "parents",
+      "np": "बुबाआमा / अभिभावक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "형",
+      "en": "older brother (male's)",
+      "np": "दाइ (केटाको)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "오빠",
+      "en": "older brother (female's)",
+      "np": "दाइ (केटीको)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "누나",
+      "en": "older sister (male's)",
+      "np": "दिदी (केटाको)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "언니",
+      "en": "older sister (female's)",
+      "np": "दिदी (केटीको)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "여동생",
+      "en": "younger sister",
+      "np": "बहिनी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "남동생",
+      "en": "younger brother",
+      "np": "भाइ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "아내",
+      "en": "wife",
+      "np": "श्रीमती",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "남편",
+      "en": "husband",
+      "np": "श्रीमान्",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "아들",
+      "en": "son",
+      "np": "छोरा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "딸",
+      "en": "daughter",
+      "np": "छोरी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "형제",
+      "en": "brothers",
+      "np": "दाजुभाइ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "자매",
+      "en": "sisters",
+      "np": "दिदीबहिनी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "남매",
+      "en": "brother and sister",
+      "np": "दाजुबहिनी / दिदीभाइ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "성함",
+      "en": "name (honorific)",
+      "np": "शुभनाम (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "댁",
+      "en": "house (honorific)",
+      "np": "घर / निवास (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "연세",
+      "en": "age (honorific)",
+      "np": "उमेर (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "계시다",
+      "en": "to exist / be (honorific)",
+      "np": "हुनुहुन्छ (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "잡수시다",
+      "en": "to eat (honorific)",
+      "np": "खानुहुन्छ (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "드시다",
+      "en": "to eat / drink (honorific)",
+      "np": "खानुहुन्छ / पिउनुहुन्छ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "주무시다",
+      "en": "to sleep (honorific)",
+      "np": "सुत्नुहुन्छ (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "말씀하시다",
+      "en": "to speak (honorific)",
+      "np": "बोल्नुहुन्छ (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "편찮으시다",
+      "en": "to be sick (honorific)",
+      "np": "बिरामी हुनुहुन्छ (आदरार्थी)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "외모",
+      "en": "appearance / looks",
+      "np": "रूप / बाहिरी बनावट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "성격",
+      "en": "personality / character",
+      "np": "स्वभाव / चरित्र",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "예쁘다",
+      "en": "to be pretty",
+      "np": "राम्री / सुन्दर हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "멋있다",
+      "en": "to be cool / good-looking",
+      "np": "आकर्षक / ह्यान्डसम हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "귀엽다",
+      "en": "to be cute",
+      "np": "प्यारो / क्युट हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "잘생기다",
+      "en": "to be handsome",
+      "np": "सुन्दर / ह्यान्डसम हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "키가 크다",
+      "en": "to be tall",
+      "np": "अग्लो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "키가 작다",
+      "en": "to be short (height)",
+      "np": "होचो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "머리가 길다",
+      "en": "to have long hair",
+      "np": "कपाल लामो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "머리가 짧다",
+      "en": "to have short hair",
+      "np": "कपाल छोटो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "재미있다",
+      "en": "to be interesting / fun",
+      "np": "रमाइलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "친절하다",
+      "en": "to be kind",
+      "np": "दयालु / मिलनसार हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "착하다",
+      "en": "to be nice / good-natured",
+      "np": "असल / सोझो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "부지런하다",
+      "en": "to be diligent / hardworking",
+      "np": "मेहेनती / जाँगरिलो हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "활발하다",
+      "en": "to be active / lively",
+      "np": "फुर्तिलो / सक्रिय हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "얌전하다",
+      "en": "to be calm / quiet / gentle",
+      "np": "शान्त / भद्र हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "똑똑하다",
+      "en": "to be smart / clever",
+      "np": "चतुर / बुद्धिमान् हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "성격이 급하다",
+      "en": "to be impatient",
+      "np": "हतास / अधैर्य स्वभावको हुनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "한 번 더 말씀해 주시겠어요",
+      "en": "could you say that again?",
+      "np": "कृपया एक पटक फेरि भनिदिनुहुन्छ?",
+      "tag": "Expression"
+    },
+    {
+      "ko": "높임말",
+      "en": "honorific language",
+      "np": "आदरार्थी भाषा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "존댓말",
+      "en": "polite language",
+      "np": "शिष्ट भाषा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "반말",
+      "en": "informal / non-honorific speech",
+      "np": "अनौपचारिक भाषा (तिमी/तँ)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "구별하다",
+      "en": "to distinguish",
+      "np": "छुट्याउनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "불편하다",
+      "en": "to be uncomfortable",
+      "np": "असहज हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "관계",
+      "en": "relationship",
+      "np": "सम्बन्ध",
+      "tag": "Culture"
+    },
+    {
+      "ko": "친밀감",
+      "en": "sense of intimacy / closeness",
+      "np": "घनिष्ठता / आत्मीयता",
+      "tag": "Culture"
+    },
+    {
+      "ko": "마당",
+      "en": "yard",
+      "np": "आँगन",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "창문",
+      "en": "window",
+      "np": "झ्याल",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "부부",
+      "en": "married couple",
+      "np": "दम्पती (श्रीमान्-श्रीमती)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자녀",
+      "en": "children (son & daughter)",
+      "np": "सन्तान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아이",
+      "en": "child",
+      "np": "बच्चा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아기",
+      "en": "baby",
+      "np": "शिशु / सानो बच्चा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동생",
+      "en": "younger sibling",
+      "np": "भाइ वा बहिनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외할아버지",
+      "en": "maternal grandfather",
+      "np": "मावली हजुरबुबा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외할머니",
+      "en": "maternal grandmother",
+      "np": "मावली हजुरआमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼촌",
+      "en": "uncle (father's younger brother)",
+      "np": "काका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고모",
+      "en": "aunt (father's sister)",
+      "np": "फुपू",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이모",
+      "en": "aunt (mother's sister)",
+      "np": "सानीआमा / ठूलीआमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외삼촌",
+      "en": "uncle (mother's brother)",
+      "np": "मामा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사촌",
+      "en": "cousin",
+      "np": "काका/मामाको छोराछोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조카",
+      "en": "nephew / niece",
+      "np": "भतिजा / भतिजी / भान्जा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손자",
+      "en": "grandson",
+      "np": "नाति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손녀",
+      "en": "granddaughter",
+      "np": "नातिनी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "친척",
+      "en": "relatives",
+      "np": "नातेदार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "시부모님",
+      "en": "husband's parents",
+      "np": "सासू-ससुरा (श्रीमान्‌तर्फ)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장인어른",
+      "en": "wife's father",
+      "np": "ससुरा बुबा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장모님",
+      "en": "wife's mother",
+      "np": "सासू आमा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "남자친구",
+      "en": "boyfriend",
+      "np": "प्रेमी / ब्वाइफ्रेन्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여자친구",
+      "en": "girlfriend",
+      "np": "प्रेमिका / गर्लफ्रेन्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "애인",
+      "en": "lover / partner",
+      "np": "प्रेमी / प्रेमिका",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이웃",
+      "en": "neighbor",
+      "np": "छिमेकी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "선배",
+      "en": "senior (school/work)",
+      "np": "सिनियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "후배",
+      "en": "junior (school/work)",
+      "np": "जुनियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어른",
+      "en": "adult / elder",
+      "np": "ठूलाबडा / वयस्क",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노인",
+      "en": "elderly person",
+      "np": "वृद्ध व्यक्ति",
+      "tag": "Extra"
+    },
+    {
+      "ko": "청소년",
+      "en": "teenager / youth",
+      "np": "किशोरकिशोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "결혼하다",
+      "en": "to get married",
+      "np": "विवाह गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미혼",
+      "en": "unmarried / single",
+      "np": "अविवाहित",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기혼",
+      "en": "married",
+      "np": "विवाहित",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이혼하다",
+      "en": "to get divorced",
+      "np": "सम्बन्धविच्छेद गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "닮다",
+      "en": "to resemble / look like",
+      "np": "उस्तै देखिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "태어나다",
+      "en": "to be born",
+      "np": "जन्मनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자라다",
+      "en": "to grow up",
+      "np": "हुर्कनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "돌아가시다",
+      "en": "to pass away (honorific)",
+      "np": "बित्नु / स्वर्गवास हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "드리다",
+      "en": "to give (humble)",
+      "np": "दिनु / टक्र्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여쭙다",
+      "en": "to ask (humble)",
+      "np": "सोध्नु (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "모시다",
+      "en": "to escort / take care of (elder)",
+      "np": "साथ लिएर जानु / सेवा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뵙다",
+      "en": "to see / meet (humble)",
+      "np": "भेट्नु (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "진지",
+      "en": "meal / rice (honorific)",
+      "np": "भोजन (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생신",
+      "en": "birthday (honorific)",
+      "np": "शुभजन्मोत्सव (आदरार्थी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "성실하다",
+      "en": "to be sincere / diligent",
+      "np": "इमानदार र मेहेनती हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "게으르다",
+      "en": "to be lazy",
+      "np": "अल्छी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조용하다",
+      "en": "to be quiet",
+      "np": "शान्त हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "밝다",
+      "en": "to be bright / cheerful",
+      "np": "हँसिलो / उज्यालो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "유쾌하다",
+      "en": "to be cheerful / pleasant",
+      "np": "खुसी र रमाइलो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "긍정적이다",
+      "en": "to be positive",
+      "np": "सकारात्मक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부정적이다",
+      "en": "to be negative",
+      "np": "नकारात्मक हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소극적이다",
+      "en": "to be passive / shy",
+      "np": "लजालु / निष्क्रिय हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "적극적이다",
+      "en": "to be active / proactive",
+      "np": "सक्रिय हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내성적이다",
+      "en": "to be introverted",
+      "np": "अन्तर्मुखी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외향적이다",
+      "en": "to be extroverted",
+      "np": "बहिर्मुखी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "솔직하다",
+      "en": "to be honest / frank",
+      "np": "स्पष्टवक्ता / इमानदार हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정직하다",
+      "en": "to be honest",
+      "np": "इमानदार हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "꼼꼼하다",
+      "en": "to be meticulous / careful",
+      "np": "होसियार / मिहिन हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "다정하다",
+      "en": "to be affectionate / warm",
+      "np": "मायालु हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "엄격하다",
+      "en": "to be strict",
+      "np": "कडा हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고집이 세다",
+      "en": "to be stubborn",
+      "np": "जिद्दी हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "화가 나다",
+      "en": "to get angry",
+      "np": "रिस उठ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "친절",
+      "en": "kindness",
+      "np": "दयालुता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배려하다",
+      "en": "to be considerate",
+      "np": "विचार पुर्याउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이해하다",
+      "en": "to understand",
+      "np": "बुझ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "믿다",
+      "en": "to trust / believe",
+      "np": "विश्वास गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "날씬하다",
+      "en": "to be slim / slender",
+      "np": "पातलो / छरितो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마르다",
+      "en": "to be skinny / thin",
+      "np": "दुब्लो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뚱뚱하다",
+      "en": "to be chubby / overweight",
+      "np": "मोटो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "통통하다",
+      "en": "to be plump",
+      "np": "अलि मोटो / पुष्ट हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "건강하다",
+      "en": "to be healthy",
+      "np": "स्वस्थ हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "튼튼하다",
+      "en": "to be strong / sturdy",
+      "np": "बलियो हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약하다",
+      "en": "to be weak",
+      "np": "कमजोर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "얼굴",
+      "en": "face",
+      "np": "अनुहार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눈",
+      "en": "eye",
+      "np": "आँखा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "코",
+      "en": "nose",
+      "np": "नाक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입",
+      "en": "mouth",
+      "np": "मुख",
+      "tag": "Extra"
+    },
+    {
+      "ko": "귀",
+      "en": "ear",
+      "np": "कान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "피부",
+      "en": "skin",
+      "np": "छाला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목소리",
+      "en": "voice",
+      "np": "आवाज / स्वर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "미소",
+      "en": "smile",
+      "np": "मुस्कान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인상",
+      "en": "impression",
+      "np": "प्रभाव / अनुहारको भाव",
+      "tag": "Extra"
+    },
+    {
+      "ko": "첫인상",
+      "en": "first impression",
+      "np": "पहिलो प्रभाव",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나이 차이가 나다",
+      "en": "to have an age gap",
+      "np": "उमेरको अन्तर हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "동갑",
+      "en": "same age",
+      "np": "उही उमेरको / दौँतरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외동아들",
+      "en": "only son",
+      "np": "एक्लै छोरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "외동딸",
+      "en": "only daughter",
+      "np": "एक्लै छोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쌍둥이",
+      "en": "twins",
+      "np": "जुम्ल्याहा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "막내",
+      "en": "youngest child",
+      "np": "कान्छो / कान्छी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장남",
+      "en": "eldest son",
+      "np": "जेठो छोरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장녀",
+      "en": "eldest daughter",
+      "np": "जेठी छोरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "식구",
+      "en": "family members (living together)",
+      "np": "परिवारका सदस्य",
+      "tag": "Extra"
+    },
+    {
+      "ko": "같이 살다",
+      "en": "to live together",
+      "np": "सँगै बस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "따로 살다",
+      "en": "to live separately",
+      "np": "छुट्टै बस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "효도하다",
+      "en": "to be filial to parents",
+      "np": "बुबाआमाको सेवा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "존경하다",
+      "en": "to respect",
+      "np": "सम्मान गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "친해지다",
+      "en": "to become close",
+      "np": "घनिष्ठ हुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사귀다",
+      "en": "to make friends / date",
+      "np": "साथी बनाउनु / प्रेम सम्बन्ध राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연락하다",
+      "en": "to contact",
+      "np": "सम्पर्क गर्नु",
+      "tag": "Extra"
+    }
+  ]
+}

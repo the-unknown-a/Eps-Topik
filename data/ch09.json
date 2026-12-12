@@ -1,0 +1,896 @@
+{
+  "id": 9,
+  "ko": "음식 주문",
+  "en": "Ordering Food",
+  "np": "खाना अर्डर गर्ने",
+  "words": [
+    {
+      "ko": "음식",
+      "en": "food",
+      "np": "खाना / परिकार",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "비빔밥",
+      "en": "bibimbap",
+      "np": "बिबिम्बाप",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "김밥",
+      "en": "gimbap",
+      "np": "किम्बाप",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "우동",
+      "en": "udon noodles",
+      "np": "उदोङ चाउचाउ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "라면",
+      "en": "ramen",
+      "np": "रामेन / चाउचाउ",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "김치찌개",
+      "en": "kimchi stew",
+      "np": "किम्ची झोल (किम्ची चिगे)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "된장찌개",
+      "en": "soybean paste stew",
+      "np": "भटमासको पेस्टको झोल (द्वेन्जाङ चिगे)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "불고기",
+      "en": "bulgogi (marinated beef)",
+      "np": "बुलगोगी",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "돈가스",
+      "en": "pork cutlet",
+      "np": "दोनगासु (तारेको मासु)",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "자장면",
+      "en": "black-bean-sauce noodles",
+      "np": "जाजाङम्यान",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "탕수육",
+      "en": "sweet and sour pork",
+      "np": "थाङसुयुक",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "피자",
+      "en": "pizza",
+      "np": "पिज्जा",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "치킨",
+      "en": "fried chicken",
+      "np": "चिकेन / कुखुराको मासु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "좋아하다",
+      "en": "to like",
+      "np": "मन पराउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "싫어하다",
+      "en": "to dislike",
+      "np": "मन नपराउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "맛있다",
+      "en": "to be delicious",
+      "np": "मिठो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "맛없다",
+      "en": "to be not delicious",
+      "np": "नमिठो हुनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "좀",
+      "en": "please / a little",
+      "np": "कृपया / अलिकति",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "하나",
+      "en": "one (native)",
+      "np": "एक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "둘",
+      "en": "two (native)",
+      "np": "दुई",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "셋",
+      "en": "three (native)",
+      "np": "तीन",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "넷",
+      "en": "four (native)",
+      "np": "चार",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "다섯",
+      "en": "five (native)",
+      "np": "पाँच",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "여섯",
+      "en": "six (native)",
+      "np": "छ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "일곱",
+      "en": "seven (native)",
+      "np": "सात",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "여덟",
+      "en": "eight (native)",
+      "np": "आठ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "아홉",
+      "en": "nine (native)",
+      "np": "नौ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "열",
+      "en": "ten (native)",
+      "np": "दश",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "분류사",
+      "en": "classifier / counter",
+      "np": "गन्ने एकाइ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "개",
+      "en": "unit (general thing)",
+      "np": "वटा (सामान गन्ने)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "명",
+      "en": "unit (person)",
+      "np": "जना (मानिस गन्ने)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "분",
+      "en": "unit (person, honorific)",
+      "np": "जना (आदरार्थी)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "마리",
+      "en": "unit (animal)",
+      "np": "वटा (जनावर गन्ने)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "권",
+      "en": "unit (book/volume)",
+      "np": "प्रति / थान (किताब गन्ने)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "공기",
+      "en": "bowl (of rice)",
+      "np": "कचौरा (भात गन्ने)",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "그릇",
+      "en": "bowl / dish (of food)",
+      "np": "कचौरा / प्लेट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "접시",
+      "en": "plate",
+      "np": "प्लेट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "잔",
+      "en": "cup / glass",
+      "np": "कप / गिलास",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "병",
+      "en": "bottle",
+      "np": "बोतल",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "맛있게 드세요",
+      "en": "enjoy your meal",
+      "np": "मिठो मानेर खानुहोस्",
+      "tag": "Expression"
+    },
+    {
+      "ko": "식사",
+      "en": "meal",
+      "np": "भोजन / खाना",
+      "tag": "Culture"
+    },
+    {
+      "ko": "주식",
+      "en": "staple food",
+      "np": "मुख्य खाना",
+      "tag": "Culture"
+    },
+    {
+      "ko": "쌀",
+      "en": "uncooked rice",
+      "np": "चामल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "국",
+      "en": "soup",
+      "np": "सुप / झोल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "국물",
+      "en": "broth / soup liquid",
+      "np": "रस / झोल",
+      "tag": "Culture"
+    },
+    {
+      "ko": "반찬",
+      "en": "side dish",
+      "np": "तरकारी / अचार (बान्छान)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "나물",
+      "en": "seasoned vegetables",
+      "np": "सागसब्जीको परिकार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "나누어 먹다",
+      "en": "to share food",
+      "np": "बाँडेर खानु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "무료",
+      "en": "free of charge",
+      "np": "निःशुल्क",
+      "tag": "Culture"
+    },
+    {
+      "ko": "외식",
+      "en": "eating out",
+      "np": "बाहिर खाना खाने कार्य",
+      "tag": "Culture"
+    },
+    {
+      "ko": "키오스크",
+      "en": "kiosk (self-order machine)",
+      "np": "किओस्क (स्वयं अर्डर मेसिन)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "터치스크린",
+      "en": "touchscreen",
+      "np": "टचस्क्रिन",
+      "tag": "Culture"
+    },
+    {
+      "ko": "메뉴",
+      "en": "menu",
+      "np": "मेनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "선택하다",
+      "en": "to select / choose",
+      "np": "छान्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "결제",
+      "en": "payment",
+      "np": "भुक्तानी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "결제하다",
+      "en": "to pay",
+      "np": "भुक्तानी गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "개수",
+      "en": "number of items / quantity",
+      "np": "संख्या",
+      "tag": "Culture"
+    },
+    {
+      "ko": "옵션",
+      "en": "option",
+      "np": "विकल्प",
+      "tag": "Culture"
+    },
+    {
+      "ko": "모바일 결제",
+      "en": "mobile payment",
+      "np": "मोबाइल भुक्तानी",
+      "tag": "Culture"
+    },
+    {
+      "ko": "출력되다",
+      "en": "to be printed out",
+      "np": "प्रिन्ट भएर निस्कनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "간편하게",
+      "en": "conveniently / simply",
+      "np": "सजिलैसँग",
+      "tag": "Culture"
+    },
+    {
+      "ko": "메뉴판",
+      "en": "menu board / menu book",
+      "np": "मेनु कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인분",
+      "en": "serving / portion (for people)",
+      "np": "जनाको भाग (खाना)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "한식",
+      "en": "Korean food",
+      "np": "कोरियन खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "중식",
+      "en": "Chinese food",
+      "np": "चाइनिज खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "일식",
+      "en": "Japanese food",
+      "np": "जापानी खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "양식",
+      "en": "Western food",
+      "np": "पश्चिमेली खाना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "분식",
+      "en": "Korean snack food",
+      "np": "हल्का कोरियन खाजा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼겹살",
+      "en": "pork belly BBQ",
+      "np": "बङ्गुरको मासु (सामग्यपसाल)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "갈비",
+      "en": "galbi (marinated ribs)",
+      "np": "गाल्बी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "삼계탕",
+      "en": "ginseng chicken soup",
+      "np": "साम्ग्येथाङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설렁탕",
+      "en": "ox bone soup",
+      "np": "सल्लङथाङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "감자탕",
+      "en": "pork back-bone stew",
+      "np": "गाम्जाथाङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "순두부찌개",
+      "en": "soft tofu stew",
+      "np": "सुन्दुबु चिगे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부대찌개",
+      "en": "army stew",
+      "np": "बुदे चिगे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냉면",
+      "en": "cold noodles",
+      "np": "चिसो चाउचाउ (नेङम्यान)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "칼국수",
+      "en": "knife-cut noodle soup",
+      "np": "कालगुक्सु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잔치국수",
+      "en": "banquet noodles",
+      "np": "जान्छी गुक्सु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "짬뽕",
+      "en": "spicy seafood noodle soup",
+      "np": "जाम्पोङ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "볶음밥",
+      "en": "fried rice",
+      "np": "फ्राइड राइस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "덮밥",
+      "en": "rice topped with ingredients",
+      "np": "दपबाप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "죽",
+      "en": "porridge",
+      "np": "जाउलो / खिचडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "떡볶이",
+      "en": "spicy rice cakes",
+      "np": "तकबोक्की",
+      "tag": "Extra"
+    },
+    {
+      "ko": "순대",
+      "en": "Korean blood sausage",
+      "np": "सुन्दे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "어묵",
+      "en": "fish cake",
+      "np": "माछाको केक (अमुक)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "튀김",
+      "en": "deep-fried food",
+      "np": "तारेको खाजा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만두",
+      "en": "dumplings / momo",
+      "np": "मःम / मान्दु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "파전",
+      "en": "green onion pancake",
+      "np": "पाजन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "김치전",
+      "en": "kimchi pancake",
+      "np": "किम्ची जन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잡채",
+      "en": "stir-fried glass noodles",
+      "np": "जाप्चे",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생선구이",
+      "en": "grilled fish",
+      "np": "पोलेको माछा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "회",
+      "en": "raw fish (sashimi)",
+      "np": "काँचो माछा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "초밥",
+      "en": "sushi",
+      "np": "सुसी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "햄버거",
+      "en": "hamburger",
+      "np": "बर्गर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "샌드위치",
+      "en": "sandwich",
+      "np": "स्यान्डविच",
+      "tag": "Extra"
+    },
+    {
+      "ko": "파스타",
+      "en": "pasta",
+      "np": "पास्ता",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스테이크",
+      "en": "steak",
+      "np": "स्टेक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "샐러드",
+      "en": "salad",
+      "np": "सलाद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "카레",
+      "en": "curry",
+      "np": "करी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "소주",
+      "en": "soju",
+      "np": "सोजु (कोरियन रक्सी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "맥주",
+      "en": "beer",
+      "np": "बियर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "막걸리",
+      "en": "makgeolli (rice wine)",
+      "np": "माक्कल्ली (जाँड/रक्सी)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사이다",
+      "en": "lemon-lime soda",
+      "np": "साइदा / स्प्राइट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생수",
+      "en": "bottled water",
+      "np": "मिनरल वाटर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "스물",
+      "en": "twenty (native)",
+      "np": "बिस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서른",
+      "en": "thirty (native)",
+      "np": "तिस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "마흔",
+      "en": "forty (native)",
+      "np": "चालिस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쉰",
+      "en": "fifty (native)",
+      "np": "पचास",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대",
+      "en": "unit (machines/vehicles)",
+      "np": "वटा (मेसिन/गाडी गन्ने)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "장",
+      "en": "unit (flat sheets/paper)",
+      "np": "पाना / थान",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자루",
+      "en": "unit (pencils/tools with handles)",
+      "np": "वटा (कलम/हतियार गन्ने)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "켤레",
+      "en": "pair (shoes/socks/gloves)",
+      "np": "जोडी (जुत्ता/मोजा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "벌",
+      "en": "set (of clothes)",
+      "np": "जोर (लुगा गन्ने)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "송이",
+      "en": "bunch / blossom (grapes/flowers)",
+      "np": "झुप्पा / थुँगा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "봉지",
+      "en": "bag / pack (snacks/ramen)",
+      "np": "प्याकेट / झोला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "상자",
+      "en": "box",
+      "np": "बाकस / कार्टुन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "조각",
+      "en": "slice / piece (pizza/cake)",
+      "np": "टुक्रा / पिस",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자리",
+      "en": "seat / place",
+      "np": "सिट / ठाउँ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "예약하다",
+      "en": "to reserve / book",
+      "np": "बुकिङ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to pack (takeout)",
+      "np": "प्याक गर्नु (टेकआउट)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "매장 식사",
+      "en": "dine-in",
+      "np": "पसलमै खाने",
+      "tag": "Extra"
+    },
+    {
+      "ko": "셀프",
+      "en": "self-service",
+      "np": "आफैँ लिने सेवा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물 좀 주세요",
+      "en": "please give me some water",
+      "np": "कृपया पानी दिनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "여기요",
+      "en": "excuse me! (calling waiter)",
+      "np": "यता सुन्नुहोस्!",
+      "tag": "Extra"
+    },
+    {
+      "ko": "계산해 주세요",
+      "en": "please give me the bill",
+      "np": "कृपया बिल दिनुहोस्",
+      "tag": "Extra"
+    },
+    {
+      "ko": "덜 맵게",
+      "en": "less spicy",
+      "np": "कम पिरो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배가 고프다",
+      "en": "to be hungry",
+      "np": "भोक लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배가 부르다",
+      "en": "to be full (stomach)",
+      "np": "अघाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "목이 마르다",
+      "en": "to be thirsty",
+      "np": "तिर्खा लाग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잘 먹었습니다",
+      "en": "thank you for the meal",
+      "np": "खाना मिठो भयो",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추천 메뉴",
+      "en": "recommended menu",
+      "np": "सिफारिस गरिएको परिकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "인기 메뉴",
+      "en": "popular menu item",
+      "np": "लोकप्रिय परिकार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주문 번호",
+      "en": "order number",
+      "np": "अर्डर नम्बर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대기 시간",
+      "en": "waiting time",
+      "np": "पर्खने समय",
+      "tag": "Extra"
+    },
+    {
+      "ko": "후식",
+      "en": "dessert",
+      "np": "खानापछिको मिठाई",
+      "tag": "Extra"
+    },
+    {
+      "ko": "물수건",
+      "en": "wet towel",
+      "np": "भिजेको रुमाल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "냅킨",
+      "en": "napkin",
+      "np": "न्यापकिन / टिस्यु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이쑤시개",
+      "en": "toothpick",
+      "np": "दाँत कोट्याउने सिन्का",
+      "tag": "Extra"
+    },
+    {
+      "ko": "추가하다",
+      "en": "to add (extra order)",
+      "np": "थप्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "남기다",
+      "en": "to leave (food) behind",
+      "np": "उबार्नु / छोड्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "비우다",
+      "en": "to empty (a plate)",
+      "np": "खाली गर्नु / सबै खानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "손님",
+      "en": "customer / guest",
+      "np": "ग्राहक / पाहुना",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주인",
+      "en": "owner / shopkeeper",
+      "np": "साहु / मालिक",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배달 앱",
+      "en": "delivery app",
+      "np": "डेलिभरी एप",
+      "tag": "Extra"
+    },
+    {
+      "ko": "할인",
+      "en": "discount",
+      "np": "छुट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "현금",
+      "en": "cash",
+      "np": "नगद",
+      "tag": "Extra"
+    },
+    {
+      "ko": "카드",
+      "en": "card",
+      "np": "कार्ड",
+      "tag": "Extra"
+    },
+    {
+      "ko": "영수증",
+      "en": "receipt",
+      "np": "बिल / रसिद",
+      "tag": "Extra"
+    }
+  ]
+}
