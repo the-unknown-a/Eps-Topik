@@ -1,0 +1,980 @@
+{
+  "id": 4,
+  "ko": "동작과 사물",
+  "en": "Actions and Objects",
+  "np": "क्रिया र वस्तुहरू",
+  "words": [
+    {
+      "ko": "일하다",
+      "en": "to work",
+      "np": "काम गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "공부하다",
+      "en": "to study",
+      "np": "अध्ययन गर्नु / पढ्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "운동하다",
+      "en": "to exercise",
+      "np": "व्यायाम गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "전화하다",
+      "en": "to call (on the phone)",
+      "np": "फोन गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "요리하다",
+      "en": "to cook",
+      "np": "खाना पकाउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쇼핑하다",
+      "en": "to shop",
+      "np": "किनमेल गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "쉬다",
+      "en": "to rest / take a break",
+      "np": "आराम गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "자다",
+      "en": "to sleep",
+      "np": "सुत्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "가다",
+      "en": "to go",
+      "np": "जानु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "오다",
+      "en": "to come",
+      "np": "आउनु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "하다",
+      "en": "to do",
+      "np": "गर्नु",
+      "tag": "Vocab 1"
+    },
+    {
+      "ko": "밥",
+      "en": "rice / meal",
+      "np": "भात / खाना",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "빵",
+      "en": "bread",
+      "np": "पाउरोटी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "사과",
+      "en": "apple",
+      "np": "स्याउ",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "과자",
+      "en": "snack / cookies",
+      "np": "खाजा / बिस्कुट",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "먹다",
+      "en": "to eat",
+      "np": "खानु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "물",
+      "en": "water",
+      "np": "पानी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "주스",
+      "en": "juice",
+      "np": "जुस",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "우유",
+      "en": "milk",
+      "np": "दूध",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "커피",
+      "en": "coffee",
+      "np": "कफी",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "마시다",
+      "en": "to drink",
+      "np": "पिउनु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "영화",
+      "en": "movie",
+      "np": "चलचित्र / फिल्म",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "보다",
+      "en": "to watch / see / look",
+      "np": "हेर्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "책",
+      "en": "book",
+      "np": "किताब / पुस्तक",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "신문",
+      "en": "newspaper",
+      "np": "पत्रिका / अखबार",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "읽다",
+      "en": "to read",
+      "np": "पढ्नु",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "지금",
+      "en": "now",
+      "np": "अहिले",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "오늘",
+      "en": "today",
+      "np": "आज",
+      "tag": "Vocab 2"
+    },
+    {
+      "ko": "어서 오세요",
+      "en": "welcome (to a store/restaurant)",
+      "np": "स्वागत छ",
+      "tag": "Expression"
+    },
+    {
+      "ko": "찾다",
+      "en": "to look for / find",
+      "np": "खोज्नु",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "병",
+      "en": "bottle (counter)",
+      "np": "बोतल",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "주세요",
+      "en": "please give me",
+      "np": "कृपया दिनुहोस्",
+      "tag": "Textbook"
+    },
+    {
+      "ko": "좌식 문화",
+      "en": "floor-sitting culture",
+      "np": "भुइँमा बस्ने संस्कृति",
+      "tag": "Culture"
+    },
+    {
+      "ko": "마루",
+      "en": "wooden floor / living area",
+      "np": "काठको भुइँ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "바닥",
+      "en": "floor / ground",
+      "np": "भुइँ",
+      "tag": "Culture"
+    },
+    {
+      "ko": "앉다",
+      "en": "to sit",
+      "np": "बस्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "식사하다",
+      "en": "to have a meal",
+      "np": "भोजन गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "휴식",
+      "en": "rest / relaxation",
+      "np": "आराम",
+      "tag": "Culture"
+    },
+    {
+      "ko": "가족",
+      "en": "family",
+      "np": "परिवार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "소통하다",
+      "en": "to communicate",
+      "np": "संवाद गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "유대감",
+      "en": "sense of bonding",
+      "np": "आत्मीयता / सम्बन्ध",
+      "tag": "Culture"
+    },
+    {
+      "ko": "신발",
+      "en": "shoes",
+      "np": "जुत्ता",
+      "tag": "Culture"
+    },
+    {
+      "ko": "벗다",
+      "en": "to take off (clothes/shoes)",
+      "np": "फुकाल्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "생활하다",
+      "en": "to live / lead a life",
+      "np": "जीवनयापन गर्नु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "전통",
+      "en": "tradition",
+      "np": "परम्परा",
+      "tag": "Culture"
+    },
+    {
+      "ko": "난방",
+      "en": "heating",
+      "np": "तातो बनाउने प्रणाली",
+      "tag": "Culture"
+    },
+    {
+      "ko": "온돌",
+      "en": "ondol (Korean floor heating)",
+      "np": "ओन्दोल (भुइँ तताउने प्रणाली)",
+      "tag": "Culture"
+    },
+    {
+      "ko": "따뜻하다",
+      "en": "to be warm",
+      "np": "न्यानो हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "아파트",
+      "en": "apartment",
+      "np": "अपार्टमेन्ट",
+      "tag": "Culture"
+    },
+    {
+      "ko": "뜨겁다",
+      "en": "to be hot (to touch)",
+      "np": "तातो हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "젊다",
+      "en": "to be young",
+      "np": "जवान हुनु",
+      "tag": "Culture"
+    },
+    {
+      "ko": "자주",
+      "en": "often / frequently",
+      "np": "प्रायः / बारम्बार",
+      "tag": "Culture"
+    },
+    {
+      "ko": "일어나다",
+      "en": "to wake up / get up",
+      "np": "उठ्नु / ब्युँझनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "눕다",
+      "en": "to lie down",
+      "np": "पल्टनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "서다",
+      "en": "to stand",
+      "np": "उभिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "걷다",
+      "en": "to walk",
+      "np": "हिँड्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뛰다",
+      "en": "to run / jump",
+      "np": "दौडनु / उफ्रनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "타다",
+      "en": "to ride / get on",
+      "np": "चढ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내리다",
+      "en": "to get off / go down",
+      "np": "ओर्लनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "들어가다",
+      "en": "to go in / enter",
+      "np": "भित्र जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "나가다",
+      "en": "to go out / exit",
+      "np": "बाहिर जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "올라가다",
+      "en": "to go up",
+      "np": "माथि जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "내려가다",
+      "en": "to go down",
+      "np": "तल जानु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "열다",
+      "en": "to open",
+      "np": "खोल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "닫다",
+      "en": "to close",
+      "np": "बन्द गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "켜다",
+      "en": "to turn on",
+      "np": "बाल्नु / अन गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "끄다",
+      "en": "to turn off",
+      "np": "निभाउनु / अफ गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "씻다",
+      "en": "to wash",
+      "np": "धुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "닦다",
+      "en": "to wipe / brush",
+      "np": "पुछ्नु / माझ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "청소하다",
+      "en": "to clean",
+      "np": "सफा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빨래하다",
+      "en": "to do laundry",
+      "np": "लुगा धुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "설거지하다",
+      "en": "to wash dishes",
+      "np": "भाँडा माझ्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "샤워하다",
+      "en": "to take a shower",
+      "np": "नुहाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "세수하다",
+      "en": "to wash one's face",
+      "np": "मुख धुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "입다",
+      "en": "to wear (clothes)",
+      "np": "लगाउनु (लुगा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "신다",
+      "en": "to wear (shoes/socks)",
+      "np": "लगाउनु (जुत्ता/मोजा)",
+      "tag": "Extra"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to write / use / wear on head",
+      "np": "लेख्नु / प्रयोग गर्नु / लगाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "듣다",
+      "en": "to listen / hear",
+      "np": "सुन्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "말하다",
+      "en": "to speak / talk",
+      "np": "बोल्नु / भन्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이야기하다",
+      "en": "to talk / chat",
+      "np": "कुराकानी गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배우다",
+      "en": "to learn",
+      "np": "सिक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "가르치다",
+      "en": "to teach",
+      "np": "सिकाउनु / पढाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "연습하다",
+      "en": "to practice",
+      "np": "अभ्यास गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "질문하다",
+      "en": "to ask a question",
+      "np": "प्रश्न सोध्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "대답하다",
+      "en": "to answer",
+      "np": "उत्तर दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만나다",
+      "en": "to meet",
+      "np": "भेट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "헤어지다",
+      "en": "to part / break up",
+      "np": "छुट्टिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기다리다",
+      "en": "to wait",
+      "np": "पर्खनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도착하다",
+      "en": "to arrive",
+      "np": "पुग्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "출발하다",
+      "en": "to depart",
+      "np": "प्रस्थान गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주다",
+      "en": "to give",
+      "np": "दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "받다",
+      "en": "to receive",
+      "np": "पाउनु / लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "보내다",
+      "en": "to send / spend (time)",
+      "np": "पठाउनु / बिताउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빌리다",
+      "en": "to borrow",
+      "np": "सापटी लिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "빌려주다",
+      "en": "to lend",
+      "np": "सापटी दिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "만들다",
+      "en": "to make",
+      "np": "बनाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고치다",
+      "en": "to fix / repair",
+      "np": "मर्मत गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "버리다",
+      "en": "to throw away",
+      "np": "फाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "치우다",
+      "en": "to clear / tidy up",
+      "np": "थन्क्याउनु / सफा गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "정리하다",
+      "en": "to organize / arrange",
+      "np": "मिलाउनु / व्यवस्थित गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "넣다",
+      "en": "to put in",
+      "np": "हाल्नु / राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "꺼내다",
+      "en": "to take out",
+      "np": "निकाल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "놓다",
+      "en": "to put / place",
+      "np": "राख्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "들다",
+      "en": "to hold / lift",
+      "np": "उचाल्नु / समात्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잡다",
+      "en": "to catch / grab",
+      "np": "समात्नु / पक्रनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "밀다",
+      "en": "to push",
+      "np": "धकेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "당기다",
+      "en": "to pull",
+      "np": "तान्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "누르다",
+      "en": "to press",
+      "np": "थिच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "돌리다",
+      "en": "to turn / spin / run (machine)",
+      "np": "घुमाउनु / चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "자르다",
+      "en": "to cut",
+      "np": "काट्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "붙이다",
+      "en": "to attach / stick",
+      "np": "टाँस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "찍다",
+      "en": "to take (a photo) / stamp",
+      "np": "फोटो खिच्नु / छाप हान्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "그리다",
+      "en": "to draw / paint",
+      "np": "चित्र कोर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "노래하다",
+      "en": "to sing",
+      "np": "गीत गाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "춤추다",
+      "en": "to dance",
+      "np": "नाच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "놀다",
+      "en": "to play / hang out",
+      "np": "खेल्नु / रमाइलो गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "웃다",
+      "en": "to laugh / smile",
+      "np": "हाँस्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "울다",
+      "en": "to cry",
+      "np": "रुनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생각하다",
+      "en": "to think",
+      "np": "सोच्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "기억하다",
+      "en": "to remember",
+      "np": "सम्झनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "잊어버리다",
+      "en": "to forget",
+      "np": "बिर्सनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "좋아하다",
+      "en": "to like",
+      "np": "मन पराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "싫어하다",
+      "en": "to dislike",
+      "np": "मन नपराउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사랑하다",
+      "en": "to love",
+      "np": "माया गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "도와주다",
+      "en": "to help",
+      "np": "सहयोग गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "부탁하다",
+      "en": "to ask a favor",
+      "np": "अनुरोध गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "약속하다",
+      "en": "to promise / make an appointment",
+      "np": "वाचा गर्नु / समय तोक्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "준비하다",
+      "en": "to prepare",
+      "np": "तयारी गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "시작하다",
+      "en": "to start / begin",
+      "np": "सुरु गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "끝나다",
+      "en": "to finish / end",
+      "np": "सकिनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "계산하다",
+      "en": "to pay / calculate",
+      "np": "हिसाब गर्नु / तिर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "주문하다",
+      "en": "to order",
+      "np": "अर्डर गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "배달하다",
+      "en": "to deliver",
+      "np": "डेलिभरी गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "산책하다",
+      "en": "to take a walk",
+      "np": "घुमफिर गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "운전하다",
+      "en": "to drive",
+      "np": "गाडी चलाउनु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "게임하다",
+      "en": "to play a game",
+      "np": "गेम खेल्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "검색하다",
+      "en": "to search (online)",
+      "np": "खोजी गर्नु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음악",
+      "en": "music",
+      "np": "सङ्गीत",
+      "tag": "Extra"
+    },
+    {
+      "ko": "드라마",
+      "en": "drama",
+      "np": "नाटक / ड्रामा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "뉴스",
+      "en": "news",
+      "np": "समाचार",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사진",
+      "en": "photo / picture",
+      "np": "फोटो / तस्बिर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "편지",
+      "en": "letter",
+      "np": "चिठी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "문자",
+      "en": "text message",
+      "np": "म्यासेज",
+      "tag": "Extra"
+    },
+    {
+      "ko": "이메일",
+      "en": "email",
+      "np": "इमेल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "차",
+      "en": "tea / car",
+      "np": "चिया / गाडी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "녹차",
+      "en": "green tea",
+      "np": "ग्रीन टी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "콜라",
+      "en": "cola",
+      "np": "कोला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "음료수",
+      "en": "beverage / soft drink",
+      "np": "पेय पदार्थ",
+      "tag": "Extra"
+    },
+    {
+      "ko": "과일",
+      "en": "fruit",
+      "np": "फलफूल",
+      "tag": "Extra"
+    },
+    {
+      "ko": "바나나",
+      "en": "banana",
+      "np": "केरा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "오렌지",
+      "en": "orange",
+      "np": "सुन्तला",
+      "tag": "Extra"
+    },
+    {
+      "ko": "포도",
+      "en": "grape",
+      "np": "अङ्गुर",
+      "tag": "Extra"
+    },
+    {
+      "ko": "딸기",
+      "en": "strawberry",
+      "np": "स्ट्रबेरी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "수박",
+      "en": "watermelon",
+      "np": "खरबुजा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "고기",
+      "en": "meat",
+      "np": "मासु",
+      "tag": "Extra"
+    },
+    {
+      "ko": "생선",
+      "en": "fish",
+      "np": "माछा",
+      "tag": "Extra"
+    },
+    {
+      "ko": "채소",
+      "en": "vegetables",
+      "np": "तरकारी / सागसब्जी",
+      "tag": "Extra"
+    },
+    {
+      "ko": "김치",
+      "en": "kimchi",
+      "np": "किम्ची",
+      "tag": "Extra"
+    },
+    {
+      "ko": "라면",
+      "en": "ramen / instant noodles",
+      "np": "चाउचाउ / रामेन",
+      "tag": "Extra"
+    },
+    {
+      "ko": "아이스크림",
+      "en": "ice cream",
+      "np": "आइसक्रिम",
+      "tag": "Extra"
+    },
+    {
+      "ko": "초콜릿",
+      "en": "chocolate",
+      "np": "चकलेट",
+      "tag": "Extra"
+    },
+    {
+      "ko": "사탕",
+      "en": "candy",
+      "np": "मिठाई / चकलेट",
+      "tag": "Extra"
+    }
+  ]
+}

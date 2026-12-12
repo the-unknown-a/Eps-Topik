@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "vol": 1,
+    "ko": "자기소개",
+    "en": "Self Introduction",
+    "np": "आत्मपरिचय",
+    "file": "data/ch01.json",
+    "available": true,
+    "count": 214
+  },
+  {
+    "id": 2,
+    "vol": 1,
+    "ko": "생활용품",
+    "en": "Daily Necessities",
+    "np": "दैनिक उपभोग्य सामान",
+    "file": "data/ch02.json",
+    "available": true,
+    "count": 162
+  },
+  {
+    "id": 3,
+    "vol": 1,
+    "ko": "위치와 장소",
+    "en": "Locations and Places",
+    "np": "स्थान र ठेगाना",
+    "file": "data/ch03.json",
+    "available": true,
+    "count": 160
+  },
+  {
+    "id": 4,
+    "vol": 1,
+    "ko": "동작과 사물",
+    "en": "Actions and Objects",
+    "np": "क्रिया र वस्तुहरू",
+    "file": "data/ch04.json",
+    "available": true,
+    "count": 162
+  },
+  {
+    "id": 5,
+    "vol": 1,
+    "ko": "날짜와 요일",
+    "en": "Dates and Days of the Week",
+    "np": "मिति र बार",
+    "file": "data/ch05.json",
+    "available": true,
+    "count": 169
+  },
+  {
+    "id": 6,
+    "vol": 1,
+    "ko": "하루 일과",
+    "en": "Daily Routine",
+    "np": "दैनिक तालिका",
+    "file": "data/ch06.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 7,
+    "vol": 1,
+    "ko": "계절과 날씨",
+    "en": "Seasons and the Weather",
+    "np": "ऋतु र मौसम",
+    "file": "data/ch07.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 8,
+    "vol": 1,
+    "ko": "가족과 친구",
+    "en": "Family and Friends",
+    "np": "परिवार र साथी",
+    "file": "data/ch08.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 9,
+    "vol": 1,
+    "ko": "음식 주문",
+    "en": "Ordering Food",
+    "np": "खाना अर्डर गर्ने",
+    "file": "data/ch09.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 10,
+    "vol": 1,
+    "ko": "물건 구입",
+    "en": "Shopping",
+    "np": "सामान किनमेल",
+    "file": "data/ch10.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 11,
+    "vol": 1,
+    "ko": "집안일",
+    "en": "Household Chores",
+    "np": "घरायसी काम",
+    "file": "data/ch11.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 12,
+    "vol": 1,
+    "ko": "대중교통",
+    "en": "Public Transportation",
+    "np": "सार्वजनिक यातायात",
+    "file": "data/ch12.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 13,
+    "vol": 1,
+    "ko": "주말 활동",
+    "en": "Weekend Activities",
+    "np": "सप्ताहन्तका गतिविधि",
+    "file": "data/ch13.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 14,
+    "vol": 1,
+    "ko": "길 찾기",
+    "en": "Getting Directions",
+    "np": "बाटो सोध्ने",
+    "file": "data/ch14.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 15,
+    "vol": 1,
+    "ko": "옷차림",
+    "en": "Clothing",
+    "np": "पहिरन",
+    "file": "data/ch15.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 16,
+    "vol": 1,
+    "ko": "집 구하기",
+    "en": "Finding a House",
+    "np": "कोठा/घर खोज्ने",
+    "file": "data/ch16.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 17,
+    "vol": 1,
+    "ko": "휴가",
+    "en": "Vacation",
+    "np": "बिदा",
+    "file": "data/ch17.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 18,
+    "vol": 1,
+    "ko": "취미",
+    "en": "Hobbies",
+    "np": "रुचि",
+    "file": "data/ch18.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 19,
+    "vol": 1,
+    "ko": "요리",
+    "en": "Cooking",
+    "np": "खाना पकाउने",
+    "file": "data/ch19.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 20,
+    "vol": 1,
+    "ko": "인터넷과 스마트폰",
+    "en": "The Internet and Smartphones",
+    "np": "इन्टरनेट र स्मार्टफोन",
+    "file": "data/ch20.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 21,
+    "vol": 1,
+    "ko": "병원",
+    "en": "Hospital",
+    "np": "अस्पताल",
+    "file": "data/ch21.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 22,
+    "vol": 1,
+    "ko": "약국",
+    "en": "Pharmacy",
+    "np": "औषधि पसल",
+    "file": "data/ch22.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 23,
+    "vol": 1,
+    "ko": "우체국",
+    "en": "Post Office",
+    "np": "हुलाक कार्यालय",
+    "file": "data/ch23.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 24,
+    "vol": 1,
+    "ko": "은행",
+    "en": "Bank",
+    "np": "बैंक",
+    "file": "data/ch24.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 25,
+    "vol": 1,
+    "ko": "외국인 근로자 지원 기관",
+    "en": "Foreign Workers Support Center",
+    "np": "विदेशी श्रमिक सहायता केन्द्र",
+    "file": "data/ch25.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 26,
+    "vol": 1,
+    "ko": "한국의 주거 문화와 음식 문화",
+    "en": "Korean Housing and Food Culture",
+    "np": "कोरियाको आवास र खानपान संस्कृति",
+    "file": "data/ch26.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 27,
+    "vol": 1,
+    "ko": "한국의 기념일",
+    "en": "Korean Commemorative Days",
+    "np": "कोरियाका विशेष दिनहरू",
+    "file": "data/ch27.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 28,
+    "vol": 1,
+    "ko": "한국의 명절",
+    "en": "Korean Traditional Holidays",
+    "np": "कोरियाका चाडपर्व",
+    "file": "data/ch28.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 29,
+    "vol": 1,
+    "ko": "한국의 예절",
+    "en": "Korean Etiquette",
+    "np": "कोरियाको शिष्टाचार",
+    "file": "data/ch29.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 30,
+    "vol": 1,
+    "ko": "한국의 대중문화",
+    "en": "Korean Popular Culture",
+    "np": "कोरियाको लोकप्रिय संस्कृति",
+    "file": "data/ch30.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 31,
+    "vol": 2,
+    "ko": "복장과 근무 태도",
+    "en": "Attire and Work Attitude",
+    "np": "पोशाक र कार्य व्यवहार",
+    "file": "data/ch31.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 32,
+    "vol": 2,
+    "ko": "회사 시설 이용",
+    "en": "Use of Company Facilities",
+    "np": "कम्पनीको सुविधा प्रयोग",
+    "file": "data/ch32.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 33,
+    "vol": 2,
+    "ko": "동료와의 관계",
+    "en": "Colleague Relationships",
+    "np": "सहकर्मीसँगको सम्बन्ध",
+    "file": "data/ch33.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 34,
+    "vol": 2,
+    "ko": "성희롱 및 성추행 예방",
+    "en": "Sexual Harassment Prevention",
+    "np": "यौन दुर्व्यवहार रोकथाम",
+    "file": "data/ch34.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 35,
+    "vol": 2,
+    "ko": "작업장 관리",
+    "en": "Workplace Management",
+    "np": "कार्यस्थल व्यवस्थापन",
+    "file": "data/ch35.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 36,
+    "vol": 2,
+    "ko": "출하 관리",
+    "en": "Shipment Management",
+    "np": "सामान पठाउने व्यवस्थापन",
+    "file": "data/ch36.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 37,
+    "vol": 2,
+    "ko": "기계 가공",
+    "en": "Machine Processing",
+    "np": "मेसिन प्रशोधन",
+    "file": "data/ch37.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 38,
+    "vol": 2,
+    "ko": "기계 조립",
+    "en": "Machine Assembly",
+    "np": "मेसिन जडान",
+    "file": "data/ch38.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 39,
+    "vol": 2,
+    "ko": "금속 가공",
+    "en": "Metal Processing",
+    "np": "धातु प्रशोधन",
+    "file": "data/ch39.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 40,
+    "vol": 2,
+    "ko": "플라스틱 고무 성형",
+    "en": "Plastic and Rubber Molding",
+    "np": "प्लास्टिक र रबर मोल्डिङ",
+    "file": "data/ch40.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 41,
+    "vol": 2,
+    "ko": "섬유 제조",
+    "en": "Textile Manufacturing",
+    "np": "कपडा उत्पादन",
+    "file": "data/ch41.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 42,
+    "vol": 2,
+    "ko": "가구 제작",
+    "en": "Furniture Making",
+    "np": "फर्निचर निर्माण",
+    "file": "data/ch42.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 43,
+    "vol": 2,
+    "ko": "건축 시공",
+    "en": "Building Construction",
+    "np": "भवन निर्माण",
+    "file": "data/ch43.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 44,
+    "vol": 2,
+    "ko": "토목 시공",
+    "en": "Civil Engineering",
+    "np": "सिभिल इन्जिनियरिङ निर्माण",
+    "file": "data/ch44.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 45,
+    "vol": 2,
+    "ko": "농작물 재배",
+    "en": "Crop Cultivation",
+    "np": "बाली खेती",
+    "file": "data/ch45.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 46,
+    "vol": 2,
+    "ko": "사육 관리",
+    "en": "Livestock Management",
+    "np": "पशुपालन व्यवस्थापन",
+    "file": "data/ch46.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 47,
+    "vol": 2,
+    "ko": "연안 어업과 양식",
+    "en": "Coastal Fishing and Aquaculture",
+    "np": "तटीय माछापालन",
+    "file": "data/ch47.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 48,
+    "vol": 2,
+    "ko": "선체 건조",
+    "en": "Ship Hull Construction",
+    "np": "पानीजहाज निर्माण",
+    "file": "data/ch48.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 49,
+    "vol": 2,
+    "ko": "광물 자원 개발 생산",
+    "en": "Mineral Resource Production",
+    "np": "खनिज स्रोत उत्पादन",
+    "file": "data/ch49.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 50,
+    "vol": 2,
+    "ko": "산림자원 조성",
+    "en": "Forest Resource Management",
+    "np": "वन स्रोत व्यवस्थापन",
+    "file": "data/ch50.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 51,
+    "vol": 2,
+    "ko": "숙박 서비스",
+    "en": "Accommodation Services",
+    "np": "आवास सेवा",
+    "file": "data/ch51.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 52,
+    "vol": 2,
+    "ko": "음식 조리",
+    "en": "Food Preparation",
+    "np": "खाना तयारी",
+    "file": "data/ch52.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 53,
+    "vol": 2,
+    "ko": "산업 안전 및 보건 표지",
+    "en": "Industrial Safety and Health Signs",
+    "np": "औद्योगिक सुरक्षा चिन्ह",
+    "file": "data/ch53.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 54,
+    "vol": 2,
+    "ko": "산업 안전 및 보건 수칙",
+    "en": "Industrial Safety Regulations",
+    "np": "औद्योगिक सुरक्षा नियम",
+    "file": "data/ch54.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 55,
+    "vol": 2,
+    "ko": "산업 안전 및 위생 장비",
+    "en": "Safety and Hygiene Equipment",
+    "np": "सुरक्षा र सरसफाइ उपकरण",
+    "file": "data/ch55.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 56,
+    "vol": 2,
+    "ko": "산업 재해 및 응급 처치",
+    "en": "Industrial Accidents and First Aid",
+    "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
+    "file": "data/ch56.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 57,
+    "vol": 2,
+    "ko": "고용허가제",
+    "en": "Employment Permit System",
+    "np": "रोजगार अनुमति प्रणाली (EPS)",
+    "file": "data/ch57.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 58,
+    "vol": 2,
+    "ko": "근로기준법",
+    "en": "Labor Standards Act",
+    "np": "श्रम मापदण्ड ऐन",
+    "file": "data/ch58.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 59,
+    "vol": 2,
+    "ko": "출입국관리법",
+    "en": "Immigration Act",
+    "np": "अध्यागमन ऐन",
+    "file": "data/ch59.json",
+    "available": false,
+    "count": 0
+  },
+  {
+    "id": 60,
+    "vol": 2,
+    "ko": "근로자 보험",
+    "en": "Employment Insurance",
+    "np": "श्रमिक बीमा",
+    "file": "data/ch60.json",
+    "available": false,
+    "count": 0
+  }
+]
