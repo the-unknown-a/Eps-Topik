@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#2563eb" />
+  <meta name="theme-color" content="#7e22ce" />
   <title>EPS-TOPIK Master (Ch 1–60)</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --card-2: #334155;
+      --bg: #07060b;
+      --card: #13111c;
+      --card-2: #1f1b2e;
       --text: #f8fafc;
-      --muted: #94a3b8;
-      --primary: #3b82f6;
-      --primary-dark: #2563eb;
+      --muted: #a1a1aa;
+      --primary: #9333ea;
+      --primary-soft: rgba(168, 85, 247, 0.18);
+      --accent: #c084fc;
       --green: #16a34a;
       --green-bg: rgba(22, 163, 74, 0.18);
       --red: #dc2626;
       --red-bg: rgba(220, 38, 38, 0.18);
-      --amber: #f59e0b;
-      --border: #334155;
+      --border: #2a243d;
       --radius: 16px;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -32,16 +32,17 @@
       color: var(--text);
       min-height: 100vh;
     }
-    .container { max-width: 720px; margin: 0 auto; padding: 16px 16px 80px; }
+    .container { max-width: 740px; margin: 0 auto; padding: 16px 16px 84px; }
     header {
       display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 0 18px; border-bottom: 1px solid var(--border); margin-bottom: 18px;
+      padding: 12px 0 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
       gap: 10px; flex-wrap: wrap;
     }
     .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .brand-badge {
-      width: 40px; height: 40px; border-radius: 12px; background: var(--primary);
-      display: grid; place-items: center; font-weight: 800; font-size: 20px;
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, #7e22ce, #a855f7);
+      display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #fff;
     }
     .brand h1 { font-size: 18px; margin: 0; line-height: 1.2; }
     .brand small { color: var(--muted); font-size: 12px; }
@@ -61,25 +62,54 @@
       background: var(--card); border: 1px solid var(--border);
       border-radius: var(--radius); padding: 18px; margin-bottom: 16px;
     }
-    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
-    .stat-box {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 12px; text-align: center;
+
+    /* 3 Top Action Cards: Saved Words, Random Practice, Mistakes Pool */
+    .top-actions-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px;
     }
-    .stat-num { font-size: 22px; font-weight: 800; color: var(--primary); }
-    .stat-num.red { color: #f87171; }
-    .stat-num.green { color: #4ade80; }
-    .stat-label { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .top-action-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 14px 10px; text-align: center; cursor: pointer;
+      transition: border-color 0.15s, transform 0.1s, background 0.15s;
+    }
+    .top-action-card:hover {
+      border-color: var(--accent); background: var(--primary-soft); transform: translateY(-1px);
+    }
+    .top-action-num { font-size: 20px; font-weight: 800; color: var(--accent); }
+    .top-action-title { font-size: 13px; font-weight: 700; margin-top: 4px; color: var(--text); }
+    .top-action-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+
+    /* Timer & Last Studied */
+    .timer-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 10px 14px; margin-bottom: 14px; font-size: 13px;
+    }
+    .timer-readout {
+      font-weight: 800; font-variant-numeric: tabular-nums; color: var(--accent); font-size: 15px;
+    }
+    .timer-controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .timer-preset {
+      background: var(--bg); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .timer-preset.active { border-color: var(--accent); color: #f3e8ff; background: var(--primary-soft); }
+
+    .jump-card {
+      background: linear-gradient(135deg, rgba(147, 51, 234, 0.2), rgba(19, 17, 28, 0.96));
+      border: 1px solid rgba(192, 132, 252, 0.35); border-radius: 14px;
+      padding: 12px 14px; margin-bottom: 14px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    }
 
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
       background: var(--primary); color: #fff; border: none; border-radius: 12px;
       padding: 12px 16px; font-size: 15px; font-weight: 700; cursor: pointer;
-      transition: transform 0.08s ease, opacity 0.15s;
+      transition: transform 0.08s ease, opacity 0.15s, background 0.15s;
     }
     .btn:active { transform: scale(0.98); }
-    .btn.secondary { background: var(--card-2); color: var(--text); }
-    .btn.danger { background: rgba(220,38,38,0.2); color: #fca5a5; border: 1px solid rgba(220,38,38,0.4); }
+    .btn.secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
     .btn.full { width: 100%; }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
@@ -97,24 +127,27 @@
       padding: 14px; cursor: pointer; transition: border-color 0.15s, transform 0.1s;
       display: flex; flex-direction: column; gap: 6px;
     }
-    .chapter-card:hover { border-color: var(--primary); }
+    .chapter-card:hover { border-color: var(--accent); }
     .chapter-card.locked { opacity: 0.5; cursor: not-allowed; }
     .ch-top { display: flex; justify-content: space-between; align-items: center; }
-    .ch-num { font-size: 12px; font-weight: 700; color: #93c5fd; background: rgba(59,130,246,0.15); padding: 3px 8px; border-radius: 8px; }
+    .ch-num {
+      font-size: 12px; font-weight: 700; color: var(--accent);
+      background: var(--primary-soft); padding: 3px 8px; border-radius: 8px;
+    }
     .ch-badge { font-size: 11px; padding: 3px 8px; border-radius: 8px; background: var(--card-2); color: var(--muted); }
     .ch-badge.ready { background: var(--green-bg); color: #4ade80; }
     .ch-ko { font-size: 17px; font-weight: 700; }
     .ch-sub { font-size: 13px; color: var(--muted); }
     .progress-bar { height: 6px; background: var(--card-2); border-radius: 99px; overflow: hidden; margin-top: 4px; }
-    .progress-fill { height: 100%; background: var(--green); width: 0%; transition: width 0.3s; }
+    .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
 
-    /* Setup Modal / Screen */
-    .mode-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 16px; }
+    /* Setup Screen */
+    .mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 12px 0 16px; }
     .mode-card {
       background: var(--bg); border: 2px solid var(--border); border-radius: 12px;
       padding: 12px 8px; text-align: center; cursor: pointer;
     }
-    .mode-card.active { border-color: var(--primary); background: rgba(59,130,246,0.12); }
+    .mode-card.active { border-color: var(--accent); background: var(--primary-soft); }
     .mode-icon { font-size: 22px; margin-bottom: 4px; }
     .mode-title { font-size: 13px; font-weight: 700; }
 
@@ -126,14 +159,42 @@
     }
     .review-tag {
       position: absolute; top: 10px; right: 10px; font-size: 11px; font-weight: 700;
-      background: rgba(245,158,11,0.2); color: #fbbf24; padding: 4px 8px; border-radius: 8px;
+      background: var(--primary-soft); color: var(--accent); padding: 4px 8px; border-radius: 8px;
     }
-    .ko-word { font-size: 36px; font-weight: 800; letter-spacing: 0.5px; margin-bottom: 12px; }
-    .audio-row { display: flex; justify-content: center; gap: 8px; }
+    .ko-word-wrap { display: inline-block; position: relative; margin-bottom: 12px; }
+    .ko-word { font-size: 36px; font-weight: 800; letter-spacing: 0.5px; cursor: pointer; padding: 2px 8px; border-radius: 10px; }
+    .ko-word:hover { background: var(--primary-soft); }
+    .audio-row { display: flex; justify-content: center; gap: 8px; align-items: center; }
+
+    /* Neutral Stop button + Active Listen highlight */
     .audio-btn {
-      background: var(--card-2); color: #fff; border: none; border-radius: 10px;
-      padding: 8px 14px; font-size: 14px; font-weight: 600; cursor: pointer;
+      background: var(--card-2); color: var(--text); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, color 0.15s, box-shadow 0.15s;
     }
+    .audio-btn:hover { border-color: var(--accent); }
+    .audio-btn.listen-active {
+      background: #7e22ce;
+      border-color: #d8b4fe;
+      color: #ffffff;
+      box-shadow: 0 0 0 2px rgba(192, 132, 252, 0.35);
+    }
+    .stop-btn {
+      background: var(--card-2); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .stop-btn:hover { color: var(--text); border-color: #52525b; }
+
+    .speed-mini-group {
+      display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 2px; gap: 2px;
+    }
+    .speed-mini-btn {
+      background: transparent; color: var(--muted); border: none;
+      border-radius: 7px; padding: 5px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .speed-mini-btn.active { background: var(--primary); color: #fff; }
+
     .options { display: grid; gap: 10px; }
     .opt-btn {
       width: 100%; text-align: left; background: var(--card); color: var(--text);
@@ -141,7 +202,7 @@
       font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.12s;
       display: flex; flex-direction: column; gap: 3px;
     }
-    .opt-btn:hover:not(:disabled) { border-color: var(--primary); }
+    .opt-btn:hover:not(:disabled) { border-color: var(--accent); }
     .opt-btn.correct { background: var(--green-bg); border-color: var(--green); color: #86efac; }
     .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); color: #fca5a5; }
     .opt-sub { font-size: 14px; color: var(--muted); font-weight: 500; }
@@ -151,95 +212,82 @@
     /* Study List */
     .study-item {
       display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 14px; border-bottom: 1px solid var(--border); gap: 10px;
+      padding: 12px 14px; border-bottom: 1px solid var(--border); gap: 10px; position: relative;
     }
     .study-item:last-child { border-bottom: none; }
-    .study-ko { font-size: 18px; font-weight: 700; }
+    .study-ko { font-size: 18px; font-weight: 700; cursor: pointer; display: inline-block; padding: 1px 6px; border-radius: 8px; }
+    .study-ko:hover { background: var(--primary-soft); }
     .study-mean { font-size: 14px; color: var(--muted); margin-top: 2px; }
 
-
-    /* Culture (문화) Pure Korean Reader + Small Tap Bubble */
+    /* Culture (문화) Pure Korean Reader + Tap Bubble */
     .culture-toolbar {
       display: flex; justify-content: space-between; align-items: center;
       gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
     }
     .culture-title-ko {
-      font-size: 20px; font-weight: 800; margin: 0 0 12px;
+      font-size: 20px; font-weight: 800; margin: 0 0 14px;
       padding-bottom: 10px; border-bottom: 1px solid var(--border);
     }
     .culture-paragraph {
       font-size: 18px; line-height: 2.25; color: var(--text);
       margin: 0 0 18px; position: relative;
     }
+    .culture-sentence {
+      border-radius: 8px; padding: 2px 4px; transition: background 0.15s;
+    }
+    .culture-sentence.speaking-now {
+      background: rgba(168, 85, 247, 0.24);
+      color: #f3e8ff;
+    }
     .tap-word {
       display: inline-block; position: relative; cursor: pointer;
       padding: 1px 3px; border-radius: 6px; transition: background 0.12s;
     }
-    .tap-word:hover { background: rgba(168, 85, 247, 0.14); }
-    .tap-word.selected {
-      background: rgba(168, 85, 247, 0.26);
-    }
+    .tap-word:hover { background: rgba(168, 85, 247, 0.15); }
+    .tap-word.selected { background: rgba(168, 85, 247, 0.28); }
+
     .word-bubble {
       position: absolute; bottom: calc(100% + 7px); left: 50%;
-      transform: translateX(-50%); z-index: 50;
-      background: #090612; color: #f8fafc;
-      border: 1px solid #9333ea; border-radius: 10px;
-      padding: 6px 10px; min-width: 128px; max-width: 240px;
+      transform: translateX(-50%); z-index: 60;
+      background: #0d0a16; color: #f8fafc;
+      border: 1px solid var(--accent); border-radius: 10px;
+      padding: 7px 11px; min-width: 132px; max-width: 245px;
       width: max-content; text-align: center;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
       pointer-events: auto;
     }
     .word-bubble::after {
       content: ""; position: absolute; top: 100%; left: 50%;
       transform: translateX(-50%);
-      border: 6px solid transparent; border-top-color: #9333ea;
+      border: 6px solid transparent; border-top-color: var(--accent);
     }
-    .bubble-np { font-size: 11.5px; font-weight: 700; color: #d8b4fe; line-height: 1.3; }
-    .bubble-en { font-size: 10.5px; color: #e2e8f0; line-height: 1.3; margin-top: 1px; }
-    .bubble-audio {
-      margin-top: 4px; background: #1e293b; color: #f8fafc;
-      border: 1px solid #334155; border-radius: 6px;
-      padding: 2px 7px; font-size: 10px; font-weight: 600; cursor: pointer;
+    .bubble-np { font-size: 12px; font-weight: 700; color: #e9d5ff; line-height: 1.35; }
+    .bubble-en { font-size: 11px; color: #e2e8f0; line-height: 1.35; margin-top: 2px; }
+    .bubble-actions {
+      display: flex; justify-content: center; gap: 6px; margin-top: 6px;
     }
-    .culture-sentence {
-      border-radius: 8px; padding: 2px 4px; transition: background 0.15s;
+    .star-btn {
+      background: var(--card-2); color: #e4e4e7; border: 1px solid var(--border);
+      border-radius: 7px; padding: 3px 9px; font-size: 12px; font-weight: 700; cursor: pointer;
     }
-    .culture-sentence.speaking-now {
-      background: rgba(168, 85, 247, 0.22);
-      color: #f3e8ff;
-    }
-    .speed-mini-group {
-      display: inline-flex; background: var(--bg); border: 1px solid var(--border);
-      border-radius: 10px; padding: 2px; gap: 2px;
-    }
-    .speed-mini-btn {
-      background: transparent; color: var(--muted); border: none;
-      border-radius: 7px; padding: 5px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .speed-mini-btn.active {
-      background: #7e22ce; color: #fff;
-    }
-    .timer-bar {
-      display: flex; justify-content: space-between; align-items: center;
-      gap: 10px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 10px 14px; margin-bottom: 14px; font-size: 13px;
-    }
-    .timer-readout {
-      font-weight: 800; font-variant-numeric: tabular-nums; color: #d8b4fe; font-size: 15px;
-    }
-    .timer-controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    .timer-preset {
-      background: var(--bg); color: var(--muted); border: 1px solid var(--border);
-      border-radius: 8px; padding: 4px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
-    }
-    .timer-preset.active { border-color: #a855f7; color: #f3e8ff; background: rgba(168, 85, 247, 0.16); }
-    .jump-card {
-      background: linear-gradient(135deg, rgba(126, 34, 206, 0.22), rgba(30, 41, 59, 0.95));
-      border: 1px solid rgba(192, 132, 252, 0.35); border-radius: 14px;
-      padding: 12px 14px; margin-bottom: 14px;
-      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    .star-btn.saved {
+      background: rgba(168, 85, 247, 0.25); border-color: var(--accent); color: #fde047;
     }
 
+    /* Star-only bubble outside 문화 */
+    .star-only-bubble {
+      position: absolute; bottom: calc(100% + 6px); left: 50%;
+      transform: translateX(-50%); z-index: 60;
+      background: #0d0a16; border: 1px solid var(--accent); border-radius: 10px;
+      padding: 5px 8px; box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
+    }
+    .star-only-bubble::after {
+      content: ""; position: absolute; top: 100%; left: 50%;
+      transform: translateX(-50%);
+      border: 5px solid transparent; border-top-color: var(--accent);
+    }
+
+    .pool-choice-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
     .hidden { display: none !important; }
     .footer-tools { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
     .search-input {
@@ -269,6 +317,24 @@
 
     <!-- HOME VIEW -->
     <section id="homeView">
+      <div class="top-actions-grid">
+        <div class="top-action-card" onclick="openPoolView('saved')">
+          <div class="top-action-num" id="topSavedCount">0</div>
+          <div class="top-action-title">★ Saved Words</div>
+          <div class="top-action-sub">View or Quiz</div>
+        </div>
+        <div class="top-action-card" onclick="startRandomPracticeQuiz()">
+          <div class="top-action-num">🎲</div>
+          <div class="top-action-title">Random Practice</div>
+          <div class="top-action-sub">All Loaded Ch</div>
+        </div>
+        <div class="top-action-card" onclick="openPoolView('mistakes')">
+          <div class="top-action-num" id="topMistakesCount">0</div>
+          <div class="top-action-title">Mistakes Pool</div>
+          <div class="top-action-sub">View or Quiz</div>
+        </div>
+      </div>
+
       <div class="timer-bar" id="studyTimerBar">
         <div>
           <span style="color:var(--muted); font-weight:700;">⏱ Study Timer:</span>
@@ -280,41 +346,16 @@
           <button class="timer-preset" data-mins="30" onclick="setTimerGoal(30)">30m</button>
           <button class="timer-preset" data-mins="60" onclick="setTimerGoal(60)">60m</button>
           <button class="audio-btn" style="padding:5px 10px; font-size:12px;" id="timerToggleBtn" onclick="toggleTimer()">▶ Start</button>
-          <button class="audio-btn" style="padding:5px 10px; font-size:12px; background:var(--bg);" onclick="resetTimer()">↺</button>
-        </div>
-      </div>
-
-      <div class="stats-grid">
-        <div class="stat-box">
-          <div class="stat-num green" id="statMastered">0</div>
-          <div class="stat-label">Mastered</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num red" id="statMistakes">0</div>
-          <div class="stat-label">Mistakes Pool</div>
-        </div>
-        <div class="stat-box">
-          <div class="stat-num" style="color:#c084fc;" id="statPracticed">0</div>
-          <div class="stat-label">Words Practiced</div>
+          <button class="stop-btn" style="padding:5px 9px; font-size:12px;" onclick="resetTimer()">↺</button>
         </div>
       </div>
 
       <div class="jump-card hidden" id="lastChapterCard">
         <div>
-          <div style="font-size:11px; font-weight:700; color:#d8b4fe; text-transform:uppercase;">Last Studied</div>
+          <div style="font-size:11px; font-weight:700; color:var(--accent); text-transform:uppercase;">Last Studied</div>
           <div style="font-size:15px; font-weight:700;" id="lastChapterLabel"></div>
         </div>
-        <button class="btn" style="padding:8px 14px; font-size:13px; background:#7e22ce;" onclick="resumeLastChapter()">Continue →</button>
-      </div>
-
-      <div class="card" id="mistakesBanner" style="display:none; border-color: rgba(245,158,11,0.45);">
-        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
-          <div>
-            <strong style="color:#fbbf24;">Smart Review Active</strong>
-            <div style="font-size:13px; color:var(--muted);" id="mistakesBannerText"></div>
-          </div>
-          <button class="btn" style="background:#d97706;" onclick="startMistakesQuiz()">Review Mistakes Only</button>
-        </div>
+        <button class="btn" style="padding:8px 14px; font-size:13px;" onclick="resumeLastChapter()">Continue →</button>
       </div>
 
       <div class="vol-tabs">
@@ -331,6 +372,22 @@
       </div>
     </section>
 
+    <!-- SAVED WORDS / MISTAKES POOL VIEW -->
+    <section id="poolView" class="hidden">
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+          <h2 id="poolHeading" style="margin:0; font-size:20px;">Saved Words</h2>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+        </div>
+        <div id="poolSubtext" style="color:var(--muted); font-size:13px;"></div>
+        <div class="pool-choice-row">
+          <button class="btn secondary" id="poolViewWordsBtn" onclick="togglePoolWordsList()">📖 View Words</button>
+          <button class="btn" id="poolStartQuizBtn" onclick="startPoolQuiz()">📝 Take a Quiz</button>
+        </div>
+        <div id="poolWordsContainer" class="hidden" style="border-top:1px solid var(--border); padding-top:8px;"></div>
+      </div>
+    </section>
+
     <!-- CHAPTER SETUP VIEW -->
     <section id="setupView" class="hidden">
       <div class="card">
@@ -342,7 +399,7 @@
         <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
 
         <label style="font-size:13px; color:var(--muted); font-weight:700;">CHOOSE MODE</label>
-        <div class="mode-grid" id="modeGrid" style="grid-template-columns: repeat(2, 1fr);">
+        <div class="mode-grid" id="modeGrid">
           <div class="mode-card active" data-mode="reading" onclick="selectMode('reading')">
             <div class="mode-icon">📖</div>
             <div class="mode-title">Reading Quiz</div>
@@ -363,7 +420,7 @@
 
         <div id="quizOptionsWrap">
           <label style="font-size:13px; color:var(--muted); font-weight:700;">WORDS PER ROUND</label>
-          <div class="pill-group" style="display:flex; margin:8px 0 16px;" id="roundSizeGroup">
+          <div class="pill-group" style="display:flex; margin:8px 0 12px;" id="roundSizeGroup">
             <button class="pill-btn" style="flex:1" data-size="15">15</button>
             <button class="pill-btn active" style="flex:1" data-size="25">25</button>
             <button class="pill-btn" style="flex:1" data-size="50">50</button>
@@ -388,7 +445,6 @@
       </div>
     </section>
 
-
     <!-- CULTURE (문화) PURE KOREAN READER VIEW -->
     <section id="cultureView" class="hidden">
       <div class="card">
@@ -400,13 +456,13 @@
               <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
               <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
             </div>
-            <button class="audio-btn" onclick="speakCulturePassage()">🔊 Listen</button>
-            <button class="audio-btn" style="background:rgba(220,38,38,0.25); color:#fca5a5;" onclick="requestStopAudio()">⏹ Stop</button>
+            <button class="audio-btn" id="cultureListenBtn" onclick="speakCulturePassage()">🔊 Listen</button>
+            <button class="stop-btn" onclick="requestStopAudio()">⏹ Stop</button>
             <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="requestStopAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
           </div>
         </div>
         <div style="font-size:12px; color:var(--muted); margin-bottom:12px;">
-          Korean-only practice. Tap any word for a small Nepali &amp; English bubble above it.
+          Pure Korean text from the textbook. Tap any word for meaning &amp; ★ bookmark.
         </div>
         <h3 class="culture-title-ko" id="cultureHeadingKo"></h3>
         <div id="cultureBodyContainer"></div>
@@ -426,14 +482,17 @@
 
       <div class="word-stage">
         <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
-        <div class="ko-word" id="koPrompt">한국</div>
+        <div class="ko-word-wrap" id="quizWordWrap">
+          <div class="ko-word" id="koPrompt" onclick="toggleStarOnlyBubble(event, 'quizWordWrap', currentQuizWordObj())">한국</div>
+        </div>
         <div class="audio-row" style="flex-wrap:wrap;">
           <div class="speed-mini-group" aria-label="Quiz audio speed">
             <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
             <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
             <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
           </div>
-          <button class="audio-btn" onclick="speakCurrent()">🔊 Listen</button>
+          <button class="audio-btn" id="quizListenBtn" onclick="speakCurrent()">🔊 Listen</button>
+          <button class="stop-btn" onclick="requestStopAudio()">⏹ Stop</button>
         </div>
       </div>
 
@@ -448,10 +507,10 @@
     <section id="resultsView" class="hidden">
       <div class="card" style="text-align:center;">
         <h2 style="margin:0 0 6px;">Round Complete!</h2>
-        <div style="font-size:42px; font-weight:800; color:var(--primary);" id="resScore">0 / 0</div>
+        <div style="font-size:42px; font-weight:800; color:var(--accent);" id="resScore">0 / 0</div>
         <div style="color:var(--muted); margin-bottom:16px;" id="resSub"></div>
         <div style="display:flex; gap:10px;">
-          <button class="btn full" onclick="launchSession()">Practice Again</button>
+          <button class="btn full" onclick="retryLastQuiz()">Practice Again</button>
           <button class="btn secondary full" onclick="goHome()">Chapters</button>
         </div>
       </div>
@@ -459,7 +518,7 @@
       <div class="card" id="wrongListCard">
         <h3 style="margin:0 0 6px; color:#f87171;">Words You Missed</h3>
         <p style="margin:0 0 12px; font-size:13px; color:var(--muted);">
-          Saved automatically! These will randomly appear in future chapters until you answer them right 2 times in a row.
+          Saved automatically in your Mistakes Pool.
         </p>
         <div id="wrongListContainer"></div>
       </div>
@@ -467,21 +526,21 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'eps_topik_master_v1';
+    const STORAGE_KEY = 'eps_topik_master_v2';
     let state = {
       lang: 'both',
       speed: 0.65,
-      mastered: {},   // { "한국": true }
+      savedWords: {}, // { "한국": { ko, en, np, ch } }
       mistakes: {},   // { "한국": { ko, en, np, ch, streak: 0 } }
-      practiced: {},  // { "한국": true }
       lastChapterId: null
     };
+
     let activeAudio = null;
     let speechCancelToken = 0;
     let stopRequested = false;
     let activeResolve = null;
 
-    let timerGoalMins = 0;      // 0 = stopwatch up, 30 or 60 = countdown
+    let timerGoalMins = 0;
     let timerElapsedSecs = 0;
     let timerRunning = false;
     let timerInterval = null;
@@ -501,15 +560,94 @@
     let quizScore = 0;
     let sessionWrong = [];
     let answered = false;
+    let lastQuizKind = 'chapter'; // 'chapter' | 'random' | 'saved' | 'mistakes'
+    let activePoolType = 'saved'; // 'saved' | 'mistakes'
 
     function loadState() {
       try {
         const saved = localStorage.getItem(STORAGE_KEY);
         if (saved) state = Object.assign(state, JSON.parse(saved));
       } catch (e) {}
+      state.savedWords = state.savedWords || {};
+      state.mistakes = state.mistakes || {};
     }
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateTopCounts();
+    }
+
+    function updateTopCounts() {
+      const sEl = document.getElementById('topSavedCount');
+      const mEl = document.getElementById('topMistakesCount');
+      if (sEl) sEl.textContent = Object.keys(state.savedWords).length;
+      if (mEl) mEl.textContent = Object.keys(state.mistakes).length;
+    }
+
+    function toggleSaveWord(wordObj, ev) {
+      if (ev) ev.stopPropagation();
+      if (!wordObj || !wordObj.ko) return;
+      const key = wordObj.ko.trim();
+      if (state.savedWords[key]) {
+        delete state.savedWords[key];
+      } else {
+        state.savedWords[key] = {
+          ko: key,
+          en: wordObj.en || '',
+          np: wordObj.np || '',
+          ch: wordObj.ch || (currentChapterMeta ? currentChapterMeta.id : 0)
+        };
+      }
+      saveState();
+      refreshVisibleStarButtons(key);
+    }
+
+    function refreshVisibleStarButtons(key) {
+      const isSaved = !!state.savedWords[key];
+      document.querySelectorAll(`.star-btn[data-star-ko="${CSS.escape(key)}"]`).forEach(btn => {
+        btn.classList.toggle('saved', isSaved);
+        btn.textContent = isSaved ? '★ Saved' : '☆ Save';
+      });
+    }
+
+    function closeAllBubbles() {
+      document.querySelectorAll('.word-bubble, .star-only-bubble').forEach(el => el.remove());
+      document.querySelectorAll('.tap-word.selected').forEach(el => el.classList.remove('selected'));
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.tap-word') && !e.target.closest('.word-bubble') && !e.target.closest('.star-only-bubble') && !e.target.closest('.ko-word-wrap') && !e.target.closest('.study-ko')) {
+        closeAllBubbles();
+      }
+    });
+
+    function toggleStarOnlyBubble(ev, containerId, wordObj) {
+      ev.stopPropagation();
+      if (!wordObj || !wordObj.ko) return;
+      const wrap = document.getElementById(containerId);
+      if (!wrap) return;
+      const existing = wrap.querySelector('.star-only-bubble');
+      closeAllBubbles();
+      if (existing) return;
+
+      const key = wordObj.ko.trim();
+      const isSaved = !!state.savedWords[key];
+      const bubble = document.createElement('div');
+      bubble.className = 'star-only-bubble';
+      const payload = encodeURIComponent(JSON.stringify({ ko: key, en: wordObj.en || '', np: wordObj.np || '', ch: wordObj.ch || (currentChapterMeta ? currentChapterMeta.id : 0) }));
+      bubble.innerHTML = `<button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${key.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${payload}')">${isSaved ? '★ Saved' : '☆ Save'}</button>`;
+      wrap.appendChild(bubble);
+    }
+
+    function toggleSaveFromEncoded(ev, encoded) {
+      ev.stopPropagation();
+      try {
+        const obj = JSON.parse(decodeURIComponent(encoded));
+        toggleSaveWord(obj, ev);
+      } catch (e) {}
+    }
+
+    function currentQuizWordObj() {
+      return quizQueue[quizIndex] || null;
     }
 
     // Language toggle
@@ -519,6 +657,7 @@
         saveState();
         updateLangButtons();
         if (!document.getElementById('studyView').classList.contains('hidden')) renderStudyList();
+        if (!document.getElementById('poolView').classList.contains('hidden')) renderPoolWordsList();
       };
     });
     function updateLangButtons() {
@@ -542,6 +681,7 @@
       speakText('안녕하세요', state.speed);
     }
 
+    // Study Timer
     function formatDuration(sec) {
       const m = Math.floor(sec / 60);
       const s = sec % 60;
@@ -553,8 +693,7 @@
       const sub = document.getElementById('timerSubLabel');
       if (!el || !sub) return;
       if (timerGoalMins > 0) {
-        const totalSec = timerGoalMins * 60;
-        const rem = Math.max(0, totalSec - timerElapsedSecs);
+        const rem = Math.max(0, timerGoalMins * 60 - timerElapsedSecs);
         el.textContent = formatDuration(rem);
         sub.textContent = `${timerGoalMins}m Goal`;
         if (rem === 0 && !timerGoalNotified) {
@@ -563,7 +702,7 @@
           clearInterval(timerInterval);
           timerInterval = null;
           document.getElementById('timerToggleBtn').textContent = '▶ Start';
-          alert(`Great session! Your ${timerGoalMins}-minute study goal is complete—time for a short break.`);
+          alert(`Your ${timerGoalMins}-minute study session is complete—good time for a break!`);
         }
       } else {
         el.textContent = formatDuration(timerElapsedSecs);
@@ -612,7 +751,6 @@
       updateTimerDisplay();
     }
 
-    // Round size toggle
     document.querySelectorAll('#roundSizeGroup .pill-btn').forEach(btn => {
       btn.onclick = () => {
         roundSize = parseInt(btn.dataset.size, 10);
@@ -622,17 +760,35 @@
     });
 
     function showView(id) {
-      ['homeView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
+      requestStopAudio();
+      closeAllBubbles();
+      ['homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
         document.getElementById(v).classList.toggle('hidden', v !== id);
       });
       window.scrollTo(0, 0);
     }
 
     function goHome() {
+      updateTopCounts();
       updateTimerDisplay();
-      updateHomeStats();
+      renderLastChapterCard();
       renderChapters();
       showView('homeView');
+    }
+
+    function renderLastChapterCard() {
+      const card = document.getElementById('lastChapterCard');
+      const meta = chaptersData.find(c => c.id === state.lastChapterId && c.available);
+      if (meta && card) {
+        card.classList.remove('hidden');
+        document.getElementById('lastChapterLabel').textContent = `Ch ${meta.id}: ${meta.ko} (${meta.en})`;
+      } else if (card) {
+        card.classList.add('hidden');
+      }
+    }
+
+    function resumeLastChapter() {
+      if (state.lastChapterId) loadChapter(state.lastChapterId);
     }
 
     function switchVol(v) {
@@ -642,39 +798,12 @@
       renderChapters();
     }
 
-    function updateHomeStats() {
-      const mCount = Object.keys(state.mastered).length;
-      const errCount = Object.keys(state.mistakes).length;
-      const pCount = Object.keys(state.practiced || {}).length;
-      document.getElementById('statMastered').textContent = mCount;
-      document.getElementById('statMistakes').textContent = errCount;
-      document.getElementById('statPracticed').textContent = pCount;
-
-      const lastCard = document.getElementById('lastChapterCard');
-      const lastMeta = chaptersData.find(c => c.id === state.lastChapterId && c.available);
-      if (lastMeta && lastCard) {
-        lastCard.classList.remove('hidden');
-        document.getElementById('lastChapterLabel').textContent = `Ch ${lastMeta.id}: ${lastMeta.ko} (${lastMeta.en})`;
-      } else if (lastCard) {
-        lastCard.classList.add('hidden');
-      }
-
-      const banner = document.getElementById('mistakesBanner');
-      if (errCount > 0) {
-        banner.style.display = 'block';
-        document.getElementById('mistakesBannerText').textContent =
-          `${errCount} missed word${errCount > 1 ? 's' : ''} saved. They will automatically mix into any chapter you practice.`;
-      } else {
-        banner.style.display = 'none';
-      }
-    }
-
     function renderChapters() {
       const list = document.getElementById('chapterList');
       const filtered = chaptersData.filter(c => c.vol === currentVol);
       list.innerHTML = filtered.map(c => {
         const readyClass = c.available ? 'ready' : '';
-        const badgeText = c.available ? `${c.count} words` : 'Coming Soon';
+        const badgeText = c.available ? (c.count ? `${c.count} words` : 'Ready') : 'Coming Soon';
         return `
           <div class="chapter-card ${c.available ? '' : 'locked'}" onclick="${c.available ? `loadChapter(${c.id})` : ''}">
             <div class="ch-top">
@@ -688,12 +817,23 @@
       }).join('');
     }
 
+    async function fetchCultureFile(chapterId) {
+      const padId = String(chapterId).padStart(2, '0');
+      try {
+        const res = await fetch(`./data/culture/ch${padId}.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch (e) {
+        return null;
+      }
+    }
+
     async function loadChapter(id) {
       const meta = chaptersData.find(c => c.id === id);
       if (!meta || !meta.available) return;
       try {
-        const res = await fetch(`./${meta.file}`);
-        if (!res.ok) throw new Error('Failed to load');
+        const res = await fetch(`./${meta.file}?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('Failed to load vocab');
         const data = await res.json();
         currentChapterMeta = meta;
         currentChapterWords = data.words || [];
@@ -701,11 +841,12 @@
           state.lastChapterId = meta.id;
           saveState();
         }
-        currentChapterCulture = data.culture || null;
+        // Load separate 문화 file from data/culture/chXX.json
+        currentChapterCulture = await fetchCultureFile(meta.id);
         buildCultureLookup();
         openChapterSetup(meta);
       } catch (e) {
-        alert('Could not load chapter file yet. Make sure you are opening this on your GitHub Pages link!');
+        alert('Could not load chapter vocabulary file. Check that data/chXX.json is uploaded.');
       }
     }
 
@@ -724,11 +865,9 @@
 
       const otherMistakes = Object.values(state.mistakes).filter(m => m.ch !== meta.id);
       const notice = document.getElementById('mixNotice');
-      if (otherMistakes.length > 0) {
-        notice.textContent = `🔁 Smart Review: Up to ${Math.min(5, otherMistakes.length)} missed words from other chapters will be mixed in randomly.`;
-      } else {
-        notice.textContent = 'Tip: Any word you miss here will automatically appear in future chapters.';
-      }
+      notice.textContent = otherMistakes.length > 0
+        ? `Up to ${Math.min(5, otherMistakes.length)} past mistakes will mix into chapter quizzes automatically.`
+        : 'Missed words are saved to Mistakes Pool automatically.';
       showView('setupView');
     }
 
@@ -740,7 +879,6 @@
       document.getElementById('quizOptionsWrap').classList.toggle('hidden', mode === 'study' || mode === 'culture');
     }
 
-
     function launchSession() {
       if (selectedMode === 'study') {
         document.getElementById('studyHeader').textContent = `Ch ${currentChapterMeta.id}: ${currentChapterMeta.ko} (${currentChapterWords.length})`;
@@ -751,21 +889,151 @@
       }
       if (selectedMode === 'culture') {
         if (!currentChapterCulture) {
-          alert('문화 (Culture) reading for this chapter is coming soon!');
+          alert('문화 file for this chapter is not in data/culture/ yet.');
           return;
         }
         renderCultureView();
         showView('cultureView');
         return;
       }
-      buildQuizQueue(false);
+      lastQuizKind = 'chapter';
+      buildChapterQuizQueue();
       showView('quizView');
       renderQuestion();
     }
 
-    function normalizeKoWord(tok) {
-      return tok.replace(/[.,!?"'“”‘’()\[\]…·:]/g, '').trim();
+    // Saved Words & Mistakes Pool two-action view
+    function openPoolView(type) {
+      activePoolType = type;
+      const isSaved = type === 'saved';
+      const items = Object.values(isSaved ? state.savedWords : state.mistakes);
+      document.getElementById('poolHeading').textContent = isSaved ? '★ Saved Words' : 'Mistakes Pool';
+      document.getElementById('poolSubtext').textContent = `${items.length} word${items.length === 1 ? '' : 's'} in this list. Choose to view them or take a quiz.`;
+      document.getElementById('poolWordsContainer').classList.add('hidden');
+      document.getElementById('poolWordsContainer').innerHTML = '';
+      showView('poolView');
     }
+
+    function togglePoolWordsList() {
+      const box = document.getElementById('poolWordsContainer');
+      const isHidden = box.classList.contains('hidden');
+      if (!isHidden) {
+        box.classList.add('hidden');
+        return;
+      }
+      renderPoolWordsList();
+      box.classList.remove('hidden');
+    }
+
+    function renderPoolWordsList() {
+      const box = document.getElementById('poolWordsContainer');
+      const isSaved = activePoolType === 'saved';
+      const items = Object.values(isSaved ? state.savedWords : state.mistakes);
+      if (!items.length) {
+        box.innerHTML = '<div style="padding:14px 4px; color:var(--muted); font-size:14px;">No words here yet.</div>';
+        return;
+      }
+      box.innerHTML = items.map((w, i) => {
+        const m = formatMeaning(w);
+        const enc = encodeURIComponent(JSON.stringify(w));
+        const rightAction = isSaved
+          ? `<button class="star-btn saved" onclick="removeSavedItem('${enc}')">★ Remove</button>`
+          : `<span style="font-size:11px; color:var(--muted);">Streak ${w.streak || 0}/2</span>`;
+        return `
+          <div class="study-item">
+            <div>
+              <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">${w.ko}</div>
+              <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
+            </div>
+            <div style="display:flex; gap:6px; align-items:center;">
+              <button class="audio-btn" style="padding:6px 10px;" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
+              ${rightAction}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function removeSavedItem(encoded) {
+      try {
+        const obj = JSON.parse(decodeURIComponent(encoded));
+        delete state.savedWords[obj.ko];
+        saveState();
+        renderPoolWordsList();
+      } catch (e) {}
+    }
+
+    function startPoolQuiz() {
+      const isSaved = activePoolType === 'saved';
+      const items = Object.values(isSaved ? state.savedWords : state.mistakes);
+      if (!items.length) {
+        alert('No words available for a quiz yet.');
+        return;
+      }
+      lastQuizKind = isSaved ? 'saved' : 'mistakes';
+      currentChapterMeta = {
+        id: 0,
+        ko: isSaved ? '저장 단어 퀴즈' : '오답 복습',
+        en: isSaved ? 'Saved Words Quiz' : 'Mistakes Quiz',
+        np: isSaved ? 'सुरक्षित शब्द क्विज' : 'गल्ती अभ्यास'
+      };
+      currentChapterWords = items;
+      selectedMode = 'reading';
+      quizIndex = 0;
+      quizScore = 0;
+      sessionWrong = [];
+      quizQueue = shuffle(items).map(w => ({ ...w, isReview: !isSaved }));
+      showView('quizView');
+      renderQuestion();
+    }
+
+    // Cross-chapter Random Practice Quiz
+    async function startRandomPracticeQuiz() {
+      const avail = chaptersData.filter(c => c.available && c.file);
+      if (!avail.length) {
+        alert('No chapters available yet.');
+        return;
+      }
+      const pool = [];
+      for (const meta of avail) {
+        try {
+          const res = await fetch(`./${meta.file}?t=${Date.now()}`, { cache: 'no-store' });
+          if (res.ok) {
+            const d = await res.json();
+            (d.words || []).forEach(w => pool.push({ ...w, ch: meta.id }));
+          }
+        } catch (e) {}
+      }
+      if (pool.length < 4) {
+        alert('Need at least 4 words across loaded chapters for Random Practice.');
+        return;
+      }
+      lastQuizKind = 'random';
+      currentChapterMeta = { id: 0, ko: '랜덤 연습', en: 'Random Practice', np: 'अनियमित अभ्यास' };
+      currentChapterWords = pool;
+      selectedMode = 'reading';
+      quizIndex = 0;
+      quizScore = 0;
+      sessionWrong = [];
+      quizQueue = shuffle(pool).slice(0, Math.min(20, pool.length)).map(w => ({ ...w, isReview: false }));
+      showView('quizView');
+      renderQuestion();
+    }
+
+    function retryLastQuiz() {
+      if (lastQuizKind === 'random') return startRandomPracticeQuiz();
+      if (lastQuizKind === 'saved' || lastQuizKind === 'mistakes') return startPoolQuiz();
+      buildChapterQuizQueue();
+      showView('quizView');
+      renderQuestion();
+    }
+
+    // Culture (문화) pure Korean + meaning & star bubble
+    function normalizeKoWord(tok) {
+      return tok.replace(/[.,!?"'“”‘’()\[\]…·:‘’]/g, '').trim();
+    }
+
+    const PARTICLE_ENDINGS = ['은', '는', '이', '가', '을', '를', '에', '에서', '에게', '한테', '께서는', '께서', '도', '만', '의', '로', '으로', '와', '과', '하고', '부터', '까지'];
 
     function buildCultureLookup() {
       cultureLookup = {};
@@ -775,19 +1043,9 @@
           cultureLookup[clean] = { ko: w.ko, en: w.en, np: w.np };
         }
       });
-      if (currentChapterCulture && Array.isArray(currentChapterCulture.glossary)) {
-        currentChapterCulture.glossary.forEach(g => {
-          const clean = normalizeKoWord(g.ko);
-          if (clean) {
-            cultureLookup[clean] = { ko: g.ko, en: g.en, np: g.np };
-          }
-        });
-      }
     }
 
-    const PARTICLE_ENDINGS = ['은', '는', '이', '가', '을', '를', '에', '에서', '에게', '한테', '께서는', '께서', '도', '만', '의', '로', '으로', '와', '과', '하고', '부터', '까지', '조차', '마저'];
-
-    function findWordMeaning(rawToken) {
+    function findCultureWordMeaning(rawToken) {
       const clean = normalizeKoWord(rawToken);
       if (!clean) return null;
       if (cultureLookup[clean]) return cultureLookup[clean];
@@ -800,22 +1058,11 @@
       return null;
     }
 
-    function closeWordBubble() {
-      document.querySelectorAll('.word-bubble').forEach(el => el.remove());
-      document.querySelectorAll('.tap-word.selected').forEach(el => el.classList.remove('selected'));
-    }
-
-    document.addEventListener('click', (e) => {
-      if (!e.target.closest('.tap-word') && !e.target.closest('.word-bubble')) {
-        closeWordBubble();
-      }
-    });
-
     let cultureSentencesList = [];
 
     function renderCultureView() {
-      stopAllAudio();
-      closeWordBubble();
+      hardStopAudio();
+      closeAllBubbles();
       if (!currentChapterCulture) return;
       document.getElementById('cultureChBadge').textContent = `Ch ${currentChapterMeta.id} · 문화와 정보`;
       document.getElementById('cultureHeadingKo').textContent = currentChapterCulture.title_ko || '문화와 정보';
@@ -830,7 +1077,6 @@
       let sCounter = 0;
 
       container.innerHTML = paragraphs.map((para, pIdx) => {
-        // Split paragraph into sentences keeping ending punctuation
         const sentences = para.match(/[^.!?]+[.!?]+["”’']?|[^.!?]+$/g) || [para];
         const sentHtml = sentences.map((sent) => {
           const sId = 'cs_' + (sCounter++);
@@ -844,7 +1090,7 @@
             const clean = normalizeKoWord(tok);
             if (!clean) return tok;
             const uid = `${pIdx}_${sId}_${tIdx}`;
-            return `<span class="tap-word" id="cw_${uid}" data-raw="${tok.replace(/"/g, '&quot;')}" onclick="toggleWordBubble(event, '${uid}')">${tok}</span>`;
+            return `<span class="tap-word" id="cw_${uid}" data-raw="${tok.replace(/"/g, '&quot;')}" onclick="toggleCultureBubble(event, '${uid}')">${tok}</span>`;
           }).join('');
           return `<span class="culture-sentence" id="${sId}">${inner}</span>`;
         }).join(' ');
@@ -852,33 +1098,45 @@
       }).join('');
     }
 
-    function toggleWordBubble(ev, idSuffix) {
+    function toggleCultureBubble(ev, idSuffix) {
       ev.stopPropagation();
       const span = document.getElementById('cw_' + idSuffix);
       if (!span) return;
       const existing = span.querySelector('.word-bubble');
       const wasSelected = span.classList.contains('selected');
-      closeWordBubble();
+      closeAllBubbles();
       if (wasSelected || existing) return;
 
       span.classList.add('selected');
       const raw = span.dataset.raw || span.textContent;
       const clean = normalizeKoWord(raw);
-      const found = findWordMeaning(raw);
+      const found = findCultureWordMeaning(raw);
+      const wordRecord = {
+        ko: clean,
+        en: found ? found.en : '',
+        np: found ? found.np : '',
+        ch: currentChapterMeta ? currentChapterMeta.id : 0
+      };
+      const isSaved = !!state.savedWords[clean];
 
-      const npText = found ? found.np : '단어 뜻 준비 중';
-      const enText = found ? found.en : 'Tap 🔊 to hear word';
+      const npLine = found ? found.np : '단어 뜻 확인';
+      const enLine = found ? found.en : 'Tap 🔊 to hear word';
 
       const bubble = document.createElement('div');
       bubble.className = 'word-bubble';
+      const enc = encodeURIComponent(JSON.stringify(wordRecord));
       bubble.innerHTML = `
-        <div class="bubble-np">${npText}</div>
-        <div class="bubble-en">${enText}</div>
-        <button class="bubble-audio" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}');">🔊 ${clean}</button>
+        <div class="bubble-np">${npLine}</div>
+        <div class="bubble-en">${enLine}</div>
+        <div class="bubble-actions">
+          <button class="star-btn" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}')">🔊</button>
+          <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${clean.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
+        </div>
       `;
       span.appendChild(bubble);
     }
 
+    // Audio engine: Device Korean voice first -> external fallback; finish current word then stop; active Listen highlight
     window.addEventListener('pagehide', hardStopAudio);
     window.addEventListener('beforeunload', hardStopAudio);
     window.addEventListener('popstate', requestStopAudio);
@@ -886,9 +1144,17 @@
       if (document.hidden) hardStopAudio();
     });
 
+    function setListenHighlight(active) {
+      ['cultureListenBtn', 'quizListenBtn'].forEach(id => {
+        const btn = document.getElementById(id);
+        if (btn) btn.classList.toggle('listen-active', !!active);
+      });
+    }
+
     function hardStopAudio() {
       stopRequested = true;
       speechCancelToken++;
+      setListenHighlight(false);
       if (activeAudio) {
         try {
           activeAudio.onended = null;
@@ -909,15 +1175,12 @@
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     }
 
-    // Finishes the current word/phrase cleanly, then cancels remaining queue & pauses
+    // Finishes current word cleanly, then halts queue & clears highlight
     function requestStopAudio() {
       stopRequested = true;
       speechCancelToken++;
+      setListenHighlight(false);
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-    }
-
-    function stopAllAudio() {
-      requestStopAudio();
     }
 
     function getKoreanDeviceVoice() {
@@ -939,17 +1202,9 @@
           u.lang = 'ko-KR';
           if (koVoice) u.voice = koVoice;
           u.rate = rate;
-          const guard = setTimeout(() => {
-            done(false);
-          }, 4500);
-          u.onend = () => {
-            clearTimeout(guard);
-            done(true);
-          };
-          u.onerror = () => {
-            clearTimeout(guard);
-            done(false);
-          };
+          const guard = setTimeout(() => done(false), 4500);
+          u.onend = () => { clearTimeout(guard); done(true); };
+          u.onerror = () => { clearTimeout(guard); done(false); };
           window.speechSynthesis.speak(u);
           setTimeout(() => {
             if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
@@ -1000,30 +1255,8 @@
       }
     }
 
-    function playSingleChunk(text, rate, token) {
-      return speakWordWithFallback(text, rate);
-    }
-
-    function fallbackDeviceChunk(text, rate, token) {
-      return new Promise((resolve) => {
-        if (token !== speechCancelToken || !('speechSynthesis' in window)) return resolve();
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'ko-KR';
-        const voices = window.speechSynthesis.getVoices();
-        const koV = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
-        if (koV) u.voice = koV;
-        u.rate = rate;
-        u.onend = () => resolve();
-        u.onerror = () => resolve();
-        window.speechSynthesis.speak(u);
-      });
-    }
-
-    function waitMs(ms, token) {
-      return new Promise((resolve) => {
-        setTimeout(() => resolve(token === speechCancelToken), ms);
-      });
+    function waitMs(ms) {
+      return new Promise((resolve) => setTimeout(resolve, ms));
     }
 
     async function speakCulturePassage(overrideRate) {
@@ -1032,6 +1265,7 @@
       stopRequested = false;
       const token = ++speechCancelToken;
       const rate = overrideRate || state.speed || 0.65;
+      setListenHighlight(true);
 
       for (let i = 0; i < cultureSentencesList.length; i++) {
         if (stopRequested || token !== speechCancelToken) break;
@@ -1048,28 +1282,13 @@
           if (stopRequested || token !== speechCancelToken) break;
           await speakWordWithFallback(words[wIdx], rate);
           if (stopRequested || token !== speechCancelToken) break;
-          await waitMs(130);
+          await waitMs(120);
         }
         if (stopRequested || token !== speechCancelToken) break;
         await waitMs(650);
       }
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-    }
-
-
-    function startMistakesQuiz() {
-      const list = Object.values(state.mistakes);
-      if (!list.length) return;
-      currentChapterMeta = { id: 0, ko: '오답 복습', en: 'Mistakes Review', np: 'गल्ती अभ्यास' };
-      currentChapterWords = list;
-      selectedMode = 'reading';
-      buildQuizQueue(true);
-      showView('quizView');
-      renderQuestion();
-    }
-
-    function resumeLastChapter() {
-      if (state.lastChapterId) loadChapter(state.lastChapterId);
+      if (token === speechCancelToken) setListenHighlight(false);
     }
 
     function shuffle(arr) {
@@ -1081,31 +1300,19 @@
       return a;
     }
 
-    function buildQuizQueue(mistakesOnly) {
+    function buildChapterQuizQueue() {
       quizIndex = 0;
       quizScore = 0;
       sessionWrong = [];
-
-      if (mistakesOnly) {
-        quizQueue = shuffle(Object.values(state.mistakes)).map(w => ({ ...w, isReview: true }));
-        return;
-      }
-
-      // Prioritize unmastered words in this chapter
-      const unmastered = shuffle(currentChapterWords.filter(w => !state.mastered[w.ko]));
-      const mastered = shuffle(currentChapterWords.filter(w => state.mastered[w.ko]));
-      const ordered = [...unmastered, ...mastered];
-
-      // Mix in up to 20% (max 5) past mistakes from other chapters
+      const ordered = shuffle(currentChapterWords);
       const otherMistakes = shuffle(Object.values(state.mistakes).filter(m => m.ch !== currentChapterMeta.id));
       const targetSize = Math.min(roundSize, ordered.length);
       const reviewCount = Math.min(5, Math.floor(targetSize * 0.2), otherMistakes.length);
-
       const mainCount = Math.max(1, targetSize - reviewCount);
-      const selectedMain = ordered.slice(0, mainCount).map(w => ({ ...w, ch: currentChapterMeta.id, isReview: false }));
-      const selectedReview = otherMistakes.slice(0, reviewCount).map(w => ({ ...w, isReview: true }));
-
-      quizQueue = shuffle([...selectedMain, ...selectedReview]);
+      quizQueue = shuffle([
+        ...ordered.slice(0, mainCount).map(w => ({ ...w, ch: currentChapterMeta.id, isReview: false })),
+        ...otherMistakes.slice(0, reviewCount).map(w => ({ ...w, isReview: true }))
+      ]);
     }
 
     function formatMeaning(w) {
@@ -1116,10 +1323,11 @@
 
     function renderQuestion() {
       answered = false;
+      closeAllBubbles();
       const item = quizQueue[quizIndex];
-      document.getElementById('quizMeta').textContent = `${currentChapterMeta.id ? 'Ch ' + currentChapterMeta.id : 'Review'} · ${quizIndex + 1} / ${quizQueue.length}`;
+      document.getElementById('quizMeta').textContent = `${currentChapterMeta.id ? 'Ch ' + currentChapterMeta.id : currentChapterMeta.en} · ${quizIndex + 1} / ${quizQueue.length}`;
       document.getElementById('quizScore').textContent = `Score: ${quizScore}`;
-      document.getElementById('quizProgress').style.width = `${((quizIndex) / quizQueue.length) * 100}%`;
+      document.getElementById('quizProgress').style.width = `${(quizIndex / quizQueue.length) * 100}%`;
       document.getElementById('reviewTag').classList.toggle('hidden', !item.isReview);
       document.getElementById('nextBtn').classList.add('hidden');
 
@@ -1133,13 +1341,11 @@
         promptEl.style.fontSize = '36px';
       }
 
-      // Build 4 options
-      const pool = currentChapterWords.length >= 4 ? currentChapterWords : [...currentChapterWords, ...Object.values(state.mistakes)];
+      const pool = currentChapterWords.length >= 4 ? currentChapterWords : [...currentChapterWords, ...Object.values(state.mistakes), ...Object.values(state.savedWords)];
       const distractors = shuffle(pool.filter(w => w.ko !== item.ko)).slice(0, 3);
       const options = shuffle([item, ...distractors]);
 
-      const container = document.getElementById('optionsContainer');
-      container.innerHTML = options.map((opt, idx) => {
+      document.getElementById('optionsContainer').innerHTML = options.map(opt => {
         const m = formatMeaning(opt);
         return `
           <button class="opt-btn" data-ko="${opt.ko.replace(/"/g, '&quot;')}" onclick="checkAnswer(this, '${opt.ko.replace(/'/g, "\'")}')">
@@ -1167,11 +1373,8 @@
         if (b.dataset.ko === item.ko) b.classList.add('correct');
       });
 
-      state.practiced = state.practiced || {};
-      state.practiced[item.ko] = true;
       if (isCorrect) {
         quizScore++;
-        state.mastered[item.ko] = true;
         if (state.mistakes[item.ko]) {
           state.mistakes[item.ko].streak = (state.mistakes[item.ko].streak || 0) + 1;
           if (state.mistakes[item.ko].streak >= 2) {
@@ -1181,10 +1384,9 @@
       } else {
         btn.classList.add('wrong');
         sessionWrong.push(item);
-        delete state.mastered[item.ko];
         state.mistakes[item.ko] = {
           ko: item.ko, en: item.en, np: item.np,
-          ch: item.ch || currentChapterMeta.id,
+          ch: item.ch || (currentChapterMeta ? currentChapterMeta.id : 0),
           streak: 0
         };
       }
@@ -1216,7 +1418,7 @@
         wrongBox.innerHTML = sessionWrong.map(w => `
           <div class="study-item">
             <div>
-              <div class="study-ko">${w.ko}</div>
+              <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">${w.ko}</div>
               <div class="study-mean">${w.en} · ${w.np}</div>
             </div>
             <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
@@ -1231,12 +1433,14 @@
       const filtered = currentChapterWords.filter(w =>
         w.ko.toLowerCase().includes(q) || w.en.toLowerCase().includes(q) || w.np.toLowerCase().includes(q)
       );
-      document.getElementById('studyListContainer').innerHTML = filtered.map(w => {
+      document.getElementById('studyListContainer').innerHTML = filtered.map((w, idx) => {
         const m = formatMeaning(w);
+        const enc = encodeURIComponent(JSON.stringify(w));
+        const wrapId = 'sw_' + idx;
         return `
           <div class="study-item">
-            <div>
-              <div class="study-ko">${w.ko}</div>
+            <div style="position:relative;" id="${wrapId}">
+              <div class="study-ko" onclick="toggleStarOnlyBubble(event, '${wrapId}', JSON.parse(decodeURIComponent('${enc}')))">${w.ko}</div>
               <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
             </div>
             <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
@@ -1248,11 +1452,15 @@
     function speakCurrent(overrideRate) {
       if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, overrideRate);
     }
-    function speakText(text, overrideRate) {
+
+    async function speakText(text, overrideRate) {
       hardStopAudio();
       stopRequested = false;
+      const token = ++speechCancelToken;
       const rate = overrideRate || state.speed || 0.65;
-      speakWordWithFallback(text, rate);
+      setListenHighlight(true);
+      await speakWordWithFallback(text, rate);
+      if (token === speechCancelToken) setListenHighlight(false);
     }
 
     function exportBackup() {
@@ -1278,10 +1486,10 @@
       reader.readAsText(file);
     }
 
-    // Boot
     async function init() {
       loadState();
       updateLangButtons();
+      updateTopCounts();
       if ('serviceWorker' in navigator) {
         navigator.serviceWorker.register('./sw.js').catch(() => {});
       }
