@@ -1033,7 +1033,16 @@
       return tok.replace(/[.,!?"'“”‘’()\[\]…·:‘’]/g, '').trim();
     }
 
-    const PARTICLE_ENDINGS = ['은', '는', '이', '가', '을', '를', '에', '에서', '에게', '한테', '께서는', '께서', '도', '만', '의', '로', '으로', '와', '과', '하고', '부터', '까지'];
+    const PARTICLE_ENDINGS = ['께서는', '에서는', '으로는', '까지는', '에서도', '으로도', '까지도', '에게서', '한테서', '에서', '에게', '한테', '께서', '으로', '하고', '부터', '까지', '처럼', '마다', '보다', '은', '는', '이', '가', '을', '를', '에', '도', '만', '의', '로', '와', '과'];
+
+    function stripKoreanParticle(word) {
+      for (const p of PARTICLE_ENDINGS) {
+        if (word.length > p.length + 1 && word.endsWith(p)) {
+          return word.slice(0, -p.length);
+        }
+      }
+      return word;
+    }
 
     function buildCultureLookup() {
       cultureLookup = {};
@@ -1049,13 +1058,60 @@
       const clean = normalizeKoWord(rawToken);
       if (!clean) return null;
       if (cultureLookup[clean]) return cultureLookup[clean];
-      for (const p of PARTICLE_ENDINGS) {
-        if (clean.length > p.length + 1 && clean.endsWith(p)) {
-          const stem = clean.slice(0, -p.length);
-          if (cultureLookup[stem]) return cultureLookup[stem];
-        }
-      }
+      const stem = stripKoreanParticle(clean);
+      if (stem !== clean && cultureLookup[stem]) return cultureLookup[stem];
       return null;
+    }
+
+    const liveTranslationCache = {};
+
+    async function fetchGoogleTranslateSingle(text, targetLang) {
+      const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=ko&tl=${targetLang}&dt=t&q=${encodeURIComponent(text)}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      if (Array.isArray(data) && Array.isArray(data[0])) {
+        return data[0].map(seg => seg && seg[0] ? seg[0] : '').join('').trim();
+      }
+      return '';
+    }
+
+    async function fetchMyMemorySingle(text, targetLang) {
+      const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=ko|${targetLang}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const data = await res.json();
+      const translated = data && data.responseData && data.responseData.translatedText;
+      return (translated && !translated.includes('MYMEMORY WARNING')) ? translated.trim() : '';
+    }
+
+    async function translatePair(queryText) {
+      const translateOne = async (tl) => {
+        try {
+          const g = await fetchGoogleTranslateSingle(queryText, tl);
+          if (g) return g;
+        } catch (e) {}
+        try {
+          const m = await fetchMyMemorySingle(queryText, tl);
+          if (m) return m;
+        } catch (e) {}
+        return '';
+      };
+      const [np, en] = await Promise.all([translateOne('ne'), translateOne('en')]);
+      return { np, en };
+    }
+
+    async function liveTranslateKoreanWord(cleanWord) {
+      if (liveTranslationCache[cleanWord]) return liveTranslationCache[cleanWord];
+      const stem = stripKoreanParticle(cleanWord);
+      let res = await translatePair(stem);
+      if ((!res.np && !res.en) && stem !== cleanWord) {
+        res = await translatePair(cleanWord);
+      }
+      if (res.np || res.en) {
+        liveTranslationCache[cleanWord] = res;
+      }
+      return res;
     }
 
     let cultureSentencesList = [];
@@ -1098,7 +1154,7 @@
       }).join('');
     }
 
-    function toggleCultureBubble(ev, idSuffix) {
+    async function toggleCultureBubble(ev, idSuffix) {
       ev.stopPropagation();
       const span = document.getElementById('cw_' + idSuffix);
       if (!span) return;
@@ -1111,31 +1167,49 @@
       const raw = span.dataset.raw || span.textContent;
       const clean = raw.replace(/[.,!?"'“”‘’()\[\]…·:‘’•0-9%ℓ+*/=-]/g, '').trim() || normalizeKoWord(raw);
 
+      const vocabEntry = findCultureWordMeaning(raw);
       const fileMeanings = (currentChapterCulture && currentChapterCulture.meanings) || {};
-      const entry = fileMeanings[clean] || findCultureWordMeaning(raw);
-
-      const npLine = (entry && entry.np) ? entry.np : 'नेपाली अर्थ उपलब्ध छ';
-      const enLine = (entry && entry.en) ? entry.en : 'English meaning available';
-
-      const wordRecord = {
-        ko: clean,
-        en: enLine,
-        np: npLine,
-        ch: currentChapterMeta ? currentChapterMeta.id : 0
-      };
-      const isSaved = !!state.savedWords[clean];
+      const rawFileEntry = fileMeanings[clean];
+      const isPlaceholder = rawFileEntry && (
+        (rawFileEntry.en && rawFileEntry.en.startsWith('Passage word')) ||
+        (rawFileEntry.np && rawFileEntry.np.startsWith('संस्कृति पाठको शब्द'))
+      );
+      const cleanFileEntry = isPlaceholder ? null : rawFileEntry;
+      const preloadedEntry = vocabEntry || cleanFileEntry || liveTranslationCache[clean];
 
       const bubble = document.createElement('div');
       bubble.className = 'word-bubble';
-      const enc = encodeURIComponent(JSON.stringify(wordRecord));
-      bubble.innerHTML = `
-        <div class="bubble-np">${npLine}</div>
-        <div class="bubble-en">${enLine}</div>
-        <div class="bubble-actions">
-          <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${clean.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
-        </div>
-      `;
       span.appendChild(bubble);
+
+      const renderBubbleContent = (npText, enText) => {
+        if (!bubble.isConnected) return;
+        const wordRecord = {
+          ko: clean,
+          en: enText,
+          np: npText,
+          ch: currentChapterMeta ? currentChapterMeta.id : 0
+        };
+        const isSaved = !!state.savedWords[clean];
+        const enc = encodeURIComponent(JSON.stringify(wordRecord));
+        bubble.innerHTML = `
+          <div class="bubble-np">${npText}</div>
+          <div class="bubble-en">${enText}</div>
+          <div class="bubble-actions">
+            <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${clean.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
+          </div>
+        `;
+      };
+
+      if (preloadedEntry && (preloadedEntry.np || preloadedEntry.en)) {
+        renderBubbleContent(preloadedEntry.np || '', preloadedEntry.en || '');
+        return;
+      }
+
+      bubble.innerHTML = `<div class="bubble-np" style="opacity:0.8;">Translating...</div>`;
+      const liveRes = await liveTranslateKoreanWord(clean);
+      const npLine = liveRes.np || 'अनुवाद उपलब्ध छैन';
+      const enLine = liveRes.en || 'Translation unavailable (check internet)';
+      renderBubbleContent(npLine, enLine);
     }
 
     // Audio engine: Device Korean voice first -> external fallback; finish current word then stop; active Listen highlight
