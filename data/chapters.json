@@ -16,8 +16,8 @@
     "en": "Daily Necessities",
     "np": "दैनिक उपभोग्य सामान",
     "file": "data/ch02.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 162
   },
   {
     "id": 3,
@@ -26,8 +26,8 @@
     "en": "Locations and Places",
     "np": "स्थान र ठेगाना",
     "file": "data/ch03.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 160
   },
   {
     "id": 4,
@@ -36,8 +36,8 @@
     "en": "Actions and Objects",
     "np": "क्रिया र वस्तुहरू",
     "file": "data/ch04.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 162
   },
   {
     "id": 5,
@@ -46,8 +46,8 @@
     "en": "Dates and Days of the Week",
     "np": "मिति र बार",
     "file": "data/ch05.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 169
   },
   {
     "id": 6,
