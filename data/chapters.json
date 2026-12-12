@@ -19,7 +19,7 @@
     "file": "data/ch02.json",
     "cultureFile": "data/culture/ch02.json",
     "available": true,
-    "count": 0
+    "count": 200
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "file": "data/ch03.json",
     "cultureFile": "data/culture/ch03.json",
     "available": true,
-    "count": 0
+    "count": 165
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "file": "data/ch04.json",
     "cultureFile": "data/culture/ch04.json",
     "available": true,
-    "count": 0
+    "count": 199
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "file": "data/ch05.json",
     "cultureFile": "data/culture/ch05.json",
     "available": true,
-    "count": 0
+    "count": 173
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "file": "data/ch06.json",
     "cultureFile": "data/culture/ch06.json",
     "available": true,
-    "count": 0
+    "count": 138
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "file": "data/ch07.json",
     "cultureFile": "data/culture/ch07.json",
     "available": true,
-    "count": 0
+    "count": 174
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "file": "data/ch08.json",
     "cultureFile": "data/culture/ch08.json",
     "available": true,
-    "count": 0
+    "count": 150
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "file": "data/ch09.json",
     "cultureFile": "data/culture/ch09.json",
     "available": true,
-    "count": 0
+    "count": 166
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "file": "data/ch10.json",
     "cultureFile": "data/culture/ch10.json",
     "available": true,
-    "count": 0
+    "count": 180
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "file": "data/ch11.json",
     "cultureFile": "data/culture/ch11.json",
     "available": true,
-    "count": 0
+    "count": 146
   },
   {
     "id": 12,
@@ -129,7 +129,7 @@
     "file": "data/ch12.json",
     "cultureFile": "data/culture/ch12.json",
     "available": true,
-    "count": 0
+    "count": 155
   },
   {
     "id": 13,
@@ -140,7 +140,7 @@
     "file": "data/ch13.json",
     "cultureFile": "data/culture/ch13.json",
     "available": true,
-    "count": 0
+    "count": 165
   },
   {
     "id": 14,
@@ -151,7 +151,7 @@
     "file": "data/ch14.json",
     "cultureFile": "data/culture/ch14.json",
     "available": true,
-    "count": 0
+    "count": 153
   },
   {
     "id": 15,
@@ -162,7 +162,7 @@
     "file": "data/ch15.json",
     "cultureFile": "data/culture/ch15.json",
     "available": true,
-    "count": 0
+    "count": 170
   },
   {
     "id": 16,
