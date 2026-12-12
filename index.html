@@ -157,6 +157,53 @@
     .study-ko { font-size: 18px; font-weight: 700; }
     .study-mean { font-size: 14px; color: var(--muted); margin-top: 2px; }
 
+
+    /* Culture (문화) Pure Korean Reader + Small Tap Bubble */
+    .culture-toolbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
+    }
+    .culture-title-ko {
+      font-size: 20px; font-weight: 800; margin: 0 0 12px;
+      padding-bottom: 10px; border-bottom: 1px solid var(--border);
+    }
+    .culture-paragraph {
+      font-size: 18px; line-height: 2.15; color: var(--text);
+      margin: 0 0 16px; position: relative;
+    }
+    .tap-word {
+      display: inline-block; position: relative; cursor: pointer;
+      padding: 0 2px; border-radius: 6px; transition: background 0.12s;
+      border-bottom: 1px dotted rgba(147, 197, 253, 0.35);
+    }
+    .tap-word:hover { background: rgba(59, 130, 246, 0.16); }
+    .tap-word.selected {
+      background: rgba(59, 130, 246, 0.28);
+      border-bottom-color: #60a5fa;
+    }
+    .word-bubble {
+      position: absolute; bottom: calc(100% + 7px); left: 50%;
+      transform: translateX(-50%); z-index: 50;
+      background: #020617; color: #f8fafc;
+      border: 1px solid #475569; border-radius: 10px;
+      padding: 6px 10px; min-width: 128px; max-width: 240px;
+      width: max-content; text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+      pointer-events: auto;
+    }
+    .word-bubble::after {
+      content: ""; position: absolute; top: 100%; left: 50%;
+      transform: translateX(-50%);
+      border: 6px solid transparent; border-top-color: #475569;
+    }
+    .bubble-np { font-size: 11.5px; font-weight: 700; color: #93c5fd; line-height: 1.3; }
+    .bubble-en { font-size: 10.5px; color: #cbd5e1; line-height: 1.3; margin-top: 1px; }
+    .bubble-audio {
+      margin-top: 4px; background: #1e293b; color: #f8fafc;
+      border: 1px solid #334155; border-radius: 6px;
+      padding: 2px 7px; font-size: 10px; font-weight: 600; cursor: pointer;
+    }
+
     .hidden { display: none !important; }
     .footer-tools { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
     .search-input {
@@ -180,10 +227,6 @@
           <button class="pill-btn" data-lang="en">EN</button>
           <button class="pill-btn" data-lang="np">नेपाली</button>
           <button class="pill-btn active" data-lang="both">Both</button>
-        </div>
-        <div class="pill-group" id="voiceToggle" title="Switch audio engine if no sound">
-          <button class="pill-btn active" data-voice="online">🔊 Online</button>
-          <button class="pill-btn" data-voice="device">📱 Device</button>
         </div>
       </div>
     </header>
@@ -240,7 +283,7 @@
         <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
 
         <label style="font-size:13px; color:var(--muted); font-weight:700;">CHOOSE MODE</label>
-        <div class="mode-grid" id="modeGrid">
+        <div class="mode-grid" id="modeGrid" style="grid-template-columns: repeat(2, 1fr);">
           <div class="mode-card active" data-mode="reading" onclick="selectMode('reading')">
             <div class="mode-icon">📖</div>
             <div class="mode-title">Reading Quiz</div>
@@ -252,6 +295,10 @@
           <div class="mode-card" data-mode="study" onclick="selectMode('study')">
             <div class="mode-icon">📚</div>
             <div class="mode-title">Word List</div>
+          </div>
+          <div class="mode-card" id="cultureModeCard" data-mode="culture" onclick="selectMode('culture')">
+            <div class="mode-icon">🇰🇷</div>
+            <div class="mode-title">문화 (Culture)</div>
           </div>
         </div>
 
@@ -279,6 +326,26 @@
         </div>
         <input type="text" class="search-input" id="studySearch" placeholder="Search Korean, English, or Nepali..." oninput="renderStudyList()" />
         <div id="studyListContainer"></div>
+      </div>
+    </section>
+
+
+    <!-- CULTURE (문화) PURE KOREAN READER VIEW -->
+    <section id="cultureView" class="hidden">
+      <div class="card">
+        <div class="culture-toolbar">
+          <span class="ch-num" id="cultureChBadge">Ch 1 · 문화와 정보</span>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <button class="audio-btn" onclick="speakCulturePassage(0.8)">🔊 Listen</button>
+            <button class="audio-btn" onclick="speakCulturePassage(0.55)">🐢 Slow</button>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
+          </div>
+        </div>
+        <div style="font-size:12px; color:var(--muted); margin-bottom:12px;">
+          Korean-only practice. Tap any word for a small Nepali &amp; English bubble above it.
+        </div>
+        <h3 class="culture-title-ko" id="cultureHeadingKo"></h3>
+        <div id="cultureBodyContainer"></div>
       </div>
     </section>
 
@@ -335,17 +402,16 @@
     const STORAGE_KEY = 'eps_topik_master_v1';
     let state = {
       lang: 'both',
-      voiceMode: 'online', // 'online' (works everywhere) or 'device' (offline TTS)
       mastered: {},   // { "한국": true }
       mistakes: {}    // { "한국": { ko, en, np, ch, streak: 0 } }
     };
-    let currentAudio = null;
-    let koVoice = null;
 
     let chaptersData = [];
     let currentVol = 1;
     let currentChapterMeta = null;
     let currentChapterWords = [];
+    let currentChapterCulture = null;
+    let cultureLookup = {};
     let selectedMode = 'reading';
     let roundSize = 25;
 
@@ -378,28 +444,6 @@
       document.querySelectorAll('#langToggle .pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.lang === state.lang);
       });
-      document.querySelectorAll('#voiceToggle .pill-btn').forEach(b => {
-        b.classList.toggle('active', b.dataset.voice === (state.voiceMode || 'online'));
-      });
-    }
-
-    document.querySelectorAll('#voiceToggle .pill-btn').forEach(btn => {
-      btn.onclick = () => {
-        state.voiceMode = btn.dataset.voice;
-        saveState();
-        updateLangButtons();
-        speakText('안녕하세요', 0.8);
-      };
-    });
-
-    function loadKoVoice() {
-      if (!('speechSynthesis' in window)) return;
-      const voices = window.speechSynthesis.getVoices();
-      koVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko')) || null;
-    }
-    if ('speechSynthesis' in window) {
-      loadKoVoice();
-      window.speechSynthesis.onvoiceschanged = loadKoVoice;
     }
 
     // Round size toggle
@@ -412,7 +456,7 @@
     });
 
     function showView(id) {
-      ['homeView', 'setupView', 'studyView', 'quizView', 'resultsView'].forEach(v => {
+      ['homeView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
         document.getElementById(v).classList.toggle('hidden', v !== id);
       });
       window.scrollTo(0, 0);
@@ -477,6 +521,8 @@
         const data = await res.json();
         currentChapterMeta = meta;
         currentChapterWords = data.words || [];
+        currentChapterCulture = data.culture || null;
+        buildCultureLookup();
         openChapterSetup(meta);
       } catch (e) {
         alert('Could not load chapter file yet. Make sure you are opening this on your GitHub Pages link!');
@@ -487,6 +533,14 @@
       document.getElementById('setupChNum').textContent = `Chapter ${meta.id} · ${currentChapterWords.length} Words`;
       document.getElementById('setupTitle').textContent = `${meta.ko} — ${meta.en}`;
       document.getElementById('setupSubtitle').textContent = meta.np;
+
+      const cCard = document.getElementById('cultureModeCard');
+      if (cCard) {
+        cCard.style.opacity = currentChapterCulture ? '1' : '0.45';
+      }
+      if (!currentChapterCulture && selectedMode === 'culture') {
+        selectMode('reading');
+      }
 
       const otherMistakes = Object.values(state.mistakes).filter(m => m.ch !== meta.id);
       const notice = document.getElementById('mixNotice');
@@ -503,8 +557,9 @@
       document.querySelectorAll('#modeGrid .mode-card').forEach(c => {
         c.classList.toggle('active', c.dataset.mode === mode);
       });
-      document.getElementById('quizOptionsWrap').classList.toggle('hidden', mode === 'study');
+      document.getElementById('quizOptionsWrap').classList.toggle('hidden', mode === 'study' || mode === 'culture');
     }
+
 
     function launchSession() {
       if (selectedMode === 'study') {
@@ -514,10 +569,121 @@
         showView('studyView');
         return;
       }
+      if (selectedMode === 'culture') {
+        if (!currentChapterCulture) {
+          alert('문화 (Culture) reading for this chapter is coming soon!');
+          return;
+        }
+        renderCultureView();
+        showView('cultureView');
+        return;
+      }
       buildQuizQueue(false);
       showView('quizView');
       renderQuestion();
     }
+
+    function normalizeKoWord(tok) {
+      return tok.replace(/[.,!?"'“”‘’()\[\]…·:]/g, '').trim();
+    }
+
+    function buildCultureLookup() {
+      cultureLookup = {};
+      currentChapterWords.forEach(w => {
+        const clean = normalizeKoWord(w.ko);
+        if (clean && !cultureLookup[clean]) {
+          cultureLookup[clean] = { ko: w.ko, en: w.en, np: w.np };
+        }
+      });
+      if (currentChapterCulture && Array.isArray(currentChapterCulture.glossary)) {
+        currentChapterCulture.glossary.forEach(g => {
+          const clean = normalizeKoWord(g.ko);
+          if (clean) {
+            cultureLookup[clean] = { ko: g.ko, en: g.en, np: g.np };
+          }
+        });
+      }
+    }
+
+    const PARTICLE_ENDINGS = ['은', '는', '이', '가', '을', '를', '에', '에서', '에게', '한테', '께서는', '께서', '도', '만', '의', '로', '으로', '와', '과', '하고', '부터', '까지', '조차', '마저'];
+
+    function findWordMeaning(rawToken) {
+      const clean = normalizeKoWord(rawToken);
+      if (!clean) return null;
+      if (cultureLookup[clean]) return cultureLookup[clean];
+      for (const p of PARTICLE_ENDINGS) {
+        if (clean.length > p.length + 1 && clean.endsWith(p)) {
+          const stem = clean.slice(0, -p.length);
+          if (cultureLookup[stem]) return cultureLookup[stem];
+        }
+      }
+      return null;
+    }
+
+    function closeWordBubble() {
+      document.querySelectorAll('.word-bubble').forEach(el => el.remove());
+      document.querySelectorAll('.tap-word.selected').forEach(el => el.classList.remove('selected'));
+    }
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('.tap-word') && !e.target.closest('.word-bubble')) {
+        closeWordBubble();
+      }
+    });
+
+    function renderCultureView() {
+      closeWordBubble();
+      if (!currentChapterCulture) return;
+      document.getElementById('cultureChBadge').textContent = `Ch ${currentChapterMeta.id} · 문화와 정보`;
+      document.getElementById('cultureHeadingKo').textContent = currentChapterCulture.title_ko || '문화와 정보';
+
+      const container = document.getElementById('cultureBodyContainer');
+      const paragraphs = currentChapterCulture.paragraphs || [];
+      container.innerHTML = paragraphs.map((para, pIdx) => {
+        const tokens = para.split(/(\s+)/);
+        const inner = tokens.map((tok, tIdx) => {
+          if (/^\s+$/.test(tok)) return tok;
+          const clean = normalizeKoWord(tok);
+          if (!clean) return tok;
+          return `<span class="tap-word" id="cw_${pIdx}_${tIdx}" data-raw="${tok.replace(/"/g, '&quot;')}" onclick="toggleWordBubble(event, '${pIdx}_${tIdx}')">${tok}</span>`;
+        }).join('');
+        return `<p class="culture-paragraph">${inner}</p>`;
+      }).join('');
+    }
+
+    function toggleWordBubble(ev, idSuffix) {
+      ev.stopPropagation();
+      const span = document.getElementById('cw_' + idSuffix);
+      if (!span) return;
+      const existing = span.querySelector('.word-bubble');
+      const wasSelected = span.classList.contains('selected');
+      closeWordBubble();
+      if (wasSelected || existing) return;
+
+      span.classList.add('selected');
+      const raw = span.dataset.raw || span.textContent;
+      const clean = normalizeKoWord(raw);
+      const found = findWordMeaning(raw);
+
+      const npText = found ? found.np : '단어 뜻 준비 중';
+      const enText = found ? found.en : 'Tap 🔊 to hear word';
+
+      const bubble = document.createElement('div');
+      bubble.className = 'word-bubble';
+      bubble.innerHTML = `
+        <div class="bubble-np">${npText}</div>
+        <div class="bubble-en">${enText}</div>
+        <button class="bubble-audio" onclick="event.stopPropagation(); speakText('${clean.replace(/'/g, "\'")}', 0.75);">🔊 ${clean}</button>
+      `;
+      span.appendChild(bubble);
+    }
+
+    function speakCulturePassage(rate) {
+      if (!currentChapterCulture || !currentChapterCulture.paragraphs) return;
+      const fullText = [currentChapterCulture.title_ko, ...currentChapterCulture.paragraphs].filter(Boolean).join('. ');
+      speakText(fullText, rate);
+    }
+
 
     function startMistakesQuiz() {
       const list = Object.values(state.mistakes);
@@ -704,51 +870,13 @@
     function speakCurrent(rate) {
       if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, rate);
     }
-
-    function playDeviceTTS(text, rate) {
-      if (!('speechSynthesis' in window)) return false;
-      loadKoVoice();
+    function speakText(text, rate = 0.8) {
+      if (!('speechSynthesis' in window)) return;
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'ko-KR';
-      if (koVoice) u.voice = koVoice;
       u.rate = rate;
       window.speechSynthesis.speak(u);
-      return true;
-    }
-
-    function playOnlineTTS(text, rate) {
-      try {
-        if (currentAudio) {
-          currentAudio.pause();
-          currentAudio = null;
-        }
-        // Clean parenthetical hints like "1월 (일월)" -> "일월" or main Korean text
-        const cleanText = text.replace(/\s*\([^)]*\)/g, '').trim() || text;
-        const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
-        const audio = new Audio(url);
-        audio.defaultPlaybackRate = rate;
-        audio.playbackRate = rate;
-        audio.onplaying = () => { audio.playbackRate = rate; };
-        currentAudio = audio;
-        const playPromise = audio.play();
-        if (playPromise !== undefined) {
-          playPromise.catch(() => {
-            // Fallback to device TTS if online audio is blocked or offline
-            playDeviceTTS(cleanText, rate);
-          });
-        }
-      } catch (e) {
-        playDeviceTTS(text, rate);
-      }
-    }
-
-    function speakText(text, rate = 0.8) {
-      if (state.voiceMode === 'device') {
-        playDeviceTTS(text, rate);
-      } else {
-        playOnlineTTS(text, rate);
-      }
     }
 
     function exportBackup() {
