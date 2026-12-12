@@ -168,36 +168,34 @@
       padding-bottom: 10px; border-bottom: 1px solid var(--border);
     }
     .culture-paragraph {
-      font-size: 18px; line-height: 2.15; color: var(--text);
-      margin: 0 0 16px; position: relative;
+      font-size: 18px; line-height: 2.25; color: var(--text);
+      margin: 0 0 18px; position: relative;
     }
     .tap-word {
       display: inline-block; position: relative; cursor: pointer;
-      padding: 0 2px; border-radius: 6px; transition: background 0.12s;
-      border-bottom: 1px dotted rgba(147, 197, 253, 0.35);
+      padding: 1px 3px; border-radius: 6px; transition: background 0.12s;
     }
-    .tap-word:hover { background: rgba(59, 130, 246, 0.16); }
+    .tap-word:hover { background: rgba(168, 85, 247, 0.14); }
     .tap-word.selected {
-      background: rgba(59, 130, 246, 0.28);
-      border-bottom-color: #60a5fa;
+      background: rgba(168, 85, 247, 0.26);
     }
     .word-bubble {
       position: absolute; bottom: calc(100% + 7px); left: 50%;
       transform: translateX(-50%); z-index: 50;
-      background: #020617; color: #f8fafc;
-      border: 1px solid #475569; border-radius: 10px;
+      background: #090612; color: #f8fafc;
+      border: 1px solid #9333ea; border-radius: 10px;
       padding: 6px 10px; min-width: 128px; max-width: 240px;
       width: max-content; text-align: center;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.55);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
       pointer-events: auto;
     }
     .word-bubble::after {
       content: ""; position: absolute; top: 100%; left: 50%;
       transform: translateX(-50%);
-      border: 6px solid transparent; border-top-color: #475569;
+      border: 6px solid transparent; border-top-color: #9333ea;
     }
-    .bubble-np { font-size: 11.5px; font-weight: 700; color: #93c5fd; line-height: 1.3; }
-    .bubble-en { font-size: 10.5px; color: #cbd5e1; line-height: 1.3; margin-top: 1px; }
+    .bubble-np { font-size: 11.5px; font-weight: 700; color: #d8b4fe; line-height: 1.3; }
+    .bubble-en { font-size: 10.5px; color: #e2e8f0; line-height: 1.3; margin-top: 1px; }
     .bubble-audio {
       margin-top: 4px; background: #1e293b; color: #f8fafc;
       border: 1px solid #334155; border-radius: 6px;
@@ -207,7 +205,39 @@
       border-radius: 8px; padding: 2px 4px; transition: background 0.15s;
     }
     .culture-sentence.speaking-now {
-      background: rgba(59, 130, 246, 0.22);
+      background: rgba(168, 85, 247, 0.22);
+      color: #f3e8ff;
+    }
+    .speed-mini-group {
+      display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 2px; gap: 2px;
+    }
+    .speed-mini-btn {
+      background: transparent; color: var(--muted); border: none;
+      border-radius: 7px; padding: 5px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .speed-mini-btn.active {
+      background: #7e22ce; color: #fff;
+    }
+    .timer-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 10px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 10px 14px; margin-bottom: 14px; font-size: 13px;
+    }
+    .timer-readout {
+      font-weight: 800; font-variant-numeric: tabular-nums; color: #d8b4fe; font-size: 15px;
+    }
+    .timer-controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    .timer-preset {
+      background: var(--bg); color: var(--muted); border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .timer-preset.active { border-color: #a855f7; color: #f3e8ff; background: rgba(168, 85, 247, 0.16); }
+    .jump-card {
+      background: linear-gradient(135deg, rgba(126, 34, 206, 0.22), rgba(30, 41, 59, 0.95));
+      border: 1px solid rgba(192, 132, 252, 0.35); border-radius: 14px;
+      padding: 12px 14px; margin-bottom: 14px;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
     }
 
     .hidden { display: none !important; }
@@ -221,7 +251,7 @@
 <body>
   <div class="container">
     <header>
-      <div class="brand" onclick="stopAllAudio(); goHome()">
+      <div class="brand" onclick="goHome()">
         <div class="brand-badge">한</div>
         <div>
           <h1>EPS-TOPIK Master</h1>
@@ -234,16 +264,26 @@
           <button class="pill-btn" data-lang="np">नेपाली</button>
           <button class="pill-btn active" data-lang="both">Both</button>
         </div>
-        <div class="pill-group" id="speedToggle" title="Voice speed">
-          <button class="pill-btn" data-speed="0.5">0.5x</button>
-          <button class="pill-btn active" data-speed="0.65">0.65x</button>
-          <button class="pill-btn" data-speed="0.8">0.8x</button>
-        </div>
       </div>
     </header>
 
     <!-- HOME VIEW -->
     <section id="homeView">
+      <div class="timer-bar" id="studyTimerBar">
+        <div>
+          <span style="color:var(--muted); font-weight:700;">⏱ Study Timer:</span>
+          <span class="timer-readout" id="timerDisplay">00:00</span>
+          <span style="font-size:11px; color:var(--muted); margin-left:6px;" id="timerSubLabel">Stopwatch</span>
+        </div>
+        <div class="timer-controls">
+          <button class="timer-preset active" data-mins="0" onclick="setTimerGoal(0)">Stopwatch</button>
+          <button class="timer-preset" data-mins="30" onclick="setTimerGoal(30)">30m</button>
+          <button class="timer-preset" data-mins="60" onclick="setTimerGoal(60)">60m</button>
+          <button class="audio-btn" style="padding:5px 10px; font-size:12px;" id="timerToggleBtn" onclick="toggleTimer()">▶ Start</button>
+          <button class="audio-btn" style="padding:5px 10px; font-size:12px; background:var(--bg);" onclick="resetTimer()">↺</button>
+        </div>
+      </div>
+
       <div class="stats-grid">
         <div class="stat-box">
           <div class="stat-num green" id="statMastered">0</div>
@@ -254,9 +294,17 @@
           <div class="stat-label">Mistakes Pool</div>
         </div>
         <div class="stat-box">
-          <div class="stat-num" id="statReady">0/60</div>
-          <div class="stat-label">Chapters Ready</div>
+          <div class="stat-num" style="color:#c084fc;" id="statPracticed">0</div>
+          <div class="stat-label">Words Practiced</div>
         </div>
+      </div>
+
+      <div class="jump-card hidden" id="lastChapterCard">
+        <div>
+          <div style="font-size:11px; font-weight:700; color:#d8b4fe; text-transform:uppercase;">Last Studied</div>
+          <div style="font-size:15px; font-weight:700;" id="lastChapterLabel"></div>
+        </div>
+        <button class="btn" style="padding:8px 14px; font-size:13px; background:#7e22ce;" onclick="resumeLastChapter()">Continue →</button>
       </div>
 
       <div class="card" id="mistakesBanner" style="display:none; border-color: rgba(245,158,11,0.45);">
@@ -288,7 +336,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
           <span class="ch-num" id="setupChNum">Chapter 1</span>
-          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); goHome()">← Back</button>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
         </div>
         <h2 id="setupTitle" style="margin:6px 0 4px;"></h2>
         <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
@@ -333,7 +381,7 @@
       <div class="card">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
           <strong id="studyHeader">Chapter Word List</strong>
-          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
         </div>
         <input type="text" class="search-input" id="studySearch" placeholder="Search Korean, English, or Nepali..." oninput="renderStudyList()" />
         <div id="studyListContainer"></div>
@@ -347,10 +395,14 @@
         <div class="culture-toolbar">
           <span class="ch-num" id="cultureChBadge">Ch 1 · 문화와 정보</span>
           <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+            <div class="speed-mini-group" aria-label="Culture audio speed">
+              <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
+              <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
+              <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+            </div>
             <button class="audio-btn" onclick="speakCulturePassage()">🔊 Listen</button>
-            <button class="audio-btn" onclick="speakCulturePassage(0.45)">🐢 Slow</button>
-            <button class="audio-btn" style="background:rgba(220,38,38,0.25); color:#fca5a5;" onclick="stopAllAudio()">⏹ Stop</button>
-            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
+            <button class="audio-btn" style="background:rgba(220,38,38,0.25); color:#fca5a5;" onclick="requestStopAudio()">⏹ Stop</button>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="requestStopAudio(); openChapterSetup(currentChapterMeta)">← Back</button>
           </div>
         </div>
         <div style="font-size:12px; color:var(--muted); margin-bottom:12px;">
@@ -366,7 +418,7 @@
       <div class="quiz-top">
         <span id="quizMeta">Ch 1 · 1 / 25</span>
         <span id="quizScore">Score: 0</span>
-        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="stopAllAudio(); goHome()">Quit</button>
+        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">Quit</button>
       </div>
       <div class="progress-bar" style="margin-bottom:16px;">
         <div class="progress-fill" id="quizProgress"></div>
@@ -375,9 +427,13 @@
       <div class="word-stage">
         <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
         <div class="ko-word" id="koPrompt">한국</div>
-        <div class="audio-row">
+        <div class="audio-row" style="flex-wrap:wrap;">
+          <div class="speed-mini-group" aria-label="Quiz audio speed">
+            <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
+            <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
+            <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+          </div>
           <button class="audio-btn" onclick="speakCurrent()">🔊 Listen</button>
-          <button class="audio-btn" onclick="speakCurrent(0.45)">🐢 Slow</button>
         </div>
       </div>
 
@@ -396,7 +452,7 @@
         <div style="color:var(--muted); margin-bottom:16px;" id="resSub"></div>
         <div style="display:flex; gap:10px;">
           <button class="btn full" onclick="launchSession()">Practice Again</button>
-          <button class="btn secondary full" onclick="stopAllAudio(); goHome()">Chapters</button>
+          <button class="btn secondary full" onclick="goHome()">Chapters</button>
         </div>
       </div>
 
@@ -416,10 +472,20 @@
       lang: 'both',
       speed: 0.65,
       mastered: {},   // { "한국": true }
-      mistakes: {}    // { "한국": { ko, en, np, ch, streak: 0 } }
+      mistakes: {},   // { "한국": { ko, en, np, ch, streak: 0 } }
+      practiced: {},  // { "한국": true }
+      lastChapterId: null
     };
     let activeAudio = null;
     let speechCancelToken = 0;
+    let stopRequested = false;
+    let activeResolve = null;
+
+    let timerGoalMins = 0;      // 0 = stopwatch up, 30 or 60 = countdown
+    let timerElapsedSecs = 0;
+    let timerRunning = false;
+    let timerInterval = null;
+    let timerGoalNotified = false;
 
     let chaptersData = [];
     let currentVol = 1;
@@ -459,20 +525,92 @@
       document.querySelectorAll('#langToggle .pill-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.lang === state.lang);
       });
+      syncSpeedButtons();
+    }
+
+    function syncSpeedButtons() {
       const spd = String(state.speed || 0.65);
-      document.querySelectorAll('#speedToggle .pill-btn').forEach(b => {
+      document.querySelectorAll('.speed-mini-btn').forEach(b => {
         b.classList.toggle('active', b.dataset.speed === spd);
       });
     }
 
-    document.querySelectorAll('#speedToggle .pill-btn').forEach(btn => {
-      btn.onclick = () => {
-        state.speed = parseFloat(btn.dataset.speed);
-        saveState();
-        updateLangButtons();
-        speakText('안녕하세요', state.speed);
-      };
-    });
+    function setSpeed(rate) {
+      state.speed = parseFloat(rate);
+      saveState();
+      syncSpeedButtons();
+      speakText('안녕하세요', state.speed);
+    }
+
+    function formatDuration(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function updateTimerDisplay() {
+      const el = document.getElementById('timerDisplay');
+      const sub = document.getElementById('timerSubLabel');
+      if (!el || !sub) return;
+      if (timerGoalMins > 0) {
+        const totalSec = timerGoalMins * 60;
+        const rem = Math.max(0, totalSec - timerElapsedSecs);
+        el.textContent = formatDuration(rem);
+        sub.textContent = `${timerGoalMins}m Goal`;
+        if (rem === 0 && !timerGoalNotified) {
+          timerGoalNotified = true;
+          timerRunning = false;
+          clearInterval(timerInterval);
+          timerInterval = null;
+          document.getElementById('timerToggleBtn').textContent = '▶ Start';
+          alert(`Great session! Your ${timerGoalMins}-minute study goal is complete—time for a short break.`);
+        }
+      } else {
+        el.textContent = formatDuration(timerElapsedSecs);
+        sub.textContent = 'Stopwatch';
+      }
+    }
+
+    function setTimerGoal(mins) {
+      timerGoalMins = mins;
+      timerGoalNotified = false;
+      document.querySelectorAll('#studyTimerBar .timer-preset').forEach(b => {
+        b.classList.toggle('active', parseInt(b.dataset.mins, 10) === mins);
+      });
+      updateTimerDisplay();
+    }
+
+    function toggleTimer() {
+      const btn = document.getElementById('timerToggleBtn');
+      if (timerRunning) {
+        timerRunning = false;
+        clearInterval(timerInterval);
+        timerInterval = null;
+        if (btn) btn.textContent = '▶ Start';
+      } else {
+        timerRunning = true;
+        timerGoalNotified = false;
+        if (btn) btn.textContent = '⏸ Pause';
+        if (!timerInterval) {
+          timerInterval = setInterval(() => {
+            if (!timerRunning) return;
+            timerElapsedSecs++;
+            updateTimerDisplay();
+          }, 1000);
+        }
+      }
+    }
+
+    function resetTimer() {
+      timerRunning = false;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      timerElapsedSecs = 0;
+      timerGoalNotified = false;
+      const btn = document.getElementById('timerToggleBtn');
+      if (btn) btn.textContent = '▶ Start';
+      updateTimerDisplay();
+    }
 
     // Round size toggle
     document.querySelectorAll('#roundSizeGroup .pill-btn').forEach(btn => {
@@ -484,7 +622,6 @@
     });
 
     function showView(id) {
-      stopAllAudio();
       ['homeView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
         document.getElementById(v).classList.toggle('hidden', v !== id);
       });
@@ -492,6 +629,7 @@
     }
 
     function goHome() {
+      updateTimerDisplay();
       updateHomeStats();
       renderChapters();
       showView('homeView');
@@ -507,10 +645,19 @@
     function updateHomeStats() {
       const mCount = Object.keys(state.mastered).length;
       const errCount = Object.keys(state.mistakes).length;
-      const readyCount = chaptersData.filter(c => c.available).length;
+      const pCount = Object.keys(state.practiced || {}).length;
       document.getElementById('statMastered').textContent = mCount;
       document.getElementById('statMistakes').textContent = errCount;
-      document.getElementById('statReady').textContent = `${readyCount}/60`;
+      document.getElementById('statPracticed').textContent = pCount;
+
+      const lastCard = document.getElementById('lastChapterCard');
+      const lastMeta = chaptersData.find(c => c.id === state.lastChapterId && c.available);
+      if (lastMeta && lastCard) {
+        lastCard.classList.remove('hidden');
+        document.getElementById('lastChapterLabel').textContent = `Ch ${lastMeta.id}: ${lastMeta.ko} (${lastMeta.en})`;
+      } else if (lastCard) {
+        lastCard.classList.add('hidden');
+      }
 
       const banner = document.getElementById('mistakesBanner');
       if (errCount > 0) {
@@ -550,6 +697,10 @@
         const data = await res.json();
         currentChapterMeta = meta;
         currentChapterWords = data.words || [];
+        if (meta.id > 0) {
+          state.lastChapterId = meta.id;
+          saveState();
+        }
         currentChapterCulture = data.culture || null;
         buildCultureLookup();
         openChapterSetup(meta);
@@ -728,74 +879,129 @@
       span.appendChild(bubble);
     }
 
-    window.addEventListener('pagehide', stopAllAudio);
-    window.addEventListener('beforeunload', stopAllAudio);
-    window.addEventListener('popstate', stopAllAudio);
+    window.addEventListener('pagehide', hardStopAudio);
+    window.addEventListener('beforeunload', hardStopAudio);
+    window.addEventListener('popstate', requestStopAudio);
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) stopAllAudio();
+      if (document.hidden) hardStopAudio();
     });
 
-    let activeResolve = null;
-
-    function stopAllAudio() {
+    function hardStopAudio() {
+      stopRequested = true;
       speechCancelToken++;
       if (activeAudio) {
         try {
           activeAudio.onended = null;
           activeAudio.onerror = null;
-          activeAudio.onplaying = null;
           activeAudio.pause();
           activeAudio.removeAttribute('src');
           activeAudio.load();
         } catch (e) {}
         activeAudio = null;
       }
+      if ('speechSynthesis' in window) {
+        try { window.speechSynthesis.cancel(); } catch (e) {}
+      }
       if (activeResolve) {
         try { activeResolve(); } catch (e) {}
         activeResolve = null;
       }
-      if ('speechSynthesis' in window) {
-        try {
-          window.speechSynthesis.pause();
-          window.speechSynthesis.cancel();
-        } catch (e) {}
-      }
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     }
 
-    function playSingleChunk(text, rate, token) {
-      return new Promise((resolve) => {
-        if (token !== speechCancelToken) return resolve();
-        const cleanText = text.replace(/\s*\([^)]*\)/g, '').trim() || text;
-        if (!cleanText) return resolve();
-        activeResolve = resolve;
+    // Finishes the current word/phrase cleanly, then cancels remaining queue & pauses
+    function requestStopAudio() {
+      stopRequested = true;
+      speechCancelToken++;
+      document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+    }
 
+    function stopAllAudio() {
+      requestStopAudio();
+    }
+
+    function getKoreanDeviceVoice() {
+      if (!('speechSynthesis' in window)) return null;
+      const voices = window.speechSynthesis.getVoices() || [];
+      return voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko')) || null;
+    }
+
+    function speakDeviceWord(word, rate) {
+      return new Promise((resolve) => {
+        if (!('speechSynthesis' in window)) return resolve(false);
+        const koVoice = getKoreanDeviceVoice();
         try {
-          const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
+          let settled = false;
+          const done = (ok) => {
+            if (!settled) { settled = true; resolve(ok); }
+          };
+          const u = new SpeechSynthesisUtterance(word);
+          u.lang = 'ko-KR';
+          if (koVoice) u.voice = koVoice;
+          u.rate = rate;
+          const guard = setTimeout(() => {
+            done(false);
+          }, 4500);
+          u.onend = () => {
+            clearTimeout(guard);
+            done(true);
+          };
+          u.onerror = () => {
+            clearTimeout(guard);
+            done(false);
+          };
+          window.speechSynthesis.speak(u);
+          setTimeout(() => {
+            if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+              clearTimeout(guard);
+              done(false);
+            }
+          }, 900);
+        } catch (e) {
+          resolve(false);
+        }
+      });
+    }
+
+    function playExternalFallbackWord(word, rate) {
+      return new Promise((resolve) => {
+        activeResolve = resolve;
+        try {
+          if (activeAudio) {
+            try { activeAudio.pause(); } catch (e) {}
+            activeAudio = null;
+          }
+          const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(word)}`;
           const audio = new Audio(url);
           audio.defaultPlaybackRate = rate;
           audio.playbackRate = rate;
           audio.onloadedmetadata = () => { audio.playbackRate = rate; };
           audio.onplaying = () => { audio.playbackRate = rate; };
           audio.onended = () => { activeAudio = null; activeResolve = null; resolve(); };
-          audio.onerror = () => {
-            activeAudio = null;
-            if (token !== speechCancelToken) { activeResolve = null; return resolve(); }
-            fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
-          };
+          audio.onerror = () => { activeAudio = null; activeResolve = null; resolve(); };
           activeAudio = audio;
           const p = audio.play();
           if (p !== undefined) {
-            p.catch(() => {
-              activeAudio = null;
-              if (token !== speechCancelToken) { activeResolve = null; return resolve(); }
-              fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
-            });
+            p.catch(() => { activeAudio = null; activeResolve = null; resolve(); });
           }
         } catch (e) {
-          fallbackDeviceChunk(cleanText, rate, token).then(() => { activeResolve = null; resolve(); });
+          activeResolve = null;
+          resolve();
         }
       });
+    }
+
+    async function speakWordWithFallback(word, rate) {
+      const cleanWord = word.replace(/\s*\([^)]*\)/g, '').trim() || word;
+      if (!cleanWord) return;
+      const spokeOnDevice = await speakDeviceWord(cleanWord, rate);
+      if (!spokeOnDevice && !stopRequested) {
+        await playExternalFallbackWord(cleanWord, rate);
+      }
+    }
+
+    function playSingleChunk(text, rate, token) {
+      return speakWordWithFallback(text, rate);
     }
 
     function fallbackDeviceChunk(text, rate, token) {
@@ -822,12 +1028,13 @@
 
     async function speakCulturePassage(overrideRate) {
       if (!cultureSentencesList.length) return;
-      stopAllAudio();
-      const token = speechCancelToken;
+      hardStopAudio();
+      stopRequested = false;
+      const token = ++speechCancelToken;
       const rate = overrideRate || state.speed || 0.65;
 
       for (let i = 0; i < cultureSentencesList.length; i++) {
-        if (token !== speechCancelToken) break;
+        if (stopRequested || token !== speechCancelToken) break;
         const item = cultureSentencesList[i];
         document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
         const el = document.getElementById(item.id);
@@ -836,17 +1043,15 @@
           el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         }
 
-        // Split long sentences at commas/conjunctions so each phrase has a natural breathing pause
-        const subPhrases = item.text.split(/(?<=,)\s+/).filter(Boolean);
-        for (let j = 0; j < subPhrases.length; j++) {
-          if (token !== speechCancelToken) break;
-          await playSingleChunk(subPhrases[j], rate, token);
-          if (j < subPhrases.length - 1) {
-            await waitMs(400, token);
-          }
+        const words = item.text.split(/\s+/).map(w => normalizeKoWord(w)).filter(Boolean);
+        for (let wIdx = 0; wIdx < words.length; wIdx++) {
+          if (stopRequested || token !== speechCancelToken) break;
+          await speakWordWithFallback(words[wIdx], rate);
+          if (stopRequested || token !== speechCancelToken) break;
+          await waitMs(130);
         }
-        // Clear 750ms pause between sentences so they never blur together
-        await waitMs(750, token);
+        if (stopRequested || token !== speechCancelToken) break;
+        await waitMs(650);
       }
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     }
@@ -861,6 +1066,10 @@
       buildQuizQueue(true);
       showView('quizView');
       renderQuestion();
+    }
+
+    function resumeLastChapter() {
+      if (state.lastChapterId) loadChapter(state.lastChapterId);
     }
 
     function shuffle(arr) {
@@ -958,6 +1167,8 @@
         if (b.dataset.ko === item.ko) b.classList.add('correct');
       });
 
+      state.practiced = state.practiced || {};
+      state.practiced[item.ko] = true;
       if (isCorrect) {
         quizScore++;
         state.mastered[item.ko] = true;
@@ -1038,10 +1249,10 @@
       if (quizQueue[quizIndex]) speakText(quizQueue[quizIndex].ko, overrideRate);
     }
     function speakText(text, overrideRate) {
-      stopAllAudio();
-      const token = speechCancelToken;
+      hardStopAudio();
+      stopRequested = false;
       const rate = overrideRate || state.speed || 0.65;
-      playSingleChunk(text, rate, token);
+      speakWordWithFallback(text, rate);
     }
 
     function exportBackup() {
@@ -1082,6 +1293,11 @@
           '<div class="card">Upload this folder to GitHub Pages to load chapters online!</div>';
         return;
       }
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.getVoices();
+        window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+      }
+      updateTimerDisplay();
       goHome();
     }
     init();
