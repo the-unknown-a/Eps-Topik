@@ -297,8 +297,8 @@
         <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
         <div class="ko-word" id="koPrompt">한국</div>
         <div class="audio-row">
-          <button class="audio-btn" onclick="speakCurrent(1.0)">🔊 Listen</button>
-          <button class="audio-btn" onclick="speakCurrent(0.65)">🐢 Slow</button>
+          <button class="audio-btn" onclick="speakCurrent(0.8)">🔊 Listen</button>
+          <button class="audio-btn" onclick="speakCurrent(0.55)">🐢 Slow</button>
         </div>
       </div>
 
@@ -388,7 +388,7 @@
         state.voiceMode = btn.dataset.voice;
         saveState();
         updateLangButtons();
-        speakText('안녕하세요', 1.0);
+        speakText('안녕하세요', 0.8);
       };
     });
 
@@ -585,7 +585,7 @@
       if (selectedMode === 'listening') {
         promptEl.textContent = '🎧 Listen carefully...';
         promptEl.style.fontSize = '24px';
-        speakText(item.ko, 0.95);
+        speakText(item.ko, 0.8);
       } else {
         promptEl.textContent = item.ko;
         promptEl.style.fontSize = '36px';
@@ -675,7 +675,7 @@
               <div class="study-ko">${w.ko}</div>
               <div class="study-mean">${w.en} · ${w.np}</div>
             </div>
-            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.9)">🔊</button>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.8)">🔊</button>
           </div>
         `).join('');
       }
@@ -695,7 +695,7 @@
               <div class="study-ko">${w.ko}</div>
               <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
             </div>
-            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.9)">🔊</button>
+            <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}', 0.8)">🔊</button>
           </div>
         `;
       }).join('');
@@ -727,7 +727,9 @@
         const cleanText = text.replace(/\s*\([^)]*\)/g, '').trim() || text;
         const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(cleanText)}`;
         const audio = new Audio(url);
+        audio.defaultPlaybackRate = rate;
         audio.playbackRate = rate;
+        audio.onplaying = () => { audio.playbackRate = rate; };
         currentAudio = audio;
         const playPromise = audio.play();
         if (playPromise !== undefined) {
@@ -741,7 +743,7 @@
       }
     }
 
-    function speakText(text, rate = 1.0) {
+    function speakText(text, rate = 0.8) {
       if (state.voiceMode === 'device') {
         playDeviceTTS(text, rate);
       } else {
@@ -780,7 +782,7 @@
         navigator.serviceWorker.register('./sw.js').catch(() => {});
       }
       try {
-        const res = await fetch('./data/chapters.json');
+        const res = await fetch('./data/chapters.json?t=' + Date.now(), { cache: 'no-store' });
         chaptersData = await res.json();
       } catch (e) {
         document.getElementById('chapterList').innerHTML =
