@@ -4,17 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#7e22ce" />
+  <meta name="color-scheme" content="dark" />
   <title>EPS-TOPIK Master (Ch 1–60)</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" href="./icon.svg" type="image/svg+xml" />
   <style>
     :root {
+      color-scheme: dark;
       --bg: #07060b;
       --card: #13111c;
       --card-2: #1f1b2e;
       --text: #f8fafc;
       --muted: #a1a1aa;
-      --primary: #9333ea;
+      --primary: #7e22ce;
+      --primary-hover: #9333ea;
       --primary-soft: rgba(168, 85, 247, 0.18);
       --accent: #c084fc;
       --green: #16a34a;
@@ -25,26 +28,41 @@
       --radius: 16px;
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    body {
+    html, body {
       margin: 0;
+      padding: 0;
+      width: 100%;
+      min-height: 100vh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Noto Sans Devanagari", sans-serif;
       background: var(--bg);
       color: var(--text);
-      min-height: 100vh;
     }
-    .container { max-width: 740px; margin: 0 auto; padding: 16px 16px 84px; }
+
+    /* Full-screen adaptive container: fills laptop/desktop cleanly, adapts to phone */
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 14px 16px 84px;
+    }
+    @media (min-width: 900px) {
+      .container {
+        padding: 18px 32px 64px;
+      }
+    }
+
     header {
       display: flex; justify-content: space-between; align-items: center;
-      padding: 12px 0 16px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
-      gap: 10px; flex-wrap: wrap;
+      padding: 10px 0 14px; border-bottom: 1px solid var(--border); margin-bottom: 16px;
+      gap: 12px; flex-wrap: wrap;
     }
     .brand { display: flex; align-items: center; gap: 10px; cursor: pointer; }
     .brand-badge {
       width: 40px; height: 40px; border-radius: 12px;
-      background: linear-gradient(135deg, #7e22ce, #a855f7);
-      display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #fff;
+      background: linear-gradient(135deg, #6b21a8, #9333ea);
+      display: grid; place-items: center; font-weight: 800; font-size: 20px; color: #ffffff;
     }
-    .brand h1 { font-size: 18px; margin: 0; line-height: 1.2; }
+    .brand h1 { font-size: 18px; margin: 0; line-height: 1.2; color: #f8fafc; }
     .brand small { color: var(--muted); font-size: 12px; }
 
     .controls-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
@@ -56,20 +74,50 @@
       background: transparent; color: var(--muted); border: none; padding: 7px 12px;
       border-radius: 9px; font-size: 13px; font-weight: 600; cursor: pointer;
     }
-    .pill-btn.active { background: var(--primary); color: #fff; }
+    .pill-btn.active { background: #7e22ce !important; color: #ffffff !important; }
+
+    .user-chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 5px 10px; font-size: 12px; color: #e4e4e7;
+    }
+    .sync-dot {
+      width: 8px; height: 8px; border-radius: 50%; background: #22c55e; display: inline-block;
+    }
+    .sync-dot.offline { background: #eab308; }
+    .logout-mini-btn {
+      background: var(--card-2); color: #f4f4f5; border: 1px solid var(--border);
+      border-radius: 8px; padding: 4px 8px; font-size: 11px; font-weight: 700; cursor: pointer;
+    }
+    .logout-mini-btn:hover { border-color: var(--accent); }
 
     .card {
       background: var(--card); border: 1px solid var(--border);
       border-radius: var(--radius); padding: 18px; margin-bottom: 16px;
     }
 
+    /* Desktop dashboard top bar: Action cards + Timer side-by-side on wide screens */
+    .home-top-deck {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (min-width: 1024px) {
+      .home-top-deck {
+        grid-template-columns: 1.45fr 1fr;
+        align-items: stretch;
+      }
+    }
+
     /* 3 Top Action Cards: Saved Words, Random Practice, Mistakes Pool */
     .top-actions-grid {
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
     }
     .top-action-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
       padding: 14px 10px; text-align: center; cursor: pointer;
+      display: flex; flex-direction: column; justify-content: center;
       transition: border-color 0.15s, transform 0.1s, background 0.15s;
     }
     .top-action-card:hover {
@@ -83,7 +131,7 @@
     .timer-bar {
       display: flex; justify-content: space-between; align-items: center;
       gap: 10px; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border);
-      border-radius: 14px; padding: 10px 14px; margin-bottom: 14px; font-size: 13px;
+      border-radius: 14px; padding: 12px 14px; font-size: 13px;
     }
     .timer-readout {
       font-weight: 800; font-variant-numeric: tabular-nums; color: var(--accent); font-size: 15px;
@@ -96,38 +144,63 @@
     .timer-preset.active { border-color: var(--accent); color: #f3e8ff; background: var(--primary-soft); }
 
     .jump-card {
-      background: linear-gradient(135deg, rgba(147, 51, 234, 0.2), rgba(19, 17, 28, 0.96));
-      border: 1px solid rgba(192, 132, 252, 0.35); border-radius: 14px;
-      padding: 12px 14px; margin-bottom: 14px;
+      background: linear-gradient(135deg, rgba(126, 34, 206, 0.28), rgba(19, 17, 28, 0.96));
+      border: 1px solid rgba(192, 132, 252, 0.4); border-radius: 14px;
+      padding: 12px 16px; margin-bottom: 14px;
       display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
     }
 
+    /* High-contrast buttons resistant to Dark Reader inversion */
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      background: var(--primary); color: #fff; border: none; border-radius: 12px;
+      background: #7e22ce !important; color: #ffffff !important;
+      border: 1px solid #a855f7 !important; border-radius: 12px;
       padding: 12px 16px; font-size: 15px; font-weight: 700; cursor: pointer;
       transition: transform 0.08s ease, opacity 0.15s, background 0.15s;
     }
+    .btn:hover:not(:disabled) { background: #9333ea !important; }
     .btn:active { transform: scale(0.98); }
-    .btn.secondary { background: var(--card-2); color: var(--text); border: 1px solid var(--border); }
+    .btn.secondary {
+      background: var(--card-2) !important; color: var(--text) !important;
+      border: 1px solid var(--border) !important;
+    }
+    .btn.secondary:hover:not(:disabled) { border-color: var(--accent) !important; }
     .btn.full { width: 100%; }
     .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
-    .vol-tabs { display: flex; gap: 8px; margin-bottom: 12px; }
+    .vol-tabs { display: flex; gap: 10px; margin-bottom: 14px; }
     .vol-tab {
-      flex: 1; padding: 10px; border-radius: 12px; border: 1px solid var(--border);
-      background: var(--card); color: var(--muted); font-weight: 700; cursor: pointer;
+      flex: 1; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--card); color: var(--muted); font-size: 14px; font-weight: 700; cursor: pointer;
     }
-    .vol-tab.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .vol-tab.active {
+      background: #7e22ce !important;
+      color: #ffffff !important;
+      border-color: #a855f7 !important;
+    }
 
-    .chapter-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
-    @media (min-width: 560px) { .chapter-list { grid-template-columns: 1fr 1fr; } }
+    /* Adaptive Chapter Grid: 1 col mobile -> 2 col tablet -> 3-4 cols full laptop */
+    .chapter-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 560px) {
+      .chapter-list { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (min-width: 900px) {
+      .chapter-list { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (min-width: 1220px) {
+      .chapter-list { grid-template-columns: repeat(4, 1fr); }
+    }
+
     .chapter-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-      padding: 14px; cursor: pointer; transition: border-color 0.15s, transform 0.1s;
+      padding: 15px; cursor: pointer; transition: border-color 0.15s, transform 0.1s, background 0.15s;
       display: flex; flex-direction: column; gap: 6px;
     }
-    .chapter-card:hover { border-color: var(--accent); }
+    .chapter-card:hover { border-color: var(--accent); background: #181424; transform: translateY(-1px); }
     .chapter-card.locked { opacity: 0.5; cursor: not-allowed; }
     .ch-top { display: flex; justify-content: space-between; align-items: center; }
     .ch-num {
@@ -141,32 +214,55 @@
     .progress-bar { height: 6px; background: var(--card-2); border-radius: 99px; overflow: hidden; margin-top: 4px; }
     .progress-fill { height: 100%; background: var(--accent); width: 0%; transition: width 0.3s; }
 
-    /* Setup Screen */
-    .mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 12px 0 16px; }
+    /* Setup Screen: 4 mode cards side-by-side on desktop */
+    .setup-shell { max-width: 820px; margin: 0 auto; }
+    .mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0 16px; }
+    @media (min-width: 720px) {
+      .mode-grid { grid-template-columns: repeat(4, 1fr); }
+    }
     .mode-card {
       background: var(--bg); border: 2px solid var(--border); border-radius: 12px;
-      padding: 12px 8px; text-align: center; cursor: pointer;
+      padding: 14px 10px; text-align: center; cursor: pointer;
     }
     .mode-card.active { border-color: var(--accent); background: var(--primary-soft); }
-    .mode-icon { font-size: 22px; margin-bottom: 4px; }
+    .mode-icon { font-size: 24px; margin-bottom: 6px; }
     .mode-title { font-size: 13px; font-weight: 700; }
 
-    /* Quiz View */
+    /* Quiz View: Vertical on phone, 2-column split on laptop so everything fits without scrolling */
     .quiz-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; font-size: 14px; color: var(--muted); }
+    .quiz-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 900px) {
+      .quiz-layout {
+        grid-template-columns: 1fr 1.25fr;
+        align-items: stretch;
+        gap: 20px;
+      }
+    }
     .word-stage {
-      text-align: center; padding: 28px 16px; background: var(--bg);
-      border-radius: 16px; border: 1px solid var(--border); margin-bottom: 16px; position: relative;
+      text-align: center; padding: 32px 20px; background: var(--card);
+      border-radius: 16px; border: 1px solid var(--border); position: relative;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      min-height: 220px;
+    }
+    @media (min-width: 900px) {
+      .word-stage { min-height: 310px; }
     }
     .review-tag {
-      position: absolute; top: 10px; right: 10px; font-size: 11px; font-weight: 700;
+      position: absolute; top: 12px; right: 12px; font-size: 11px; font-weight: 700;
       background: var(--primary-soft); color: var(--accent); padding: 4px 8px; border-radius: 8px;
     }
-    .ko-word-wrap { display: inline-block; position: relative; margin-bottom: 12px; }
-    .ko-word { font-size: 36px; font-weight: 800; letter-spacing: 0.5px; cursor: pointer; padding: 2px 8px; border-radius: 10px; }
+    .ko-word-wrap { display: inline-block; position: relative; margin-bottom: 14px; }
+    .ko-word { font-size: 38px; font-weight: 800; letter-spacing: 0.5px; cursor: pointer; padding: 4px 10px; border-radius: 10px; }
+    @media (min-width: 900px) {
+      .ko-word { font-size: 46px; }
+    }
     .ko-word:hover { background: var(--primary-soft); }
     .audio-row { display: flex; justify-content: center; gap: 8px; align-items: center; }
 
-    /* Neutral Stop button + Active Listen highlight */
     .audio-btn {
       background: var(--card-2); color: var(--text); border: 1px solid var(--border);
       border-radius: 10px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer;
@@ -174,9 +270,9 @@
     }
     .audio-btn:hover { border-color: var(--accent); }
     .audio-btn.listen-active {
-      background: #7e22ce;
-      border-color: #d8b4fe;
-      color: #ffffff;
+      background: #7e22ce !important;
+      border-color: #d8b4fe !important;
+      color: #ffffff !important;
       box-shadow: 0 0 0 2px rgba(192, 132, 252, 0.35);
     }
     .stop-btn {
@@ -193,28 +289,42 @@
       background: transparent; color: var(--muted); border: none;
       border-radius: 7px; padding: 5px 8px; font-size: 12px; font-weight: 700; cursor: pointer;
     }
-    .speed-mini-btn.active { background: var(--primary); color: #fff; }
+    .speed-mini-btn.active { background: #7e22ce !important; color: #ffffff !important; }
 
     .options { display: grid; gap: 10px; }
+    @media (min-width: 900px) {
+      .options { grid-template-columns: 1fr 1fr; gap: 12px; }
+    }
     .opt-btn {
       width: 100%; text-align: left; background: var(--card); color: var(--text);
-      border: 2px solid var(--border); border-radius: 14px; padding: 15px 16px;
+      border: 2px solid var(--border); border-radius: 14px; padding: 16px 18px;
       font-size: 16px; font-weight: 600; cursor: pointer; transition: all 0.12s;
-      display: flex; flex-direction: column; gap: 3px;
+      display: flex; flex-direction: column; justify-content: center; gap: 4px;
+      min-height: 76px;
     }
-    .opt-btn:hover:not(:disabled) { border-color: var(--accent); }
+    .opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #181424; }
     .opt-btn.correct { background: var(--green-bg); border-color: var(--green); color: #86efac; }
     .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); color: #fca5a5; }
     .opt-sub { font-size: 14px; color: var(--muted); font-weight: 500; }
     .opt-btn.correct .opt-sub { color: #bbf7d0; }
     .opt-btn.wrong .opt-sub { color: #fecaca; }
 
-    /* Study List */
+    /* Study List: 2-column grid on laptop */
+    .study-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    @media (min-width: 820px) {
+      .study-grid {
+        grid-template-columns: 1fr 1fr;
+        column-gap: 24px;
+      }
+    }
     .study-item {
       display: flex; justify-content: space-between; align-items: center;
       padding: 12px 14px; border-bottom: 1px solid var(--border); gap: 10px; position: relative;
     }
-    .study-item:last-child { border-bottom: none; }
     .study-ko { font-size: 18px; font-weight: 700; cursor: pointer; display: inline-block; padding: 1px 6px; border-radius: 8px; }
     .study-ko:hover { background: var(--primary-soft); }
     .study-mean { font-size: 14px; color: var(--muted); margin-top: 2px; }
@@ -225,12 +335,15 @@
       gap: 8px; flex-wrap: wrap; margin-bottom: 12px;
     }
     .culture-title-ko {
-      font-size: 20px; font-weight: 800; margin: 0 0 14px;
+      font-size: 21px; font-weight: 800; margin: 0 0 16px;
       padding-bottom: 10px; border-bottom: 1px solid var(--border);
     }
     .culture-paragraph {
-      font-size: 18px; line-height: 2.25; color: var(--text);
-      margin: 0 0 18px; position: relative;
+      font-size: 18px; line-height: 2.3; color: var(--text);
+      margin: 0 0 20px; position: relative;
+    }
+    @media (min-width: 900px) {
+      .culture-paragraph { font-size: 20px; line-height: 2.45; }
     }
     .culture-sentence {
       border-radius: 8px; padding: 2px 4px; transition: background 0.15s;
@@ -251,9 +364,9 @@
       transform: translateX(-50%); z-index: 60;
       background: #0d0a16; color: #f8fafc;
       border: 1px solid var(--accent); border-radius: 10px;
-      padding: 7px 11px; min-width: 132px; max-width: 245px;
+      padding: 8px 12px; min-width: 140px; max-width: 260px;
       width: max-content; text-align: center;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.7);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.75);
       pointer-events: auto;
     }
     .word-bubble::after {
@@ -261,8 +374,8 @@
       transform: translateX(-50%);
       border: 6px solid transparent; border-top-color: var(--accent);
     }
-    .bubble-np { font-size: 12px; font-weight: 700; color: #e9d5ff; line-height: 1.35; }
-    .bubble-en { font-size: 11px; color: #e2e8f0; line-height: 1.35; margin-top: 2px; }
+    .bubble-np { font-size: 13px; font-weight: 700; color: #e9d5ff; line-height: 1.35; }
+    .bubble-en { font-size: 12px; color: #e2e8f0; line-height: 1.35; margin-top: 2px; }
     .bubble-actions {
       display: flex; justify-content: center; gap: 6px; margin-top: 6px;
     }
@@ -274,7 +387,6 @@
       background: rgba(168, 85, 247, 0.25); border-color: var(--accent); color: #fde047;
     }
 
-    /* Star-only bubble outside 문화 */
     .star-only-bubble {
       position: absolute; bottom: calc(100% + 6px); left: 50%;
       transform: translateX(-50%); z-index: 60;
@@ -285,6 +397,28 @@
       content: ""; position: absolute; top: 100%; left: 50%;
       transform: translateX(-50%);
       border: 5px solid transparent; border-top-color: var(--accent);
+    }
+
+    /* Auth / Login Gate Screen */
+    .auth-shell {
+      max-width: 440px;
+      margin: 28px auto;
+    }
+    .auth-input {
+      width: 100%; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--border);
+      background: var(--bg); color: var(--text); font-size: 15px; margin-bottom: 10px;
+    }
+    .auth-input:focus { outline: none; border-color: var(--accent); }
+    .auth-divider {
+      display: flex; align-items: center; gap: 10px; margin: 14px 0;
+      color: var(--muted); font-size: 12px; font-weight: 700;
+    }
+    .auth-divider::before, .auth-divider::after {
+      content: ""; flex: 1; height: 1px; background: var(--border);
+    }
+    .auth-error {
+      background: var(--red-bg); border: 1px solid var(--red); color: #fca5a5;
+      border-radius: 10px; padding: 9px 12px; font-size: 13px; margin-bottom: 12px;
     }
 
     .pool-choice-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
@@ -299,14 +433,19 @@
 <body>
   <div class="container">
     <header>
-      <div class="brand" onclick="goHome()">
+      <div class="brand" onclick="handleBrandClick()">
         <div class="brand-badge">한</div>
         <div>
           <h1>EPS-TOPIK Master</h1>
-          <small>Chapters 1–60 · Online & Offline</small>
+          <small>Chapters 1–60 · Multi-Device Sync</small>
         </div>
       </div>
       <div class="controls-row">
+        <div class="user-chip hidden" id="userStatusChip">
+          <span class="sync-dot" id="syncDot"></span>
+          <span id="userEmailLabel">Synced</span>
+          <button class="logout-mini-btn" id="logoutBtn" onclick="handleLogout()">Log Out</button>
+        </div>
         <div class="pill-group" id="langToggle">
           <button class="pill-btn" data-lang="en">EN</button>
           <button class="pill-btn" data-lang="np">नेपाली</button>
@@ -315,38 +454,80 @@
       </div>
     </header>
 
-    <!-- HOME VIEW -->
-    <section id="homeView">
-      <div class="top-actions-grid">
-        <div class="top-action-card" onclick="openPoolView('saved')">
-          <div class="top-action-num" id="topSavedCount">0</div>
-          <div class="top-action-title">★ Saved Words</div>
-          <div class="top-action-sub">View or Quiz</div>
-        </div>
-        <div class="top-action-card" onclick="startRandomPracticeQuiz()">
-          <div class="top-action-num">🎲</div>
-          <div class="top-action-title">Random Practice</div>
-          <div class="top-action-sub">All Loaded Ch</div>
-        </div>
-        <div class="top-action-card" onclick="openPoolView('mistakes')">
-          <div class="top-action-num" id="topMistakesCount">0</div>
-          <div class="top-action-title">Mistakes Pool</div>
-          <div class="top-action-sub">View or Quiz</div>
+    <!-- AUTH / LOGIN & SIGN-UP VIEW -->
+    <section id="authView" class="hidden">
+      <div class="auth-shell">
+        <div class="card">
+          <div style="text-align:center; margin-bottom:16px;">
+            <div class="brand-badge" style="margin:0 auto 10px; width:48px; height:48px; font-size:24px;">한</div>
+            <h2 style="margin:0 0 6px; font-size:22px;" id="authTitle">Sign In to EPS-TOPIK Master</h2>
+            <p style="margin:0; font-size:13px; color:var(--muted);">
+              Log in with the same account on your phone and laptop to sync saved words, mistakes, and progress.
+            </p>
+          </div>
+
+          <div class="auth-error hidden" id="authErrorBox"></div>
+
+          <button class="btn full" id="googleSignInBtn" onclick="signInWithGoogle()">
+            <span>G</span> Continue with Google
+          </button>
+
+          <div class="auth-divider">OR USE EMAIL</div>
+
+          <form id="emailAuthForm" onsubmit="submitEmailAuth(event)">
+            <input type="email" class="auth-input" id="authEmailInput" placeholder="Email address" required />
+            <input type="password" class="auth-input" id="authPassInput" placeholder="Password (min 6 characters)" minlength="6" required />
+            <button type="submit" class="btn full" id="emailSubmitBtn">Log In</button>
+          </form>
+
+          <div style="text-align:center; margin-top:12px; font-size:13px; color:var(--muted);">
+            <span id="authSwitchPrompt">Don't have an account?</span>
+            <a href="#" style="color:var(--accent); font-weight:700; text-decoration:none; margin-left:4px;" id="authSwitchLink" onclick="toggleAuthMode(event)">Create Account</a>
+          </div>
+
+          <div id="firebaseSetupNote" class="hidden" style="margin-top:16px; padding-top:14px; border-top:1px solid var(--border); font-size:12px; color:var(--muted);">
+            <div style="margin-bottom:8px; color:#fde047; font-weight:700;">Firebase Config Not Added Yet</div>
+            <div style="margin-bottom:10px;">Paste your <code>firebaseConfig</code> inside <code>index.html</code> to activate cloud accounts, or continue locally on this device for now:</div>
+            <button class="btn secondary full" onclick="enterLocalFallbackMode()">Continue on This Device</button>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="timer-bar" id="studyTimerBar">
-        <div>
-          <span style="color:var(--muted); font-weight:700;">⏱ Study Timer:</span>
-          <span class="timer-readout" id="timerDisplay">00:00</span>
-          <span style="font-size:11px; color:var(--muted); margin-left:6px;" id="timerSubLabel">Stopwatch</span>
+    <!-- HOME VIEW -->
+    <section id="homeView" class="hidden">
+      <div class="home-top-deck">
+        <div class="top-actions-grid">
+          <div class="top-action-card" onclick="openPoolView('saved')">
+            <div class="top-action-num" id="topSavedCount">0</div>
+            <div class="top-action-title">★ Saved Words</div>
+            <div class="top-action-sub">View or Quiz</div>
+          </div>
+          <div class="top-action-card" onclick="startRandomPracticeQuiz()">
+            <div class="top-action-num">🎲</div>
+            <div class="top-action-title">Random Practice</div>
+            <div class="top-action-sub">All Loaded Ch</div>
+          </div>
+          <div class="top-action-card" onclick="openPoolView('mistakes')">
+            <div class="top-action-num" id="topMistakesCount">0</div>
+            <div class="top-action-title">Mistakes Pool</div>
+            <div class="top-action-sub">View or Quiz</div>
+          </div>
         </div>
-        <div class="timer-controls">
-          <button class="timer-preset active" data-mins="0" onclick="setTimerGoal(0)">Stopwatch</button>
-          <button class="timer-preset" data-mins="30" onclick="setTimerGoal(30)">30m</button>
-          <button class="timer-preset" data-mins="60" onclick="setTimerGoal(60)">60m</button>
-          <button class="audio-btn" style="padding:5px 10px; font-size:12px;" id="timerToggleBtn" onclick="toggleTimer()">▶ Start</button>
-          <button class="stop-btn" style="padding:5px 9px; font-size:12px;" onclick="resetTimer()">↺</button>
+
+        <div class="timer-bar" id="studyTimerBar">
+          <div>
+            <span style="color:var(--muted); font-weight:700;">⏱ Study Timer:</span>
+            <span class="timer-readout" id="timerDisplay">00:00</span>
+            <span style="font-size:11px; color:var(--muted); margin-left:6px;" id="timerSubLabel">Stopwatch</span>
+          </div>
+          <div class="timer-controls">
+            <button class="timer-preset active" data-mins="0" onclick="setTimerGoal(0)">Stopwatch</button>
+            <button class="timer-preset" data-mins="30" onclick="setTimerGoal(30)">30m</button>
+            <button class="timer-preset" data-mins="60" onclick="setTimerGoal(60)">60m</button>
+            <button class="audio-btn" style="padding:5px 10px; font-size:12px;" id="timerToggleBtn" onclick="toggleTimer()">▶ Start</button>
+            <button class="stop-btn" style="padding:5px 9px; font-size:12px;" onclick="resetTimer()">↺</button>
+          </div>
         </div>
       </div>
 
@@ -384,52 +565,54 @@
           <button class="btn secondary" id="poolViewWordsBtn" onclick="togglePoolWordsList()">📖 View Words</button>
           <button class="btn" id="poolStartQuizBtn" onclick="startPoolQuiz()">📝 Take a Quiz</button>
         </div>
-        <div id="poolWordsContainer" class="hidden" style="border-top:1px solid var(--border); padding-top:8px;"></div>
+        <div id="poolWordsContainer" class="study-grid hidden" style="border-top:1px solid var(--border); padding-top:8px;"></div>
       </div>
     </section>
 
     <!-- CHAPTER SETUP VIEW -->
     <section id="setupView" class="hidden">
-      <div class="card">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-          <span class="ch-num" id="setupChNum">Chapter 1</span>
-          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
-        </div>
-        <h2 id="setupTitle" style="margin:6px 0 4px;"></h2>
-        <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
+      <div class="setup-shell">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <span class="ch-num" id="setupChNum">Chapter 1</span>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+          </div>
+          <h2 id="setupTitle" style="margin:6px 0 4px;"></h2>
+          <div id="setupSubtitle" style="color:var(--muted); font-size:14px; margin-bottom:16px;"></div>
 
-        <label style="font-size:13px; color:var(--muted); font-weight:700;">CHOOSE MODE</label>
-        <div class="mode-grid" id="modeGrid">
-          <div class="mode-card active" data-mode="reading" onclick="selectMode('reading')">
-            <div class="mode-icon">📖</div>
-            <div class="mode-title">Reading Quiz</div>
+          <label style="font-size:13px; color:var(--muted); font-weight:700;">CHOOSE MODE</label>
+          <div class="mode-grid" id="modeGrid">
+            <div class="mode-card active" data-mode="reading" onclick="selectMode('reading')">
+              <div class="mode-icon">📖</div>
+              <div class="mode-title">Reading Quiz</div>
+            </div>
+            <div class="mode-card" data-mode="listening" onclick="selectMode('listening')">
+              <div class="mode-icon">🎧</div>
+              <div class="mode-title">Listening Quiz</div>
+            </div>
+            <div class="mode-card" data-mode="study" onclick="selectMode('study')">
+              <div class="mode-icon">📚</div>
+              <div class="mode-title">Word List</div>
+            </div>
+            <div class="mode-card" id="cultureModeCard" data-mode="culture" onclick="selectMode('culture')">
+              <div class="mode-icon">🇰🇷</div>
+              <div class="mode-title">문화 (Culture)</div>
+            </div>
           </div>
-          <div class="mode-card" data-mode="listening" onclick="selectMode('listening')">
-            <div class="mode-icon">🎧</div>
-            <div class="mode-title">Listening Quiz</div>
-          </div>
-          <div class="mode-card" data-mode="study" onclick="selectMode('study')">
-            <div class="mode-icon">📚</div>
-            <div class="mode-title">Word List</div>
-          </div>
-          <div class="mode-card" id="cultureModeCard" data-mode="culture" onclick="selectMode('culture')">
-            <div class="mode-icon">🇰🇷</div>
-            <div class="mode-title">문화 (Culture)</div>
-          </div>
-        </div>
 
-        <div id="quizOptionsWrap">
-          <label style="font-size:13px; color:var(--muted); font-weight:700;">WORDS PER ROUND</label>
-          <div class="pill-group" style="display:flex; margin:8px 0 12px;" id="roundSizeGroup">
-            <button class="pill-btn" style="flex:1" data-size="15">15</button>
-            <button class="pill-btn active" style="flex:1" data-size="25">25</button>
-            <button class="pill-btn" style="flex:1" data-size="50">50</button>
-            <button class="pill-btn" style="flex:1" data-size="999">All</button>
+          <div id="quizOptionsWrap">
+            <label style="font-size:13px; color:var(--muted); font-weight:700;">WORDS PER ROUND</label>
+            <div class="pill-group" style="display:flex; margin:8px 0 12px;" id="roundSizeGroup">
+              <button class="pill-btn" style="flex:1" data-size="15">15</button>
+              <button class="pill-btn active" style="flex:1" data-size="25">25</button>
+              <button class="pill-btn" style="flex:1" data-size="50">50</button>
+              <button class="pill-btn" style="flex:1" data-size="999">All</button>
+            </div>
+            <div style="font-size:13px; color:var(--muted); margin-bottom:16px;" id="mixNotice"></div>
           </div>
-          <div style="font-size:13px; color:var(--muted); margin-bottom:16px;" id="mixNotice"></div>
-        </div>
 
-        <button class="btn full" onclick="launchSession()">Start Now</button>
+          <button class="btn full" onclick="launchSession()">Start Now</button>
+        </div>
       </div>
     </section>
 
@@ -441,7 +624,7 @@
           <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openChapterSetup(currentChapterMeta)">← Back</button>
         </div>
         <input type="text" class="search-input" id="studySearch" placeholder="Search Korean, English, or Nepali..." oninput="renderStudyList()" />
-        <div id="studyListContainer"></div>
+        <div id="studyListContainer" class="study-grid"></div>
       </div>
     </section>
 
@@ -462,7 +645,7 @@
           </div>
         </div>
         <div style="font-size:12px; color:var(--muted); margin-bottom:12px;">
-          Pure Korean text from the textbook. Tap any word for meaning &amp; ★ bookmark.
+          Pure Korean text from the textbook. Tap any word for Nepali + English meaning &amp; ★ bookmark.
         </div>
         <h3 class="culture-title-ko" id="cultureHeadingKo"></h3>
         <div id="cultureBodyContainer"></div>
@@ -480,32 +663,35 @@
         <div class="progress-fill" id="quizProgress"></div>
       </div>
 
-      <div class="word-stage">
-        <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
-        <div class="ko-word-wrap" id="quizWordWrap">
-          <div class="ko-word" id="koPrompt" onclick="toggleStarOnlyBubble(event, 'quizWordWrap', currentQuizWordObj())">한국</div>
-        </div>
-        <div class="audio-row" style="flex-wrap:wrap;">
-          <div class="speed-mini-group" aria-label="Quiz audio speed">
-            <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
-            <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
-            <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+      <div class="quiz-layout">
+        <div class="word-stage">
+          <span class="review-tag hidden" id="reviewTag">🔁 Past Mistake</span>
+          <div class="ko-word-wrap" id="quizWordWrap">
+            <div class="ko-word" id="koPrompt" onclick="toggleStarOnlyBubble(event, 'quizWordWrap', currentQuizWordObj())">한국</div>
           </div>
-          <button class="audio-btn" id="quizListenBtn" onclick="speakCurrent()">🔊 Listen</button>
-          <button class="stop-btn" onclick="requestStopAudio()">⏹ Stop</button>
+          <div class="audio-row" style="flex-wrap:wrap;">
+            <div class="speed-mini-group" aria-label="Quiz audio speed">
+              <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
+              <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
+              <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+            </div>
+            <button class="audio-btn" id="quizListenBtn" onclick="speakCurrent()">🔊 Listen</button>
+            <button class="stop-btn" onclick="requestStopAudio()">⏹ Stop</button>
+          </div>
         </div>
-      </div>
 
-      <div class="options" id="optionsContainer"></div>
-
-      <div style="margin-top:16px;">
-        <button class="btn full hidden" id="nextBtn" onclick="nextQuestion()">Next Word →</button>
+        <div>
+          <div class="options" id="optionsContainer"></div>
+          <div style="margin-top:14px;">
+            <button class="btn full hidden" id="nextBtn" onclick="nextQuestion()">Next Word →</button>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- RESULTS VIEW -->
     <section id="resultsView" class="hidden">
-      <div class="card" style="text-align:center;">
+      <div class="card" style="text-align:center; max-width:680px; margin:0 auto 16px;">
         <h2 style="margin:0 0 6px;">Round Complete!</h2>
         <div style="font-size:42px; font-weight:800; color:var(--accent);" id="resScore">0 / 0</div>
         <div style="color:var(--muted); margin-bottom:16px;" id="resSub"></div>
@@ -520,19 +706,45 @@
         <p style="margin:0 0 12px; font-size:13px; color:var(--muted);">
           Saved automatically in your Mistakes Pool.
         </p>
-        <div id="wrongListContainer"></div>
+        <div id="wrongListContainer" class="study-grid"></div>
       </div>
     </section>
   </div>
 
+  <!-- Firebase Compat SDKs for Multi-Device Login & Cloud Sync -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
   <script>
+    // =========================================================================
+    // PASTE YOUR FIREBASE CONFIG OBJECT BELOW TO ACTIVATE MULTI-DEVICE ACCOUNTS
+    // =========================================================================
+    const FIREBASE_CONFIG = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "YOUR_PROJECT.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_PROJECT.appspot.com",
+      messagingSenderId: "YOUR_SENDER_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    const isFirebaseConfigured = !!(FIREBASE_CONFIG.apiKey && !FIREBASE_CONFIG.apiKey.startsWith("YOUR_"));
+    let fbAuth = null;
+    let fbDb = null;
+    let currentUser = null;
+    let unsubscribeSnapshot = null;
+    let isSignUpMode = false;
+    let localModeBypass = false;
+
     const STORAGE_KEY = 'eps_topik_master_v2';
     let state = {
       lang: 'both',
       speed: 0.65,
-      savedWords: {}, // { "한국": { ko, en, np, ch } }
-      mistakes: {},   // { "한국": { ko, en, np, ch, streak: 0 } }
-      lastChapterId: null
+      savedWords: {},
+      mistakes: {},
+      lastChapterId: null,
+      updatedAt: 0
     };
 
     let activeAudio = null;
@@ -560,8 +772,8 @@
     let quizScore = 0;
     let sessionWrong = [];
     let answered = false;
-    let lastQuizKind = 'chapter'; // 'chapter' | 'random' | 'saved' | 'mistakes'
-    let activePoolType = 'saved'; // 'saved' | 'mistakes'
+    let lastQuizKind = 'chapter';
+    let activePoolType = 'saved';
 
     function loadState() {
       try {
@@ -571,9 +783,150 @@
       state.savedWords = state.savedWords || {};
       state.mistakes = state.mistakes || {};
     }
-    function saveState() {
+
+    function saveState(skipCloud) {
+      state.updatedAt = Date.now();
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       updateTopCounts();
+      if (!skipCloud && currentUser && fbDb) {
+        syncStateToCloud();
+      }
+    }
+
+    async function syncStateToCloud() {
+      if (!currentUser || !fbDb) return;
+      const dot = document.getElementById('syncDot');
+      try {
+        await fbDb.collection('users').doc(currentUser.uid).set({
+          lang: state.lang,
+          speed: state.speed,
+          savedWords: state.savedWords,
+          mistakes: state.mistakes,
+          lastChapterId: state.lastChapterId,
+          updatedAt: state.updatedAt,
+          email: currentUser.email || ''
+        }, { merge: true });
+        if (dot) dot.classList.remove('offline');
+      } catch (e) {
+        if (dot) dot.classList.add('offline');
+      }
+    }
+
+    function mergeCloudState(cloudData) {
+      if (!cloudData) return;
+      // Merge savedWords and mistakes so progress from multiple devices never gets lost
+      state.savedWords = Object.assign({}, state.savedWords, cloudData.savedWords || {});
+      state.mistakes = Object.assign({}, state.mistakes, cloudData.mistakes || {});
+      if (cloudData.lastChapterId) state.lastChapterId = cloudData.lastChapterId;
+      if (cloudData.lang) state.lang = cloudData.lang;
+      if (cloudData.speed) state.speed = cloudData.speed;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      updateLangButtons();
+      updateTopCounts();
+      renderLastChapterCard();
+    }
+
+    function startCloudListener(uid) {
+      if (!fbDb) return;
+      if (unsubscribeSnapshot) unsubscribeSnapshot();
+      unsubscribeSnapshot = fbDb.collection('users').doc(uid).onSnapshot((doc) => {
+        if (doc.exists) {
+          const data = doc.data();
+          if ((data.updatedAt || 0) > (state.updatedAt || 0)) {
+            mergeCloudState(data);
+          }
+        } else {
+          // First login on new account: push any existing local words up to cloud
+          syncStateToCloud();
+        }
+      });
+    }
+
+    // Auth UI Handlers
+    function toggleAuthMode(ev) {
+      if (ev) ev.preventDefault();
+      isSignUpMode = !isSignUpMode;
+      document.getElementById('authTitle').textContent = isSignUpMode ? 'Create Your Account' : 'Sign In to EPS-TOPIK Master';
+      document.getElementById('emailSubmitBtn').textContent = isSignUpMode ? 'Sign Up' : 'Log In';
+      document.getElementById('authSwitchPrompt').textContent = isSignUpMode ? 'Already have an account?' : "Don't have an account?";
+      document.getElementById('authSwitchLink').textContent = isSignUpMode ? 'Log In' : 'Create Account';
+      hideAuthError();
+    }
+
+    function showAuthError(msg) {
+      const box = document.getElementById('authErrorBox');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+    }
+    function hideAuthError() {
+      const box = document.getElementById('authErrorBox');
+      box.classList.add('hidden');
+    }
+
+    async function signInWithGoogle() {
+      hideAuthError();
+      if (!isFirebaseConfigured || !fbAuth) {
+        showAuthError('Please paste your Firebase config in index.html first.');
+        return;
+      }
+      try {
+        const provider = new firebase.auth.GoogleAuthProvider();
+        await fbAuth.signInWithPopup(provider);
+      } catch (err) {
+        showAuthError(err.message || 'Google sign-in failed.');
+      }
+    }
+
+    async function submitEmailAuth(ev) {
+      ev.preventDefault();
+      hideAuthError();
+      if (!isFirebaseConfigured || !fbAuth) {
+        showAuthError('Please paste your Firebase config in index.html first.');
+        return;
+      }
+      const email = document.getElementById('authEmailInput').value.trim();
+      const pass = document.getElementById('authPassInput').value;
+      try {
+        if (isSignUpMode) {
+          await fbAuth.createUserWithEmailAndPassword(email, pass);
+        } else {
+          await fbAuth.signInWithEmailAndPassword(email, pass);
+        }
+      } catch (err) {
+        showAuthError(err.message || 'Authentication failed.');
+      }
+    }
+
+    async function handleLogout() {
+      if (unsubscribeSnapshot) {
+        unsubscribeSnapshot();
+        unsubscribeSnapshot = null;
+      }
+      if (fbAuth && currentUser) {
+        await fbAuth.signOut();
+      }
+      currentUser = null;
+      localModeBypass = false;
+      document.getElementById('userStatusChip').classList.add('hidden');
+      showView('authView');
+    }
+
+    function enterLocalFallbackMode() {
+      localModeBypass = true;
+      const chip = document.getElementById('userStatusChip');
+      chip.classList.remove('hidden');
+      document.getElementById('syncDot').classList.add('offline');
+      document.getElementById('userEmailLabel').textContent = 'Local Device';
+      document.getElementById('logoutBtn').textContent = 'Sign In';
+      goHome();
+    }
+
+    function handleBrandClick() {
+      if (isFirebaseConfigured && !currentUser && !localModeBypass) {
+        showView('authView');
+        return;
+      }
+      goHome();
     }
 
     function updateTopCounts() {
@@ -762,13 +1115,17 @@
     function showView(id) {
       requestStopAudio();
       closeAllBubbles();
-      ['homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
+      ['authView', 'homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
         document.getElementById(v).classList.toggle('hidden', v !== id);
       });
       window.scrollTo(0, 0);
     }
 
     function goHome() {
+      if (isFirebaseConfigured && !currentUser && !localModeBypass) {
+        showView('authView');
+        return;
+      }
       updateTopCounts();
       updateTimerDisplay();
       renderLastChapterCard();
@@ -841,7 +1198,6 @@
           state.lastChapterId = meta.id;
           saveState();
         }
-        // Load separate 문화 file from data/culture/chXX.json
         currentChapterCulture = await fetchCultureFile(meta.id);
         buildCultureLookup();
         openChapterSetup(meta);
@@ -933,7 +1289,7 @@
         box.innerHTML = '<div style="padding:14px 4px; color:var(--muted); font-size:14px;">No words here yet.</div>';
         return;
       }
-      box.innerHTML = items.map((w, i) => {
+      box.innerHTML = items.map((w) => {
         const m = formatMeaning(w);
         const enc = encodeURIComponent(JSON.stringify(w));
         const rightAction = isSaved
@@ -987,7 +1343,6 @@
       renderQuestion();
     }
 
-    // Cross-chapter Random Practice Quiz
     async function startRandomPracticeQuiz() {
       const avail = chaptersData.filter(c => c.available && c.file);
       if (!avail.length) {
@@ -1028,7 +1383,7 @@
       renderQuestion();
     }
 
-    // Culture (문화) pure Korean + meaning & star bubble
+    // Culture (문화) pure Korean + live Nepali & English translator
     function normalizeKoWord(tok) {
       return tok.replace(/[.,!?"'“”‘’()\[\]…·:‘’]/g, '').trim();
     }
@@ -1212,7 +1567,7 @@
       renderBubbleContent(npLine, enLine);
     }
 
-    // Audio engine: Device Korean voice first -> external fallback; finish current word then stop; active Listen highlight
+    // Audio engine
     window.addEventListener('pagehide', hardStopAudio);
     window.addEventListener('beforeunload', hardStopAudio);
     window.addEventListener('popstate', requestStopAudio);
@@ -1251,7 +1606,6 @@
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     }
 
-    // Finishes current word cleanly, then halts queue & clears highlight
     function requestStopAudio() {
       stopRequested = true;
       speechCancelToken++;
@@ -1414,7 +1768,7 @@
         speakText(item.ko);
       } else {
         promptEl.textContent = item.ko;
-        promptEl.style.fontSize = '36px';
+        promptEl.style.fontSize = '';
       }
 
       const pool = currentChapterWords.length >= 4 ? currentChapterWords : [...currentChapterWords, ...Object.values(state.mistakes), ...Object.values(state.savedWords)];
@@ -1441,7 +1795,7 @@
       if (selectedMode === 'listening') {
         const promptEl = document.getElementById('koPrompt');
         promptEl.textContent = item.ko;
-        promptEl.style.fontSize = '36px';
+        promptEl.style.fontSize = '';
       }
 
       document.querySelectorAll('#optionsContainer .opt-btn').forEach(b => {
@@ -1575,14 +1929,37 @@
       } catch (e) {
         document.getElementById('chapterList').innerHTML =
           '<div class="card">Upload this folder to GitHub Pages to load chapters online!</div>';
-        return;
       }
       if ('speechSynthesis' in window) {
         window.speechSynthesis.getVoices();
         window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
       }
       updateTimerDisplay();
-      goHome();
+
+      if (isFirebaseConfigured && typeof firebase !== 'undefined') {
+        firebase.initializeApp(FIREBASE_CONFIG);
+        fbAuth = firebase.auth();
+        fbDb = firebase.firestore();
+        fbAuth.onAuthStateChanged((user) => {
+          currentUser = user;
+          const chip = document.getElementById('userStatusChip');
+          if (user) {
+            chip.classList.remove('hidden');
+            document.getElementById('syncDot').classList.remove('offline');
+            document.getElementById('userEmailLabel').textContent = user.email || user.displayName || 'Synced';
+            document.getElementById('logoutBtn').textContent = 'Log Out';
+            startCloudListener(user.uid);
+            goHome();
+          } else {
+            chip.classList.add('hidden');
+            showView('authView');
+          }
+        });
+      } else {
+        // Show login gate with setup note so you can paste your Firebase config when ready
+        document.getElementById('firebaseSetupNote').classList.remove('hidden');
+        showView('authView');
+      }
     }
     init();
   </script>
