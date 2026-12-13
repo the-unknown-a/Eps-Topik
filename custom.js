@@ -3,6 +3,7 @@
    1. Persistent Corner Study Timer across all screens
    2. Word List dual choice: "View All Words" vs "Listening Practice"
    3. Hands-free Auto-Pronouncing Listening Practice (3x Korean + Meaning + Auto-Next)
+   4. "Random" card with two options: "Random Quiz" vs "Random Listening" (Ch 1–60)
    ========================================================================== */
 
 (function () {
@@ -84,6 +85,7 @@
   let vListenPlaying = false;
   let vListenToken = 0;
   let vListenShuffle = false;
+  let vListenSource = 'chapter'; // 'chapter' | 'random'
 
   function ensureVocabListenView() {
     let sec = document.getElementById('vocabListenView');
@@ -157,7 +159,6 @@
 
   function speakMeaningEnglishOrNepali(wordObj, rate) {
     return new Promise((resolve) => {
-      // Speak English meaning cleanly (or Nepali if EN-only is off and EN is empty)
       const textToSpeak = (wordObj.en || wordObj.np || '').replace(/\([^)]*\)/g, '').trim();
       if (!textToSpeak) return resolve();
 
@@ -178,7 +179,6 @@
           setTimeout(() => {
             if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
               clearTimeout(guard);
-              // Fallback to Google TTS audio if browser speechSynthesis didn't start
               const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=${wordObj.en ? 'en' : 'ne'}&client=tw-ob&q=${encodeURIComponent(textToSpeak)}`;
               const a = new Audio(url);
               a.onended = done;
@@ -194,7 +194,6 @@
   }
 
   function setRepDots(step) {
-    // step: 0 = none, 1 = 1st ko, 2 = 2nd ko, 3 = 3rd ko, 4 = all 3 done (meaning phase)
     [1, 2, 3].forEach(n => {
       const dot = document.getElementById('vDot' + n);
       if (!dot) return;
@@ -206,7 +205,10 @@
   function updateVListenCardUI(revealMeaning) {
     const w = vListenWords[vListenIdx];
     if (!w) return;
-    document.getElementById('vListenBadge').textContent = `Ch ${currentChapterMeta.id} · Listening Practice`;
+    const chNum = w.ch || (currentChapterMeta ? currentChapterMeta.id : 0);
+    document.getElementById('vListenBadge').textContent = vListenSource === 'random'
+      ? `🎲 Random${chNum ? ' · Ch ' + chNum : ''} · Listening`
+      : `Ch ${chNum} · Listening Practice`;
     document.getElementById('vListenCounter').textContent = `${vListenIdx + 1} / ${vListenWords.length}`;
     document.getElementById('vListenProgress').style.width = `${((vListenIdx + 1) / vListenWords.length) * 100}%`;
     document.getElementById('vListenKo').textContent = w.ko;
@@ -247,7 +249,6 @@
       updateVListenCardUI(false);
       setRepDots(0);
 
-      // Pronounce Korean word 3 times
       for (let rep = 1; rep <= 3; rep++) {
         if (!vListenPlaying || token !== vListenToken) return;
         setRepDots(rep);
@@ -259,7 +260,6 @@
 
       if (!vListenPlaying || token !== vListenToken) return;
 
-      // Reveal & pronounce meaning at the end
       setRepDots(4);
       updateVListenCardUI(true);
       document.getElementById('vListenStatus').textContent = `💡 Meaning`;
@@ -274,14 +274,22 @@
       if (vListenIdx + 1 < vListenWords.length) {
         vListenIdx++;
       } else {
-        // Completed full chapter list
         vListenPlaying = false;
-        document.getElementById('vListenStatus').textContent = '✅ Chapter Listening Complete!';
-        if (playBtn) playBtn.textContent = '↻ Replay Chapter';
+        document.getElementById('vListenStatus').textContent = vListenSource === 'random'
+          ? '✅ Random Listening Complete!'
+          : '✅ Chapter Listening Complete!';
+        if (playBtn) playBtn.textContent = '↻ Replay';
         vListenIdx = 0;
         break;
       }
     }
+  }
+
+  function hideAllMainViews() {
+    ['authView', 'homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView', 'randomChoiceView', 'vocabListenView'].forEach(v => {
+      const el = document.getElementById(v);
+      if (el) el.classList.add('hidden');
+    });
   }
 
   window.startVocabListeningPractice = function () {
@@ -289,16 +297,18 @@
       alert('No words loaded in this chapter.');
       return;
     }
+    vListenSource = 'chapter';
     ensureVocabListenView();
     if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
+    const shuffleBtn = document.getElementById('vListenShuffleBtn');
+    if (shuffleBtn) {
+      shuffleBtn.classList.remove('hidden');
+      shuffleBtn.textContent = vListenShuffle ? '🔀 Order: Shuffled' : '🔀 Order: List';
+    }
     vListenWords = vListenShuffle ? shuffle(currentChapterWords) : currentChapterWords.slice();
     vListenIdx = 0;
 
-    // Hide all standard views and show vocabListenView
-    ['authView', 'homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView'].forEach(v => {
-      const el = document.getElementById(v);
-      if (el) el.classList.add('hidden');
-    });
+    hideAllMainViews();
     document.getElementById('vocabListenView').classList.remove('hidden');
     window.scrollTo(0, 0);
 
@@ -335,6 +345,13 @@
     vListenShuffle = !vListenShuffle;
     const btn = document.getElementById('vListenShuffleBtn');
     if (btn) btn.textContent = vListenShuffle ? '🔀 Order: Shuffled' : '🔀 Order: List';
+    if (vListenSource === 'random') {
+      stopAnyPlayback();
+      vListenWords = shuffle(vListenWords);
+      vListenIdx = 0;
+      runVocabListenLoop();
+      return;
+    }
     if (currentChapterWords && currentChapterWords.length) {
       stopAnyPlayback();
       vListenWords = vListenShuffle ? shuffle(currentChapterWords) : currentChapterWords.slice();
@@ -350,7 +367,7 @@
       ko: w.ko,
       en: w.en,
       np: w.np,
-      ch: currentChapterMeta ? currentChapterMeta.id : 0
+      ch: w.ch || (currentChapterMeta ? currentChapterMeta.id : 0)
     });
     updateVListenCardUI(true);
   };
@@ -359,6 +376,10 @@
     stopAnyPlayback();
     const sec = document.getElementById('vocabListenView');
     if (sec) sec.classList.add('hidden');
+    if (vListenSource === 'random') {
+      openRandomChoiceView();
+      return;
+    }
     if (typeof openChapterSetup === 'function' && currentChapterMeta) {
       openChapterSetup(currentChapterMeta);
     } else if (typeof goHome === 'function') {
@@ -366,13 +387,14 @@
     }
   };
 
-  // Ensure showView also hides vocabListenView & stops its loop when navigating elsewhere
   if (typeof window.showView === 'function') {
     const origShowView = window.showView;
     window.showView = function (id) {
       stopAnyPlayback();
       const vSec = document.getElementById('vocabListenView');
       if (vSec) vSec.classList.add('hidden');
+      const rSec = document.getElementById('randomChoiceView');
+      if (rSec) rSec.classList.add('hidden');
       origShowView.apply(this, arguments);
     };
   }
@@ -411,7 +433,6 @@
     };
   }
 
-  // Also add a quick "🎧 Listening Practice" button inside the Word List header bar
   function injectWordListHeaderShortcut() {
     const studyView = document.getElementById('studyView');
     if (!studyView) return;
@@ -435,10 +456,135 @@
     btnWrap.appendChild(backBtn);
   }
 
-  // Initialize enhancements immediately (since custom.js loads at the end of <body>)
+  // --------------------------------------------------------------------------
+  // 4. "RANDOM" CARD: TWO OPTIONS ("RANDOM QUIZ" vs "RANDOM LISTENING", CH 1–60)
+  // --------------------------------------------------------------------------
+  function renameHomeRandomCard() {
+    const card = document.querySelector('.top-action-card[onclick*="startRandomPracticeQuiz"]');
+    if (!card) return;
+    const titleEl = card.querySelector('.top-action-title');
+    const subEl = card.querySelector('.top-action-sub');
+    if (titleEl) titleEl.textContent = 'Random';
+    if (subEl) subEl.textContent = 'Quiz or Listen';
+  }
+
+  function ensureRandomChoiceView() {
+    let sec = document.getElementById('randomChoiceView');
+    if (sec) return sec;
+    const container = document.querySelector('.container');
+    if (!container) return null;
+
+    sec = document.createElement('section');
+    sec.id = 'randomChoiceView';
+    sec.className = 'hidden';
+    sec.innerHTML = `
+      <div class="setup-shell">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+            <h2 style="margin:0; font-size:20px;">🎲 Random (Ch 1–60)</h2>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+          </div>
+          <div id="randomPoolSubtext" style="color:var(--muted); font-size:13px;">
+            Practice or listen to random words mixed across all loaded chapters (Ch 1–60).
+          </div>
+          <div class="pool-choice-row">
+            <button class="btn secondary" id="randomQuizChoiceBtn" onclick="launchRandomQuizDirect()">📝 Random Quiz</button>
+            <button class="btn" id="randomListenChoiceBtn" onclick="startRandomListeningPractice()">🎧 Random Listening</button>
+          </div>
+        </div>
+      </div>
+    `;
+    container.appendChild(sec);
+    return sec;
+  }
+
+  async function loadAllAvailableChapterWords() {
+    const avail = (typeof chaptersData !== 'undefined' ? chaptersData : []).filter(c => c.available && c.file && c.id >= 1 && c.id <= 60);
+    const pool = [];
+    for (const meta of avail) {
+      try {
+        const res = await fetch(`./${meta.file}?t=${Date.now()}`, { cache: 'no-store' });
+        if (res.ok) {
+          const d = await res.json();
+          (d.words || []).forEach(w => pool.push({ ...w, ch: meta.id }));
+        }
+      } catch (e) {}
+    }
+    return { pool, chapterCount: avail.length };
+  }
+
+  function openRandomChoiceView() {
+    ensureRandomChoiceView();
+    const availCount = (typeof chaptersData !== 'undefined' ? chaptersData : []).filter(c => c.available && c.file && c.id >= 1 && c.id <= 60).length;
+    const sub = document.getElementById('randomPoolSubtext');
+    if (sub) {
+      sub.textContent = availCount > 0
+        ? `Random words from ${availCount} loaded chapter${availCount === 1 ? '' : 's'} (Ch 1–60). Choose Random Quiz or hands-free Random Listening.`
+        : 'No chapters available yet.';
+    }
+    hideAllMainViews();
+    document.getElementById('randomChoiceView').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  }
+
+  const origStartRandomPracticeQuiz = window.startRandomPracticeQuiz;
+  window.startRandomPracticeQuiz = function () {
+    openRandomChoiceView();
+  };
+
+  window.launchRandomQuizDirect = function () {
+    if (typeof origStartRandomPracticeQuiz === 'function') {
+      origStartRandomPracticeQuiz();
+    }
+  };
+
+  window.startRandomListeningPractice = async function () {
+    const btn = document.getElementById('randomListenChoiceBtn');
+    const origText = btn ? btn.textContent : '🎧 Random Listening';
+    if (btn) {
+      btn.disabled = true;
+      btn.textContent = '⏳ Loading Ch 1–60...';
+    }
+    try {
+      const { pool } = await loadAllAvailableChapterWords();
+      if (!pool.length) {
+        alert('No words available across loaded chapters yet.');
+        return;
+      }
+      vListenSource = 'random';
+      vListenShuffle = true;
+      currentChapterMeta = { id: 0, ko: '랜덤 듣기', en: 'Random Listening', np: 'अनियमित सुनाइ' };
+      currentChapterWords = pool;
+
+      ensureVocabListenView();
+      if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
+      const shuffleBtn = document.getElementById('vListenShuffleBtn');
+      if (shuffleBtn) {
+        shuffleBtn.textContent = '🔀 Reshuffle';
+      }
+
+      vListenWords = shuffle(pool);
+      vListenIdx = 0;
+
+      hideAllMainViews();
+      document.getElementById('vocabListenView').classList.remove('hidden');
+      window.scrollTo(0, 0);
+
+      runVocabListenLoop();
+    } finally {
+      if (btn) {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    }
+  };
+
+  // Initialize enhancements immediately
   ensureCornerTimerPill();
   syncCornerTimer();
   ensureVocabListenView();
+  ensureRandomChoiceView();
+  renameHomeRandomCard();
   updateSetupActionButtons();
   injectWordListHeaderShortcut();
 })();
