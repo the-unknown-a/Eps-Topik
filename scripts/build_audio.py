@@ -42,7 +42,7 @@ def word_hash(text: str) -> str:
 
 def split_sentences(paragraph: str) -> list[str]:
     # Matches exact sentence splitting logic used in index.html renderCultureView
-    parts = re.findall(r"[^.!?]+[.!?]+["”’']?|[^.!?]+$", paragraph)
+        parts = re.findall(r'[^.!?]+[.!?]+[\"\u201d\u2019\']?|[^.!?]+$', paragraph)
     return [p.strip() for p in parts if p and p.strip()]
 
 
