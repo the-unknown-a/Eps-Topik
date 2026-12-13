@@ -4,9 +4,229 @@
    2. Word List dual choice: "View All Words" vs "Listening Practice"
    3. Hands-free Auto-Pronouncing Listening Practice (3x Korean + Meaning + Auto-Next)
    4. "Random" card with two options: "Random Quiz" vs "Random Listening" (Ch 1–60)
+   5. Natural Female Neural Voice (ko-KR-SunHiNeural) via repo MP3s + Full-Sentence
+      문화 (Culture) playback + automatic live fallback for brand-new words
    ========================================================================== */
 
 (function () {
+  // --------------------------------------------------------------------------
+  // 0. NATURAL FEMALE NEURAL AUDIO ENGINE (REPO MP3 + FULL-SENTENCE FLOW + FALLBACK)
+  // --------------------------------------------------------------------------
+  let audioManifest = null;
+  let manifestPromise = null;
+  let repoActiveAudio = null;
+  let repoActiveResolve = null;
+
+  function cleanKoForAudio(text) {
+    if (!text) return '';
+    return String(text).replace(/\s*\([^)]*\)/g, '').trim() || String(text).trim();
+  }
+
+  function loadAudioManifest() {
+    if (audioManifest) return Promise.resolve(audioManifest);
+    if (manifestPromise) return manifestPromise;
+    manifestPromise = fetch('./audio/manifest.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(res => (res.ok ? res.json() : null))
+      .then(data => {
+        audioManifest = data || { words: {}, culture: {} };
+        return audioManifest;
+      })
+      .catch(() => {
+        audioManifest = { words: {}, culture: {} };
+        return audioManifest;
+      });
+    return manifestPromise;
+  }
+
+  // Kick off manifest fetch right away on page load
+  loadAudioManifest();
+
+  function stopRepoAudio() {
+    if (repoActiveAudio) {
+      try {
+        repoActiveAudio.onended = null;
+        repoActiveAudio.onerror = null;
+        repoActiveAudio.pause();
+        repoActiveAudio.removeAttribute('src');
+        repoActiveAudio.load();
+      } catch (e) {}
+      repoActiveAudio = null;
+    }
+    if (repoActiveResolve) {
+      try { repoActiveResolve(false); } catch (e) {}
+      repoActiveResolve = null;
+    }
+  }
+
+  function playRepoMp3(relUrl, rate) {
+    return new Promise((resolve) => {
+      if (window.stopRequested) return resolve(false);
+      stopRepoAudio();
+      repoActiveResolve = resolve;
+
+      try {
+        const audio = new Audio('./' + relUrl.replace(/^\.\//, ''));
+        // Map UI speeds (0.5x, 0.65x, 0.8x) gently so natural neural audio isn't overly dragged
+        const effectiveRate = rate <= 0.5 ? 0.72 : (rate <= 0.65 ? 0.88 : 1.0);
+        audio.defaultPlaybackRate = effectiveRate;
+        audio.playbackRate = effectiveRate;
+        audio.onloadedmetadata = () => { audio.playbackRate = effectiveRate; };
+        audio.onplaying = () => { audio.playbackRate = effectiveRate; };
+        audio.onended = () => {
+          repoActiveAudio = null;
+          repoActiveResolve = null;
+          resolve(true);
+        };
+        audio.onerror = () => {
+          repoActiveAudio = null;
+          repoActiveResolve = null;
+          resolve(false);
+        };
+        repoActiveAudio = audio;
+        const p = audio.play();
+        if (p !== undefined) {
+          p.catch(() => {
+            repoActiveAudio = null;
+            repoActiveResolve = null;
+            resolve(false);
+          });
+        }
+      } catch (e) {
+        repoActiveResolve = null;
+        resolve(false);
+      }
+    });
+  }
+
+  // Wrap hardStopAudio & requestStopAudio so repo MP3s also stop immediately
+  if (typeof window.hardStopAudio === 'function') {
+    const origHardStopAudio = window.hardStopAudio;
+    window.hardStopAudio = function () {
+      stopRepoAudio();
+      origHardStopAudio.apply(this, arguments);
+    };
+  }
+  if (typeof window.requestStopAudio === 'function') {
+    const origRequestStopAudio = window.requestStopAudio;
+    window.requestStopAudio = function () {
+      stopRepoAudio();
+      origRequestStopAudio.apply(this, arguments);
+    };
+  }
+
+  // Override speakWordWithFallback: try repo female neural MP3 first, fallback to live TTS
+  const origSpeakWordWithFallback = window.speakWordWithFallback;
+  window.speakWordWithFallback = async function (word, rate) {
+    const cleanWord = cleanKoForAudio(word);
+    if (!cleanWord) return;
+    const effectiveRate = rate || (typeof state !== 'undefined' && state.speed) || 0.65;
+
+    const manifest = await loadAudioManifest();
+    const relPath = manifest && manifest.words && manifest.words[cleanWord];
+    if (relPath && !window.stopRequested) {
+      const ok = await playRepoMp3(relPath, effectiveRate);
+      if (ok) return;
+    }
+
+    if (!window.stopRequested && typeof origSpeakWordWithFallback === 'function') {
+      await origSpeakWordWithFallback(cleanWord, effectiveRate);
+    }
+  };
+
+  // Speak a full Korean sentence smoothly (used for 문화 Culture passages)
+  async function speakFullKoreanSentence(sentenceText, cultureKey, rate) {
+    const cleanSent = String(sentenceText || '').trim();
+    if (!cleanSent) return;
+
+    const manifest = await loadAudioManifest();
+    const relPath = cultureKey && manifest && manifest.culture && manifest.culture[cultureKey];
+    if (relPath && !window.stopRequested) {
+      const ok = await playRepoMp3(relPath, rate);
+      if (ok) return;
+    }
+
+    // Smooth full-sentence fallback (never chops into isolated words!)
+    if (window.stopRequested) return;
+    if ('speechSynthesis' in window) {
+      const koVoice = (typeof getKoreanDeviceVoice === 'function') ? getKoreanDeviceVoice() : null;
+      if (koVoice) {
+        const spoke = await new Promise((resolve) => {
+          try {
+            let settled = false;
+            const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
+            const u = new SpeechSynthesisUtterance(cleanSent);
+            u.lang = 'ko-KR';
+            u.voice = koVoice;
+            u.rate = rate <= 0.5 ? 0.72 : (rate <= 0.65 ? 0.86 : 0.98);
+            const guard = setTimeout(() => done(false), 18000);
+            u.onend = () => { clearTimeout(guard); done(true); };
+            u.onerror = () => { clearTimeout(guard); done(false); };
+            window.speechSynthesis.speak(u);
+            setTimeout(() => {
+              if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
+                clearTimeout(guard);
+                done(false);
+              }
+            }, 900);
+          } catch (e) {
+            resolve(false);
+          }
+        });
+        if (spoke) return;
+      }
+    }
+
+    // External Google TTS full-sentence fallback (split only if > 180 chars)
+    if (window.stopRequested) return;
+    const chunks = cleanSent.length <= 180
+      ? [cleanSent]
+      : (cleanSent.match(/[^,]+,?|[^,]+$/g) || [cleanSent]);
+    for (const chunk of chunks) {
+      if (window.stopRequested) break;
+      const trimmed = chunk.trim();
+      if (!trimmed) continue;
+      if (typeof playExternalFallbackWord === 'function') {
+        await playExternalFallbackWord(trimmed, rate <= 0.5 ? 0.75 : (rate <= 0.65 ? 0.88 : 1.0));
+      }
+    }
+  }
+
+  // Override speakCulturePassage so 문화 reads full sentences naturally with smooth flow!
+  window.speakCulturePassage = async function (overrideRate) {
+    if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
+    if (typeof hardStopAudio === 'function') hardStopAudio();
+    window.stopRequested = false;
+    const token = ++window.speechCancelToken;
+    const rate = overrideRate || (typeof state !== 'undefined' && state.speed) || 0.65;
+    if (typeof setListenHighlight === 'function') setListenHighlight(true);
+
+    const chPad = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta && currentChapterMeta.id)
+      ? 'ch' + String(currentChapterMeta.id).padStart(2, '0')
+      : '';
+
+    for (let i = 0; i < cultureSentencesList.length; i++) {
+      if (window.stopRequested || token !== window.speechCancelToken) break;
+      const item = cultureSentencesList[i];
+      document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+      const el = document.getElementById(item.id);
+      if (el) {
+        el.classList.add('speaking-now');
+        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+
+      const cultureKey = chPad ? `${chPad}_s${String(i).padStart(2, '0')}` : '';
+      await speakFullKoreanSentence(item.text, cultureKey, rate);
+
+      if (window.stopRequested || token !== window.speechCancelToken) break;
+      if (typeof waitMs === 'function') await waitMs(480);
+    }
+
+    document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+    if (token === window.speechCancelToken && typeof setListenHighlight === 'function') {
+      setListenHighlight(false);
+    }
+  };
+
   // --------------------------------------------------------------------------
   // 1. PERSISTENT FLOATING CORNER TIMER
   // --------------------------------------------------------------------------
