@@ -42,7 +42,7 @@ def word_hash(text: str) -> str:
 
 def split_sentences(paragraph: str) -> list[str]:
     # Matches exact sentence splitting logic used in index.html renderCultureView
-        parts = re.findall(r'[^.!?]+[.!?]+[\"\u201d\u2019\']?|[^.!?]+$', paragraph)
+    parts = re.findall(r'[^.!?]+[.!?]+[\"\u201d\u2019\']?|[^.!?]+$', paragraph)
     return [p.strip() for p in parts if p and p.strip()]
 
 
@@ -56,7 +56,7 @@ async def synthesize_one(sem: asyncio.Semaphore, text: str, out_path: Path, retr
     async with sem:
         for attempt in range(1, retries + 1):
             try:
-                communicate = edge_tts.Communicate(text=text, voice=VOICE)
+                communicate = edge_tts.Communicate(text=text, voice=VOICE, rate="-8%")
                 await communicate.save(str(tmp_path))
                 if tmp_path.exists() and tmp_path.stat().st_size > 250:
                     tmp_path.replace(out_path)
