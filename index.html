@@ -429,6 +429,7 @@
       background: var(--bg); color: var(--text); font-size: 15px; margin-bottom: 12px;
     }
   </style>
+  <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
   <div class="container">
@@ -715,12 +716,13 @@
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="./firebase-config.js"></script>
 
   <script>
     // =========================================================================
-    // PASTE YOUR FIREBASE CONFIG OBJECT BELOW TO ACTIVATE MULTI-DEVICE ACCOUNTS
+    // FIREBASE CONFIG: Loaded from ./firebase-config.js if present, or fallback
     // =========================================================================
-    const FIREBASE_CONFIG = {
+    const FIREBASE_CONFIG = window.FIREBASE_CONFIG || {
       apiKey: "YOUR_API_KEY",
       authDomain: "YOUR_PROJECT.firebaseapp.com",
       projectId: "YOUR_PROJECT_ID",
@@ -1963,5 +1965,6 @@
     }
     init();
   </script>
+  <script src="./custom.js"></script>
 </body>
 </html>

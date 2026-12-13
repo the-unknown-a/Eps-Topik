@@ -1,0 +1,171 @@
+/* ==========================================================================
+   EPS-TOPIK Master — External UI Overrides (style.css)
+   ========================================================================== */
+
+/* 1. Compact Floating Corner Study Timer */
+.corner-timer-pill {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(19, 17, 28, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(192, 132, 252, 0.55);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
+  border-radius: 999px;
+  padding: 7px 13px;
+  font-size: 13px;
+  color: #f8fafc;
+  transition: opacity 0.2s, transform 0.2s, border-color 0.2s;
+}
+.corner-timer-pill.paused {
+  border-color: #3f3f46;
+  opacity: 0.85;
+}
+.corner-timer-time {
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #c084fc;
+  letter-spacing: 0.4px;
+}
+.corner-timer-tag {
+  font-size: 10px;
+  font-weight: 700;
+  color: #a1a1aa;
+  text-transform: uppercase;
+}
+.corner-timer-btn {
+  background: #1f1b2e;
+  color: #f8fafc;
+  border: 1px solid #2a243d;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.corner-timer-btn:hover {
+  border-color: #c084fc;
+}
+
+/* 2. Two-Button Choice Row in Chapter Setup for Word List */
+.wordlist-dual-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 4px;
+}
+@media (max-width: 460px) {
+  .wordlist-dual-actions {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 3. Hands-Free Word Listening Practice Stage */
+.vlisten-shell {
+  max-width: 780px;
+  margin: 0 auto;
+}
+.vlisten-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.vlisten-stage {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 34px 20px 28px;
+  text-align: center;
+  margin: 14px 0 18px;
+  position: relative;
+  min-height: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.vlisten-rep-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.vlisten-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #27272a;
+  border: 1px solid #3f3f46;
+  transition: transform 0.15s, background 0.15s, box-shadow 0.15s;
+}
+.vlisten-dot.active {
+  background: #a855f7;
+  border-color: #e9d5ff;
+  transform: scale(1.25);
+  box-shadow: 0 0 10px rgba(168, 85, 247, 0.7);
+}
+.vlisten-dot.done {
+  background: #7e22ce;
+  border-color: #c084fc;
+}
+.vlisten-ko {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  line-height: 1.25;
+  margin: 4px 0 14px;
+  word-break: keep-all;
+}
+@media (min-width: 768px) {
+  .vlisten-ko {
+    font-size: 64px;
+  }
+}
+.vlisten-meaning-box {
+  min-height: 58px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: rgba(168, 85, 247, 0.1);
+  border: 1px solid rgba(192, 132, 252, 0.25);
+  transition: opacity 0.2s;
+}
+.vlisten-meaning-box.dimmed {
+  opacity: 0.32;
+}
+.vlisten-mean-main {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e9d5ff;
+}
+.vlisten-mean-sub {
+  font-size: 16px;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+.vlisten-status {
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.3px;
+}
+.vlisten-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
