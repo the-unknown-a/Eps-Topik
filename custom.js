@@ -59,9 +59,7 @@
     } catch (e) {}
   }
 
-  function stopRepoAudio() {
-    repoStopFlag = true;
-    culturePlayToken++;
+  function cleanupRepoAudioElement() {
     if (repoActiveAudio) {
       try {
         repoActiveAudio.onended = null;
@@ -77,6 +75,12 @@
     }
   }
 
+  function stopRepoAudio() {
+    repoStopFlag = true;
+    culturePlayToken++;
+    cleanupRepoAudioElement();
+  }
+
   function mapNaturalRate(uiSpeed) {
     // Keep neural voice in a clear, natural human learner cadence (never robotic/dragged)
     if (uiSpeed <= 0.5) return 0.80;
@@ -87,7 +91,7 @@
   function playRepoMp3(relUrl, rate) {
     return new Promise((resolve) => {
       if (isAudioStopped()) return resolve(false);
-      stopRepoAudio();
+      cleanupRepoAudioElement();
       repoActiveResolve = resolve;
 
       try {
