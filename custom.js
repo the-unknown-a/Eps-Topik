@@ -166,25 +166,69 @@
     }
   };
 
-  // Speak a full Korean sentence smoothly (used for 문화 Culture passages)
-  async function speakFullKoreanSentence(sentenceText, cultureKey, nextCultureKey, rate) {
-    const cleanSent = String(sentenceText || '').trim();
-    if (!cleanSent) return;
+  // Timeout-guarded external Google TTS fallback so a stalled stream never freezes playback
+  function playTimedExternalTts(text, rate) {
+    return new Promise((resolve) => {
+      if (isAudioStopped()) return resolve(false);
+      let settled = false;
+      let audio = null;
+      const done = (ok) => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(guard);
+        if (audio) {
+          try {
+            audio.onended = null;
+            audio.onerror = null;
+            audio.pause();
+          } catch (e) {}
+        }
+        resolve(ok);
+      };
 
-    const manifest = await loadAudioManifest();
-    // Preload the upcoming sentence immediately so transitions have zero gap
-    if (nextCultureKey && manifest && manifest.culture && manifest.culture[nextCultureKey]) {
-      preloadRepoMp3(manifest.culture[nextCultureKey]);
+      const maxMs = Math.min(20000, Math.max(4500, text.length * 160));
+      const guard = setTimeout(() => done(false), maxMs);
+
+      try {
+        const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(text)}`;
+        audio = new Audio(url);
+        audio.playbackRate = Math.min(1.05, Math.max(0.75, rate));
+        audio.onended = () => done(true);
+        audio.onerror = () => done(false);
+        const p = audio.play();
+        if (p !== undefined) p.catch(() => done(false));
+      } catch (e) {
+        done(false);
+      }
+    });
+  }
+
+  // Get all sorted culture MP3 paths for a chapter (e.g., ch02_s00.mp3, ch02_s01.mp3, ...)
+  function getChapterCultureMp3Paths(manifest, chId) {
+    if (!manifest || !manifest.culture || !chId) return [];
+    const prefix = 'ch' + String(chId).padStart(2, '0') + '_s';
+    return Object.keys(manifest.culture)
+      .filter(k => k.startsWith(prefix))
+      .sort()
+      .map(k => manifest.culture[k]);
+  }
+
+  // Speak a full Korean sentence smoothly (used for 문화 Culture passages)
+  async function speakFullKoreanSentence(sentenceText, directRelPath, nextRelPath, rate) {
+    const cleanSent = String(sentenceText || '').trim();
+    if (!cleanSent && !directRelPath) return;
+
+    if (nextRelPath) {
+      preloadRepoMp3(nextRelPath);
     }
 
-    const relPath = cultureKey && manifest && manifest.culture && manifest.culture[cultureKey];
-    if (relPath && !isAudioStopped()) {
-      const ok = await playRepoMp3(relPath, rate);
+    if (directRelPath && !isAudioStopped()) {
+      const ok = await playRepoMp3(directRelPath, rate);
       if (ok) return;
     }
 
-    // Smooth full-sentence fallback (never chops into isolated words!)
-    if (isAudioStopped()) return;
+    // Smooth full-sentence fallback if no repo MP3 exists for this chapter yet
+    if (isAudioStopped() || !cleanSent) return;
     if ('speechSynthesis' in window) {
       const koVoice = (typeof getKoreanDeviceVoice === 'function') ? getKoreanDeviceVoice() : null;
       if (koVoice) {
@@ -196,7 +240,7 @@
             u.lang = 'ko-KR';
             u.voice = koVoice;
             u.rate = mapNaturalRate(rate);
-            const guard = setTimeout(() => done(false), 18000);
+            const guard = setTimeout(() => done(false), Math.min(20000, Math.max(4500, cleanSent.length * 160)));
             u.onend = () => { clearTimeout(guard); done(true); };
             u.onerror = () => { clearTimeout(guard); done(false); };
             window.speechSynthesis.speak(u);
@@ -214,22 +258,20 @@
       }
     }
 
-    // External Google TTS full-sentence fallback (split only if > 180 chars)
+    // Timeout-guarded external TTS fallback (split into <= 160-char clauses)
     if (isAudioStopped()) return;
-    const chunks = cleanSent.length <= 180
+    const chunks = cleanSent.length <= 160
       ? [cleanSent]
       : (cleanSent.match(/[^,]+,?|[^,]+$/g) || [cleanSent]);
     for (const chunk of chunks) {
       if (isAudioStopped()) break;
       const trimmed = chunk.trim();
       if (!trimmed) continue;
-      if (typeof playExternalFallbackWord === 'function') {
-        await playExternalFallbackWord(trimmed, mapNaturalRate(rate));
-      }
+      await playTimedExternalTts(trimmed, mapNaturalRate(rate));
     }
   }
 
-  // Override speakCulturePassage so 문화 reads full sentences with natural, continuous human pacing
+  // Override speakCulturePassage so 문화 plays every chapter MP3 sequentially with smooth sentence highlights
   window.speakCulturePassage = async function (overrideRate) {
     if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
     if (typeof hardStopAudio === 'function') hardStopAudio();
@@ -241,28 +283,38 @@
     const rate = overrideRate || (typeof state !== 'undefined' && state.speed) || 0.65;
     if (typeof setListenHighlight === 'function') setListenHighlight(true);
 
-    const chPad = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta && currentChapterMeta.id)
-      ? 'ch' + String(currentChapterMeta.id).padStart(2, '0')
-      : '';
+    const manifest = await loadAudioManifest();
+    const chId = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta) ? currentChapterMeta.id : 0;
+    const chapterMp3s = getChapterCultureMp3Paths(manifest, chId);
 
-    for (let i = 0; i < cultureSentencesList.length; i++) {
+    // Drive the loop over whichever list has all tracks so no sentence is ever skipped or cut off
+    const totalSteps = Math.max(cultureSentencesList.length, chapterMp3s.length);
+
+    for (let i = 0; i < totalSteps; i++) {
       if (isAudioStopped() || token !== culturePlayToken) break;
-      const item = cultureSentencesList[i];
-      document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-      const el = document.getElementById(item.id);
-      if (el) {
-        el.classList.add('speaking-now');
-        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      // Map highlight cleanly even if sentence splitting counts differ slightly
+      const highlightIdx = cultureSentencesList.length > 0
+        ? Math.min(cultureSentencesList.length - 1, Math.floor((i / totalSteps) * cultureSentencesList.length))
+        : -1;
+      const item = highlightIdx >= 0 ? cultureSentencesList[highlightIdx] : null;
+
+      if (item) {
+        document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+        const el = document.getElementById(item.id);
+        if (el) {
+          el.classList.add('speaking-now');
+          el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
       }
 
-      const cultureKey = chPad ? `${chPad}_s${String(i).padStart(2, '0')}` : '';
-      const nextCultureKey = (chPad && i + 1 < cultureSentencesList.length)
-        ? `${chPad}_s${String(i + 1).padStart(2, '0')}`
-        : '';
-      await speakFullKoreanSentence(item.text, cultureKey, nextCultureKey, rate);
+      const directRelPath = chapterMp3s[i] || '';
+      const nextRelPath = chapterMp3s[i + 1] || '';
+      const fallbackText = (cultureSentencesList[i] && cultureSentencesList[i].text) || (item && item.text) || '';
+
+      await speakFullKoreanSentence(fallbackText, directRelPath, nextRelPath, rate);
 
       if (isAudioStopped() || token !== culturePlayToken) break;
-      // Short natural breath pause between sentences (180ms) instead of choppy stops
       if (typeof waitMs === 'function') await waitMs(180);
     }
 
