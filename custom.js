@@ -17,6 +17,12 @@
   let repoActiveAudio = null;
   let repoActiveResolve = null;
   let preloadedAudioMap = {};
+  let repoStopFlag = false;
+  let culturePlayToken = 0;
+
+  function isAudioStopped() {
+    return repoStopFlag || (typeof stopRequested !== 'undefined' && !!stopRequested);
+  }
 
   function cleanKoForAudio(text) {
     if (!text) return '';
@@ -54,6 +60,8 @@
   }
 
   function stopRepoAudio() {
+    repoStopFlag = true;
+    culturePlayToken++;
     if (repoActiveAudio) {
       try {
         repoActiveAudio.onended = null;
@@ -78,7 +86,7 @@
 
   function playRepoMp3(relUrl, rate) {
     return new Promise((resolve) => {
-      if (window.stopRequested) return resolve(false);
+      if (isAudioStopped()) return resolve(false);
       stopRepoAudio();
       repoActiveResolve = resolve;
 
@@ -137,18 +145,19 @@
   // Override speakWordWithFallback: try repo female neural MP3 first, fallback to live TTS
   const origSpeakWordWithFallback = window.speakWordWithFallback;
   window.speakWordWithFallback = async function (word, rate) {
+    repoStopFlag = false;
     const cleanWord = cleanKoForAudio(word);
     if (!cleanWord) return;
     const effectiveRate = rate || (typeof state !== 'undefined' && state.speed) || 0.65;
 
     const manifest = await loadAudioManifest();
     const relPath = manifest && manifest.words && manifest.words[cleanWord];
-    if (relPath && !window.stopRequested) {
+    if (relPath && !isAudioStopped()) {
       const ok = await playRepoMp3(relPath, effectiveRate);
       if (ok) return;
     }
 
-    if (!window.stopRequested && typeof origSpeakWordWithFallback === 'function') {
+    if (!isAudioStopped() && typeof origSpeakWordWithFallback === 'function') {
       await origSpeakWordWithFallback(cleanWord, effectiveRate);
     }
   };
@@ -165,13 +174,13 @@
     }
 
     const relPath = cultureKey && manifest && manifest.culture && manifest.culture[cultureKey];
-    if (relPath && !window.stopRequested) {
+    if (relPath && !isAudioStopped()) {
       const ok = await playRepoMp3(relPath, rate);
       if (ok) return;
     }
 
     // Smooth full-sentence fallback (never chops into isolated words!)
-    if (window.stopRequested) return;
+    if (isAudioStopped()) return;
     if ('speechSynthesis' in window) {
       const koVoice = (typeof getKoreanDeviceVoice === 'function') ? getKoreanDeviceVoice() : null;
       if (koVoice) {
@@ -202,12 +211,12 @@
     }
 
     // External Google TTS full-sentence fallback (split only if > 180 chars)
-    if (window.stopRequested) return;
+    if (isAudioStopped()) return;
     const chunks = cleanSent.length <= 180
       ? [cleanSent]
       : (cleanSent.match(/[^,]+,?|[^,]+$/g) || [cleanSent]);
     for (const chunk of chunks) {
-      if (window.stopRequested) break;
+      if (isAudioStopped()) break;
       const trimmed = chunk.trim();
       if (!trimmed) continue;
       if (typeof playExternalFallbackWord === 'function') {
@@ -220,8 +229,11 @@
   window.speakCulturePassage = async function (overrideRate) {
     if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
     if (typeof hardStopAudio === 'function') hardStopAudio();
-    window.stopRequested = false;
-    const token = ++window.speechCancelToken;
+    repoStopFlag = false;
+    if (typeof stopRequested !== 'undefined') {
+      try { stopRequested = false; } catch (e) {}
+    }
+    const token = ++culturePlayToken;
     const rate = overrideRate || (typeof state !== 'undefined' && state.speed) || 0.65;
     if (typeof setListenHighlight === 'function') setListenHighlight(true);
 
@@ -230,7 +242,7 @@
       : '';
 
     for (let i = 0; i < cultureSentencesList.length; i++) {
-      if (window.stopRequested || token !== window.speechCancelToken) break;
+      if (isAudioStopped() || token !== culturePlayToken) break;
       const item = cultureSentencesList[i];
       document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
       const el = document.getElementById(item.id);
@@ -245,13 +257,13 @@
         : '';
       await speakFullKoreanSentence(item.text, cultureKey, nextCultureKey, rate);
 
-      if (window.stopRequested || token !== window.speechCancelToken) break;
+      if (isAudioStopped() || token !== culturePlayToken) break;
       // Short natural breath pause between sentences (180ms) instead of choppy stops
       if (typeof waitMs === 'function') await waitMs(180);
     }
 
     document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-    if (token === window.speechCancelToken && typeof setListenHighlight === 'function') {
+    if (token === culturePlayToken && typeof setListenHighlight === 'function') {
       setListenHighlight(false);
     }
   };
@@ -484,7 +496,8 @@
   async function runVocabListenLoop() {
     if (!vListenWords.length) return;
     if (typeof hardStopAudio === 'function') hardStopAudio();
-    window.stopRequested = false;
+    repoStopFlag = false;
+    if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
     vListenPlaying = true;
     const token = ++vListenToken;
 
