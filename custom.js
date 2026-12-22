@@ -1,16 +1,100 @@
 /* ==========================================================================
-   EPS-TOPIK Master — External UI & Behavior Extensions (custom.js)
-   1. Persistent Corner Study Timer across all screens
-   2. Word List dual choice: "View All Words" vs "Listening Practice"
-   3. Hands-free Auto-Pronouncing Listening Practice (3x Korean + Meaning + Auto-Next)
-   4. "Random" card with two options: "Random Quiz" vs "Random Listening" (Ch 1–60)
-   5. Natural Female Neural Voice (ko-KR-SunHiNeural) via repo MP3s + Full-Sentence
-      문화 (Culture) playback + automatic live fallback for brand-new words
+   EPS-TOPIK Master — Complete Extended UI & Behavior (custom-v2.js)
+   Features:
+   1. Home Screen: Replace "Random" with "Vocabulary" Hub:
+      - All Words (Ch 1–60 with Verbs / Others split + verb-first phrase rule)
+      - Quiz (All Ch 1–60, Verbs only, or Others only)
+      - Listening Practice (with Repeat toggle; default = Change / Auto-Next)
+   2. Header Search Icon (🔍) — opens instant Global Search modal across Ch 1–60
+   3. My Own Words inside Saved Words (Bookmarks) — auto-translates via built-in
+      translator (Korean ↔ English/Nepali) and saves directly into state.savedWords
+   4. Resume Where You Left Off — remembers last index per chapter (Listening & Word List)
+      and asks "Start from Start" vs "Resume from Word X" when reopening
+   5. Natural Female Neural Audio (ko-KR-SunHiNeural) + Persistent Corner Timer
    ========================================================================== */
 
 (function () {
+  const PROGRESS_KEY = 'eps_topik_ch_progress_v1';
+  let chProgress = {};
+  try {
+    chProgress = JSON.parse(localStorage.getItem(PROGRESS_KEY) || '{}') || {};
+  } catch (e) {
+    chProgress = {};
+  }
+
+  function saveChProgress(chId, mode, idx) {
+    if (!chId || chId < 1) return;
+    if (!chProgress[chId]) chProgress[chId] = {};
+    chProgress[chId][mode] = Math.max(0, idx | 0);
+    chProgress[chId].updatedAt = Date.now();
+    try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(chProgress)); } catch (e) {}
+  }
+
+  function getChProgress(chId, mode) {
+    if (!chId || !chProgress[chId]) return 0;
+    return Math.max(0, chProgress[chId][mode] || 0);
+  }
+
+  function clearChProgress(chId, mode) {
+    if (!chId || !chProgress[chId]) return;
+    delete chProgress[chId][mode];
+    try { localStorage.setItem(PROGRESS_KEY, JSON.stringify(chProgress)); } catch (e) {}
+  }
+
   // --------------------------------------------------------------------------
-  // 0. NATURAL FEMALE NEURAL AUDIO ENGINE (REPO MP3 + PRELOADED CONTINUOUS FLOW)
+  // VERB vs OTHER CLASSIFIER (Multi-word phrases with a verb -> "verb")
+  // --------------------------------------------------------------------------
+  const VERB_END_RE = /(하다|되다|지다|시키다|받다|주다|나다|오다|가다|보다|먹다|마시다|자다|일어나다|입다|신다|쓰다|벗다|타다|내리다|걷다|뛰다|앉다|서다|눕다|닫다|열다|켜다|끄다|밀다|당기다|잡다|놓다|두다|넣다|빼다|꺼내다|올리다|담다|쌓다|묶다|풀다|조이다|깎다|자르다|뚫다|박다|갈다|닦다|쓸다|씻다|뿌리다|치다|불다|그치다|얼다|녹다|데우다|태우다|굽다|삶다|끓이다|볶다|튀기다|찌다|썰다|베다|따다|뽑다|캐다|심다|재다|세우다|깔다|파다|메우다|채우다|누르다|돌리다|흔들다|꺾다|부수다|고치다|만들다|찾다|배우다|가르치다|묻다|물어보다|알다|모르다|잊다|기억하다|살다|죽다|다치다|아프다|붓다|끼다|걸리다|넘어지다|떨어지다|부러지다|찢어지다|꼬이다|접히다|흐르다|새다|삐다|데다|숨쉬다|참다|맞다|틀리다|크다|작다|많다|적다|길다|짧다|넓다|좁다|높다|낮다|깊다|얕다|무겁다|가볍다|빠르다|느리다|맵다|달다|짜다|싱겁다|시다|덥다|춥다|따뜻하다|시원하다|차갑다|뜨겁다|좋다|나쁘다|예쁘다|귀엽다|멋있다|재미있다|맛있다|맛없다|어렵다|쉽다|바쁘다|한가하다|피곤하다|기쁘다|슬프다|즐겁다|심심하다|무섭다|다르다|같다|이다|아니다|있다|없다|계시다|주무시다|드시다|말씀하시다|편찮으시다|보내다|부치다|버리다|주워다|줍다|나르다|옮기다|실다|싣다|내다|기다리다|만나다|헤어지다|도와주다|드리다|뵙다|치우다|덮다|씌우다|감다|매다|풀다|잠그다|꽂다|떼다|대다|붙이다|지키다|어기다|막다|줄이다|늘리다|높이다|낮추다|살피다|다지다|고르다|비우다|정하다|떠나다|머무르다|묵다|지내다|쉬다|놀다|울다|웃다|화나다|남다|생기다|사라지다|오르다|떨어지다|줄다|늘다|이루다|맡기다|받치다|숙이다|굽히다|얹다|덜다|씹다|퉤|뱉다|피우다|위반하다|흔들리다|변하다|익다|붉다|시들다|썩다|살펴보다|다루다|휘다|깨지다|엉키다|젓다|펴다|바르다|칠하다|섞다|거두다|겪다|이끌다|따르다|믿다|아끼다|놀리다|부르다|추다|그리다|듣다|찍다|앓다|낳다|지나가다|찾아가다|건너가다|내려가다|내려오다|올라가다|올라오다|들어가다|들어오다|나가다|나오다|갈아타다|갈아입다|돌아가다|다녀오다|가져오다|가져가다|알아보다|끄다|키다)$/;
+
+  function classifyPos(wordObj) {
+    if (wordObj && (wordObj.pos === 'verb' || wordObj.pos === 'other')) {
+      return wordObj.pos;
+    }
+    const ko = String((wordObj && wordObj.ko) || '').replace(/\([^)]*\)/g, '').trim();
+    if (!ko) return 'other';
+    // Split on spaces/slashes and check if ANY token ends like a Korean verb/adjective
+    const parts = ko.split(/[\s/]+/).filter(Boolean);
+    for (const p of parts) {
+      if (VERB_END_RE.test(p)) return 'verb';
+    }
+    return 'other';
+  }
+
+  // --------------------------------------------------------------------------
+  // GLOBAL WORD CACHE (Ch 1–60 loaded once, instant search & Vocab Hub)
+  // --------------------------------------------------------------------------
+  let allWordsCache = null;
+  let allWordsPromise = null;
+
+  async function loadAllWordsCh1To60() {
+    if (allWordsCache && allWordsCache.length) return allWordsCache;
+    if (allWordsPromise) return allWordsPromise;
+    allWordsPromise = (async () => {
+      const avail = (typeof chaptersData !== 'undefined' ? chaptersData : [])
+        .filter(c => c.available && c.file && c.id >= 1 && c.id <= 60);
+      const fetches = avail.map(async (meta) => {
+        try {
+          const res = await fetch(`./${meta.file}?t=${Date.now()}`, { cache: 'no-store' });
+          if (!res.ok) return [];
+          const d = await res.json();
+          return (d.words || []).map(w => ({
+            ...w,
+            ch: meta.id,
+            pos: classifyPos(w)
+          }));
+        } catch (e) {
+          return [];
+        }
+      });
+      const chunks = await Promise.all(fetches);
+      allWordsCache = chunks.flat();
+      return allWordsCache;
+    })();
+    return allWordsPromise;
+  }
+
+  // --------------------------------------------------------------------------
+  // 0. NATURAL FEMALE NEURAL AUDIO ENGINE (REPO MP3 + PRELOADED)
   // --------------------------------------------------------------------------
   let audioManifest = null;
   let manifestPromise = null;
@@ -44,8 +128,6 @@
       });
     return manifestPromise;
   }
-
-  // Kick off manifest fetch right away on page load
   loadAudioManifest();
 
   function preloadRepoMp3(relUrl) {
@@ -82,7 +164,6 @@
   }
 
   function mapNaturalRate(uiSpeed) {
-    // Keep neural voice in a clear, natural human learner cadence (never robotic/dragged)
     if (uiSpeed <= 0.5) return 0.80;
     if (uiSpeed <= 0.65) return 0.92;
     return 1.02;
@@ -93,36 +174,20 @@
       if (isAudioStopped()) return resolve(false);
       cleanupRepoAudioElement();
       repoActiveResolve = resolve;
-
       try {
         const key = relUrl.replace(/^\.\//, '');
         const audio = preloadedAudioMap[key] || new Audio('./' + key);
-        delete preloadedAudioMap[key]; // consume preloaded instance
-
+        delete preloadedAudioMap[key];
         const effectiveRate = mapNaturalRate(rate);
         audio.defaultPlaybackRate = effectiveRate;
         audio.playbackRate = effectiveRate;
         audio.onloadedmetadata = () => { audio.playbackRate = effectiveRate; };
         audio.onplaying = () => { audio.playbackRate = effectiveRate; };
-        audio.onended = () => {
-          repoActiveAudio = null;
-          repoActiveResolve = null;
-          resolve(true);
-        };
-        audio.onerror = () => {
-          repoActiveAudio = null;
-          repoActiveResolve = null;
-          resolve(false);
-        };
+        audio.onended = () => { repoActiveAudio = null; repoActiveResolve = null; resolve(true); };
+        audio.onerror = () => { repoActiveAudio = null; repoActiveResolve = null; resolve(false); };
         repoActiveAudio = audio;
         const p = audio.play();
-        if (p !== undefined) {
-          p.catch(() => {
-            repoActiveAudio = null;
-            repoActiveResolve = null;
-            resolve(false);
-          });
-        }
+        if (p !== undefined) p.catch(() => { repoActiveAudio = null; repoActiveResolve = null; resolve(false); });
       } catch (e) {
         repoActiveResolve = null;
         resolve(false);
@@ -130,43 +195,38 @@
     });
   }
 
-  // Wrap hardStopAudio & requestStopAudio so repo MP3s also stop immediately
   if (typeof window.hardStopAudio === 'function') {
     const origHardStopAudio = window.hardStopAudio;
-    window.hardStopAudio = function () {
-      stopRepoAudio();
-      origHardStopAudio.apply(this, arguments);
-    };
+    window.hardStopAudio = function () { stopRepoAudio(); origHardStopAudio.apply(this, arguments); };
   }
   if (typeof window.requestStopAudio === 'function') {
     const origRequestStopAudio = window.requestStopAudio;
-    window.requestStopAudio = function () {
-      stopRepoAudio();
-      origRequestStopAudio.apply(this, arguments);
-    };
+    window.requestStopAudio = function () { stopRepoAudio(); origRequestStopAudio.apply(this, arguments); };
   }
 
-  // Override speakWordWithFallback: try repo female neural MP3 first, fallback to live TTS
   const origSpeakWordWithFallback = window.speakWordWithFallback;
   window.speakWordWithFallback = async function (word, rate) {
     repoStopFlag = false;
     const cleanWord = cleanKoForAudio(word);
     if (!cleanWord) return;
     const effectiveRate = rate || (typeof state !== 'undefined' && state.speed) || 0.65;
-
     const manifest = await loadAudioManifest();
     const relPath = manifest && manifest.words && manifest.words[cleanWord];
     if (relPath && !isAudioStopped()) {
       const ok = await playRepoMp3(relPath, effectiveRate);
       if (ok) return;
     }
-
     if (!isAudioStopped() && typeof origSpeakWordWithFallback === 'function') {
       await origSpeakWordWithFallback(cleanWord, effectiveRate);
     }
   };
 
-  // Timeout-guarded external Google TTS fallback so a stalled stream never freezes playback
+  function getChapterCultureMp3Paths(manifest, chId) {
+    if (!manifest || !manifest.culture || !chId) return [];
+    const prefix = 'ch' + String(chId).padStart(2, '0') + '_s';
+    return Object.keys(manifest.culture).filter(k => k.startsWith(prefix)).sort().map(k => manifest.culture[k]);
+  }
+
   function playTimedExternalTts(text, rate) {
     return new Promise((resolve) => {
       if (isAudioStopped()) return resolve(false);
@@ -176,19 +236,10 @@
         if (settled) return;
         settled = true;
         clearTimeout(guard);
-        if (audio) {
-          try {
-            audio.onended = null;
-            audio.onerror = null;
-            audio.pause();
-          } catch (e) {}
-        }
+        if (audio) { try { audio.onended = null; audio.onerror = null; audio.pause(); } catch (e) {} }
         resolve(ok);
       };
-
-      const maxMs = Math.min(20000, Math.max(4500, text.length * 160));
-      const guard = setTimeout(() => done(false), maxMs);
-
+      const guard = setTimeout(() => done(false), Math.min(20000, Math.max(4500, text.length * 160)));
       try {
         const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=ko&client=tw-ob&q=${encodeURIComponent(text)}`;
         audio = new Audio(url);
@@ -197,88 +248,31 @@
         audio.onerror = () => done(false);
         const p = audio.play();
         if (p !== undefined) p.catch(() => done(false));
-      } catch (e) {
-        done(false);
-      }
+      } catch (e) { done(false); }
     });
   }
 
-  // Get all sorted culture MP3 paths for a chapter (e.g., ch02_s00.mp3, ch02_s01.mp3, ...)
-  function getChapterCultureMp3Paths(manifest, chId) {
-    if (!manifest || !manifest.culture || !chId) return [];
-    const prefix = 'ch' + String(chId).padStart(2, '0') + '_s';
-    return Object.keys(manifest.culture)
-      .filter(k => k.startsWith(prefix))
-      .sort()
-      .map(k => manifest.culture[k]);
-  }
-
-  // Speak a full Korean sentence smoothly (used for 문화 Culture passages)
   async function speakFullKoreanSentence(sentenceText, directRelPath, nextRelPath, rate) {
     const cleanSent = String(sentenceText || '').trim();
     if (!cleanSent && !directRelPath) return;
-
-    if (nextRelPath) {
-      preloadRepoMp3(nextRelPath);
-    }
-
+    if (nextRelPath) preloadRepoMp3(nextRelPath);
     if (directRelPath && !isAudioStopped()) {
       const ok = await playRepoMp3(directRelPath, rate);
       if (ok) return;
     }
-
-    // Smooth full-sentence fallback if no repo MP3 exists for this chapter yet
     if (isAudioStopped() || !cleanSent) return;
-    if ('speechSynthesis' in window) {
-      const koVoice = (typeof getKoreanDeviceVoice === 'function') ? getKoreanDeviceVoice() : null;
-      if (koVoice) {
-        const spoke = await new Promise((resolve) => {
-          try {
-            let settled = false;
-            const done = (ok) => { if (!settled) { settled = true; resolve(ok); } };
-            const u = new SpeechSynthesisUtterance(cleanSent);
-            u.lang = 'ko-KR';
-            u.voice = koVoice;
-            u.rate = mapNaturalRate(rate);
-            const guard = setTimeout(() => done(false), Math.min(20000, Math.max(4500, cleanSent.length * 160)));
-            u.onend = () => { clearTimeout(guard); done(true); };
-            u.onerror = () => { clearTimeout(guard); done(false); };
-            window.speechSynthesis.speak(u);
-            setTimeout(() => {
-              if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
-                clearTimeout(guard);
-                done(false);
-              }
-            }, 900);
-          } catch (e) {
-            resolve(false);
-          }
-        });
-        if (spoke) return;
-      }
-    }
-
-    // Timeout-guarded external TTS fallback (split into <= 160-char clauses)
-    if (isAudioStopped()) return;
-    const chunks = cleanSent.length <= 160
-      ? [cleanSent]
-      : (cleanSent.match(/[^,]+,?|[^,]+$/g) || [cleanSent]);
+    const chunks = cleanSent.length <= 160 ? [cleanSent] : (cleanSent.match(/[^,]+,?|[^,]+$/g) || [cleanSent]);
     for (const chunk of chunks) {
       if (isAudioStopped()) break;
-      const trimmed = chunk.trim();
-      if (!trimmed) continue;
-      await playTimedExternalTts(trimmed, mapNaturalRate(rate));
+      if (chunk.trim()) await playTimedExternalTts(chunk.trim(), mapNaturalRate(rate));
     }
   }
 
-  // Override speakCulturePassage so 문화 plays every chapter MP3 sequentially with smooth sentence highlights
   window.speakCulturePassage = async function (overrideRate) {
     if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
     if (typeof hardStopAudio === 'function') hardStopAudio();
     repoStopFlag = false;
-    if (typeof stopRequested !== 'undefined') {
-      try { stopRequested = false; } catch (e) {}
-    }
+    if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
     const token = ++culturePlayToken;
     const rate = overrideRate || (typeof state !== 'undefined' && state.speed) || 0.65;
     if (typeof setListenHighlight === 'function') setListenHighlight(true);
@@ -286,42 +280,25 @@
     const manifest = await loadAudioManifest();
     const chId = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta) ? currentChapterMeta.id : 0;
     const chapterMp3s = getChapterCultureMp3Paths(manifest, chId);
-
-    // Drive the loop over whichever list has all tracks so no sentence is ever skipped or cut off
     const totalSteps = Math.max(cultureSentencesList.length, chapterMp3s.length);
 
     for (let i = 0; i < totalSteps; i++) {
       if (isAudioStopped() || token !== culturePlayToken) break;
-
-      // Map highlight cleanly even if sentence splitting counts differ slightly
       const highlightIdx = cultureSentencesList.length > 0
         ? Math.min(cultureSentencesList.length - 1, Math.floor((i / totalSteps) * cultureSentencesList.length))
         : -1;
       const item = highlightIdx >= 0 ? cultureSentencesList[highlightIdx] : null;
-
       if (item) {
         document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
         const el = document.getElementById(item.id);
-        if (el) {
-          el.classList.add('speaking-now');
-          el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-        }
+        if (el) { el.classList.add('speaking-now'); el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
       }
-
-      const directRelPath = chapterMp3s[i] || '';
-      const nextRelPath = chapterMp3s[i + 1] || '';
-      const fallbackText = (cultureSentencesList[i] && cultureSentencesList[i].text) || (item && item.text) || '';
-
-      await speakFullKoreanSentence(fallbackText, directRelPath, nextRelPath, rate);
-
+      await speakFullKoreanSentence((cultureSentencesList[i] && cultureSentencesList[i].text) || (item && item.text) || '', chapterMp3s[i] || '', chapterMp3s[i + 1] || '', rate);
       if (isAudioStopped() || token !== culturePlayToken) break;
       if (typeof waitMs === 'function') await waitMs(180);
     }
-
     document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-    if (token === culturePlayToken && typeof setListenHighlight === 'function') {
-      setListenHighlight(false);
-    }
+    if (token === culturePlayToken && typeof setListenHighlight === 'function') setListenHighlight(false);
   };
 
   // --------------------------------------------------------------------------
@@ -350,138 +327,387 @@
     const btnEl = document.getElementById('cornerTimerToggle');
     const mainDisp = document.getElementById('timerDisplay');
     if (!pill || !timeEl || !mainDisp) return;
-
-    const activeOrStarted = (typeof timerRunning !== 'undefined' && timerRunning) ||
-                            (typeof timerElapsedSecs !== 'undefined' && timerElapsedSecs > 0);
-
-    if (!activeOrStarted) {
-      pill.classList.add('hidden');
-      return;
-    }
-
+    const active = (typeof timerRunning !== 'undefined' && timerRunning) || (typeof timerElapsedSecs !== 'undefined' && timerElapsedSecs > 0);
+    if (!active) { pill.classList.add('hidden'); return; }
     pill.classList.remove('hidden');
     pill.classList.toggle('paused', !timerRunning);
     timeEl.textContent = mainDisp.textContent || '00:00';
-    if (tagEl) {
-      tagEl.textContent = (typeof timerGoalMins !== 'undefined' && timerGoalMins > 0)
-        ? `${timerGoalMins}m`
-        : '';
-    }
-    if (btnEl) {
-      btnEl.textContent = timerRunning ? '⏸' : '▶';
-    }
+    if (tagEl) tagEl.textContent = (typeof timerGoalMins !== 'undefined' && timerGoalMins > 0) ? `${timerGoalMins}m` : '';
+    if (btnEl) btnEl.textContent = timerRunning ? '⏸' : '▶';
   }
 
-  if (typeof window.updateTimerDisplay === 'function') {
-    const origUpdateTimerDisplay = window.updateTimerDisplay;
-    window.updateTimerDisplay = function () {
-      origUpdateTimerDisplay.apply(this, arguments);
-      syncCornerTimer();
-    };
+  ['updateTimerDisplay', 'toggleTimer', 'resetTimer'].forEach(fn => {
+    if (typeof window[fn] === 'function') {
+      const orig = window[fn];
+      window[fn] = function () { orig.apply(this, arguments); syncCornerTimer(); };
+    }
+  });
+
+  // --------------------------------------------------------------------------
+  // 2. HEADER SEARCH ICON (🔍) — GLOBAL SEARCH ACROSS CH 1–60
+  // --------------------------------------------------------------------------
+  function injectHeaderSearchIcon() {
+    const controls = document.querySelector('header .controls-row');
+    if (!controls || document.getElementById('globalSearchIconBtn')) return;
+    const btn = document.createElement('button');
+    btn.id = 'globalSearchIconBtn';
+    btn.className = 'header-search-icon-btn';
+    btn.title = 'Search vocabulary (Ch 1–60)';
+    btn.setAttribute('aria-label', 'Search all vocabulary');
+    btn.textContent = '🔍';
+    btn.onclick = openGlobalSearchModal;
+    controls.insertBefore(btn, controls.firstChild);
   }
-  if (typeof window.toggleTimer === 'function') {
-    const origToggleTimer = window.toggleTimer;
-    window.toggleTimer = function () {
-      origToggleTimer.apply(this, arguments);
-      syncCornerTimer();
-    };
+
+  function ensureGlobalSearchModal() {
+    let overlay = document.getElementById('globalSearchOverlay');
+    if (overlay) return overlay;
+    overlay = document.createElement('div');
+    overlay.id = 'globalSearchOverlay';
+    overlay.className = 'gsearch-overlay hidden';
+    overlay.innerHTML = `
+      <div class="gsearch-modal" onclick="event.stopPropagation()">
+        <div class="gsearch-head">
+          <strong style="font-size:16px;">🔍 Search All Vocabulary (Ch 1–60)</strong>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="closeGlobalSearchModal()">✕ Close</button>
+        </div>
+        <input type="text" id="globalSearchInput" class="gsearch-input" placeholder="Type Korean, English, or Nepali word..." oninput="renderGlobalSearchResults()" />
+        <div id="globalSearchMeta" style="font-size:12px; color:var(--muted); margin-bottom:6px;"></div>
+        <div id="globalSearchResults" class="gsearch-results"></div>
+      </div>
+    `;
+    overlay.onclick = closeGlobalSearchModal;
+    document.body.appendChild(overlay);
+    return overlay;
   }
-  if (typeof window.resetTimer === 'function') {
-    const origResetTimer = window.resetTimer;
-    window.resetTimer = function () {
-      origResetTimer.apply(this, arguments);
-      syncCornerTimer();
+
+  window.openGlobalSearchModal = async function () {
+    const overlay = ensureGlobalSearchModal();
+    overlay.classList.remove('hidden');
+    const input = document.getElementById('globalSearchInput');
+    const meta = document.getElementById('globalSearchMeta');
+    const resBox = document.getElementById('globalSearchResults');
+    if (meta) meta.textContent = 'Loading chapters 1–60...';
+    if (resBox && !allWordsCache) resBox.innerHTML = '<div style="padding:14px; color:var(--muted); font-size:13px;">Loading vocabulary index...</div>';
+    if (input) setTimeout(() => input.focus(), 50);
+    await loadAllWordsCh1To60();
+    renderGlobalSearchResults();
+  };
+
+  window.closeGlobalSearchModal = function () {
+    const overlay = document.getElementById('globalSearchOverlay');
+    if (overlay) overlay.classList.add('hidden');
+  };
+
+  window.renderGlobalSearchResults = function () {
+    const input = document.getElementById('globalSearchInput');
+    const meta = document.getElementById('globalSearchMeta');
+    const box = document.getElementById('globalSearchResults');
+    if (!input || !box) return;
+    const q = input.value.trim().toLowerCase();
+    const list = allWordsCache || [];
+    const custom = Object.values((typeof state !== 'undefined' && state.savedWords) || {});
+
+    const combined = [...list];
+    const seen = new Set(combined.map(w => w.ko));
+    custom.forEach(w => { if (!seen.has(w.ko)) combined.push(w); });
+
+    const matches = !q
+      ? combined.slice(0, 40)
+      : combined.filter(w =>
+          (w.ko || '').toLowerCase().includes(q) ||
+          (w.en || '').toLowerCase().includes(q) ||
+          (w.np || '').toLowerCase().includes(q)
+        ).slice(0, 80);
+
+    if (meta) {
+      meta.textContent = q
+        ? `Showing ${matches.length} match${matches.length === 1 ? '' : 'es'} across ${combined.length} words`
+        : `Ready across ${combined.length} words (showing first ${matches.length})`;
+    }
+
+    if (!matches.length) {
+      box.innerHTML = '<div style="padding:16px; color:var(--muted); font-size:14px;">No matching words found.</div>';
+      return;
+    }
+
+    box.innerHTML = matches.map(w => {
+      const m = (typeof formatMeaning === 'function') ? formatMeaning(w) : { main: w.en || '', sub: w.np || '' };
+      const isSaved = !!(state && state.savedWords && state.savedWords[w.ko]);
+      const enc = encodeURIComponent(JSON.stringify({ ko: w.ko, en: w.en || '', np: w.np || '', ch: w.ch || 0 }));
+      const chTag = w.ch ? `Ch ${w.ch}` : 'My Word';
+      return `
+        <div class="gsearch-item">
+          <div>
+            <div style="font-size:17px; font-weight:700;">
+              ${w.ko}
+              <span class="gsearch-ch-pill">${chTag}</span>
+            </div>
+            <div style="font-size:13px; color:var(--muted); margin-top:2px;">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <button class="audio-btn" style="padding:5px 9px;" onclick="speakText('${w.ko.replace(/'/g, "\\'")}')">🔊</button>
+            <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${w.ko.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★' : '☆'}</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  };
+
+  // --------------------------------------------------------------------------
+  // 3. RESUME OR START FROM BEGINNING PROMPT
+  // --------------------------------------------------------------------------
+  function ensureResumeModal() {
+    let overlay = document.getElementById('resumePromptOverlay');
+    if (overlay) return overlay;
+    overlay = document.createElement('div');
+    overlay.id = 'resumePromptOverlay';
+    overlay.className = 'gsearch-overlay hidden';
+    overlay.style.alignItems = 'center';
+    overlay.innerHTML = `
+      <div class="resume-modal" onclick="event.stopPropagation()">
+        <h3 style="margin:0 0 8px; font-size:19px;" id="resumeModalTitle">Resume Chapter?</h3>
+        <p style="margin:0 0 16px; font-size:14px; color:var(--muted);" id="resumeModalText"></p>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <button class="btn secondary full" id="resumeStartOverBtn">↻ Start Over</button>
+          <button class="btn full" id="resumeContinueBtn">▶ Resume</button>
+        </div>
+      </div>
+    `;
+    overlay.onclick = () => overlay.classList.add('hidden');
+    document.body.appendChild(overlay);
+    return overlay;
+  }
+
+  function promptResumeOrRestart(title, message, onRestart, onResume) {
+    const overlay = ensureResumeModal();
+    document.getElementById('resumeModalTitle').textContent = title;
+    document.getElementById('resumeModalText').textContent = message;
+    const startBtn = document.getElementById('resumeStartOverBtn');
+    const contBtn = document.getElementById('resumeContinueBtn');
+    startBtn.onclick = () => { overlay.classList.add('hidden'); onRestart(); };
+    contBtn.onclick = () => { overlay.classList.add('hidden'); onResume(); };
+    overlay.classList.remove('hidden');
+  }
+
+  // --------------------------------------------------------------------------
+  // 4. MY OWN WORDS (ADD & AUTO-TRANSLATE) INSIDE SAVED WORDS / BOOKMARKS
+  // --------------------------------------------------------------------------
+  let pendingCustomTranslation = null;
+
+  function injectAddCustomWordUI() {
+    const poolView = document.getElementById('poolView');
+    if (!poolView || document.getElementById('addCustomWordBox')) return;
+    const card = poolView.querySelector('.card');
+    if (!card) return;
+    const box = document.createElement('div');
+    box.id = 'addCustomWordBox';
+    box.className = 'add-custom-word-card hidden';
+    box.innerHTML = `
+      <div style="font-size:13px; font-weight:700; color:var(--accent); margin-bottom:8px;">
+        ➕ Add Your Own Word (Auto-Translate to Korean)
+      </div>
+      <div class="add-custom-word-row">
+        <input type="text" id="customWordInput" class="auth-input" style="margin-bottom:0;" placeholder="Enter Nepali, English, or Korean word..." />
+        <button class="btn" style="padding:10px 14px; font-size:13px;" id="translateCustomWordBtn" onclick="translateCustomWord()">Translate</button>
+      </div>
+      <div id="customWordPreview" class="add-custom-preview hidden"></div>
+    `;
+    const wordsContainer = document.getElementById('poolWordsContainer');
+    card.insertBefore(box, wordsContainer);
+  }
+
+  async function translateTextAny(text, targetLang) {
+    try {
+      const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${encodeURIComponent(text)}`;
+      const res = await fetch(url);
+      if (res.ok) {
+        const data = await res.json();
+        if (Array.isArray(data) && Array.isArray(data[0])) {
+          return data[0].map(s => (s && s[0]) ? s[0] : '').join('').trim();
+        }
+      }
+    } catch (e) {}
+    try {
+      const url2 = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|${targetLang}`;
+      const res2 = await fetch(url2);
+      if (res2.ok) {
+        const d2 = await res2.json();
+        const t = d2 && d2.responseData && d2.responseData.translatedText;
+        if (t && !t.includes('MYMEMORY')) return t.trim();
+      }
+    } catch (e) {}
+    return '';
+  }
+
+  window.translateCustomWord = async function () {
+    const input = document.getElementById('customWordInput');
+    const preview = document.getElementById('customWordPreview');
+    const btn = document.getElementById('translateCustomWordBtn');
+    const raw = (input && input.value.trim()) || '';
+    if (!raw || !preview) return;
+
+    if (btn) { btn.disabled = true; btn.textContent = 'Translating...'; }
+    preview.classList.remove('hidden');
+    preview.innerHTML = 'Translating...';
+
+    const hasHangul = /[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/.test(raw);
+    const [ko, en, np] = await Promise.all([
+      hasHangul ? Promise.resolve(raw) : translateTextAny(raw, 'ko'),
+      translateTextAny(raw, 'en'),
+      translateTextAny(raw, 'ne')
+    ]);
+
+    pendingCustomTranslation = {
+      ko: ko || raw,
+      en: en || raw,
+      np: np || raw,
+      ch: 0,
+      pos: classifyPos({ ko: ko || raw }),
+      custom: true
+    };
+
+    if (btn) { btn.disabled = false; btn.textContent = 'Translate'; }
+    preview.innerHTML = `
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+        <div>
+          <div style="font-size:18px; font-weight:800; color:#fff;">${pendingCustomTranslation.ko}</div>
+          <div style="font-size:13px; color:var(--muted); margin-top:2px;">${pendingCustomTranslation.en} · ${pendingCustomTranslation.np}</div>
+        </div>
+        <div style="display:flex; gap:6px;">
+          <button class="audio-btn" onclick="speakText('${pendingCustomTranslation.ko.replace(/'/g, "\\'")}')">🔊</button>
+          <button class="btn" style="padding:8px 14px; font-size:13px;" onclick="savePendingCustomWord()">★ Save Word</button>
+        </div>
+      </div>
+    `;
+  };
+
+  window.savePendingCustomWord = function () {
+    if (!pendingCustomTranslation || !pendingCustomTranslation.ko) return;
+    const key = pendingCustomTranslation.ko.trim();
+    state.savedWords[key] = { ...pendingCustomTranslation, ko: key };
+    saveState();
+    const input = document.getElementById('customWordInput');
+    const preview = document.getElementById('customWordPreview');
+    if (input) input.value = '';
+    if (preview) {
+      preview.innerHTML = `<span style="color:#4ade80; font-weight:700;">✅ Saved "${key}" to your bookmarks!</span>`;
+    }
+    pendingCustomTranslation = null;
+    if (typeof renderPoolWordsList === 'function') renderPoolWordsList();
+    const sub = document.getElementById('poolSubtext');
+    if (sub) {
+      const cnt = Object.keys(state.savedWords).length;
+      sub.textContent = `${cnt} word${cnt === 1 ? '' : 's'} in this list. Choose to view them or take a quiz.`;
+    }
+  };
+
+  if (typeof window.openPoolView === 'function') {
+    const origOpenPoolView = window.openPoolView;
+    window.openPoolView = function (type) {
+      origOpenPoolView.apply(this, arguments);
+      injectAddCustomWordUI();
+      const box = document.getElementById('addCustomWordBox');
+      if (box) box.classList.toggle('hidden', type !== 'saved');
     };
   }
 
   // --------------------------------------------------------------------------
-  // 2. HANDS-FREE LISTENING PRACTICE STATE & VIEW
+  // 5. HANDS-FREE LISTENING PRACTICE (WITH REPEAT TOGGLE, DEFAULT = CHANGE)
   // --------------------------------------------------------------------------
   let vListenWords = [];
   let vListenIdx = 0;
   let vListenPlaying = false;
   let vListenToken = 0;
   let vListenShuffle = false;
-  let vListenSource = 'chapter'; // 'chapter' | 'random'
+  let vListenRepeatSingle = false; // DEFAULT: false ("Change" / auto-advance to next word)
+  let vListenSource = 'chapter'; // 'chapter' | 'vocab'
+  let vListenChId = 0;
 
   function ensureVocabListenView() {
     let sec = document.getElementById('vocabListenView');
-    if (sec) return sec;
-    const container = document.querySelector('.container');
-    if (!container) return null;
-
-    sec = document.createElement('section');
-    sec.id = 'vocabListenView';
-    sec.className = 'hidden';
-    sec.innerHTML = `
-      <div class="vlisten-shell">
-        <div class="card">
-          <div class="vlisten-topbar">
-            <div>
-              <span class="ch-num" id="vListenBadge">Ch 1 · Listening Practice</span>
-              <span style="font-size:13px; color:var(--muted); margin-left:8px;" id="vListenCounter">1 / 1</span>
-            </div>
-            <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
-              <div class="speed-mini-group" aria-label="Listening practice speed">
-                <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
-                <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
-                <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+    if (!sec) {
+      const container = document.querySelector('.container');
+      if (!container) return null;
+      sec = document.createElement('section');
+      sec.id = 'vocabListenView';
+      sec.className = 'hidden';
+      sec.innerHTML = `
+        <div class="vlisten-shell">
+          <div class="card">
+            <div class="vlisten-topbar">
+              <div>
+                <span class="ch-num" id="vListenBadge">Ch 1 · Listening Practice</span>
+                <span style="font-size:13px; color:var(--muted); margin-left:8px;" id="vListenCounter">1 / 1</span>
               </div>
-              <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="exitVocabListen()">← Back</button>
-            </div>
-          </div>
-
-          <div class="progress-bar" style="margin-bottom:10px;">
-            <div class="progress-fill" id="vListenProgress"></div>
-          </div>
-
-          <div class="vlisten-stage">
-            <div class="vlisten-rep-dots" title="3x Korean pronunciation progress">
-              <span class="vlisten-dot" id="vDot1"></span>
-              <span class="vlisten-dot" id="vDot2"></span>
-              <span class="vlisten-dot" id="vDot3"></span>
+              <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+                <div class="speed-mini-group" aria-label="Listening practice speed">
+                  <button class="speed-mini-btn" data-speed="0.5" onclick="setSpeed(0.5)">0.5x</button>
+                  <button class="speed-mini-btn active" data-speed="0.65" onclick="setSpeed(0.65)">0.65x</button>
+                  <button class="speed-mini-btn" data-speed="0.8" onclick="setSpeed(0.8)">0.8x</button>
+                </div>
+                <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="exitVocabListen()">← Back</button>
+              </div>
             </div>
 
-            <div class="vlisten-ko" id="vListenKo">사과</div>
-
-            <div class="vlisten-meaning-box dimmed" id="vListenMeaningBox">
-              <div class="vlisten-mean-main" id="vListenMeanMain">Apple</div>
-              <div class="vlisten-mean-sub" id="vListenMeanSub">स्याउ</div>
+            <div class="progress-bar" style="margin-bottom:10px;">
+              <div class="progress-fill" id="vListenProgress"></div>
             </div>
 
-            <div class="vlisten-status" id="vListenStatus">Ready</div>
-          </div>
+            <div class="vlisten-stage">
+              <div class="vlisten-rep-dots" title="3x Korean pronunciation progress">
+                <span class="vlisten-dot" id="vDot1"></span>
+                <span class="vlisten-dot" id="vDot2"></span>
+                <span class="vlisten-dot" id="vDot3"></span>
+              </div>
 
-          <div class="vlisten-controls">
-            <button class="btn secondary" onclick="vListenPrev()">⏮ Prev</button>
-            <button class="btn" id="vListenPlayPauseBtn" onclick="toggleVocabListenPlay()">⏸ Pause</button>
-            <button class="btn secondary" onclick="vListenNext()">Next ⏭</button>
-            <button class="audio-btn" id="vListenSaveBtn" onclick="saveCurrentVListenWord()">☆ Save</button>
-            <button class="audio-btn" id="vListenShuffleBtn" onclick="toggleVListenShuffle()">🔀 Order: List</button>
+              <div class="vlisten-ko" id="vListenKo">사과</div>
+
+              <div class="vlisten-meaning-box dimmed" id="vListenMeaningBox">
+                <div class="vlisten-mean-main" id="vListenMeanMain">Apple</div>
+                <div class="vlisten-mean-sub" id="vListenMeanSub">स्याउ</div>
+              </div>
+
+              <div class="vlisten-status" id="vListenStatus">Ready</div>
+            </div>
+
+            <div class="vlisten-controls">
+              <button class="btn secondary" onclick="vListenPrev()">⏮ Prev</button>
+              <button class="btn" id="vListenPlayPauseBtn" onclick="toggleVocabListenPlay()">⏸ Pause</button>
+              <button class="btn secondary" onclick="vListenNext()">Next ⏭</button>
+              <button class="audio-btn vlisten-repeat-btn" id="vListenRepeatBtn" onclick="toggleVListenRepeat()">🔁 Change</button>
+              <button class="audio-btn" id="vListenSaveBtn" onclick="saveCurrentVListenWord()">☆ Save</button>
+              <button class="audio-btn" id="vListenShuffleBtn" onclick="toggleVListenShuffle()">🔀 Order: List</button>
+            </div>
           </div>
         </div>
-      </div>
-    `;
-    container.appendChild(sec);
+      `;
+      container.appendChild(sec);
+    }
     return sec;
   }
+
+  window.toggleVListenRepeat = function () {
+    vListenRepeatSingle = !vListenRepeatSingle;
+    const btn = document.getElementById('vListenRepeatBtn');
+    if (btn) {
+      btn.classList.toggle('repeat-on', vListenRepeatSingle);
+      btn.textContent = vListenRepeatSingle ? '🔂 Repeat: ON' : '🔁 Change';
+    }
+  };
 
   function stopAnyPlayback() {
     vListenPlaying = false;
     vListenToken++;
-    if (typeof hardStopAudio === 'function') {
-      hardStopAudio();
-    }
+    if (typeof hardStopAudio === 'function') hardStopAudio();
   }
 
   function speakMeaningEnglishOrNepali(wordObj, rate) {
     return new Promise((resolve) => {
       const textToSpeak = (wordObj.en || wordObj.np || '').replace(/\([^)]*\)/g, '').trim();
       if (!textToSpeak) return resolve();
-
       const langCode = wordObj.en ? 'en-US' : 'ne-NP';
       const ttsRate = Math.min(1.05, Math.max(0.75, rate + 0.15));
-
       if ('speechSynthesis' in window) {
         try {
           let settled = false;
@@ -493,16 +719,6 @@
           u.onend = () => { clearTimeout(guard); done(); };
           u.onerror = () => { clearTimeout(guard); done(); };
           window.speechSynthesis.speak(u);
-          setTimeout(() => {
-            if (!settled && !window.speechSynthesis.speaking && !window.speechSynthesis.pending) {
-              clearTimeout(guard);
-              const url = `https://translate.google.com/translate_tts?ie=UTF-8&tl=${wordObj.en ? 'en' : 'ne'}&client=tw-ob&q=${encodeURIComponent(textToSpeak)}`;
-              const a = new Audio(url);
-              a.onended = done;
-              a.onerror = done;
-              a.play().catch(done);
-            }
-          }, 700);
           return;
         } catch (e) {}
       }
@@ -523,29 +739,30 @@
     const w = vListenWords[vListenIdx];
     if (!w) return;
     const chNum = w.ch || (currentChapterMeta ? currentChapterMeta.id : 0);
-    document.getElementById('vListenBadge').textContent = vListenSource === 'random'
-      ? `🎲 Random${chNum ? ' · Ch ' + chNum : ''} · Listening`
+    document.getElementById('vListenBadge').textContent = vListenSource === 'vocab'
+      ? `Vocabulary${chNum ? ' · Ch ' + chNum : ''} · Listening`
       : `Ch ${chNum} · Listening Practice`;
     document.getElementById('vListenCounter').textContent = `${vListenIdx + 1} / ${vListenWords.length}`;
     document.getElementById('vListenProgress').style.width = `${((vListenIdx + 1) / vListenWords.length) * 100}%`;
     document.getElementById('vListenKo').textContent = w.ko;
 
-    const m = (typeof formatMeaning === 'function')
-      ? formatMeaning(w)
-      : { main: w.en || '', sub: w.np || '' };
+    const m = (typeof formatMeaning === 'function') ? formatMeaning(w) : { main: w.en || '', sub: w.np || '' };
     document.getElementById('vListenMeanMain').textContent = m.main || w.en || '';
     const subEl = document.getElementById('vListenMeanSub');
     subEl.textContent = m.sub || '';
     subEl.classList.toggle('hidden', !m.sub);
-
-    const mBox = document.getElementById('vListenMeaningBox');
-    mBox.classList.toggle('dimmed', !revealMeaning);
+    document.getElementById('vListenMeaningBox').classList.toggle('dimmed', !revealMeaning);
 
     const isSaved = !!(state && state.savedWords && state.savedWords[w.ko.trim()]);
     const saveBtn = document.getElementById('vListenSaveBtn');
     if (saveBtn) {
       saveBtn.textContent = isSaved ? '★ Saved' : '☆ Save';
       saveBtn.style.borderColor = isSaved ? 'var(--accent)' : '';
+    }
+    const repBtn = document.getElementById('vListenRepeatBtn');
+    if (repBtn) {
+      repBtn.classList.toggle('repeat-on', vListenRepeatSingle);
+      repBtn.textContent = vListenRepeatSingle ? '🔂 Repeat: ON' : '🔁 Change';
     }
   }
 
@@ -556,13 +773,15 @@
     if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
     vListenPlaying = true;
     const token = ++vListenToken;
-
     const playBtn = document.getElementById('vListenPlayPauseBtn');
     if (playBtn) playBtn.textContent = '⏸ Pause';
 
     while (vListenPlaying && token === vListenToken && vListenIdx < vListenWords.length) {
       const w = vListenWords[vListenIdx];
       const rate = (state && state.speed) || 0.65;
+      if (vListenSource === 'chapter' && vListenChId > 0) {
+        saveChProgress(vListenChId, 'listening', vListenIdx);
+      }
 
       updateVListenCardUI(false);
       setRepDots(0);
@@ -577,25 +796,28 @@
       }
 
       if (!vListenPlaying || token !== vListenToken) return;
-
       setRepDots(4);
       updateVListenCardUI(true);
       document.getElementById('vListenStatus').textContent = `💡 Meaning`;
       await speakMeaningEnglishOrNepali(w, rate);
 
       if (!vListenPlaying || token !== vListenToken) return;
-      document.getElementById('vListenStatus').textContent = `Next word...`;
-      await waitMs(1150);
+      if (vListenRepeatSingle) {
+        document.getElementById('vListenStatus').textContent = `🔂 Repeating same word...`;
+        await waitMs(900);
+        continue;
+      }
 
+      document.getElementById('vListenStatus').textContent = `Next word...`;
+      await waitMs(1100);
       if (!vListenPlaying || token !== vListenToken) return;
 
       if (vListenIdx + 1 < vListenWords.length) {
         vListenIdx++;
       } else {
         vListenPlaying = false;
-        document.getElementById('vListenStatus').textContent = vListenSource === 'random'
-          ? '✅ Random Listening Complete!'
-          : '✅ Chapter Listening Complete!';
+        if (vListenSource === 'chapter' && vListenChId > 0) clearChProgress(vListenChId, 'listening');
+        document.getElementById('vListenStatus').textContent = '✅ Complete!';
         if (playBtn) playBtn.textContent = '↻ Replay';
         vListenIdx = 0;
         break;
@@ -604,10 +826,24 @@
   }
 
   function hideAllMainViews() {
-    ['authView', 'homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView', 'randomChoiceView', 'vocabListenView'].forEach(v => {
+    ['authView', 'homeView', 'poolView', 'setupView', 'studyView', 'cultureView', 'quizView', 'resultsView', 'vocabHubView', 'vocabAllWordsView', 'vocabListenView'].forEach(v => {
       const el = document.getElementById(v);
       if (el) el.classList.add('hidden');
     });
+  }
+
+  function launchChapterListeningAtIndex(startIdx) {
+    vListenSource = 'chapter';
+    vListenChId = currentChapterMeta ? currentChapterMeta.id : 0;
+    vListenRepeatSingle = false; // default: Change
+    ensureVocabListenView();
+    if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
+    vListenWords = vListenShuffle ? shuffle(currentChapterWords) : currentChapterWords.slice();
+    vListenIdx = Math.min(Math.max(0, startIdx), vListenWords.length - 1);
+    hideAllMainViews();
+    document.getElementById('vocabListenView').classList.remove('hidden');
+    window.scrollTo(0, 0);
+    runVocabListenLoop();
   }
 
   window.startVocabListeningPractice = function () {
@@ -615,22 +851,18 @@
       alert('No words loaded in this chapter.');
       return;
     }
-    vListenSource = 'chapter';
-    ensureVocabListenView();
-    if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
-    const shuffleBtn = document.getElementById('vListenShuffleBtn');
-    if (shuffleBtn) {
-      shuffleBtn.classList.remove('hidden');
-      shuffleBtn.textContent = vListenShuffle ? '🔀 Order: Shuffled' : '🔀 Order: List';
+    const chId = currentChapterMeta ? currentChapterMeta.id : 0;
+    const savedIdx = getChProgress(chId, 'listening');
+    if (savedIdx > 0 && savedIdx < currentChapterWords.length) {
+      promptResumeOrRestart(
+        `Chapter ${chId} Listening`,
+        `You previously stopped at word ${savedIdx + 1} of ${currentChapterWords.length}.`,
+        () => { clearChProgress(chId, 'listening'); launchChapterListeningAtIndex(0); },
+        () => launchChapterListeningAtIndex(savedIdx)
+      );
+      return;
     }
-    vListenWords = vListenShuffle ? shuffle(currentChapterWords) : currentChapterWords.slice();
-    vListenIdx = 0;
-
-    hideAllMainViews();
-    document.getElementById('vocabListenView').classList.remove('hidden');
-    window.scrollTo(0, 0);
-
-    runVocabListenLoop();
+    launchChapterListeningAtIndex(0);
   };
 
   window.toggleVocabListenPlay = function () {
@@ -649,6 +881,7 @@
     if (!vListenWords.length) return;
     stopAnyPlayback();
     vListenIdx = (vListenIdx + 1) % vListenWords.length;
+    if (vListenSource === 'chapter' && vListenChId > 0) saveChProgress(vListenChId, 'listening', vListenIdx);
     runVocabListenLoop();
   };
 
@@ -656,6 +889,7 @@
     if (!vListenWords.length) return;
     stopAnyPlayback();
     vListenIdx = (vListenIdx - 1 + vListenWords.length) % vListenWords.length;
+    if (vListenSource === 'chapter' && vListenChId > 0) saveChProgress(vListenChId, 'listening', vListenIdx);
     runVocabListenLoop();
   };
 
@@ -663,30 +897,16 @@
     vListenShuffle = !vListenShuffle;
     const btn = document.getElementById('vListenShuffleBtn');
     if (btn) btn.textContent = vListenShuffle ? '🔀 Order: Shuffled' : '🔀 Order: List';
-    if (vListenSource === 'random') {
-      stopAnyPlayback();
-      vListenWords = shuffle(vListenWords);
-      vListenIdx = 0;
-      runVocabListenLoop();
-      return;
-    }
-    if (currentChapterWords && currentChapterWords.length) {
-      stopAnyPlayback();
-      vListenWords = vListenShuffle ? shuffle(currentChapterWords) : currentChapterWords.slice();
-      vListenIdx = 0;
-      runVocabListenLoop();
-    }
+    stopAnyPlayback();
+    vListenWords = shuffle(vListenWords);
+    vListenIdx = 0;
+    runVocabListenLoop();
   };
 
   window.saveCurrentVListenWord = function () {
     const w = vListenWords[vListenIdx];
     if (!w || typeof toggleSaveWord !== 'function') return;
-    toggleSaveWord({
-      ko: w.ko,
-      en: w.en,
-      np: w.np,
-      ch: w.ch || (currentChapterMeta ? currentChapterMeta.id : 0)
-    });
+    toggleSaveWord({ ko: w.ko, en: w.en, np: w.np, ch: w.ch || (currentChapterMeta ? currentChapterMeta.id : 0) });
     updateVListenCardUI(true);
   };
 
@@ -694,38 +914,203 @@
     stopAnyPlayback();
     const sec = document.getElementById('vocabListenView');
     if (sec) sec.classList.add('hidden');
-    if (vListenSource === 'random') {
-      openRandomChoiceView();
-      return;
-    }
-    if (typeof openChapterSetup === 'function' && currentChapterMeta) {
-      openChapterSetup(currentChapterMeta);
-    } else if (typeof goHome === 'function') {
-      goHome();
-    }
+    if (vListenSource === 'vocab') { openVocabularyHub(); return; }
+    if (typeof openChapterSetup === 'function' && currentChapterMeta) openChapterSetup(currentChapterMeta);
+    else if (typeof goHome === 'function') goHome();
   };
 
   if (typeof window.showView === 'function') {
     const origShowView = window.showView;
     window.showView = function (id) {
       stopAnyPlayback();
-      const vSec = document.getElementById('vocabListenView');
-      if (vSec) vSec.classList.add('hidden');
-      const rSec = document.getElementById('randomChoiceView');
-      if (rSec) rSec.classList.add('hidden');
+      ['vocabListenView', 'vocabHubView', 'vocabAllWordsView'].forEach(vid => {
+        const el = document.getElementById(vid);
+        if (el) el.classList.add('hidden');
+      });
       origShowView.apply(this, arguments);
     };
   }
 
   // --------------------------------------------------------------------------
-  // 3. SETUP VIEW: REPLACE "START NOW" WITH TWO OPTIONS WHEN "WORD LIST" IS SELECTED
+  // 6. HOME SCREEN: REPLACE "RANDOM" WITH "VOCABULARY" HUB (All Words, Quiz, Listening)
+  // --------------------------------------------------------------------------
+  let vocabHubPosFilter = 'all'; // 'all' | 'verb' | 'other'
+
+  function renameHomeRandomToVocabulary() {
+    const card = document.querySelector('.top-action-card[onclick*="startRandomPracticeQuiz"]');
+    if (!card) return;
+    const numEl = card.querySelector('.top-action-num');
+    const titleEl = card.querySelector('.top-action-title');
+    const subEl = card.querySelector('.top-action-sub');
+    if (numEl) numEl.textContent = '📚';
+    if (titleEl) titleEl.textContent = 'Vocabulary';
+    if (subEl) subEl.textContent = 'All Words · Quiz · Listen';
+  }
+
+  function ensureVocabHubView() {
+    let sec = document.getElementById('vocabHubView');
+    if (sec) return sec;
+    const container = document.querySelector('.container');
+    if (!container) return null;
+    sec = document.createElement('section');
+    sec.id = 'vocabHubView';
+    sec.className = 'hidden';
+    sec.innerHTML = `
+      <div class="setup-shell">
+        <div class="card">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <h2 style="margin:0; font-size:21px;">📚 Vocabulary (Ch 1–60)</h2>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
+          </div>
+          <div style="font-size:13px; color:var(--muted); margin-bottom:10px;">
+            Filter by <strong>Verbs</strong> or <strong>Others</strong> (phrases with a verb go to Verbs):
+          </div>
+          <div class="pos-filter-row" id="vocabHubPosRow">
+            <button class="pill-btn active" data-pos="all" onclick="setVocabHubPos('all')">All</button>
+            <button class="pill-btn" data-pos="verb" onclick="setVocabHubPos('verb')">Verbs</button>
+            <button class="pill-btn" data-pos="other" onclick="setVocabHubPos('other')">Others</button>
+          </div>
+          <div class="vocab-hub-grid">
+            <div class="vocab-hub-card" onclick="openVocabAllWords()">
+              <div class="vocab-hub-icon">📖</div>
+              <div class="vocab-hub-title">All Words</div>
+              <div class="vocab-hub-sub">Browse Ch 1–60</div>
+            </div>
+            <div class="vocab-hub-card" onclick="startVocabHubQuiz()">
+              <div class="vocab-hub-icon">📝</div>
+              <div class="vocab-hub-title">Quiz</div>
+              <div class="vocab-hub-sub">Mixed Ch 1–60</div>
+            </div>
+            <div class="vocab-hub-card" onclick="startVocabHubListening()">
+              <div class="vocab-hub-icon">🎧</div>
+              <div class="vocab-hub-title">Listening Practice</div>
+              <div class="vocab-hub-sub">Audio + Repeat/Change</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+    container.appendChild(sec);
+    return sec;
+  }
+
+  window.setVocabHubPos = function (pos) {
+    vocabHubPosFilter = pos;
+    document.querySelectorAll('#vocabHubPosRow .pill-btn').forEach(b => {
+      b.classList.toggle('active', b.dataset.pos === pos);
+    });
+  };
+
+  window.openVocabularyHub = function () {
+    ensureVocabHubView();
+    hideAllMainViews();
+    document.getElementById('vocabHubView').classList.remove('hidden');
+    window.scrollTo(0, 0);
+  };
+
+  // Override home card click to open Vocabulary Hub
+  window.startRandomPracticeQuiz = function () {
+    openVocabularyHub();
+  };
+
+  function filterByPos(words) {
+    if (vocabHubPosFilter === 'all') return words;
+    return words.filter(w => classifyPos(w) === vocabHubPosFilter);
+  }
+
+  function ensureVocabAllWordsView() {
+    let sec = document.getElementById('vocabAllWordsView');
+    if (sec) return sec;
+    const container = document.querySelector('.container');
+    if (!container) return null;
+    sec = document.createElement('section');
+    sec.id = 'vocabAllWordsView';
+    sec.className = 'hidden';
+    sec.innerHTML = `
+      <div class="card">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; gap:8px; flex-wrap:wrap;">
+          <strong id="vocabAllWordsTitle">All Words (Ch 1–60)</strong>
+          <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="openVocabularyHub()">← Back</button>
+        </div>
+        <input type="text" class="search-input" id="vocabAllWordsSearch" placeholder="Search Korean, English, or Nepali..." oninput="renderVocabAllWordsList()" />
+        <div id="vocabAllWordsContainer" class="study-grid"></div>
+      </div>
+    `;
+    container.appendChild(sec);
+    return sec;
+  }
+
+  window.openVocabAllWords = async function () {
+    ensureVocabAllWordsView();
+    hideAllMainViews();
+    document.getElementById('vocabAllWordsView').classList.remove('hidden');
+    document.getElementById('vocabAllWordsContainer').innerHTML = '<div style="padding:14px; color:var(--muted);">Loading all words...</div>';
+    await loadAllWordsCh1To60();
+    renderVocabAllWordsList();
+  };
+
+  window.renderVocabAllWordsList = function () {
+    const q = (document.getElementById('vocabAllWordsSearch').value || '').trim().toLowerCase();
+    const base = filterByPos(allWordsCache || []);
+    const filtered = !q ? base.slice(0, 200) : base.filter(w =>
+      (w.ko || '').toLowerCase().includes(q) || (w.en || '').toLowerCase().includes(q) || (w.np || '').toLowerCase().includes(q)
+    ).slice(0, 200);
+    const label = vocabHubPosFilter === 'all' ? 'All Words' : (vocabHubPosFilter === 'verb' ? 'Verbs' : 'Others');
+    document.getElementById('vocabAllWordsTitle').textContent = `${label} (${base.length} total, showing ${filtered.length})`;
+    document.getElementById('vocabAllWordsContainer').innerHTML = filtered.map(w => {
+      const m = (typeof formatMeaning === 'function') ? formatMeaning(w) : { main: w.en || '', sub: w.np || '' };
+      return `
+        <div class="study-item">
+          <div>
+            <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\\'")}')">${w.ko} <span class="gsearch-ch-pill">Ch ${w.ch}</span></div>
+            <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
+          </div>
+          <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\\'")}')">🔊</button>
+        </div>
+      `;
+    }).join('');
+  };
+
+  window.startVocabHubQuiz = async function () {
+    const pool = filterByPos(await loadAllWordsCh1To60());
+    if (pool.length < 4) { alert('Not enough words loaded yet for a quiz.'); return; }
+    lastQuizKind = 'random';
+    currentChapterMeta = { id: 0, ko: '어휘 퀴즈', en: 'Vocabulary Quiz', np: 'शब्द क्विज' };
+    currentChapterWords = pool;
+    selectedMode = 'reading';
+    quizIndex = 0;
+    quizScore = 0;
+    sessionWrong = [];
+    quizQueue = shuffle(pool).slice(0, Math.min(25, pool.length)).map(w => ({ ...w, isReview: false }));
+    showView('quizView');
+    renderQuestion();
+  };
+
+  window.startVocabHubListening = async function () {
+    const pool = filterByPos(await loadAllWordsCh1To60());
+    if (!pool.length) { alert('No words loaded yet.'); return; }
+    vListenSource = 'vocab';
+    vListenChId = 0;
+    vListenShuffle = true;
+    vListenRepeatSingle = false; // default: Change
+    ensureVocabListenView();
+    if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
+    vListenWords = shuffle(pool);
+    vListenIdx = 0;
+    hideAllMainViews();
+    document.getElementById('vocabListenView').classList.remove('hidden');
+    window.scrollTo(0, 0);
+    runVocabListenLoop();
+  };
+
+  // --------------------------------------------------------------------------
+  // 7. SETUP VIEW DUAL BUTTONS + CHAPTER STUDY RESUME
   // --------------------------------------------------------------------------
   function updateSetupActionButtons() {
     const setupView = document.getElementById('setupView');
     if (!setupView) return;
     const singleStartBtn = setupView.querySelector('button.btn.full[onclick="launchSession()"]');
     if (!singleStartBtn) return;
-
     let dualWrap = document.getElementById('wordListDualActions');
     if (!dualWrap) {
       dualWrap = document.createElement('div');
@@ -737,7 +1122,6 @@
       `;
       singleStartBtn.parentNode.insertBefore(dualWrap, singleStartBtn.nextSibling);
     }
-
     const isWordList = (typeof selectedMode !== 'undefined' && selectedMode === 'study');
     singleStartBtn.classList.toggle('hidden', isWordList);
     dualWrap.classList.toggle('hidden', !isWordList);
@@ -745,164 +1129,60 @@
 
   if (typeof window.selectMode === 'function') {
     const origSelectMode = window.selectMode;
-    window.selectMode = function (mode) {
-      origSelectMode.apply(this, arguments);
-      updateSetupActionButtons();
+    window.selectMode = function (mode) { origSelectMode.apply(this, arguments); updateSetupActionButtons(); };
+  }
+
+  // Remember chapter study scroll/resume
+  const origLaunchSession = window.launchSession;
+  window.launchSession = function () {
+    if (selectedMode === 'study' && currentChapterMeta && currentChapterMeta.id > 0) {
+      const chId = currentChapterMeta.id;
+      const savedIdx = getChProgress(chId, 'study');
+      if (savedIdx > 0 && savedIdx < currentChapterWords.length) {
+        promptResumeOrRestart(
+          `Chapter ${chId} Word List`,
+          `You previously stopped around word ${savedIdx + 1} of ${currentChapterWords.length}.`,
+          () => {
+            clearChProgress(chId, 'study');
+            origLaunchSession.apply(this, arguments);
+          },
+          () => {
+            origLaunchSession.apply(this, arguments);
+            setTimeout(() => {
+              const target = document.getElementById('sw_' + savedIdx);
+              if (target) target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }, 120);
+          }
+        );
+        return;
+      }
+    }
+    origLaunchSession.apply(this, arguments);
+  };
+
+  // Track which word the user tapped in study list
+  if (typeof window.renderStudyList === 'function') {
+    const origRenderStudyList = window.renderStudyList;
+    window.renderStudyList = function () {
+      origRenderStudyList.apply(this, arguments);
+      const chId = currentChapterMeta ? currentChapterMeta.id : 0;
+      if (chId > 0) {
+        document.querySelectorAll('#studyListContainer .study-item').forEach((row, idx) => {
+          row.addEventListener('click', () => saveChProgress(chId, 'study', idx), { passive: true });
+        });
+      }
     };
   }
 
-  function injectWordListHeaderShortcut() {
-    const studyView = document.getElementById('studyView');
-    if (!studyView) return;
-    const backBtn = studyView.querySelector('button[onclick*="openChapterSetup"]');
-    if (!backBtn || document.getElementById('studyViewListenShortcut')) return;
-
-    const btnWrap = document.createElement('div');
-    btnWrap.style.display = 'flex';
-    btnWrap.style.gap = '8px';
-    btnWrap.style.alignItems = 'center';
-
-    const listenBtn = document.createElement('button');
-    listenBtn.id = 'studyViewListenShortcut';
-    listenBtn.className = 'audio-btn';
-    listenBtn.style.padding = '6px 11px';
-    listenBtn.textContent = '🎧 Listening Practice';
-    listenBtn.onclick = () => startVocabListeningPractice();
-
-    backBtn.parentNode.insertBefore(btnWrap, backBtn);
-    btnWrap.appendChild(listenBtn);
-    btnWrap.appendChild(backBtn);
-  }
-
-  // --------------------------------------------------------------------------
-  // 4. "RANDOM" CARD: TWO OPTIONS ("RANDOM QUIZ" vs "RANDOM LISTENING", CH 1–60)
-  // --------------------------------------------------------------------------
-  function renameHomeRandomCard() {
-    const card = document.querySelector('.top-action-card[onclick*="startRandomPracticeQuiz"]');
-    if (!card) return;
-    const titleEl = card.querySelector('.top-action-title');
-    const subEl = card.querySelector('.top-action-sub');
-    if (titleEl) titleEl.textContent = 'Random';
-    if (subEl) subEl.textContent = 'Quiz or Listen';
-  }
-
-  function ensureRandomChoiceView() {
-    let sec = document.getElementById('randomChoiceView');
-    if (sec) return sec;
-    const container = document.querySelector('.container');
-    if (!container) return null;
-
-    sec = document.createElement('section');
-    sec.id = 'randomChoiceView';
-    sec.className = 'hidden';
-    sec.innerHTML = `
-      <div class="setup-shell">
-        <div class="card">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-            <h2 style="margin:0; font-size:20px;">🎲 Random (Ch 1–60)</h2>
-            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="goHome()">← Back</button>
-          </div>
-          <div id="randomPoolSubtext" style="color:var(--muted); font-size:13px;">
-            Practice or listen to random words mixed across all loaded chapters (Ch 1–60).
-          </div>
-          <div class="pool-choice-row">
-            <button class="btn secondary" id="randomQuizChoiceBtn" onclick="launchRandomQuizDirect()">📝 Random Quiz</button>
-            <button class="btn" id="randomListenChoiceBtn" onclick="startRandomListeningPractice()">🎧 Random Listening</button>
-          </div>
-        </div>
-      </div>
-    `;
-    container.appendChild(sec);
-    return sec;
-  }
-
-  async function loadAllAvailableChapterWords() {
-    const avail = (typeof chaptersData !== 'undefined' ? chaptersData : []).filter(c => c.available && c.file && c.id >= 1 && c.id <= 60);
-    const pool = [];
-    for (const meta of avail) {
-      try {
-        const res = await fetch(`./${meta.file}?t=${Date.now()}`, { cache: 'no-store' });
-        if (res.ok) {
-          const d = await res.json();
-          (d.words || []).forEach(w => pool.push({ ...w, ch: meta.id }));
-        }
-      } catch (e) {}
-    }
-    return { pool, chapterCount: avail.length };
-  }
-
-  function openRandomChoiceView() {
-    ensureRandomChoiceView();
-    const availCount = (typeof chaptersData !== 'undefined' ? chaptersData : []).filter(c => c.available && c.file && c.id >= 1 && c.id <= 60).length;
-    const sub = document.getElementById('randomPoolSubtext');
-    if (sub) {
-      sub.textContent = availCount > 0
-        ? `Random words from ${availCount} loaded chapter${availCount === 1 ? '' : 's'} (Ch 1–60). Choose Random Quiz or hands-free Random Listening.`
-        : 'No chapters available yet.';
-    }
-    hideAllMainViews();
-    document.getElementById('randomChoiceView').classList.remove('hidden');
-    window.scrollTo(0, 0);
-  }
-
-  const origStartRandomPracticeQuiz = window.startRandomPracticeQuiz;
-  window.startRandomPracticeQuiz = function () {
-    openRandomChoiceView();
-  };
-
-  window.launchRandomQuizDirect = function () {
-    if (typeof origStartRandomPracticeQuiz === 'function') {
-      origStartRandomPracticeQuiz();
-    }
-  };
-
-  window.startRandomListeningPractice = async function () {
-    const btn = document.getElementById('randomListenChoiceBtn');
-    const origText = btn ? btn.textContent : '🎧 Random Listening';
-    if (btn) {
-      btn.disabled = true;
-      btn.textContent = '⏳ Loading Ch 1–60...';
-    }
-    try {
-      const { pool } = await loadAllAvailableChapterWords();
-      if (!pool.length) {
-        alert('No words available across loaded chapters yet.');
-        return;
-      }
-      vListenSource = 'random';
-      vListenShuffle = true;
-      currentChapterMeta = { id: 0, ko: '랜덤 듣기', en: 'Random Listening', np: 'अनियमित सुनाइ' };
-      currentChapterWords = pool;
-
-      ensureVocabListenView();
-      if (typeof syncSpeedButtons === 'function') syncSpeedButtons();
-      const shuffleBtn = document.getElementById('vListenShuffleBtn');
-      if (shuffleBtn) {
-        shuffleBtn.textContent = '🔀 Reshuffle';
-      }
-
-      vListenWords = shuffle(pool);
-      vListenIdx = 0;
-
-      hideAllMainViews();
-      document.getElementById('vocabListenView').classList.remove('hidden');
-      window.scrollTo(0, 0);
-
-      runVocabListenLoop();
-    } finally {
-      if (btn) {
-        btn.disabled = false;
-        btn.textContent = origText;
-      }
-    }
-  };
-
-  // Initialize enhancements immediately
+  // Init all enhancements
   ensureCornerTimerPill();
   syncCornerTimer();
+  injectHeaderSearchIcon();
+  ensureGlobalSearchModal();
+  ensureResumeModal();
+  ensureVocabHubView();
+  ensureVocabAllWordsView();
   ensureVocabListenView();
-  ensureRandomChoiceView();
-  renameHomeRandomCard();
+  renameHomeRandomToVocabulary();
   updateSetupActionButtons();
-  injectWordListHeaderShortcut();
 })();
