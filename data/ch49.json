@@ -1,0 +1,169 @@
+{
+  "id": 49,
+  "ko": "광물 자원 개발 생산",
+  "en": "Mineral Resource Production",
+  "np": "खनिज स्रोत उत्पादन",
+  "words": [
+    {
+      "ko": "광물 자원 개발 생산",
+      "en": "Mineral resource production",
+      "np": "खनिज स्रोत विकास र उत्पादन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "갱도",
+      "en": "Tunnel",
+      "np": "सुरुङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "갱구",
+      "en": "Tunnel entrance",
+      "np": "सुरुङको प्रवेशद्वार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선탄장",
+      "en": "Coal washery",
+      "np": "कोइला प्रशोधन / धुलाइ गर्ने ठाउँ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "막장/채광장",
+      "en": "Mining site",
+      "np": "खानी स्थल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수갱",
+      "en": "Drainage / vertical shaft",
+      "np": "ठाडो सुरुङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사갱",
+      "en": "Side shaft",
+      "np": "ढल्के सुरुङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수평갱",
+      "en": "Horizontal shaft",
+      "np": "तेर्सो सुरुङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "인차",
+      "en": "Mantrip",
+      "np": "कामदार सार्ने सवारी साधन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "광부",
+      "en": "Miner",
+      "np": "खानी कामदार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "권양기",
+      "en": "Winch",
+      "np": "सामान तलमाथि गर्ने उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "광차",
+      "en": "Mine cart",
+      "np": "खानीको गाडा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "탄광",
+      "en": "Coal mine",
+      "np": "कोइला खानी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "석탄",
+      "en": "Coal",
+      "np": "कोइला",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "석회석",
+      "en": "Limestone",
+      "np": "चुनढुङ्गा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "발파하다/폭파하다",
+      "en": "To blast",
+      "np": "विस्फोट गराउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "버력을 골라내다",
+      "en": "To pick out waste rock",
+      "np": "अशुद्ध पदार्थ निकाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "착암기",
+      "en": "Rock drill",
+      "np": "चट्टान फुटाउने औजार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "감전 사고",
+      "en": "Electrical shock accident",
+      "np": "करेन्ट लागेर हुने दुर्घटना",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "피복",
+      "en": "Wire insulation cover",
+      "np": "तारको बाहिरको खोल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "벗기다",
+      "en": "To strip",
+      "np": "खोल्साउनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구리선",
+      "en": "Copper wire",
+      "np": "तामाको तार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "고정시키다",
+      "en": "To fix / secure",
+      "np": "फिक्स गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

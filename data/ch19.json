@@ -6,885 +6,185 @@
   "words": [
     {
       "ko": "요리",
-      "en": "cooking / dish",
-      "np": "खाना पकाउने / परिकार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맛",
-      "en": "taste / flavor",
-      "np": "स्वाद",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맛이 좋다",
-      "en": "to be tasty",
-      "np": "स्वाद राम्रो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맵다",
-      "en": "to be spicy",
-      "np": "पिरो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "달다",
-      "en": "to be sweet",
-      "np": "गुलियो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "짜다",
-      "en": "to be salty",
-      "np": "नुनिलो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "싱겁다",
-      "en": "to be bland",
-      "np": "अल्नु हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "쓰다",
-      "en": "to be bitter",
-      "np": "तीतो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "시다",
-      "en": "to be sour",
-      "np": "अमिलो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "고소하다",
-      "en": "to be nutty / savory",
-      "np": "मिठो बास्नादार / स्वादिलो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "레몬",
-      "en": "lemon",
-      "np": "कागती",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "한번",
-      "en": "once / give it a try",
-      "np": "एक पटक",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "요리법",
-      "en": "cooking method / recipe",
-      "np": "पकाउने तरिका",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "요리 교실",
-      "en": "cooking class",
-      "np": "खाना पकाउने कक्षा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "다니다",
-      "en": "to attend",
-      "np": "जानु / पढ्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "떡볶이",
-      "en": "tteokbokki",
-      "np": "तकबोक्की",
-      "tag": "Vocab 1"
+      "en": "Cooking",
+      "np": "खाना पकाउनु",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "재료",
-      "en": "ingredient",
+      "en": "Ingredients",
       "np": "सामग्री",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "소고기",
-      "en": "beef",
-      "np": "गाई/गोरुको मासु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "돼지고기",
-      "en": "pork",
-      "np": "बङ्गुरको मासु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "닭고기",
-      "en": "chicken",
-      "np": "कुखुराको मासु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "생선",
-      "en": "fish",
-      "np": "माछा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "채소",
-      "en": "vegetables",
-      "np": "तरकारी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "파",
-      "en": "green onion",
-      "np": "हरियो प्याज",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "양파",
-      "en": "onion",
-      "np": "प्याज",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "마늘",
-      "en": "garlic",
-      "np": "लसुन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "당근",
-      "en": "carrot",
-      "np": "गाजर",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "양념",
-      "en": "seasoning / spices",
-      "np": "मसला",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "소금",
-      "en": "salt",
-      "np": "नुन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "설탕",
-      "en": "sugar",
-      "np": "चिनी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "후추",
-      "en": "pepper",
-      "np": "मरिच",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "간장",
-      "en": "soy sauce",
-      "np": "सोया सस",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "조리법",
-      "en": "cooking method",
-      "np": "पकाउने विधि",
-      "tag": "Vocab 2"
+      "en": "Recipe",
+      "np": "पकाउने तरिका",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "깎다",
-      "en": "to peel",
-      "np": "ताछ्नु / बोक्रा फाल्नु",
-      "tag": "Vocab 2"
+      "ko": "맵다",
+      "en": "Spicy",
+      "np": "पिरो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "달다",
+      "en": "Sweet",
+      "np": "गुलियो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "짜다",
+      "en": "Salty",
+      "np": "नुन चर्को हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "싱겁다",
+      "en": "Bland",
+      "np": "अलिनो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓰다",
+      "en": "Bitter",
+      "np": "तीतो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "시다",
+      "en": "Sour",
+      "np": "अमिलो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "고소하다",
+      "en": "Nutty / savory",
+      "np": "स्वादिष्ट स्वाद हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "소고기",
+      "en": "Beef",
+      "np": "गाईको मासु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "돼지고기",
+      "en": "Pork",
+      "np": "बङ्गुरको मासु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "닭고기",
+      "en": "Chicken",
+      "np": "कुखुराको मासु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양파",
+      "en": "Onion",
+      "np": "प्याज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "마늘",
+      "en": "Garlic",
+      "np": "लसुन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "당근",
+      "en": "Carrot",
+      "np": "गाजर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "소금",
+      "en": "Salt",
+      "np": "नुन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "설탕",
+      "en": "Sugar",
+      "np": "चिनी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "간장",
+      "en": "Soy sauce",
+      "np": "सोयासस",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "썰다",
-      "en": "to slice / chop",
-      "np": "काट्नु / टुक्रा पार्नु",
-      "tag": "Vocab 2"
+      "en": "To chop / slice",
+      "np": "काट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "끓이다",
-      "en": "to boil (in broth/soup)",
-      "np": "उमाल्नु (झोल)",
-      "tag": "Vocab 2"
+      "en": "To boil",
+      "np": "उमाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "삶다",
-      "en": "to boil (in water)",
-      "np": "उसिनु (अण्डा/आलु)",
-      "tag": "Vocab 2"
+      "en": "To simmer / boil",
+      "np": "उसिन्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "찌다",
-      "en": "to steam",
-      "np": "बफाउनु",
-      "tag": "Vocab 2"
+      "en": "To steam",
+      "np": "स्टिम गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "굽다",
-      "en": "to grill / bake / roast",
-      "np": "पोल्नु / सेक्नु",
-      "tag": "Vocab 2"
+      "en": "To bake / grill",
+      "np": "पोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "볶다",
-      "en": "to stir-fry",
+      "en": "To stir-fry",
       "np": "भुट्नु",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "튀기다",
-      "en": "to deep-fry",
+      "en": "To fry",
       "np": "तार्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "만두",
-      "en": "dumplings",
-      "np": "मःम / मान्दु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "데우다",
-      "en": "to reheat / warm up",
-      "np": "तताउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "계란",
-      "en": "egg",
-      "np": "अण्डा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "떡",
-      "en": "rice cake",
-      "np": "चामलको केक (तक)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "여기 무슨 고기 들어갔어요",
-      "en": "what kind of meat is in this?",
-      "np": "यसमा कुन मासु हालेको छ?",
-      "tag": "Expression"
-    },
-    {
-      "ko": "특별한 날",
-      "en": "special day",
-      "np": "विशेष दिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "미역국",
-      "en": "seaweed soup",
-      "np": "मियकगुक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "멸치",
-      "en": "anchovy",
-      "np": "सानो सुकेको माछा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "은혜",
-      "en": "grace / kindness",
-      "np": "गुन / कृपा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "복날",
-      "en": "hottest days of summer",
-      "np": "गर्मीको सबैभन्दा तातो दिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "삼계탕",
-      "en": "ginseng chicken soup",
-      "np": "साम्ग्येथाङ",
-      "tag": "Culture"
-    },
-    {
-      "ko": "인삼",
-      "en": "ginseng",
-      "np": "जिन्सेङ",
-      "tag": "Culture"
-    },
-    {
-      "ko": "찹쌀",
-      "en": "glutinous rice",
-      "np": "चामल (टाँसिने)",
-      "tag": "Culture"
-    },
-    {
-      "ko": "밤",
-      "en": "chestnut",
-      "np": "कटुस",
-      "tag": "Culture"
-    },
-    {
-      "ko": "기운이 없다",
-      "en": "to have no energy",
-      "np": "शक्ति नहुनु / कमजोर हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "힘이 나다",
-      "en": "to gain strength / energy",
-      "np": "शक्ति आउनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "떡국",
-      "en": "rice cake soup",
-      "np": "तकगुक (सल्नालमा खाने)",
-      "tag": "Culture"
-    },
-    {
-      "ko": "덕담",
-      "en": "well-wishing remarks",
-      "np": "शुभकामना / आशिर्वाद",
-      "tag": "Culture"
-    },
-    {
-      "ko": "고추장",
-      "en": "red chili paste",
-      "np": "खुर्सानीको पेस्ट (गोछुजाङ)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "된장",
-      "en": "soybean paste",
-      "np": "भटमासको पेस्ट (द्वेन्जाङ)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고춧가루",
-      "en": "red chili powder",
-      "np": "खुर्सानीको धुलो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식초",
-      "en": "vinegar",
-      "np": "भिनेगर / चुक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "참기름",
-      "en": "sesame oil",
-      "np": "तिलको तेल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식용유",
-      "en": "cooking oil",
-      "np": "खाने तेल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "깨",
-      "en": "sesame seeds",
-      "np": "तिल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "생강",
-      "en": "ginger",
-      "np": "अदुवा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고추",
-      "en": "chili pepper",
-      "np": "खुर्सानी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "케첩",
-      "en": "ketchup",
-      "np": "केचप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마요네즈",
-      "en": "mayonnaise",
-      "np": "मेयोनेज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "버터",
-      "en": "butter",
-      "np": "बटर / मक्खन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "치즈",
-      "en": "cheese",
-      "np": "चिज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "밀가루",
-      "en": "wheat flour",
-      "np": "मैदा / पिठो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "두부",
-      "en": "tofu",
-      "np": "तोफु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "콩",
-      "en": "beans / soybeans",
-      "np": "भटमास / सिमी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "콩나물",
-      "en": "bean sprouts",
-      "np": "टुसा उम्रेको भटमास",
-      "tag": "Extra"
-    },
-    {
-      "ko": "버섯",
-      "en": "mushroom",
-      "np": "च्याउ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시금치",
-      "en": "spinach",
-      "np": "पालुङ्गोको साग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상추",
-      "en": "lettuce",
-      "np": "जिरीको साग / लेटस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "양배추",
-      "en": "cabbage",
-      "np": "बन्दागोभी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "호박",
-      "en": "pumpkin / zucchini",
-      "np": "फर्सी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가지",
-      "en": "eggplant",
-      "np": "भण्टा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옥수수",
-      "en": "corn",
-      "np": "मकै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "새우",
-      "en": "shrimp",
-      "np": "झिँगे माछा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오징어",
-      "en": "squid",
-      "np": "स्क्विड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조개",
-      "en": "clam / shellfish",
-      "np": "सिपी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "김",
-      "en": "dried seaweed",
-      "np": "सुकेको लेउ (किम)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "국수",
-      "en": "noodles",
-      "np": "चाउचाउ / नुडल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "양고기",
-      "en": "lamb / mutton",
-      "np": "भेडा/खसीको मासु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오리고기",
-      "en": "duck meat",
-      "np": "हाँसको मासु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다지다",
-      "en": "to mince / chop finely",
-      "np": "मसिनो गरी काट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "채 썰다",
-      "en": "to julienne / shred",
-      "np": "लामो र मसिनो काट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "갈다",
-      "en": "to grind / blend",
-      "np": "पिस्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "섞다",
-      "en": "to mix",
-      "np": "मिसाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비비다",
-      "en": "to mix (bibimbap)",
-      "np": "मोल्नु / मिसाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "무치다",
-      "en": "to season / toss (vegetables)",
-      "np": "साँध्नु / अचार बनाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조리다",
-      "en": "to braise / simmer down",
-      "np": "सुक्खा हुने गरी पकाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부치다",
-      "en": "to pan-fry (pancake)",
-      "np": "तावामा पकाउनु / रोटी हाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "절이다",
-      "en": "to pickle / salt",
-      "np": "नुनमा भिजाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "불리다",
-      "en": "to soak (in water)",
-      "np": "पानीमा भिजाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "씻다",
-      "en": "to wash",
-      "np": "धुनु / पखाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "붓다",
-      "en": "to pour",
-      "np": "खन्याउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "젓다",
-      "en": "to stir",
-      "np": "चलाउनु (चम्चाले)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뒤집다",
-      "en": "to flip over",
-      "np": "पल्टाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "익다",
-      "en": "to be cooked / ripe",
-      "np": "पाक्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "타다",
-      "en": "to burn (food)",
-      "np": "डढ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식다",
-      "en": "to cool down",
-      "np": "सेलाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식히다",
-      "en": "to cool something down",
-      "np": "सेलाउन दिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "담다",
-      "en": "to serve / put on a plate",
-      "np": "पस्कनु / भाँडोमा राख्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "간을 보다",
-      "en": "to taste for seasoning",
-      "np": "नुन/स्वाद चाख्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "간이 맞다",
-      "en": "seasoning is just right",
-      "np": "स्वाद/नुन ठिक हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "담백하다",
-      "en": "to be light / plain / clean-tasting",
-      "np": "चिल्लो कम भएको र मिठो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "느끼하다",
-      "en": "to be greasy / oily",
-      "np": "धेरै चिल्लो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "새콤달콤하다",
-      "en": "to be sweet and sour",
-      "np": "अमिलो-गुलियो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바삭바삭하다",
-      "en": "to be crispy / crunchy",
-      "np": "कुरमुरे हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "쫄깃쫄깃하다",
-      "en": "to be chewy",
-      "np": "चपाउन रमाइलो (चिम्रो) हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부드럽다",
-      "en": "to be tender / soft",
-      "np": "नरम हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "질기다",
-      "en": "to be tough (meat)",
-      "np": "चिम्रो / सारो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비리다",
-      "en": "to smell fishy",
-      "np": "माछाको जस्तो गन्ध आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시원하다",
-      "en": "to be refreshing (soup/broth)",
-      "np": "सुप खाँदा आनन्द आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "얼큰하다",
-      "en": "to be hot and spicy (soup)",
-      "np": "पिरो र तातो स्वादको हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도마",
-      "en": "cutting board",
-      "np": "चपिङ बोर्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식칼",
-      "en": "kitchen knife",
-      "np": "भान्साको चक्कु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "국자",
-      "en": "ladle",
-      "np": "डाडु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뒤집개",
-      "en": "spatula",
-      "np": "पन्यु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "집게",
-      "en": "tongs",
-      "np": "चिम्टा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "체",
-      "en": "strainer / sieve",
-      "np": "छान्ने जाली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "강판",
-      "en": "grater",
-      "np": "कोर्ने (ग्रेटर)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "믹서기",
-      "en": "blender / mixer",
-      "np": "मिक्सर ग्राइन्डर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오븐",
-      "en": "oven",
-      "np": "ओभन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "에어프라이어",
-      "en": "air fryer",
-      "np": "एयर फ्रायर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "압력밥솥",
-      "en": "pressure rice cooker",
-      "np": "प्रेसर कुकर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주전자",
-      "en": "kettle",
-      "np": "केटली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뚝배기",
-      "en": "earthenware pot",
-      "np": "माटोको भाँडो (तुकबेगी)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "레시피",
-      "en": "recipe",
-      "np": "रेसिपी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계량컵",
-      "en": "measuring cup",
-      "np": "नाप्ने कप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "한 스푼",
-      "en": "one spoonful",
-      "np": "एक चम्चा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "약불",
-      "en": "low heat",
-      "np": "सानो आगो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "중불",
-      "en": "medium heat",
-      "np": "मध्यम आगो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "센불",
-      "en": "high heat",
-      "np": "ठूलो आगो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뚜껑",
-      "en": "lid / cover",
-      "np": "बिर्को",
-      "tag": "Extra"
-    },
-    {
-      "ko": "육수",
-      "en": "broth / stock",
-      "np": "झोल / सुपको आधार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "손질하다",
-      "en": "to prep / clean (ingredients)",
-      "np": "केलाउनु / तयार पार्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "해동하다",
-      "en": "to thaw / defrost",
-      "np": "बरफ पगाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "입맛",
-      "en": "appetite / taste",
-      "np": "मुखको स्वाद / भोक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "입맛에 맞다",
-      "en": "to suit one's taste",
-      "np": "स्वाद मिल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "냄새가 좋다",
-      "en": "to smell good",
-      "np": "बास्ना मिठो आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "군침이 돌다",
-      "en": "to make one's mouth water",
-      "np": "मुखमा पानी आउनु",
-      "tag": "Extra"
+      "tag": "Textbook",
+      "pos": "verb"
     }
   ]
 }

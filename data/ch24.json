@@ -6,903 +6,122 @@
   "words": [
     {
       "ko": "은행",
-      "en": "bank",
+      "en": "Bank",
       "np": "बैंक",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "계좌",
-      "en": "bank account",
-      "np": "बैंक खाता",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "번호표를 뽑다",
-      "en": "to take a ticket number",
-      "np": "पालोको टिकट निकाल्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "창구",
-      "en": "counter",
-      "np": "काउन्टर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "신청서",
-      "en": "application form",
-      "np": "निवेदन फारम",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "작성하다",
-      "en": "to fill out / write",
-      "np": "भर्नु / लेख्नु",
-      "tag": "Vocab 1"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "통장",
-      "en": "bankbook / passbook",
-      "np": "बैंक पासबुक",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "예금주",
-      "en": "account holder",
-      "np": "खातावाला",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "계좌 번호",
-      "en": "account number",
-      "np": "खाता नम्बर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "도장",
-      "en": "seal / stamp",
-      "np": "छाप / मोहर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "서명",
-      "en": "signature",
-      "np": "हस्ताक्षर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "거래 날짜",
-      "en": "transaction date",
-      "np": "कारोबार मिति",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "찾으신 금액",
-      "en": "amount withdrawn",
-      "np": "निकालेको रकम",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맡기신 금액",
-      "en": "amount deposited",
-      "np": "जम्मा गरेको रकम",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "남은 금액",
-      "en": "remaining balance",
-      "np": "बाँकी रकम",
-      "tag": "Vocab 1"
+      "en": "Passbook / bankbook",
+      "np": "पासबुक",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "체크 카드",
-      "en": "debit card",
-      "np": "डेबिट / एटिएम कार्ड",
-      "tag": "Vocab 1"
+      "en": "Check / debit card",
+      "np": "चेक कार्ड",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "거주지",
-      "en": "residence / address",
-      "np": "बसोबास ठेगाना",
-      "tag": "Vocab 1"
+      "ko": "계좌",
+      "en": "Account",
+      "np": "खाता",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "증명",
-      "en": "proof / verification",
-      "np": "प्रमाण",
-      "tag": "Vocab 1"
+      "ko": "계좌를 개설하다",
+      "en": "To open an account",
+      "np": "खाता खोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "모바일 뱅킹",
-      "en": "mobile banking",
-      "np": "मोबाइल बैंकिङ",
-      "tag": "Vocab 1"
+      "ko": "번호표를 뽑다",
+      "en": "To take a queue number",
+      "np": "टोकन लिनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "서류",
-      "en": "document",
-      "np": "कागजात",
-      "tag": "Vocab 1"
+      "ko": "도장",
+      "en": "Seal / stamp",
+      "np": "छाप",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "신청하다",
-      "en": "to apply",
-      "np": "निवेदन दिनु",
-      "tag": "Vocab 1"
+      "ko": "예금주",
+      "en": "Account holder",
+      "np": "खातावाला",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "준비하다",
-      "en": "to prepare",
-      "np": "तयारी गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "현금 인출기(ATM)",
+      "ko": "현금 인출기",
       "en": "ATM",
-      "np": "एटिएम मेसिन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "버튼을 누르다",
-      "en": "to press the button",
-      "np": "बटन थिच्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "입금",
-      "en": "deposit",
-      "np": "रकम जम्मा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "출금",
-      "en": "withdrawal",
-      "np": "रकम निकासी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "계좌 이체",
-      "en": "bank transfer",
-      "np": "खाता ट्रान्सफर",
-      "tag": "Vocab 2"
+      "np": "एटीएम मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "잔액 조회",
-      "en": "balance inquiry",
+      "en": "Balance inquiry",
       "np": "बाँकी रकम जाँच",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "송금",
-      "en": "money transfer / remittance",
-      "np": "पैसा पठाउने (रेमिट्यान्स)",
-      "tag": "Vocab 2"
+      "en": "Remittance",
+      "np": "रेमिट्यान्स",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "통장 정리",
-      "en": "bankbook update",
-      "np": "पासबुक अपडेट",
-      "tag": "Vocab 2"
+      "ko": "입금",
+      "en": "Deposit",
+      "np": "जम्मा गर्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출금",
+      "en": "Withdrawal",
+      "np": "पैसा झिक्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "계좌 이체",
+      "en": "Account transfer",
+      "np": "अर्को खातामा पठाउनु",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "환전하다",
-      "en": "to exchange currency",
-      "np": "मुद्रा सटही गर्नु",
-      "tag": "Vocab 2"
+      "en": "To exchange currency",
+      "np": "सटही गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "환율이 오르다",
-      "en": "exchange rate rises",
-      "np": "विनिमय दर बढ्नु",
-      "tag": "Vocab 2"
+      "en": "Exchange rate rises",
+      "np": "सटही रेट बढ्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "환율이 내리다",
-      "en": "exchange rate falls",
-      "np": "विनिमय दर घट्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "거래 내역",
-      "en": "transaction history",
-      "np": "कारोबार विवरण",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "외국인 등록증",
-      "en": "residence card (ARC)",
-      "np": "विदेशी दर्ता कार्ड",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "달러",
-      "en": "dollar",
-      "np": "डलर",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "예금하다",
-      "en": "to deposit money",
-      "np": "पैसा जम्मा गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "돈을 찾다",
-      "en": "to withdraw money",
-      "np": "पैसा निकाल्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "돈을 보내다",
-      "en": "to send money",
-      "np": "पैसा पठाउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "돈을 넣다",
-      "en": "to put in / deposit money",
-      "np": "पैसा हाल्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "여기 앉아도 돼요",
-      "en": "can I sit here?",
-      "np": "के म यहाँ बस्न सक्छु?",
-      "tag": "Expression"
-    },
-    {
-      "ko": "은행원",
-      "en": "bank teller / employee",
-      "np": "बैंक कर्मचारी",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "개설하다",
-      "en": "to open (an account)",
-      "np": "खाता खोल्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "금융 서비스",
-      "en": "financial services",
-      "np": "वित्तीय सेवा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "외환 거래",
-      "en": "foreign exchange transaction",
-      "np": "विदेशी मुद्रा कारोबार",
-      "tag": "Culture"
-    },
-    {
-      "ko": "임금",
-      "en": "wages / salary",
-      "np": "ज्याला / तलब",
-      "tag": "Culture"
-    },
-    {
-      "ko": "임대 계약서",
-      "en": "lease contract",
-      "np": "घरभाडा सम्झौतापत्र",
-      "tag": "Culture"
-    },
-    {
-      "ko": "공과금 청구서",
-      "en": "utility bill",
-      "np": "बिजुली/पानीको बिल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "고객센터",
-      "en": "customer service center",
-      "np": "ग्राहक सेवा केन्द्र",
-      "tag": "Culture"
-    },
-    {
-      "ko": "영업하다",
-      "en": "to operate / be open for business",
-      "np": "सञ्चालन हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "영업점",
-      "en": "branch office",
-      "np": "शाखा कार्यालय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "인터넷전문은행",
-      "en": "internet-only bank",
-      "np": "अनलाइन मात्र हुने बैंक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "입금하다",
-      "en": "to deposit",
-      "np": "जम्मा गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출금하다",
-      "en": "to withdraw",
-      "np": "निकाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송금하다",
-      "en": "to remit / transfer money",
-      "np": "पैसा पठाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이체하다",
-      "en": "to transfer (between accounts)",
-      "np": "खातामा सार्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잔액",
-      "en": "account balance",
-      "np": "बाँकी मौज्दात",
-      "tag": "Extra"
-    },
-    {
-      "ko": "환전",
-      "en": "currency exchange",
-      "np": "मुद्रा सटही",
-      "tag": "Extra"
-    },
-    {
-      "ko": "환율",
-      "en": "exchange rate",
-      "np": "विनिमय दर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "해외 송금",
-      "en": "international remittance",
-      "np": "अन्तर्राष्ट्रिय रेमिट्यान्स",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송금 수수료",
-      "en": "remittance fee",
-      "np": "पैसा पठाउने शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수수료",
-      "en": "fee / commission",
-      "np": "शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "면제",
-      "en": "exemption / waived (fee)",
-      "np": "मिनाहा / छुट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이자",
-      "en": "interest",
-      "np": "ब्याज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "금리",
-      "en": "interest rate",
-      "np": "ब्याजदर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "예금",
-      "en": "deposit / savings",
-      "np": "निक्षेप / बचत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "적금",
-      "en": "installment savings",
-      "np": "नियमित बचत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "저축하다",
-      "en": "to save money",
-      "np": "बचत गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대출",
-      "en": "loan",
-      "np": "ऋण",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대출받다",
-      "en": "to take out a loan",
-      "np": "ऋण लिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "갚다",
-      "en": "to pay back / repay",
-      "np": "तिर्नु / फिर्ता गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "원금",
-      "en": "principal amount",
-      "np": "साँवा रकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "한도",
-      "en": "limit (transaction/card)",
-      "np": "सीमा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비밀번호",
-      "en": "PIN / password",
-      "np": "पिन / पासवर्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보안카드",
-      "en": "security card",
-      "np": "सुरक्षा कार्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공동인증서",
-      "en": "digital certificate",
-      "np": "डिजिटल प्रमाणपत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자동이체",
-      "en": "automatic transfer",
-      "np": "स्वचालित भुक्तानी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "월급 통장",
-      "en": "salary bankbook",
-      "np": "तलब आउने खाता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "급여",
-      "en": "salary / pay",
-      "np": "तलब",
-      "tag": "Extra"
-    },
-    {
-      "ko": "월급",
-      "en": "monthly salary",
-      "np": "मासिक तलब",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보너스",
-      "en": "bonus",
-      "np": "बोनस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "퇴직금",
-      "en": "severance pay",
-      "np": "अवकाश रकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세금",
-      "en": "tax",
-      "np": "कर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보험료",
-      "en": "insurance premium",
-      "np": "बीमा शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신용카드",
-      "en": "credit card",
-      "np": "क्रेडिट कार्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "분실 신고",
-      "en": "lost card report",
-      "np": "हराएको उजुरी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "재발급",
-      "en": "reissuance (card/bankbook)",
-      "np": "पुनः जारी गर्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "해지하다",
-      "en": "to close (an account)",
-      "np": "खाता बन्द गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "만기",
-      "en": "maturity date",
-      "np": "म्याद पुग्ने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "명세표",
-      "en": "transaction slip / receipt",
-      "np": "कारोबार रसिद",
-      "tag": "Extra"
-    },
-    {
-      "ko": "원화",
-      "en": "Korean won (KRW)",
-      "np": "कोरियन वोन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "외화",
-      "en": "foreign currency",
-      "np": "विदेशी मुद्रा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "루피",
-      "en": "rupee (NPR)",
-      "np": "रुपैयाँ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유로",
-      "en": "euro",
-      "np": "युरो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "엔",
-      "en": "Japanese yen",
-      "np": "जापानी येन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위안",
-      "en": "Chinese yuan",
-      "np": "चिनियाँ युआन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "환전소",
-      "en": "currency exchange booth",
-      "np": "मनी एक्सचेन्ज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "우대 환율",
-      "en": "preferential exchange rate",
-      "np": "विशेष विनिमय दर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "영업시간",
-      "en": "banking / business hours",
-      "np": "बैंक खुल्ने समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "평일",
-      "en": "weekday",
-      "np": "सामान्य दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴무",
-      "en": "closed",
-      "np": "बन्द",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대기 인원",
-      "en": "number of people waiting",
-      "np": "पर्खिरहेका व्यक्ति संख्या",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상담 창구",
-      "en": "consultation counter",
-      "np": "परामर्श काउन्टर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "외국인 전용",
-      "en": "exclusively for foreigners",
-      "np": "विदेशीहरूका लागि मात्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "본인",
-      "en": "oneself / the person in question",
-      "np": "स्वयं व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대리인",
-      "en": "proxy / representative",
-      "np": "प्रतिनिधि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위임장",
-      "en": "power of attorney",
-      "np": "मञ्जुरीनामा / अख्तियारनामा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "재직증명서",
-      "en": "certificate of employment",
-      "np": "काम गरेको प्रमाणपत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지출",
-      "en": "expenditure / spending",
-      "np": "खर्च",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수입",
-      "en": "income / revenue",
-      "np": "आम्दानी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가계부",
-      "en": "household account book",
-      "np": "घरायसी आय-व्यय खाता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "투자하다",
-      "en": "to invest",
-      "np": "लगानी गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주식",
-      "en": "stocks / shares",
-      "np": "सेयर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자산",
-      "en": "assets",
-      "np": "सम्पत्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "현금영수증",
-      "en": "cash receipt",
-      "np": "नगद रसिद",
-      "tag": "Extra"
-    },
-    {
-      "ko": "납부하다",
-      "en": "to pay (bills/taxes)",
-      "np": "भुक्तानी गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연체하다",
-      "en": "to be overdue (payment)",
-      "np": "भाका नाघ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신용",
-      "en": "credit",
-      "np": "साख / क्रेडिट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "금융",
-      "en": "finance",
-      "np": "वित्त",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송금 앱",
-      "en": "remittance app",
-      "np": "रेमिट्यान्स एप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계좌 개설",
-      "en": "opening an account",
-      "np": "खाता खोल्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "통장을 만들다",
-      "en": "to open a bankbook",
-      "np": "बैंक खाता बनाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카드를 넣다",
-      "en": "to insert a card",
-      "np": "कार्ड हाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카드를 빼다",
-      "en": "to remove a card",
-      "np": "कार्ड निकाल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "금액을 입력하다",
-      "en": "to enter the amount",
-      "np": "रकम टाइप गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "확인 버튼",
-      "en": "confirm button",
-      "np": "पुष्टि बटन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "취소 버튼",
-      "en": "cancel button",
-      "np": "रद्द बटन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오류",
-      "en": "error",
-      "np": "त्रुटि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고장",
-      "en": "out of order",
-      "np": "बिग्रिएको",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수표",
-      "en": "check (bank)",
-      "np": "चेक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "동전 교환",
-      "en": "coin exchange",
-      "np": "सिक्का साट्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지폐로 바꾸다",
-      "en": "to change into bills",
-      "np": "नोटमा साट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "여권",
-      "en": "passport",
-      "np": "पासपोर्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신분증",
-      "en": "ID card",
-      "np": "परिचयपत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바꾸다",
-      "en": "to exchange / change",
-      "np": "साट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오르다",
-      "en": "to go up / rise",
-      "np": "बढ्नु / माथि जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "내리다",
-      "en": "to go down / fall",
-      "np": "घट्नु / तल झर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이용하다",
-      "en": "to use",
-      "np": "प्रयोग गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "편리하다",
-      "en": "to be convenient",
-      "np": "सुविधाजनक हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안전하다",
-      "en": "to be safe",
-      "np": "सुरक्षित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "은행 앱",
-      "en": "banking app",
-      "np": "बैंक एप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다운로드하다",
-      "en": "to download",
-      "np": "डाउनलोड गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이체 한도",
-      "en": "transfer limit",
-      "np": "ट्रान्सफर सीमा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잔고",
-      "en": "balance (funds)",
-      "np": "मौज्दात रकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송금인",
-      "en": "remitter / sender",
-      "np": "पैसा पठाउने व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수취인",
-      "en": "beneficiary / recipient",
-      "np": "पैसा पाउने व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "은행 지점",
-      "en": "bank branch",
-      "np": "बैंक शाखा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "본점",
-      "en": "headquarters / main branch",
-      "np": "मुख्य कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계좌번호를 적다",
-      "en": "to write down the account number",
-      "np": "खाता नम्बर लेख्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "통장을 잃어버리다",
-      "en": "to lose one's bankbook",
-      "np": "पासबुक हराउनु",
-      "tag": "Extra"
+      "en": "Exchange rate drops",
+      "np": "सटही रेट घट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     }
   ]
 }

@@ -1,0 +1,113 @@
+{
+  "id": 40,
+  "ko": "플라스틱 고무 성형",
+  "en": "Plastic and Rubber Molding",
+  "np": "प्लास्टिक र रबर मोल्डिङ",
+  "words": [
+    {
+      "ko": "플라스틱 고무 성형",
+      "en": "Plastic and rubber molding",
+      "np": "प्लास्टिक र रबर मोल्डिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "혼합하다",
+      "en": "To mix",
+      "np": "मिसाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "측정하다",
+      "en": "To measure",
+      "np": "नाप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "원재료",
+      "en": "Raw materials",
+      "np": "कच्चा पदार्थ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "첨가제",
+      "en": "Additives",
+      "np": "थप सामग्री",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "혼합기",
+      "en": "Mixer",
+      "np": "मिक्सर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "전자 저울",
+      "en": "Electronic scale",
+      "np": "विद्युतीय तराजु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "중량을 측정하다",
+      "en": "To measure weight",
+      "np": "तौल नाप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "줄자",
+      "en": "Measuring tape",
+      "np": "टेप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "버니어 캘리퍼스",
+      "en": "Vernier caliper",
+      "np": "भर्नियर क्यालिपर्स",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "불량품",
+      "en": "Defective product",
+      "np": "बिग्रिएको सामान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "검사하다",
+      "en": "To inspect",
+      "np": "परीक्षण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "압력을 낮추다",
+      "en": "To lower pressure",
+      "np": "चाप घटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "압력을 높이다",
+      "en": "To raise pressure",
+      "np": "चाप बढाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "온도를 조절하다",
+      "en": "To adjust temperature",
+      "np": "तापमान मिलाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

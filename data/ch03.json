@@ -5,964 +5,277 @@
   "np": "स्थान र ठेगाना",
   "words": [
     {
-      "ko": "에어컨",
-      "en": "air conditioner",
-      "np": "एयर कन्डिसनर (एसी)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "침대",
-      "en": "bed",
-      "np": "ओछ्यान / खाट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "의자",
-      "en": "chair",
-      "np": "कुर्सी",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "책상",
-      "en": "desk",
-      "np": "डेस्क / पढ्ने टेबुल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "옷장",
-      "en": "closet / wardrobe",
-      "np": "कपडा राख्ने दराज",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "소파",
-      "en": "sofa",
-      "np": "सोफा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "텔레비전",
-      "en": "television",
-      "np": "टेलिभिजन / टिभी",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "전자레인지",
-      "en": "microwave",
-      "np": "माइक्रोवेभ",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "세탁기",
-      "en": "washing machine",
-      "np": "लुगा धुने मेसिन",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "냉장고",
-      "en": "refrigerator",
-      "np": "फ्रिज",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "청소기",
-      "en": "vacuum cleaner",
-      "np": "भ्याकुम क्लिनर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "식탁",
-      "en": "dining table",
-      "np": "खाना खाने टेबुल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "장소",
-      "en": "place / location",
-      "np": "स्थान / ठाउँ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "위치",
-      "en": "location / position",
-      "np": "अवस्थिति / ठेगाना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "회사",
-      "en": "company / workplace",
-      "np": "कम्पनी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "식당",
-      "en": "restaurant",
-      "np": "रेस्टुरेन्ट / भोजनालय",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "은행",
-      "en": "bank",
-      "np": "बैंक",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "커피숍",
-      "en": "coffee shop",
-      "np": "कफी पसल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "편의점",
-      "en": "convenience store",
-      "np": "सुविधा पसल (२४ घण्टे पसल)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "시장",
-      "en": "market",
-      "np": "बजार",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "미용실",
-      "en": "hair salon",
-      "np": "ब्युटी पार्लर / कपाल काट्ने ठाउँ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "슈퍼마켓",
-      "en": "supermarket",
-      "np": "सुपरमार्केट",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "약국",
-      "en": "pharmacy",
-      "np": "औषधि पसल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "병원",
-      "en": "hospital",
-      "np": "अस्पताल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "우체국",
-      "en": "post office",
-      "np": "हुलाक कार्यालय",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "집",
-      "en": "house / home",
-      "np": "घर",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "방",
-      "en": "room",
-      "np": "कोठा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "화장실",
-      "en": "restroom / bathroom",
-      "np": "शौचालय",
-      "tag": "Vocab 2"
+      "ko": "위치와 장소",
+      "en": "Locations and places",
+      "np": "अवस्थिति र स्थान",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "거실",
-      "en": "living room",
+      "en": "Living room",
       "np": "बैठक कोठा",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가구",
+      "en": "Furniture",
+      "np": "फर्निचर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "에어컨",
+      "en": "Air conditioner",
+      "np": "एयर कन्डिसनर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "침대",
+      "en": "Bed",
+      "np": "बिस्तारा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "의자",
+      "en": "Chair",
+      "np": "कुर्सी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "책상",
+      "en": "Desk",
+      "np": "टेबुल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "옷장",
+      "en": "Closet / Wardrobe",
+      "np": "दराज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "소파",
+      "en": "Sofa",
+      "np": "सोफा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "텔레비전",
+      "en": "Television",
+      "np": "टेलिभिजन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "전자레인지",
+      "en": "Microwave",
+      "np": "माइक्रोवेभ ओभन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "세탁기",
+      "en": "Washing machine",
+      "np": "कपडा धुने मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "냉장고",
+      "en": "Refrigerator",
+      "np": "फ्रिज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "청소기",
+      "en": "Vacuum cleaner",
+      "np": "भ्याकुम क्लिनर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식탁",
+      "en": "Dining table",
+      "np": "डाइनिङ टेबुल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "회사",
+      "en": "Company",
+      "np": "कम्पनी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식당",
+      "en": "Restaurant",
+      "np": "रेस्टुरेन्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "은행",
+      "en": "Bank",
+      "np": "बैंक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "커피숍",
+      "en": "Coffee shop",
+      "np": "कफीसप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "편의점",
+      "en": "Convenience store",
+      "np": "चौबीसै घण्टा खुल्ने पसल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "시장",
+      "en": "Market",
+      "np": "बजार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "미용실",
+      "en": "Beauty salon",
+      "np": "ब्यूटीपार्लर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "슈퍼마켓",
+      "en": "Supermarket",
+      "np": "सुपरमार्केट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "약국",
+      "en": "Pharmacy",
+      "np": "फार्मेसी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "병원",
+      "en": "Hospital",
+      "np": "अस्पताल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "우체국",
+      "en": "Post office",
+      "np": "हुलाक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "집",
+      "en": "Home",
+      "np": "घर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방",
+      "en": "Room",
+      "np": "कोठा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "화장실",
+      "en": "Bathroom",
+      "np": "शौचालय",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "부엌",
-      "en": "kitchen",
-      "np": "भान्सा कोठा",
-      "tag": "Vocab 2"
+      "en": "Kitchen",
+      "np": "भान्साकोठा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "여기",
-      "en": "here",
+      "en": "Here",
       "np": "यहाँ",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "거기",
-      "en": "there",
+      "en": "There",
       "np": "त्यहाँ",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "저기",
-      "en": "over there",
-      "np": "उता / पर",
-      "tag": "Vocab 2"
+      "en": "Over there",
+      "np": "ऊ त्यहाँ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "어디",
-      "en": "where",
+      "en": "Where",
       "np": "कहाँ",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "기숙사",
-      "en": "dormitory",
-      "np": "होस्टेल / क्वाटर",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "있다",
-      "en": "to exist / to be / to have",
-      "np": "हुनु / रहनु",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "없다",
-      "en": "to not exist / to not have",
-      "np": "नहुनु",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "알겠습니다",
-      "en": "understood / I see",
-      "np": "बुझेँ / हस",
-      "tag": "Expression"
-    },
-    {
-      "ko": "이따",
-      "en": "later (in a little while)",
-      "np": "एकछिनपछि",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "선풍기",
-      "en": "electric fan",
-      "np": "पङ्खा",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "근처",
-      "en": "nearby / vicinity",
-      "np": "नजिकै",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "마트",
-      "en": "mart / grocery store",
-      "np": "मार्ट / पसल",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "도시",
-      "en": "city",
-      "np": "सहर",
-      "tag": "Culture"
+      "en": "Dormitory",
+      "np": "होस्टेल",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "특별시",
-      "en": "special city",
-      "np": "विशेष महानगर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "서울",
-      "en": "Seoul",
-      "np": "सोल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "특별자치시",
-      "en": "special self-governing city",
-      "np": "विशेष स्वशासित सहर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "세종",
-      "en": "Sejong",
-      "np": "सेजोङ",
-      "tag": "Culture"
+      "en": "Special city",
+      "np": "विशेष सहर",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "광역시",
-      "en": "metropolitan city",
-      "np": "महानगरपालिका",
-      "tag": "Culture"
-    },
-    {
-      "ko": "인천",
-      "en": "Incheon",
-      "np": "इन्चन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "대전",
-      "en": "Daejeon",
-      "np": "देजन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "부산",
-      "en": "Busan",
-      "np": "बुसान",
-      "tag": "Culture"
-    },
-    {
-      "ko": "울산",
-      "en": "Ulsan",
-      "np": "उल्सान",
-      "tag": "Culture"
-    },
-    {
-      "ko": "대구",
-      "en": "Daegu",
-      "np": "देगु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "광주",
-      "en": "Gwangju",
-      "np": "ग्वान्जु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "정치",
-      "en": "politics",
-      "np": "राजनीति",
-      "tag": "Culture"
-    },
-    {
-      "ko": "경제",
-      "en": "economy",
-      "np": "अर्थतन्त्र",
-      "tag": "Culture"
-    },
-    {
-      "ko": "문화",
-      "en": "culture",
-      "np": "संस्कृति",
-      "tag": "Culture"
-    },
-    {
-      "ko": "중심지",
-      "en": "center / hub",
-      "np": "केन्द्रबिन्दु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "수도권",
-      "en": "Seoul capital area",
-      "np": "राजधानी क्षेत्र",
-      "tag": "Culture"
-    },
-    {
-      "ko": "경기도",
-      "en": "Gyeonggi Province",
-      "np": "ग्योङ्गी प्रान्त",
-      "tag": "Culture"
+      "en": "Metropolitan city",
+      "np": "महानगर",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "거주하다",
-      "en": "to reside / live",
+      "en": "To reside",
       "np": "बसोबास गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "관문",
-      "en": "gateway",
-      "np": "प्रवेशद्वार",
-      "tag": "Culture"
-    },
-    {
-      "ko": "국제공항",
-      "en": "international airport",
-      "np": "अन्तर्राष्ट्रिय विमानस्थल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "항구",
-      "en": "port / harbor",
-      "np": "बन्दरगाह",
-      "tag": "Culture"
-    },
-    {
-      "ko": "해변",
-      "en": "beach",
-      "np": "समुद्री किनार",
-      "tag": "Culture"
-    },
-    {
-      "ko": "관광객",
-      "en": "tourist",
-      "np": "पर्यटक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "방문하다",
-      "en": "to visit",
-      "np": "भ्रमण गर्नु / भेट्न जानु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "공업 도시",
-      "en": "industrial city",
-      "np": "औद्योगिक सहर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "자동차",
-      "en": "automobile / car",
-      "np": "गाडी / अटोमोबाइल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "섬유 산업",
-      "en": "textile industry",
-      "np": "कपडा उद्योग",
-      "tag": "Culture"
-    },
-    {
-      "ko": "예술",
-      "en": "art",
-      "np": "कला",
-      "tag": "Culture"
-    },
-    {
-      "ko": "행정",
-      "en": "administration",
-      "np": "प्रशासन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "정부",
-      "en": "government",
-      "np": "सरकार",
-      "tag": "Culture"
-    },
-    {
-      "ko": "교통",
-      "en": "transportation / traffic",
-      "np": "यातायात",
-      "tag": "Culture"
-    },
-    {
-      "ko": "과학",
-      "en": "science",
-      "np": "विज्ञान",
-      "tag": "Culture"
-    },
-    {
-      "ko": "학교",
-      "en": "school",
-      "np": "विद्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대학교",
-      "en": "university",
-      "np": "विश्वविद्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도서관",
-      "en": "library",
-      "np": "पुस्तकालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "서점",
-      "en": "bookstore",
-      "np": "पुस्तक पसल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "백화점",
-      "en": "department store",
-      "np": "डिपार्टमेन्ट स्टोर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "영화관",
-      "en": "movie theater",
-      "np": "सिनेमा हल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "극장",
-      "en": "theater",
-      "np": "रङ्गमञ्च / हल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공원",
-      "en": "park",
-      "np": "पार्क / उद्यान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "운동장",
-      "en": "sports field / playground",
-      "np": "खेलमैदान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "헬스장",
-      "en": "gym / fitness center",
-      "np": "जिम हल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수영장",
-      "en": "swimming pool",
-      "np": "स्विमिङ पुल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "박물관",
-      "en": "museum",
-      "np": "सङ्ग्रहालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미술관",
-      "en": "art gallery",
-      "np": "कला सङ्ग्रहालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "호텔",
-      "en": "hotel",
-      "np": "होटल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카페",
-      "en": "cafe",
-      "np": "क्याफे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "빵집",
-      "en": "bakery",
-      "np": "बेकरी / पाउरोटी पसल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "꽃집",
-      "en": "flower shop",
-      "np": "फूल पसल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세탁소",
-      "en": "laundromat / dry cleaner",
-      "np": "लन्ड्री / लुगा धुने पसल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경찰서",
-      "en": "police station",
-      "np": "प्रहरी चौकी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소방서",
-      "en": "fire station",
-      "np": "दमकल कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시청",
-      "en": "city hall",
-      "np": "नगरपालिका कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구청",
-      "en": "district office",
-      "np": "जिल्ला/वडा कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출입국관리사무소",
-      "en": "immigration office",
-      "np": "अध्यागमन कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고용센터",
-      "en": "employment center",
-      "np": "रोजगार केन्द्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공항",
-      "en": "airport",
-      "np": "विमानस्थल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기차역",
-      "en": "train station",
-      "np": "रेल स्टेशन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지하철역",
-      "en": "subway station",
-      "np": "मेट्रो स्टेशन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "버스 정류장",
-      "en": "bus stop",
-      "np": "बस बिसौनी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "버스 터미널",
-      "en": "bus terminal",
-      "np": "बस पार्क / टर्मिनल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주차장",
-      "en": "parking lot",
-      "np": "पार्किङ स्थल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주유소",
-      "en": "gas station",
-      "np": "पेट्रोल पम्प",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공장",
-      "en": "factory",
-      "np": "कारखाना / फ्याक्ट्री",
-      "tag": "Extra"
-    },
-    {
-      "ko": "작업장",
-      "en": "workplace / workshop",
-      "np": "कार्यस्थल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "창고",
-      "en": "warehouse",
-      "np": "गोदाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴게실",
-      "en": "lounge / break room",
-      "np": "आराम कक्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구내식당",
-      "en": "company cafeteria",
-      "np": "कम्पनीको क्यान्टिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "회의실",
-      "en": "meeting room",
-      "np": "बैठक कक्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "현관",
-      "en": "entrance / entryway",
-      "np": "प्रवेशद्वार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "베란다",
-      "en": "veranda / balcony",
-      "np": "बार्दली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옥상",
-      "en": "rooftop",
-      "np": "छत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계단",
-      "en": "stairs",
-      "np": "भर्याङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "복도",
-      "en": "hallway / corridor",
-      "np": "करिडोर / गल्ली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "엘리베이터",
-      "en": "elevator",
-      "np": "लिफ्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지하",
-      "en": "underground / basement",
-      "np": "भूमिगत / अन्डरग्राउन्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "층",
-      "en": "floor / story",
-      "np": "तला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "책장",
-      "en": "bookshelf",
-      "np": "किताब राख्ने दराज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신발장",
-      "en": "shoe rack / cabinet",
-      "np": "जुत्ता राख्ने दराज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "서랍",
-      "en": "drawer",
-      "np": "घर्रा / ड्रअर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화장대",
-      "en": "dressing table",
-      "np": "ड्रेसिङ टेबुल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가스레인지",
-      "en": "gas stove",
-      "np": "ग्यास चुल्हो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전기밥솥",
-      "en": "electric rice cooker",
-      "np": "राइस कुकर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정수기",
-      "en": "water purifier",
-      "np": "पानी फिल्टर मेसिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공기청정기",
-      "en": "air purifier",
-      "np": "हावा शुद्ध पार्ने मेसिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가습기",
-      "en": "humidifier",
-      "np": "ह्युमिडिफायर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "난방기",
-      "en": "heater",
-      "np": "हिटर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "건조기",
-      "en": "clothes dryer",
-      "np": "कपडा सुकाउने मेसिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다리미",
-      "en": "iron",
-      "np": "आइरन / इस्त्री",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위",
-      "en": "up / on / above",
-      "np": "माथि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아래",
-      "en": "down / under / below",
-      "np": "तल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "밑",
-      "en": "under / beneath",
-      "np": "मुनि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "앞",
-      "en": "front",
-      "np": "अगाडि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뒤",
-      "en": "back / behind",
-      "np": "पछाडि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안",
-      "en": "inside",
-      "np": "भित्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "밖",
-      "en": "outside",
-      "np": "बाहिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옆",
-      "en": "next to / beside",
-      "np": "छेउमा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사이",
-      "en": "between",
-      "np": "बिचमा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "왼쪽",
-      "en": "left side",
-      "np": "बायाँतिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오른쪽",
-      "en": "right side",
-      "np": "दायाँतिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "건너편",
-      "en": "across from / opposite",
-      "np": "पारिपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "맞은편",
-      "en": "opposite side",
-      "np": "सामुन्ने / पारिपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가운데",
-      "en": "middle / center",
-      "np": "बिच / मध्यभाग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근방",
-      "en": "neighborhood / area",
-      "np": "आसपास",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시내",
-      "en": "downtown / city center",
-      "np": "बजार क्षेत्र / सहरभित्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시골",
-      "en": "countryside / village",
-      "np": "गाउँ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바다",
-      "en": "sea / ocean",
-      "np": "समुद्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "산",
-      "en": "mountain",
-      "np": "पहाड / हिमाल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "강",
-      "en": "river",
-      "np": "नदी / खोला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "섬",
-      "en": "island",
-      "np": "टापु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "제주도",
-      "en": "Jeju Island",
-      "np": "जेजु टापु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교회",
-      "en": "church",
-      "np": "चर्च",
-      "tag": "Extra"
-    },
-    {
-      "ko": "절",
-      "en": "Buddhist temple",
-      "np": "गुम्बा / मन्दिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사원",
-      "en": "mosque / temple",
-      "np": "मस्जिद / मन्दिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "노래방",
-      "en": "karaoke room",
-      "np": "गीत गाउने कोठा (नोरेबाङ)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "피시방",
-      "en": "PC room / internet cafe",
-      "np": "साइबर / गेमिङ जोन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가게",
-      "en": "shop / store",
-      "np": "पसल",
-      "tag": "Extra"
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "위치하다",
+      "en": "To be located",
+      "np": "अवस्थित हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
     }
   ]
 }

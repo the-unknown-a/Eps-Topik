@@ -1,0 +1,120 @@
+{
+  "id": 32,
+  "ko": "회사 시설 이용",
+  "en": "Use of Company Facilities",
+  "np": "कम्पनीको सुविधा प्रयोग",
+  "words": [
+    {
+      "ko": "회사 시설 이용",
+      "en": "Use of company facilities",
+      "np": "कम्पनीका सुविधाहरूको प्रयोग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구내식당",
+      "en": "Cafeteria",
+      "np": "कम्पनीको क्यान्टिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "복도",
+      "en": "Corridor",
+      "np": "प्यासेज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "계단",
+      "en": "Stairs",
+      "np": "सिँढी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출입문",
+      "en": "Entrance gate",
+      "np": "प्रवेशद्वार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "세탁실",
+      "en": "Laundry room",
+      "np": "वासरुम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "샤워실",
+      "en": "Shower room",
+      "np": "बाथरुम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "조리실",
+      "en": "Kitchen",
+      "np": "भान्साकोठा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "규칙을 지키다",
+      "en": "To follow rules",
+      "np": "नियम पालना गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "규칙을 어기다",
+      "en": "To break rules",
+      "np": "नियम तोड्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "배식대",
+      "en": "Serving table",
+      "np": "खाना सर्भ गर्ने टेबुल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식수대",
+      "en": "Water station",
+      "np": "खानेपानी राखेको ठाउँ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "퇴식구",
+      "en": "Tray return area",
+      "np": "जुठा भाँडा राख्ने ठाउँ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식권",
+      "en": "Meal ticket",
+      "np": "खानाको कुपन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식판",
+      "en": "Food tray",
+      "np": "खानाको ट्रे",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "체력단련실",
+      "en": "Fitness room",
+      "np": "फिटनेस हल",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": 48,
+  "ko": "선체 건조",
+  "en": "Ship Hull Construction",
+  "np": "पानीजहाज निर्माण",
+  "words": [
+    {
+      "ko": "선체 건조",
+      "en": "Ship hull construction",
+      "np": "पानीजहाजको हल निर्माण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선박 도장",
+      "en": "Ship painting",
+      "np": "पानीजहाज पेन्टिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "조선업",
+      "en": "Shipbuilding",
+      "np": "सिपबिल्डिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "강관 비계 설치",
+      "en": "Steel pipe scaffolding installation",
+      "np": "स्काफोल्डिङ जडान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선체",
+      "en": "Hull",
+      "np": "पानीजहाजको हल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "조타실",
+      "en": "Wheelhouse",
+      "np": "ह्विलहाउस / कन्ट्रोल रूम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선원실",
+      "en": "Crew cabin",
+      "np": "चालक दल कोठा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "갑판",
+      "en": "Deck",
+      "np": "समतल सतह",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "프로펠러",
+      "en": "Propeller",
+      "np": "प्रोपेलर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선미부",
+      "en": "Stern section",
+      "np": "पछाडिको भाग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "중앙부",
+      "en": "Mid section",
+      "np": "बिचको भाग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선수부",
+      "en": "Bow section",
+      "np": "अगाडिको भाग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "변색",
+      "en": "Discoloration",
+      "np": "रङ्ग खुइलिनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "분사하다",
+      "en": "To spray",
+      "np": "कलर स्प्रे गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "균열",
+      "en": "Crack",
+      "np": "क्र्याक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "녹",
+      "en": "Rust",
+      "np": "खिया",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "에어 스프레이 건",
+      "en": "Air spray gun",
+      "np": "एयर स्प्रे गन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "부식",
+      "en": "Corrosion",
+      "np": "खियाद्वारा खपत हुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선체의 녹을 제거하다",
+      "en": "To remove hull rust",
+      "np": "हलको खिया फाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전난간",
+      "en": "Safety railing",
+      "np": "सुरक्षित रेलिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "안전 로프",
+      "en": "Safety rope",
+      "np": "सुरक्षित डोरी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "한정되다",
+      "en": "To be limited",
+      "np": "सीमित हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

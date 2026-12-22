@@ -1,0 +1,113 @@
+{
+  "id": 35,
+  "ko": "작업장 관리",
+  "en": "Workplace Management",
+  "np": "कार्यस्थल व्यवस्थापन",
+  "words": [
+    {
+      "ko": "작업장 관리",
+      "en": "Workplace management",
+      "np": "कार्यस्थल व्यवस्थापन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "더럽다",
+      "en": "Dirty",
+      "np": "फोहोर हुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "엉망이다",
+      "en": "Messy",
+      "np": "लथालिङ्ग हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "정리하다",
+      "en": "To organize",
+      "np": "सामान मिलाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "쾌적하다",
+      "en": "Pleasant",
+      "np": "शान्त / राम्रो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "치우다",
+      "en": "To clear up",
+      "np": "हटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "환기하다",
+      "en": "To ventilate",
+      "np": "हावा आवातजावत गराउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업대",
+      "en": "Workbench",
+      "np": "कामको टेबुल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "물류 창고",
+      "en": "Logistics warehouse",
+      "np": "वितरण गोदाम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "냉동 창고",
+      "en": "Cold warehouse",
+      "np": "चिसो गोदाम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "재고를 파악하다",
+      "en": "To check inventory",
+      "np": "स्टक चेक गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관하다",
+      "en": "To store",
+      "np": "भण्डारण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "온도를 유지하다",
+      "en": "To maintain temperature",
+      "np": "तापक्रम कायम राख्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "덮개를 덮다",
+      "en": "To cover",
+      "np": "छोप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "점검하다",
+      "en": "To inspect",
+      "np": "निरीक्षण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

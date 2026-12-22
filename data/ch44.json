@@ -1,0 +1,99 @@
+{
+  "id": 44,
+  "ko": "토목 시공",
+  "en": "Civil Engineering",
+  "np": "सिभिल इन्जिनियरिङ निर्माण",
+  "words": [
+    {
+      "ko": "토목 시공",
+      "en": "Civil engineering",
+      "np": "सिभिल इन्जिनियरिङ निर्माण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "준설",
+      "en": "Dredging",
+      "np": "पानीमुनिको जमिन उत्खनन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "상하수도 시공",
+      "en": "Water & sewage system",
+      "np": "पानी निकासी र ढल निर्माण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "토사",
+      "en": "Soil / sediment",
+      "np": "माटो गेग्रेटो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "아스팔트",
+      "en": "Asphalt",
+      "np": "अलकत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "롤러",
+      "en": "Roller",
+      "np": "रोलर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "압축하다",
+      "en": "To compact",
+      "np": "थिच्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "지면을 다지다",
+      "en": "To tamp the ground",
+      "np": "जमिन सम्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "누수가 발생하다",
+      "en": "Leakage occurs",
+      "np": "चुहावट देखिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "되메우기",
+      "en": "Backfill",
+      "np": "ब्याकफिल पुराइ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "관을 배치하다",
+      "en": "To lay a pipe",
+      "np": "पाइप बिछ्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "관을 연결하다",
+      "en": "To connect a pipe",
+      "np": "पाइप जडान गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "다지기 작업",
+      "en": "Compacting work",
+      "np": "माटो थिच्ने काम",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

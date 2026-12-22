@@ -1,0 +1,106 @@
+{
+  "id": 55,
+  "ko": "산업 안전 및 위생 장비",
+  "en": "Safety and Hygiene Equipment",
+  "np": "सुरक्षा र सरसफाइ उपकरण",
+  "words": [
+    {
+      "ko": "안전 장비",
+      "en": "Safety equipment",
+      "np": "सुरक्षित उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "위생 장비",
+      "en": "Hygiene equipment",
+      "np": "सरसफाइ उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "작업복",
+      "en": "Work clothes",
+      "np": "कामको पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "안전장갑",
+      "en": "Safety gloves",
+      "np": "सुरक्षित पञ्जा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "용접면",
+      "en": "Welding mask",
+      "np": "वेल्डिङ मास्क",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "보안경",
+      "en": "Safety glasses",
+      "np": "सुरक्षित चश्मा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방진 마스크",
+      "en": "Dust mask",
+      "np": "धुलो रोक्ने मास्क",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방독 마스크",
+      "en": "Gas mask",
+      "np": "ग्याँस मास्क",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "귀덮개",
+      "en": "Earmuffs",
+      "np": "कान छोप्ने उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구명조끼",
+      "en": "Life jacket",
+      "np": "लाइफ ज्याकेट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "절단방지 장갑",
+      "en": "Cut-resistant gloves",
+      "np": "कटिङ प्रतिरोधी पञ्जा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "절연 장갑",
+      "en": "Insulating gloves",
+      "np": "कुचालक रबर पञ्जा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방열 보호구",
+      "en": "Heat-resistant gear",
+      "np": "तातो छेक्ने उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "위생복",
+      "en": "Hygienic clothing",
+      "np": "सेनेटरी पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

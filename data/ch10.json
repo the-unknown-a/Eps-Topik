@@ -7,172 +7,163 @@
     {
       "ko": "물건 구입",
       "en": "Shopping",
-      "np": "सामान किनमेल",
-      "tag": "Topic"
+      "np": "सामान खरिद",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "과일",
+      "en": "Fruit",
+      "np": "फलफूल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "싱싱하다",
+      "en": "Fresh",
+      "np": "ताजा हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "크다",
+      "en": "Big",
+      "np": "ठूलो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "작다",
+      "en": "Small",
+      "np": "सानो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "싸다",
+      "en": "Cheap",
+      "np": "सस्तो हुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비싸다",
+      "en": "Expensive",
+      "np": "महँगो हुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가볍다",
+      "en": "Light",
+      "np": "हलुका हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "무겁다",
+      "en": "Heavy",
+      "np": "भारी हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "길다",
+      "en": "Long",
+      "np": "लामो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "짧다",
+      "en": "Short",
+      "np": "छोटो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "동전",
+      "en": "Coins",
+      "np": "सिक्का",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "지폐",
+      "en": "Bills / notes",
+      "np": "नोट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "현금",
+      "en": "Cash",
+      "np": "नगद",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "신용카드",
+      "en": "Credit card",
+      "np": "क्रेडिट कार्ड",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "상품권",
+      "en": "Gift coupon",
+      "np": "उपहार कुपन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "값을 깎다",
+      "en": "To discount",
+      "np": "मूल्य घटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "계산하다",
+      "en": "To calculate / pay",
+      "np": "हिसाब गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "포장하다",
+      "en": "To pack / wrap",
+      "np": "प्याकिङ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "교환하다",
+      "en": "To exchange",
+      "np": "परिवर्तन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "환불하다",
+      "en": "To refund",
+      "np": "पैसा फिर्ता गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "무인 판매점",
+      "en": "Unmanned store",
+      "np": "मानवरहित पसल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "생필품",
+      "en": "Daily necessities",
+      "np": "दैनिक आवश्यकताका सामान",
+      "tag": "Textbook",
+      "pos": "other"
     }
-  ],
-  "culture": {
-    "title_ko": "한국의 쇼핑 문화와 가격 표시",
-    "paragraphs": [
-      "한국의 마트나 시장, 편의점에서는 물건마다 가격표가 붙어 있는 경우가 많습니다. 대형 마트나 편의점에서는 보통 정가로 판매하며 카드나 간편결제도 널리 쓰입니다.",
-      "전통시장에서는 현금을 선호하는 곳도 있고, 물건의 상태와 가격을 확인한 뒤 구매하는 것이 좋습니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국의",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "마트나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "시장",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "편의점에서는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "물건마다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가격표가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "붙어",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "있는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "경우가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "많습니다",
-        "en": "formal statement ending",
-        "np": "औपचारिक वाक्यको अन्त्य"
-      },
-      {
-        "ko": "대형",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "보통",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "정가로",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "판매하며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "카드나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "간편결제도",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "널리",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "쓰입니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "전통시장에서는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "현금을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "선호하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "곳도",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "있고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "물건의",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "상태와",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가격을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "확인한",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "뒤",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "구매하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "것이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "좋습니다",
-        "en": "formal statement ending",
-        "np": "औपचारिक वाक्यको अन्त्य"
-      }
-    ]
-  }
+  ]
 }

@@ -1,0 +1,134 @@
+{
+  "id": 31,
+  "ko": "복장과 근무 태도",
+  "en": "Attire and Work Attitude",
+  "np": "पोशाक र कार्य व्यवहार",
+  "words": [
+    {
+      "ko": "복장",
+      "en": "Outfit / attire",
+      "np": "पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "태도",
+      "en": "Attitude",
+      "np": "प्रवृत्ति",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "작업복",
+      "en": "Work clothes",
+      "np": "काम गर्दा लगाउने पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "정장",
+      "en": "Formal suit",
+      "np": "औपचारिक पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "갈아입다",
+      "en": "To change clothes",
+      "np": "कपडा बदल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "단추를 잠그다",
+      "en": "To button up",
+      "np": "टाँक लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "단추를 풀다",
+      "en": "To unbutton",
+      "np": "टाँक खोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "지퍼를 올리다",
+      "en": "To zip up",
+      "np": "फस्नर लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "지퍼를 내리다",
+      "en": "To zip down",
+      "np": "फस्नर खोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "넥타이를 매다",
+      "en": "To tie a tie",
+      "np": "टाई लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "넥타이를 풀다",
+      "en": "To untie a tie",
+      "np": "टाई खोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "단정하다",
+      "en": "Neat and tidy",
+      "np": "मिलाएर लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "칭찬하다",
+      "en": "To praise",
+      "np": "प्रशंसा गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "존중하다",
+      "en": "To respect",
+      "np": "सम्मान गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "배려하다",
+      "en": "To be considerate",
+      "np": "ध्यान दिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "성실하다",
+      "en": "Sincere / diligent",
+      "np": "मेहनती हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "무시하다",
+      "en": "To ignore",
+      "np": "बेवास्ता गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "불쾌하다",
+      "en": "Unpleasant",
+      "np": "बेखुसी पार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

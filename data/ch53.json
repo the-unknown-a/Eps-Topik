@@ -1,0 +1,92 @@
+{
+  "id": 53,
+  "ko": "산업 안전 및 보건 표지",
+  "en": "Industrial Safety and Health Signs",
+  "np": "औद्योगिक सुरक्षा चिन्ह",
+  "words": [
+    {
+      "ko": "경고 표지",
+      "en": "Warning signs",
+      "np": "चेतावनी सङ्केतहरू",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "금지 표지",
+      "en": "Prohibition signs",
+      "np": "निषेधित सङ्केतहरू",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "금연",
+      "en": "No smoking",
+      "np": "धूम्रपान निषेध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "착화 금지",
+      "en": "No ignition",
+      "np": "आगो निषेध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "통행 금지",
+      "en": "No traffic / entry",
+      "np": "आवागमन निषेध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "접근 금지",
+      "en": "No access",
+      "np": "नजिक जान निषेध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "추락",
+      "en": "Falling from height",
+      "np": "अग्लो ठाउँबाट खस्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "감전되다",
+      "en": "To be electrocuted",
+      "np": "करेन्ट लाग्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "미끄러운 표면",
+      "en": "Slippery surface",
+      "np": "चिप्लो सतह",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "독성 물질",
+      "en": "Toxic substances",
+      "np": "विषाक्त पदार्थ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "인화 물질",
+      "en": "Inflammable substance",
+      "np": "ज्वलनशील पदार्थ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "낙하물",
+      "en": "Falling objects",
+      "np": "खस्ने वस्तु",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

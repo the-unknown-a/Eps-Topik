@@ -5,916 +5,130 @@
   "np": "कोरियाका विशेष दिनहरू",
   "words": [
     {
-      "ko": "국경일",
-      "en": "national holiday",
-      "np": "राष्ट्रिय पर्व",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "기념일",
-      "en": "commemorative day / anniversary",
-      "np": "विशेष दिन / वार्षिकोत्सव",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "삼일절",
-      "en": "Independence Movement Day (Mar 1)",
-      "np": "स्वतन्त्रता आन्दोलन दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "광복절",
-      "en": "National Liberation Day (Aug 15)",
-      "np": "राष्ट्रिय मुक्ति दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "개천절",
-      "en": "National Foundation Day (Oct 3)",
-      "np": "राष्ट्रिय स्थापना दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "한글날",
-      "en": "Hangeul Day (Oct 9)",
-      "np": "हानगुल दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "근로자의 날",
-      "en": "Labor Day (May 1)",
-      "np": "श्रमिक दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "어린이날",
-      "en": "Children's Day (May 5)",
-      "np": "बाल दिवस",
-      "tag": "Vocab 1"
+      "ko": "한국의 기념일",
+      "en": "Korean commemorative days",
+      "np": "कोरियाका स्मरणीय दिनहरू",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "어버이날",
-      "en": "Parents' Day (May 8)",
+      "en": "Parents' Day",
       "np": "अभिभावक दिवस",
-      "tag": "Vocab 1"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "삼일절",
+      "en": "Independence Movement Day",
+      "np": "स्वतन्त्रता आन्दोलन दिवस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "광복절",
+      "en": "Liberation Day",
+      "np": "राष्ट्रिय स्वतन्त्रता दिवस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "개천절",
+      "en": "National Foundation Day",
+      "np": "राष्ट्र स्थापना दिवस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "한글날",
+      "en": "Hangeul Day",
+      "np": "कोरियन लिपि दिवस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "어린이날",
+      "en": "Children's Day",
+      "np": "बाल दिवस",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "스승의 날",
-      "en": "Teachers' Day (May 15)",
-      "np": "शिक्षक दिवस",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "기념하다",
-      "en": "to commemorate",
-      "np": "स्मरण गर्नु / मनाउनु",
-      "tag": "Vocab 1"
+      "en": "Teachers' Day",
+      "np": "गुरु दिवस",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "국기를 달다",
-      "en": "to raise the national flag",
-      "np": "राष्ट्रिय झन्डा फहराउनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "행사를 하다",
-      "en": "to hold an event",
-      "np": "कार्यक्रम आयोजना गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "꽃을 달아 드리다",
-      "en": "to pin a flower (on elders)",
-      "np": "फूल लगाइदिनु (आदरार्थी)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "마음을 전하다",
-      "en": "to express one's heart/gratitude",
-      "np": "भावना व्यक्त गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "선물을 주다",
-      "en": "to give a gift",
-      "np": "उपहार दिनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "선물을 드리다",
-      "en": "to give a gift (honorific)",
-      "np": "उपहार टक्र्याउनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "이날",
-      "en": "this day",
-      "np": "यस दिन",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "감사",
-      "en": "gratitude / thanks",
-      "np": "कृतज्ञता / धन्यवाद",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "어리다",
-      "en": "to be young",
-      "np": "सानो उमेरको हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "조카",
-      "en": "niece / nephew",
-      "np": "भतिजा / भतिजी",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "독립",
-      "en": "independence",
-      "np": "स्वतन्त्रता",
-      "tag": "Vocab 1"
+      "en": "To hang the flag",
+      "np": "झन्डा झुन्ड्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "돌",
-      "en": "baby's first birthday",
-      "np": "बच्चाको पहिलो जन्मदिन",
-      "tag": "Vocab 2"
+      "en": "First birthday",
+      "np": "पहिलो जन्मदिन",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "환갑",
+      "ko": "환갑/회갑",
       "en": "60th birthday",
       "np": "६०औँ जन्मदिन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "회갑",
-      "en": "60th birthday",
-      "np": "६०औँ जन्मदिन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "칠순",
-      "en": "70th birthday",
-      "np": "७०औँ जन्मदिन",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "결혼식",
-      "en": "wedding ceremony",
-      "np": "विवाह समारोह",
-      "tag": "Vocab 2"
+      "en": "Wedding",
+      "np": "विवाहको पार्टी",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "축의금",
-      "en": "congratulatory money",
-      "np": "बधाई रकम (विवाहको)",
-      "tag": "Vocab 2"
+      "en": "Wedding gift money",
+      "np": "विवाहमा दिइने दक्षिणा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "장례식",
-      "en": "funeral",
-      "np": "अन्त्येष्टि / दाहसंस्कार",
-      "tag": "Vocab 2"
+      "en": "Funeral",
+      "np": "अन्त्येष्टि समारोह",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "조의금",
-      "en": "condolence money",
-      "np": "समवेदना रकम",
-      "tag": "Vocab 2"
+      "en": "Condolence money",
+      "np": "शोकमा दिइने पैसा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "초대하다",
-      "en": "to invite",
+      "en": "To invite",
       "np": "निमन्त्रणा गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "초대를 받다",
-      "en": "to be invited",
-      "np": "निमन्त्रणा पाउनु",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "참석하다",
-      "en": "to attend",
-      "np": "उपस्थित हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "축하하다",
-      "en": "to congratulate",
-      "np": "बधाई दिनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "동료",
-      "en": "colleague",
-      "np": "सहकर्मी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "잔치",
-      "en": "feast / party",
-      "np": "भोज / पार्टी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "돌잔치",
-      "en": "first birthday party",
-      "np": "पहिलो जन्मदिनको भोज",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "아기",
-      "en": "baby",
-      "np": "शिशु / बच्चा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "첫 번째",
-      "en": "first",
-      "np": "पहिलो",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "장난감",
-      "en": "toy",
-      "np": "खेलौना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "금반지",
-      "en": "gold ring",
-      "np": "सुनको औँठी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "아직",
-      "en": "not yet / still",
-      "np": "अझै / अहिलेसम्म",
-      "tag": "Vocab 2"
+      "en": "To attend",
+      "np": "सहभागी हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "집들이",
-      "en": "housewarming party",
-      "np": "घर प्रवेश पार्टी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "입에 잘 맞아요",
-      "en": "it suits my taste",
-      "np": "मेरो स्वाद अनुसार मिठो छ",
-      "tag": "Expression"
-    },
-    {
-      "ko": "제헌절",
-      "en": "Constitution Day (Jul 17)",
-      "np": "संविधान दिवस",
-      "tag": "Culture"
-    },
-    {
-      "ko": "법정공휴일",
-      "en": "legal public holiday",
-      "np": "कानुनी सार्वजनिक बिदा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "기념식",
-      "en": "commemorative ceremony",
-      "np": "स्मृति समारोह",
-      "tag": "Culture"
-    },
-    {
-      "ko": "경축 행사",
-      "en": "celebratory event",
-      "np": "उत्सव कार्यक्रम",
-      "tag": "Culture"
-    },
-    {
-      "ko": "게양하다",
-      "en": "to hoist / raise (a flag)",
-      "np": "झन्डा फहराउनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "해방",
-      "en": "liberation",
-      "np": "मुक्ति",
-      "tag": "Culture"
-    },
-    {
-      "ko": "세종대왕",
-      "en": "King Sejong the Great",
-      "np": "राजा सेजोङ",
-      "tag": "Culture"
-    },
-    {
-      "ko": "창제하다",
-      "en": "to invent / create (Hangeul)",
-      "np": "आविष्कार गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "애도하다",
-      "en": "to mourn",
-      "np": "शोक व्यक्त गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "혼례",
-      "en": "wedding ceremony (traditional)",
-      "np": "परम्परागत विवाह",
-      "tag": "Culture"
-    },
-    {
-      "ko": "폐백",
-      "en": "pyebaek (wedding bow to elders)",
-      "np": "विवाहपछि ठूलाबडालाई ढोग्ने विधि",
-      "tag": "Culture"
-    },
-    {
-      "ko": "조문객",
-      "en": "mourner (at a funeral)",
-      "np": "शोक व्यक्त गर्न आउने व्यक्ति",
-      "tag": "Culture"
-    },
-    {
-      "ko": "장례식장",
-      "en": "funeral hall",
-      "np": "अन्त्येष्टि स्थल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "묵념하다",
-      "en": "to observe a moment of silence",
-      "np": "मौन धारण गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "위로하다",
-      "en": "to console / comfort",
-      "np": "सान्त्वना दिनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "기일",
-      "en": "death anniversary",
-      "np": "वार्षिक पुण्यतिथि",
-      "tag": "Culture"
-    },
-    {
-      "ko": "제사를 지내다",
-      "en": "to hold a memorial service",
-      "np": "श्राद्ध / पितृ पूजा गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "용돈",
-      "en": "pocket money / allowance",
-      "np": "खर्च पैसा",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "태극기",
-      "en": "South Korean national flag",
-      "np": "कोरियाको राष्ट्रिय झन्डा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "애국가",
-      "en": "national anthem",
-      "np": "राष्ट्रिय गान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카네이션",
-      "en": "carnation (flower)",
-      "np": "कार्नेसन फूल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "꽃다발",
-      "en": "bouquet of flowers",
-      "np": "फूलको गुच्छा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "편지를 쓰다",
-      "en": "to write a letter",
-      "np": "चिठी लेख्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "감사 카드",
-      "en": "thank-you card",
-      "np": "धन्यवाद कार्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "효도",
-      "en": "filial piety",
-      "np": "मातापिताको सेवा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "존경심",
-      "en": "sense of respect",
-      "np": "सम्मानको भावना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "돌잡이",
-      "en": "doljabi (baby picking an item)",
-      "np": "पहिलो जन्मदिनमा बच्चाले वस्तु छान्ने विधि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "백일",
-      "en": "100th day after birth",
-      "np": "जन्मिएको १००औँ दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "백일잔치",
-      "en": "100th-day celebration",
-      "np": "१००औँ दिनको भोज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팔순",
-      "en": "80th birthday",
-      "np": "८०औँ जन्मदिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구순",
-      "en": "90th birthday",
-      "np": "९०औँ जन्मदिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "장수",
-      "en": "longevity / long life",
-      "np": "दीर्घायु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "청첩장",
-      "en": "wedding invitation card",
-      "np": "विवाहको निमन्त्रणा कार्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "예식장",
-      "en": "wedding hall",
-      "np": "पार्टी प्यालेस / विवाह हल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "웨딩드레스",
-      "en": "wedding dress",
-      "np": "विवाहको गाउन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "턱시도",
-      "en": "tuxedo",
-      "np": "टक्सिडो / सुट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주례",
-      "en": "wedding officiant",
-      "np": "विवाह गराउने व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "하객",
-      "en": "wedding guest",
-      "np": "जन्ती / पाहुना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신혼여행",
-      "en": "honeymoon",
-      "np": "हनिमुन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "결혼기념일",
-      "en": "wedding anniversary",
-      "np": "विवाह वार्षिकोत्सव",
-      "tag": "Extra"
-    },
-    {
-      "ko": "약혼",
-      "en": "engagement",
-      "np": "इङ्गेजमेन्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "프로포즈",
-      "en": "marriage proposal",
-      "np": "विवाह प्रस्ताव",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경조사",
-      "en": "family events (weddings & funerals)",
-      "np": "सुख-दुःखका पारिवारिक कार्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경조사비",
-      "en": "money for family events",
-      "np": "सुख-दुःखमा दिने रकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "봉투",
-      "en": "envelope (for money)",
-      "np": "खाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부고",
-      "en": "obituary / death notice",
-      "np": "निधनको खबर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조문하다",
-      "en": "to pay condolences",
-      "np": "समवेदना प्रकट गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상주",
-      "en": "chief mourner",
-      "np": "किरियापुत्री / मुख्य शोककर्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "영정 사진",
-      "en": "portrait of the deceased",
-      "np": "दिवङ्गत व्यक्तिको फोटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "향",
-      "en": "incense",
-      "np": "धूप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "국화",
-      "en": "chrysanthemum (funeral flower)",
-      "np": "गोदावरी फूल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "검은색 옷",
-      "en": "black clothes",
-      "np": "कालो लुगा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고인",
-      "en": "the deceased",
-      "np": "दिवङ्गत व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "명복을 빌다",
-      "en": "to pray for the deceased's soul",
-      "np": "आत्माको शान्तिको कामना गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화장",
-      "en": "cremation",
-      "np": "दाहसंस्कार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매장",
-      "en": "burial",
-      "np": "गाड्ने कार्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "납골당",
-      "en": "charnel house / columbarium",
-      "np": "अस्तु राख्ने भवन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "묘지",
-      "en": "cemetery / grave",
-      "np": "चिहान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "집들이 선물",
-      "en": "housewarming gift",
-      "np": "घर प्रवेशको उपहार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴지",
-      "en": "toilet paper (housewarming gift)",
-      "np": "टिस्यु पेपर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세제",
-      "en": "detergent (housewarming gift)",
-      "np": "सर्फ / डिटर्जेन्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "발렌타인데이",
-      "en": "Valentine's Day (Feb 14)",
-      "np": "भ्यालेन्टाइन डे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화이트데이",
-      "en": "White Day (Mar 14)",
-      "np": "ह्वाइट डे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "빼빼로데이",
-      "en": "Pepero Day (Nov 11)",
-      "np": "पेपेरो डे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "성년의 날",
-      "en": "Coming-of-Age Day",
-      "np": "वयस्क दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식목일",
-      "en": "Arbor Day (tree planting)",
-      "np": "वृक्षारोपण दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "국군의 날",
-      "en": "Armed Forces Day",
-      "np": "सेना दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경찰의 날",
-      "en": "Police Day",
-      "np": "प्रहरी दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소방의 날",
-      "en": "Firefighters' Day",
-      "np": "दमकल दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "졸업식",
-      "en": "graduation ceremony",
-      "np": "दीक्षान्त / स्नातक समारोह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "입학식",
-      "en": "entrance ceremony (school)",
-      "np": "प्रवेश समारोह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송년회",
-      "en": "year-end party",
-      "np": "वर्षान्त पार्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신년회",
-      "en": "New Year's party",
-      "np": "नयाँ वर्ष पार्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "환영회",
-      "en": "welcome party",
-      "np": "स्वागत समारोह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "송별회",
-      "en": "farewell party",
-      "np": "बिदाइ समारोह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "생일 파티",
-      "en": "birthday party",
-      "np": "जन्मदिनको पार्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "축하 노래",
-      "en": "congratulatory song",
-      "np": "बधाई गीत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "촛불을 불다",
-      "en": "to blow out candles",
-      "np": "मैनबत्ती निभाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소원을 빌다",
-      "en": "to make a wish",
-      "np": "मनोकामना माग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기뻐하다",
-      "en": "to rejoice / be happy",
-      "np": "खुसी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "슬퍼하다",
-      "en": "to grieve / be sad",
-      "np": "दुःखी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "그리워하다",
-      "en": "to miss / long for",
-      "np": "याद गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보고 싶다",
-      "en": "to miss (someone)",
-      "np": "भेट्न मन लाग्नु / याद आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "추모하다",
-      "en": "to memorialize / pay tribute",
-      "np": "श्रद्धाञ्जली दिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "역사적",
-      "en": "historical",
-      "np": "ऐतिहासिक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뜻깊다",
-      "en": "to be meaningful",
-      "np": "अर्थपूर्ण हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "풍습",
-      "en": "custom / tradition",
-      "np": "रीतिरिवाज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "문화",
-      "en": "culture",
-      "np": "संस्कृति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경험해 보다",
-      "en": "to try experiencing",
-      "np": "अनुभव गरेर हेर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "선물을 고르다",
-      "en": "to choose a gift",
-      "np": "उपहार छान्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "포장하다",
-      "en": "to wrap (a gift)",
-      "np": "प्याक गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기억하다",
-      "en": "to remember",
-      "np": "सम्झनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "감사하다",
-      "en": "to be grateful",
-      "np": "धन्यवाद दिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "축복하다",
-      "en": "to bless",
-      "np": "आशीर्वाद दिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "참가하다",
-      "en": "to participate",
-      "np": "सहभागी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "모이다",
-      "en": "to gather",
-      "np": "भेला हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "나누다",
-      "en": "to share",
-      "np": "बाँड्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전통 혼례",
-      "en": "traditional wedding",
-      "np": "परम्परागत विवाह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "현대식",
-      "en": "modern style",
-      "np": "आधुनिक शैली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조상",
-      "en": "ancestor",
-      "np": "पुर्खा / पितृ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자손",
-      "en": "descendant",
-      "np": "सन्तान / दरसन्तान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "친지",
-      "en": "relatives and friends",
-      "np": "इष्टमित्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "염원하다",
-      "en": "to wish earnestly",
-      "np": "कामना गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자라다",
-      "en": "to grow up",
-      "np": "हुर्कनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "건강하게",
-      "en": "healthily",
-      "np": "स्वस्थ रूपमा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "진심으로",
-      "en": "sincerely / wholeheartedly",
-      "np": "हृदयदेखि नै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "감동하다",
-      "en": "to be touched / moved",
-      "np": "भावुक / प्रभावित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뜻밖의",
-      "en": "unexpected",
-      "np": "अप्रत्याशित",
-      "tag": "Extra"
+      "en": "Housewarming party",
+      "np": "घर सरेको पार्टी",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

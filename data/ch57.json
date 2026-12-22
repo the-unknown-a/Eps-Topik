@@ -1,0 +1,106 @@
+{
+  "id": 57,
+  "ko": "고용허가제",
+  "en": "Employment Permit System",
+  "np": "रोजगार अनुमति प्रणाली (EPS)",
+  "words": [
+    {
+      "ko": "고용허가제",
+      "en": "Employment Permit System",
+      "np": "रोजगार अनुमति प्रणाली",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "제조업",
+      "en": "Manufacturing",
+      "np": "उत्पादन क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "건설업",
+      "en": "Construction",
+      "np": "निर्माण क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "농업",
+      "en": "Agriculture",
+      "np": "कृषि क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "축산업",
+      "en": "Livestock",
+      "np": "पशुपालन क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "어업",
+      "en": "Fishing",
+      "np": "मत्स्यपालन क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "조선업",
+      "en": "Shipbuilding",
+      "np": "सिपबिल्डिङ क्षेत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "한국어능력시험",
+      "en": "Korean proficiency test",
+      "np": "कोरियन भाषा परीक्षा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "표준근로계약 체결",
+      "en": "Standard employment contract",
+      "np": "स्तरीय श्रम सम्झौता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사업장 배치",
+      "en": "Workplace placement",
+      "np": "कार्यस्थलमा पठाइनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비자",
+      "en": "Visa",
+      "np": "भिसा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "재고용",
+      "en": "Reemployment",
+      "np": "पुनः रोजगार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "임금 체불",
+      "en": "Wage arrears",
+      "np": "तलबमा ढिलाइ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사업장 변경",
+      "en": "Change of workplace",
+      "np": "कार्यस्थल परिवर्तन",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

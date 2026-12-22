@@ -6,903 +6,143 @@
   "words": [
     {
       "ko": "집 구하기",
-      "en": "finding a house",
-      "np": "घर/कोठा खोज्ने",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "아파트",
-      "en": "apartment",
-      "np": "अपार्टमेन्ट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "빌라",
-      "en": "villa / small apartment",
-      "np": "भिल्ला / सानो अपार्टमेन्ट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "주택",
-      "en": "house",
-      "np": "घर / निजी निवास",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "오피스텔",
-      "en": "officetel",
-      "np": "अफिसटेल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "기숙사",
-      "en": "dormitory",
-      "np": "होस्टेल / क्वाटर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "원룸",
-      "en": "studio apartment",
-      "np": "वान-रुम / एक कोठे फ्ल्याट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "고시원",
-      "en": "goshiwon (small rented room)",
-      "np": "गोसीवन (सानो भाडाको कोठा)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "부동산에 가다",
-      "en": "to go to a real estate agency",
-      "np": "घरजग्गा एजेन्सी जानु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "집을 알아보다",
-      "en": "to look for a house",
-      "np": "घर/कोठा खोज्नु / बुझ्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "집을 보다",
-      "en": "to view a house",
-      "np": "घर/कोठा हेर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "계약하다",
-      "en": "to sign a contract",
-      "np": "सम्झौता गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "계약금을 내다",
-      "en": "to pay the holding deposit",
-      "np": "बैना / सम्झौता रकम तिर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "이사하다",
-      "en": "to move (house)",
-      "np": "बसाइँ सर्नु / कोठा सर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "부탁",
-      "en": "favor / request",
-      "np": "अनुरोध / सहयोग",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "월세",
-      "en": "monthly rent",
-      "np": "मासिक भाडा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "보증금",
-      "en": "security deposit",
-      "np": "धरौटी रकम",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "구하다",
-      "en": "to find / look for",
-      "np": "खोज्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "끝나다",
-      "en": "to expire / end",
-      "np": "सकिनु / म्याद सकिनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "편하다",
-      "en": "to be comfortable",
-      "np": "आरामदायी / सजिलो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "주거 환경",
-      "en": "residential environment",
-      "np": "आवासीय वातावरण",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "넓다",
-      "en": "to be spacious / wide",
-      "np": "फराकिलो हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "좁다",
-      "en": "to be narrow / small",
-      "np": "साँघुरो हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "깨끗하다",
-      "en": "to be clean",
-      "np": "सफा हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "더럽다",
-      "en": "to be dirty",
-      "np": "फोहोर हुनु",
-      "tag": "Vocab 2"
+      "en": "Finding a house",
+      "np": "घर खोजाइ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "조용하다",
-      "en": "to be quiet",
+      "en": "Quiet",
       "np": "शान्त हुनु",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "시끄럽다",
-      "en": "to be noisy",
-      "np": "हल्ला हुनु",
-      "tag": "Vocab 2"
+      "ko": "깨끗하다",
+      "en": "Clean",
+      "np": "सफा हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "편리하다",
-      "en": "to be convenient",
-      "np": "सुविधाजनक हुनु",
-      "tag": "Vocab 2"
+      "ko": "아파트",
+      "en": "Apartment",
+      "np": "अपार्टमेन्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "불편하다",
-      "en": "to be inconvenient",
-      "np": "असुविधाजनक हुनु",
-      "tag": "Vocab 2"
+      "ko": "빌라",
+      "en": "Villa",
+      "np": "भिल्ला",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "전망",
-      "en": "view / prospect",
-      "np": "दृश्य",
-      "tag": "Vocab 2"
+      "ko": "주택",
+      "en": "House",
+      "np": "आवासीय घर",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "편의 시설",
-      "en": "convenience facilities / amenities",
-      "np": "सुविधाका साधनहरू",
-      "tag": "Vocab 2"
+      "ko": "오피스텔",
+      "en": "Officetel",
+      "np": "अफिस र आवास भवन",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "부족하다",
-      "en": "to be lacking / insufficient",
-      "np": "अपर्याप्त / कमी हुनु",
-      "tag": "Vocab 2"
+      "ko": "기숙사",
+      "en": "Dormitory",
+      "np": "होस्टेल",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "아무거나 잘 먹어요",
-      "en": "I can eat anything well",
-      "np": "म जे पनि मज्जाले खान्छु",
-      "tag": "Expression"
+      "ko": "원룸",
+      "en": "One-room studio",
+      "np": "एक कोठे अपार्टमेन्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "주거 형태",
-      "en": "housing type",
-      "np": "आवासको प्रकार",
-      "tag": "Culture"
+      "ko": "고시원",
+      "en": "Goshiwon",
+      "np": "सस्तो डेरा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "단지",
-      "en": "apartment complex",
-      "np": "आवासीय परिसर",
-      "tag": "Culture"
+      "ko": "부동산",
+      "en": "Real estate agency",
+      "np": "घर जग्गा कारोबार केन्द्र",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "고층",
-      "en": "high-rise",
-      "np": "अग्ला तला भएको",
-      "tag": "Culture"
+      "ko": "집을 알아보다",
+      "en": "To look for a house",
+      "np": "घर खोज्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "가구",
-      "en": "household / furniture",
-      "np": "घरधुरी / फर्निचर",
-      "tag": "Culture"
+      "ko": "이사하다",
+      "en": "To move house",
+      "np": "घर सर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "절반",
-      "en": "half",
-      "np": "आधा",
-      "tag": "Culture"
+      "ko": "계약하다",
+      "en": "To sign a contract",
+      "np": "सम्झौता गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "계약금을 내다",
+      "en": "To pay contract deposit",
+      "np": "सम्झौता रकम तिर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "월세",
+      "en": "Monthly rent",
+      "np": "मासिक भाडा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "보증금",
+      "en": "Security deposit",
+      "np": "डिपोजिट रकम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "넓다",
+      "en": "Wide / spacious",
+      "np": "फराकिलो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "좁다",
+      "en": "Narrow / cramped",
+      "np": "साँघुरो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "보안 시스템",
-      "en": "security system",
-      "np": "सुरक्षा प्रणाली",
-      "tag": "Culture"
-    },
-    {
-      "ko": "단독 주택",
-      "en": "single-family house",
-      "np": "एकल घर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "전원주택",
-      "en": "country / suburban house",
-      "np": "ग्रामीण/प्राकृतिक घर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "다세대주택",
-      "en": "multi-family house",
-      "np": "बहुपरिवार घर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "1인 가구",
-      "en": "single-person household",
-      "np": "एकल व्यक्ति बस्ने घर",
-      "tag": "Culture"
-    },
-    {
-      "ko": "침실",
-      "en": "bedroom",
-      "np": "सुत्ने कोठा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "주방",
-      "en": "kitchen",
-      "np": "भान्सा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "공간",
-      "en": "space",
-      "np": "ठाउँ / स्पेस",
-      "tag": "Culture"
-    },
-    {
-      "ko": "필수적",
-      "en": "essential / necessary",
-      "np": "अत्यावश्यक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "구비되다",
-      "en": "to be equipped with",
-      "np": "सुसज्जित हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "인기가 좋다",
-      "en": "to be popular",
-      "np": "लोकप्रिय हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "공사",
-      "en": "construction",
-      "np": "निर्माण कार्य",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "주민",
-      "en": "resident",
-      "np": "बासिन्दा",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "지하 주차장",
-      "en": "underground parking lot",
-      "np": "भूमिगत पार्किङ",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "지상 주차장",
-      "en": "above-ground parking lot",
-      "np": "जमिनमाथिको पार्किङ",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "전세",
-      "en": "jeonse (lump-sum deposit lease)",
-      "np": "जन्से (एकमुष्ट धरौटी भाडा प्रणाली)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "반전세",
-      "en": "half-jeonse (high deposit + low rent)",
-      "np": "आधा जन्से भाडा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매매",
-      "en": "buying and selling (real estate)",
-      "np": "घरजग्गा किनबेच",
-      "tag": "Extra"
-    },
-    {
-      "ko": "임대",
-      "en": "lease / rent",
-      "np": "भाडामा दिने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "임대차 계약서",
-      "en": "lease contract",
-      "np": "घरभाडा सम्झौतापत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계약 기간",
-      "en": "contract period",
-      "np": "सम्झौता अवधि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연장하다",
-      "en": "to extend / renew",
-      "np": "म्याद थप्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "해지하다",
-      "en": "to terminate / cancel (contract)",
-      "np": "सम्झौता रद्द गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "중개수수료",
-      "en": "real estate agency fee",
-      "np": "एजेन्सी कमिसन शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "관리비",
-      "en": "maintenance fee",
-      "np": "व्यवस्थापन शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공과금",
-      "en": "utility bills",
-      "np": "बिजुली/पानी/ग्यास बिल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전기 요금",
-      "en": "electricity bill",
-      "np": "बिजुलीको बिल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수도 요금",
-      "en": "water bill",
-      "np": "पानीको बिल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가스 요금",
-      "en": "gas bill",
-      "np": "ग्यासको बिल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "난방비",
-      "en": "heating bill",
-      "np": "हिटर/न्यानो बनाउने खर्च",
-      "tag": "Extra"
-    },
-    {
-      "ko": "집주인",
-      "en": "landlord / house owner",
-      "np": "घरधनी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세입자",
-      "en": "tenant",
-      "np": "भाडामा बस्ने व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공인중개사",
-      "en": "licensed real estate agent",
-      "np": "घरजग्गा एजेन्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "투룸",
-      "en": "two-room apartment",
-      "np": "दुई कोठे फ्ल्याट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "하숙집",
-      "en": "boarding house",
-      "np": "खाना सहितको भाडाको कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "셰어하우스",
-      "en": "share house",
-      "np": "सेयर हाउस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "풀옵션",
-      "en": "fully furnished",
-      "np": "सबै सामान जडित (फुल अप्सन)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "채광",
-      "en": "natural lighting / sunlight",
-      "np": "घाम छिर्ने अवस्था",
-      "tag": "Extra"
-    },
-    {
-      "ko": "통풍",
-      "en": "ventilation / airflow",
-      "np": "हावा खेल्ने अवस्था",
-      "tag": "Extra"
-    },
-    {
-      "ko": "방음",
-      "en": "soundproofing",
-      "np": "आवाज नछिर्ने व्यवस्था",
-      "tag": "Extra"
-    },
-    {
-      "ko": "층간소음",
-      "en": "noise between floors",
-      "np": "तलाबिचको हल्ला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도배",
-      "en": "wallpapering",
-      "np": "भित्तामा कागज टाँस्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "장판",
-      "en": "flooring / linoleum",
-      "np": "भुइँको म्याट/कार्पेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수압",
-      "en": "water pressure",
-      "np": "पानीको चाप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보일러",
-      "en": "boiler / heater",
-      "np": "बोइलर / तातो पानी मेसिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도어락",
-      "en": "digital door lock",
-      "np": "डिजिटल ताला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비밀번호",
-      "en": "password / passcode",
-      "np": "पासवर्ड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "인터폰",
-      "en": "intercom",
-      "np": "इन्टरकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경비실",
-      "en": "security office",
-      "np": "सुरक्षा गार्ड कक्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "관리사무소",
-      "en": "management office",
-      "np": "व्यवस्थापन कार्यालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이삿짐센터",
-      "en": "moving company",
-      "np": "सामान सार्ने कम्पनी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "포장이사",
-      "en": "full-service moving",
-      "np": "प्याकिङ सहितको बसाइँसराइ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "짐을 싸다",
-      "en": "to pack belongings",
-      "np": "सामान प्याक गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "짐을 풀다",
-      "en": "to unpack belongings",
-      "np": "सामान खोल्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전입신고",
-      "en": "moving-in report (address registration)",
-      "np": "बसाइँसराइ दर्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "확정일자",
-      "en": "fixed date (lease protection)",
-      "np": "सम्झौता प्रमाणित मिति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "체류지 변경 신고",
-      "en": "change of residence report",
-      "np": "ठेगाना परिवर्तन दर्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "집들이",
-      "en": "housewarming party",
-      "np": "घर प्रवेश पार्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이웃",
-      "en": "neighbor",
-      "np": "छिमेकी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "룸메이트",
-      "en": "roommate",
-      "np": "रुममेट / कोठाको साथी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "혼자 살다",
-      "en": "to live alone",
-      "np": "एक्लै बस्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자취하다",
-      "en": "to live on one's own",
-      "np": "आफैँ पकाएर कोठामा बस्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "역세권",
-      "en": "area near a subway station",
-      "np": "मेट्रो स्टेशन नजिकको क्षेत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교통이 편리하다",
-      "en": "transportation is convenient",
-      "np": "यातायात सुविधाजनक हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교통이 불편하다",
-      "en": "transportation is inconvenient",
-      "np": "यातायात असुविधाजनक हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "치안",
-      "en": "public safety / security",
-      "np": "शान्ति सुरक्षा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안전하다",
-      "en": "to be safe",
-      "np": "सुरक्षित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "저렴하다",
-      "en": "to be affordable / inexpensive",
-      "np": "सस्तो / सुलभ हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부담되다",
-      "en": "to be burdensome (cost)",
-      "np": "भार पर्नु / महँगो लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조건",
-      "en": "condition / terms",
-      "np": "सर्त",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위치",
-      "en": "location",
-      "np": "स्थान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "면적",
-      "en": "area / square footage",
-      "np": "क्षेत्रफल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "평",
-      "en": "pyeong (Korean area unit)",
-      "np": "फ्योङ (क्षेत्रफल नाप्ने एकाइ)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "남향",
-      "en": "south-facing",
-      "np": "दक्षिण मोहडा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "반지하",
-      "en": "semi-basement",
-      "np": "अर्ध-भूमिगत कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옥탑방",
-      "en": "rooftop room",
-      "np": "छतको कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신축",
-      "en": "newly built",
-      "np": "नवनिर्मित",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구축",
-      "en": "older building",
-      "np": "पुरानो निर्माण",
-      "tag": "Extra"
-    },
-    {
-      "ko": "리모델링",
-      "en": "remodeling / renovation",
-      "np": "मर्मत तथा नवीकरण",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잔금",
-      "en": "remaining balance",
-      "np": "बाँकी रकम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "입주",
-      "en": "moving in",
-      "np": "घर प्रवेश / बस्न थाल्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "퇴실",
-      "en": "moving out / checking out",
-      "np": "कोठा खाली गर्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "열쇠를 받다",
-      "en": "to receive the keys",
-      "np": "साँचो लिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소개하다",
-      "en": "to introduce / recommend",
-      "np": "परिचय गराउनु / देखाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마음에 들다",
-      "en": "to like (a place)",
-      "np": "मन पर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "결정하다",
-      "en": "to decide",
-      "np": "निर्णय गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비교하다",
-      "en": "to compare",
-      "np": "तुलना गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "확인하다",
-      "en": "to check / verify",
-      "np": "जाँच गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "살고 싶다",
-      "en": "want to live",
-      "np": "बस्न चाहनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구경하다",
-      "en": "to look around",
-      "np": "हेर्नु / अवलोकन गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이사",
-      "en": "moving",
-      "np": "बसाइँसराइ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보증금을 돌려받다",
-      "en": "to get the deposit back",
-      "np": "धरौटी रकम फिर्ता पाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "월세를 내다",
-      "en": "to pay monthly rent",
-      "np": "मासिक भाडा तिर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "밀리다",
-      "en": "to be overdue (rent)",
-      "np": "बाँकी रहनु / ढिला हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주차 가능",
-      "en": "parking available",
-      "np": "पार्किङ उपलब्ध",
-      "tag": "Extra"
-    },
-    {
-      "ko": "반려동물 불가",
-      "en": "no pets allowed",
-      "np": "घरपालुवा जनावर निषेध",
-      "tag": "Extra"
-    },
-    {
-      "ko": "즉시 입주",
-      "en": "immediate move-in",
-      "np": "तुरुन्त बस्न मिल्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "방이 크다",
-      "en": "room is big",
-      "np": "कोठा ठूलो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "방이 작다",
-      "en": "room is small",
-      "np": "कोठा सानो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근처에 있다",
-      "en": "to be nearby",
-      "np": "नजिकै हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "멀리 있다",
-      "en": "to be far away",
-      "np": "टाढा हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "생활이 편하다",
-      "en": "living is comfortable",
-      "np": "जीवनयापन सहज हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "분리형",
-      "en": "separated layout (kitchen/room)",
-      "np": "छुट्टै भान्सा भएको कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "복층",
-      "en": "duplex / loft",
-      "np": "दुई तले कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "창문이 크다",
-      "en": "window is big",
-      "np": "झ्याल ठूलो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "햇빛이 잘 들다",
-      "en": "sunlight comes in well",
-      "np": "घाम राम्ररी छिर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "습기가 차다",
-      "en": "to get damp / humid",
-      "np": "ओस आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "단열",
-      "en": "insulation",
-      "np": "ताप नियन्त्रण",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소음",
-      "en": "noise",
-      "np": "हल्ला / आवाज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "쾌적하다",
-      "en": "to be pleasant",
-      "np": "रमाइलो र सफा हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아늑하다",
-      "en": "to be cozy",
-      "np": "न्यानो र आरामदायी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주거비",
-      "en": "housing expenses",
-      "np": "आवास खर्च",
-      "tag": "Extra"
+      "en": "Security system",
+      "np": "सुरक्षित प्रणाली",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

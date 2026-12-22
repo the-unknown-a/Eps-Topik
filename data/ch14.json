@@ -6,921 +6,171 @@
   "words": [
     {
       "ko": "길 찾기",
-      "en": "getting directions / finding the way",
-      "np": "बाटो खोज्ने / सोध्ने",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "위",
-      "en": "on / above / up",
-      "np": "माथि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "아래",
-      "en": "under / below",
-      "np": "तल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "밑",
-      "en": "beneath / under",
-      "np": "मुनि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "앞",
-      "en": "in front of",
-      "np": "अगाडि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "뒤",
-      "en": "behind / back",
-      "np": "पछाडि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "안",
-      "en": "inside",
-      "np": "भित्र",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "밖",
-      "en": "outside",
-      "np": "बाहिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "옆",
-      "en": "next to / beside",
-      "np": "छेउमा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "사이",
-      "en": "between",
-      "np": "बिचमा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "왼쪽",
-      "en": "left side",
-      "np": "बायाँतिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "오른쪽",
-      "en": "right side",
-      "np": "दायाँतिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "건너편",
-      "en": "across from",
-      "np": "पारिपट्टि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맞은편",
-      "en": "opposite side",
-      "np": "सामुन्ने / पारिपट्टि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "이쪽",
-      "en": "this way",
-      "np": "यतातिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "저쪽",
-      "en": "that way (over there)",
-      "np": "उतातिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "그쪽",
-      "en": "that way",
-      "np": "त्यतातिर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "어느 쪽",
-      "en": "which way",
-      "np": "कतातर्फ",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "층",
-      "en": "floor / story",
-      "np": "तला",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "건물",
-      "en": "building",
-      "np": "भवन",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "내려가다",
-      "en": "to go down",
-      "np": "तल जानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "내려오다",
-      "en": "to come down",
-      "np": "तल आउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "올라가다",
-      "en": "to go up",
-      "np": "माथि जानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "올라오다",
-      "en": "to come up",
-      "np": "माथि आउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "들어가다",
-      "en": "to go in / enter",
-      "np": "भित्र जानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "들어오다",
-      "en": "to come in",
-      "np": "भित्र आउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "나가다",
-      "en": "to go out",
-      "np": "बाहिर जानु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "나오다",
-      "en": "to come out",
-      "np": "बाहिर आउनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "건너가다",
-      "en": "to cross (the street)",
-      "np": "बाटो काट्नु / पार गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "횡단보도",
-      "en": "crosswalk",
-      "np": "जेब्रा क्रसिङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "육교",
-      "en": "overpass",
-      "np": "आकाशे पुल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "옥상",
-      "en": "rooftop",
-      "np": "छत",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "지하",
-      "en": "underground / basement",
-      "np": "अन्डरग्राउन्ड / भूमिगत",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "근처",
-      "en": "nearby",
-      "np": "नजिकै",
-      "tag": "Vocab 2"
+      "en": "Getting directions",
+      "np": "बाटो खोजाइ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "사거리",
-      "en": "intersection",
-      "np": "चोक / चौबाटो",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "마트",
-      "en": "mart",
-      "np": "मार्ट",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "말씀 좀 여쭙겠습니다",
-      "en": "excuse me, may I ask you something?",
-      "np": "माफ गर्नुहोला, एउटा कुरा सोध्न सक्छु?",
-      "tag": "Expression"
+      "en": "Intersection",
+      "np": "चौबाटो",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "도로명 주소",
-      "en": "street name address",
-      "np": "सडक नाम ठेगाना",
-      "tag": "Culture"
+      "en": "Street name address",
+      "np": "बाटोको ठेगाना",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "표기하다",
-      "en": "to write / indicate",
-      "np": "लेख्नु / जनाउनु",
-      "tag": "Culture"
+      "ko": "위",
+      "en": "Up / above",
+      "np": "माथि",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "단위",
-      "en": "unit",
-      "np": "एकाइ",
-      "tag": "Culture"
+      "ko": "아래/밑",
+      "en": "Down / bottom",
+      "np": "तल",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "시",
-      "en": "city",
-      "np": "सहर",
-      "tag": "Culture"
+      "ko": "앞",
+      "en": "Front",
+      "np": "अगाडि",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "도",
-      "en": "province",
-      "np": "प्रान्त",
-      "tag": "Culture"
+      "ko": "뒤",
+      "en": "Back",
+      "np": "पछाडि",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "군",
-      "en": "county",
-      "np": "जिल्ला / काउन्टी",
-      "tag": "Culture"
+      "ko": "안",
+      "en": "Inside",
+      "np": "भित्र",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "구",
-      "en": "district",
-      "np": "क्षेत्र / गु",
-      "tag": "Culture"
+      "ko": "밖",
+      "en": "Outside",
+      "np": "बाहिर",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "대로",
-      "en": "boulevard (8+ lanes)",
-      "np": "ठूलो मुख्य सडक (देरो)",
-      "tag": "Culture"
+      "ko": "옆",
+      "en": "Side",
+      "np": "छेउ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "로",
-      "en": "road (2-7 lanes)",
-      "np": "सडक (रो)",
-      "tag": "Culture"
+      "ko": "사이",
+      "en": "Between",
+      "np": "बिचमा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "길",
-      "en": "street / narrow road",
-      "np": "गल्ली / सानो बाटो (गिल)",
-      "tag": "Culture"
+      "ko": "왼쪽",
+      "en": "Left",
+      "np": "बायाँ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "건물 번호",
-      "en": "building number",
-      "np": "भवन नम्बर",
-      "tag": "Culture"
+      "ko": "오른쪽",
+      "en": "Right",
+      "np": "दायाँ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "홀수",
-      "en": "odd number",
-      "np": "बिजोर संख्या",
-      "tag": "Culture"
+      "ko": "건너편/맞은편",
+      "en": "Across / opposite",
+      "np": "पारिपट्टि",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "짝수",
-      "en": "even number",
-      "np": "जोर संख्या",
-      "tag": "Culture"
+      "ko": "올라가다",
+      "en": "To go up",
+      "np": "माथि जानु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "안내",
-      "en": "information / guide",
-      "np": "जानकारी / सूचना",
-      "tag": "Textbook"
+      "ko": "내려가다",
+      "en": "To go down",
+      "np": "तल जानु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "방향",
-      "en": "direction",
-      "np": "दिशा",
-      "tag": "Extra"
+      "ko": "들어가다",
+      "en": "To go in",
+      "np": "भित्र जानु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "동쪽",
-      "en": "east",
-      "np": "पूर्व",
-      "tag": "Extra"
+      "ko": "나가다",
+      "en": "To go out",
+      "np": "बाहिर निस्कनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "서쪽",
-      "en": "west",
-      "np": "पश्चिम",
-      "tag": "Extra"
+      "ko": "건너가다",
+      "en": "To cross over",
+      "np": "पार गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "남쪽",
-      "en": "south",
-      "np": "दक्षिण",
-      "tag": "Extra"
+      "ko": "횡단보도",
+      "en": "Crosswalk",
+      "np": "जेब्रा क्रसिङ",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "북쪽",
-      "en": "north",
-      "np": "उत्तर",
-      "tag": "Extra"
+      "ko": "육교",
+      "en": "Overpass",
+      "np": "आकाशे पुल",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "똑바로",
-      "en": "straight ahead",
-      "np": "सिधा",
-      "tag": "Extra"
+      "ko": "옥상",
+      "en": "Rooftop",
+      "np": "छत",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "쭉",
-      "en": "straight / all the way",
-      "np": "सिधै / लगातार",
-      "tag": "Extra"
+      "ko": "지하",
+      "en": "Underground",
+      "np": "अन्डरग्राउन्ड",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "직진하다",
-      "en": "to go straight",
-      "np": "सिधा जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "좌회전하다",
-      "en": "to turn left",
-      "np": "बायाँ मोडिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "우회전하다",
-      "en": "to turn right",
-      "np": "दायाँ मोडिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유턴하다",
-      "en": "to make a U-turn",
-      "np": "यु-टर्न लिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "돌다",
-      "en": "to turn",
-      "np": "मोडिनु / घुम्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "돌아가다",
-      "en": "to go back / return",
-      "np": "फर्केर जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "돌아오다",
-      "en": "to come back",
-      "np": "फर्केर आउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지나가다",
-      "en": "to pass by",
-      "np": "पार गरेर जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지나치다",
-      "en": "to go past / miss",
-      "np": "कटाउनु / अगाडि बढ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "건너오다",
-      "en": "to cross over (toward speaker)",
-      "np": "वारि तर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "따라가다",
-      "en": "to follow",
-      "np": "पछि लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "찾아가다",
-      "en": "to go find / visit",
-      "np": "खोज्दै जानु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가르쳐 주다",
-      "en": "to tell / show (the way)",
-      "np": "बताइदिनु / देखाइदिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "알려 주다",
-      "en": "to inform / let know",
-      "np": "जानकारी दिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안내하다",
-      "en": "to guide",
-      "np": "मार्गदर्शन गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "모퉁이",
-      "en": "corner",
-      "np": "कुना / मोड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "코너",
-      "en": "corner",
-      "np": "कुना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "끝",
-      "en": "end",
-      "np": "अन्त्य / छेउ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "입구",
-      "en": "entrance",
-      "np": "प्रवेशद्वार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출구",
-      "en": "exit",
-      "np": "निस्कने द्वार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정문",
-      "en": "main gate",
-      "np": "मुख्य गेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "후문",
-      "en": "back gate",
-      "np": "पछाडिको गेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비상구",
-      "en": "emergency exit",
-      "np": "आपत्कालीन निकास",
-      "tag": "Extra"
-    },
-    {
-      "ko": "로비",
-      "en": "lobby",
-      "np": "लबी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안내 데스크",
-      "en": "information desk",
-      "np": "सूचना कक्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "에스컬레이터",
-      "en": "escalator",
-      "np": "स्वचालित भर्याङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "1층",
-      "en": "1st floor",
-      "np": "पहिलो तला / भुइँतला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지하 1층",
-      "en": "basement 1 (B1)",
-      "np": "भूमिगत पहिलो तला (B1)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지상",
-      "en": "above ground",
-      "np": "जमिनमाथि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안쪽",
-      "en": "inner side",
-      "np": "भित्रपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바깥쪽",
-      "en": "outer side",
-      "np": "बाहिरपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위쪽",
-      "en": "upper side",
-      "np": "माथितिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아래쪽",
-      "en": "lower side",
-      "np": "तलतिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "앞쪽",
-      "en": "front side",
-      "np": "अगाडितिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뒤쪽",
-      "en": "back side",
-      "np": "पछाडितिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "양쪽",
-      "en": "both sides",
-      "np": "दुवैतिर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주변",
-      "en": "surroundings / around",
-      "np": "वरिपरि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바로",
-      "en": "right (next to / in front)",
-      "np": "ठ्याक्कै / तुरुन्तै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "조금만",
-      "en": "just a little",
-      "np": "अलिकति मात्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "더",
-      "en": "more / further",
-      "np": "अझै / थप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미터",
-      "en": "meter",
-      "np": "मिटर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "킬로미터",
-      "en": "kilometer",
-      "np": "किलोमिटर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "거리",
-      "en": "distance / street",
-      "np": "दूरी / सडक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "표지판",
-      "en": "signpost / road sign",
-      "np": "साइनबोर्ड / सङ्केत पाटी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이정표",
-      "en": "milestone / signpost",
-      "np": "दिशा देखाउने पाटी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "내비게이션",
-      "en": "GPS navigation",
-      "np": "नेभिगेसन / जिपिएस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지도",
-      "en": "map",
-      "np": "नक्सा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "약도",
-      "en": "rough map / sketch map",
-      "np": "छोटो नक्सा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "우편번호",
-      "en": "postal / zip code",
-      "np": "हुलाक कोड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "동",
-      "en": "neighborhood / building number",
-      "np": "वडा / ब्लक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "호",
-      "en": "room / unit number",
-      "np": "कोठा नम्बर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "번지",
-      "en": "lot number",
-      "np": "कित्ता नम्बर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "큰길",
-      "en": "main road",
-      "np": "मूल सडक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "작은 길",
-      "en": "small road / lane",
-      "np": "सानो बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오르막길",
-      "en": "uphill road",
-      "np": "उकालो बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "내리막길",
-      "en": "downhill road",
-      "np": "ओरालो बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지름길",
-      "en": "shortcut",
-      "np": "छोटो बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "일방통행",
-      "en": "one-way street",
-      "np": "एकतर्फी बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "막다른 길",
-      "en": "dead-end street",
-      "np": "बन्द बाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공사 중",
-      "en": "under construction",
-      "np": "निर्माण कार्य जारी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "통행 금지",
-      "en": "no entry / road closed",
-      "np": "प्रवेश निषेध",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보행자",
-      "en": "pedestrian",
-      "np": "पैदल यात्री",
-      "tag": "Extra"
-    },
-    {
-      "ko": "광장",
-      "en": "plaza / square",
-      "np": "चोक / खुला मैदान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "로터리",
-      "en": "roundabout",
-      "np": "गोलचक्कर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "분기점",
-      "en": "junction / fork in road",
-      "np": "दोबाटो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "위치하다",
-      "en": "to be located",
-      "np": "अवस्थित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보이다",
-      "en": "to be visible / seen",
-      "np": "देखिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "나타나다",
-      "en": "to appear",
-      "np": "देखा पर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "헤매다",
-      "en": "to wander / be lost",
-      "np": "अलमलिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도보",
-      "en": "on foot / walking",
-      "np": "पैदल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "직선",
-      "en": "straight line",
-      "np": "सिधा रेखा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대각선",
-      "en": "diagonal",
-      "np": "छड्के / विकर्ण",
-      "tag": "Extra"
-    },
-    {
-      "ko": "중앙",
-      "en": "center / middle",
-      "np": "मध्यभाग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구석",
-      "en": "corner / nook",
-      "np": "कुना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가장자리",
-      "en": "edge",
-      "np": "किनारा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "표시",
-      "en": "sign / mark",
-      "np": "चिन्ह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화살표",
-      "en": "arrow sign",
-      "np": "तीर चिन्ह",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주차장",
-      "en": "parking lot",
-      "np": "पार्किङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화장실",
-      "en": "restroom",
-      "np": "शौचालय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "흡연 구역",
-      "en": "smoking area",
-      "np": "धूम्रपान क्षेत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "금연 구역",
-      "en": "non-smoking area",
-      "np": "धूम्रपान निषेधित क्षेत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출입문",
-      "en": "entrance door",
-      "np": "प्रवेश ढोका",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자동문",
-      "en": "automatic door",
-      "np": "स्वचालित ढोका",
-      "tag": "Extra"
-    },
-    {
-      "ko": "회전문",
-      "en": "revolving door",
-      "np": "घुम्ने ढोका",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미세요",
-      "en": "push (door sign)",
-      "np": "धकेल्नुहोस्",
-      "tag": "Extra"
-    },
-    {
-      "ko": "당기세요",
-      "en": "pull (door sign)",
-      "np": "तान्नुहोस्",
-      "tag": "Extra"
-    },
-    {
-      "ko": "여기에서",
-      "en": "from here",
-      "np": "यहाँबाट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "저기에서",
-      "en": "from over there",
-      "np": "उताबाट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "어디로",
-      "en": "which way / where to",
-      "np": "कतातर्फ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오른편",
-      "en": "right-hand side",
-      "np": "दायाँपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "왼편",
-      "en": "left-hand side",
-      "np": "बायाँपट्टि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가까이",
-      "en": "nearby / closely",
-      "np": "नजिकै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "멀리",
-      "en": "far away",
-      "np": "टाढा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "향하다",
-      "en": "to head toward",
-      "np": "तर्फ लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "벗어나다",
-      "en": "to get off / deviate from",
-      "np": "बाहिर निस्कनु / भड्किनु",
-      "tag": "Extra"
+      "ko": "신분증",
+      "en": "ID card",
+      "np": "परिचय पत्र",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

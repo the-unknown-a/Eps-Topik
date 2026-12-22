@@ -1,0 +1,113 @@
+{
+  "id": 54,
+  "ko": "산업 안전 및 보건 수칙",
+  "en": "Industrial Safety Regulations",
+  "np": "औद्योगिक सुरक्षा नियम",
+  "words": [
+    {
+      "ko": "안전 및 보건 수칙",
+      "en": "Safety and health rules",
+      "np": "सुरक्षा र स्वास्थ्य नियम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "산업 재해 예방",
+      "en": "Industrial accident prevention",
+      "np": "औद्योगिक क्षति रोकथाम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "대피로 표지",
+      "en": "Evacuation route sign",
+      "np": "सुरक्षित निकास सङ्केत",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "환기장치",
+      "en": "Ventilation device",
+      "np": "भेन्टिलेसन उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "개인 보호구",
+      "en": "Personal protective equipment",
+      "np": "व्यक्तिगत सुरक्षा उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "귀마개",
+      "en": "Earplugs",
+      "np": "कानमा लगाउने ठेडी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밀폐공간",
+      "en": "Confined space",
+      "np": "बन्द गरिएको ठाउँ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출입 금지",
+      "en": "No entry",
+      "np": "प्रवेश निषेध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "대피하다",
+      "en": "To evacuate",
+      "np": "सुरक्षित हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "전원 차단",
+      "en": "Power off / cut off",
+      "np": "पावर अफ गर्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "안전모",
+      "en": "Hard hat / safety helmet",
+      "np": "सुरक्षित हेल्मेट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "안전대 착용",
+      "en": "Wearing a safety belt",
+      "np": "सुरक्षा बेल्ट लगाउनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "안전화",
+      "en": "Safety shoes",
+      "np": "सुरक्षित जुत्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사고를 막다",
+      "en": "To prevent accidents",
+      "np": "दुर्घटना रोक्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "비상구",
+      "en": "Emergency exit",
+      "np": "आपतकालीन निकास",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

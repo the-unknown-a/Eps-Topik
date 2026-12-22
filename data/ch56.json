@@ -1,0 +1,99 @@
+{
+  "id": 56,
+  "ko": "산업 재해 및 응급 처치",
+  "en": "Industrial Accidents and First Aid",
+  "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
+  "words": [
+    {
+      "ko": "소화기",
+      "en": "Fire extinguisher",
+      "np": "आगो निभाउने उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "소화전",
+      "en": "Fire hydrant",
+      "np": "अग्नि नियन्त्रक स्टेसन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "화재 경보기",
+      "en": "Fire alarm",
+      "np": "फायर आलाराम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방화문",
+      "en": "Fire door",
+      "np": "फायर डोर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "감전",
+      "en": "Electric shock",
+      "np": "करेन्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "질식",
+      "en": "Suffocation",
+      "np": "निसास्सिनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밸브 차단",
+      "en": "Shut off valves",
+      "np": "भल्भ बन्द गर्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "삐다",
+      "en": "To sprain",
+      "np": "मर्किनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "베이다",
+      "en": "To get cut",
+      "np": "काटिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "누출되다",
+      "en": "To leak",
+      "np": "चुहावट हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "응급 처치하다",
+      "en": "To give first aid",
+      "np": "प्राथमिक उपचार दिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "들것",
+      "en": "Stretcher",
+      "np": "स्ट्रेचर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구급 가방",
+      "en": "First aid kit",
+      "np": "फस्ट एड बक्स",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

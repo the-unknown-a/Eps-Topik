@@ -1,0 +1,113 @@
+{
+  "id": 58,
+  "ko": "근로기준법",
+  "en": "Labor Standards Act",
+  "np": "श्रम मापदण्ड ऐन",
+  "words": [
+    {
+      "ko": "근로기준법",
+      "en": "Labor Standards Act",
+      "np": "श्रम मापदण्ड कानुन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "근로 조건",
+      "en": "Working conditions",
+      "np": "श्रम सर्त",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "급여 명세서",
+      "en": "Salary statement",
+      "np": "तलब विवरण पत्र",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "기본급",
+      "en": "Basic salary",
+      "np": "बेसिक तलब",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "연장 근로 수당",
+      "en": "Overtime allowance",
+      "np": "थप कामको भत्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "야간 근로 수당",
+      "en": "Night work allowance",
+      "np": "रात्रि कामको भत्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "휴일 근로 수당",
+      "en": "Holiday work allowance",
+      "np": "बिदाको कामको भत्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "상여금",
+      "en": "Bonus",
+      "np": "बोनस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "공제 내역",
+      "en": "Deduction details",
+      "np": "कटौती रकम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "소득세",
+      "en": "Income tax",
+      "np": "आयकर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "국민연금",
+      "en": "National pension",
+      "np": "राष्ट्रिय पेन्सन बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "건강보험",
+      "en": "Health insurance",
+      "np": "स्वास्थ्य बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "고용보험",
+      "en": "Employment insurance",
+      "np": "रोजगार बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "실수령액",
+      "en": "Net pay",
+      "np": "वास्तविक नेट तलब",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "휴게시간",
+      "en": "Break time",
+      "np": "आराम गर्ने समय",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

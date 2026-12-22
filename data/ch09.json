@@ -6,233 +6,150 @@
   "words": [
     {
       "ko": "음식 주문",
-      "en": "Ordering Food",
+      "en": "Ordering food",
       "np": "खाना अर्डर गर्ने",
-      "tag": "Topic"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비빔밥",
+      "en": "Bibimbap (mixed rice)",
+      "np": "मिक्स राइस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "김밥",
+      "en": "Kimbap",
+      "np": "किमबाप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "우동",
+      "en": "Udon noodles",
+      "np": "उदोङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "라면",
+      "en": "Ramen",
+      "np": "चाउचाउ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "김치찌개",
+      "en": "Kimchi stew",
+      "np": "किम्चीको सुप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "된장찌개",
+      "en": "Soybean paste stew",
+      "np": "भटमासको सुप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "불고기",
+      "en": "Bulgogi",
+      "np": "मासुको एक परिकार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "돈가스",
+      "en": "Pork cutlet",
+      "np": "थोन्कास",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "자장면",
+      "en": "Jjajangmyeon",
+      "np": "चाइनिज नुडल्स",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "탕수육",
+      "en": "Sweet and sour pork",
+      "np": "थाङ्सुयुक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "치킨",
+      "en": "Fried chicken",
+      "np": "चिकेन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "맛있다",
+      "en": "Delicious",
+      "np": "मिठो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "맛없다",
+      "en": "Tasteless",
+      "np": "मिठो नहुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "그릇",
+      "en": "Bowl",
+      "np": "कचौरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "접시",
+      "en": "Plate",
+      "np": "प्लेट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "반찬",
+      "en": "Side dish",
+      "np": "परिकार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "외식",
+      "en": "Eating out",
+      "np": "बाहिर गएर खाना खानु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "키오스크",
+      "en": "Kiosk",
+      "np": "खाना अर्डर गर्ने मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "영수증",
+      "en": "Receipt",
+      "np": "बिल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "결제",
+      "en": "Payment",
+      "np": "भुक्तानी",
+      "tag": "Textbook",
+      "pos": "other"
     }
-  ],
-  "culture": {
-    "title_ko": "한국 식당 이용 문화",
-    "paragraphs": [
-      "한국 식당에 가면 자리에 앉은 뒤 메뉴를 고르고 직원을 부르거나 벨을 눌러 주문합니다. 기본 반찬과 물은 보통 무료로 제공되며, 추가 반찬은 셀프 코너에서 가져다 먹는 곳도 많습니다.",
-      "음식을 남기지 않고 먹을 만큼만 주문하는 것이 좋고, 식사 후 계산은 입구 쪽 계산대에서 하는 경우가 많습니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "식당에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가면",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "자리에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "앉은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "뒤",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "메뉴를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "고르고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "직원을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "부르거나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "벨을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "눌러",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "주문합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "기본",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "반찬과",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "물은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "보통",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "무료로",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "제공되며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "추가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "반찬은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "셀프",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "코너에서",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가져다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "먹는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "곳도",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "많습니다",
-        "en": "formal statement ending",
-        "np": "औपचारिक वाक्यको अन्त्य"
-      },
-      {
-        "ko": "음식을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "남기지",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "않고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "먹을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "만큼만",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "주문하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "것이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "좋고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "식사",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "후",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "계산은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "입구",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "쪽",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "계산대에서",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "경우가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      }
-    ]
-  }
+  ]
 }

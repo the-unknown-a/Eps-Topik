@@ -1,0 +1,106 @@
+{
+  "id": 42,
+  "ko": "가구 제작",
+  "en": "Furniture Making",
+  "np": "फर्निचर निर्माण",
+  "words": [
+    {
+      "ko": "가구 제작",
+      "en": "Furniture making",
+      "np": "फर्निचर निर्माण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "원목/목재",
+      "en": "Hardwood / timber",
+      "np": "काठ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "대패",
+      "en": "Plane",
+      "np": "रन्दा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "끌",
+      "en": "Chisel",
+      "np": "रुखान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "클램프",
+      "en": "Clamp",
+      "np": "क्लाम्प",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사포질을 하다",
+      "en": "To sand",
+      "np": "काठ चिल्लो पार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "사포",
+      "en": "Sandpaper",
+      "np": "खाक्सी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "퍼티",
+      "en": "Putty",
+      "np": "पुटिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "초벌재를 칠하다",
+      "en": "To apply primer",
+      "np": "प्राइमर लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "페인트를 칠하다",
+      "en": "To paint",
+      "np": "पेन्ट लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "마감재를 칠하다",
+      "en": "To apply finish coat",
+      "np": "अन्तिम कोट लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "바니시",
+      "en": "Varnish",
+      "np": "पारदर्शी रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "옷장",
+      "en": "Wardrobe",
+      "np": "कपडा राख्ने दराज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수납장",
+      "en": "Storage cabinet",
+      "np": "सामान राख्ने दराज",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

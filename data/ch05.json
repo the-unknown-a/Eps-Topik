@@ -5,1018 +5,179 @@
   "np": "मिति र बार",
   "words": [
     {
-      "ko": "요일",
-      "en": "day of the week",
-      "np": "बार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "월요일",
-      "en": "Monday",
-      "np": "सोमबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "화요일",
-      "en": "Tuesday",
-      "np": "मङ्गलबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "수요일",
-      "en": "Wednesday",
-      "np": "बुधबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "목요일",
-      "en": "Thursday",
-      "np": "बिहीबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "금요일",
-      "en": "Friday",
-      "np": "शुक्रबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "토요일",
-      "en": "Saturday",
-      "np": "शनिबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "일요일",
-      "en": "Sunday",
-      "np": "आइतबार",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "매일",
-      "en": "every day",
-      "np": "हरेक दिन / सधैँ",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "어제",
-      "en": "yesterday",
-      "np": "हिजो",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "오늘",
-      "en": "today",
-      "np": "आज",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "내일",
-      "en": "tomorrow",
-      "np": "भोलि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "평일",
-      "en": "weekday",
-      "np": "कार्यदिन / हप्ताको सामान्य दिन",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "주말",
-      "en": "weekend",
-      "np": "सप्ताहन्त",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "무슨",
-      "en": "what / which",
-      "np": "कुन / के",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "날짜",
-      "en": "date",
-      "np": "मिति",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "지난달",
-      "en": "last month",
-      "np": "गत महिना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "이번 달",
-      "en": "this month",
-      "np": "यो महिना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "다음 달",
-      "en": "next month",
-      "np": "अर्को महिना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "월",
-      "en": "month",
-      "np": "महिना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "1월 (일월)",
-      "en": "January",
-      "np": "जनवरी (पहिलो महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "2월 (이월)",
-      "en": "February",
-      "np": "फेब्रुअरी (दोस्रो महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "3월 (삼월)",
-      "en": "March",
-      "np": "मार्च (तेस्रो महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "4월 (사월)",
-      "en": "April",
-      "np": "अप्रिल (चौथो महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "5월 (오월)",
-      "en": "May",
-      "np": "मे (पाँचौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "6월 (유월)",
-      "en": "June",
-      "np": "जुन (छैटौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "7월 (칠월)",
-      "en": "July",
-      "np": "जुलाई (सातौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "8월 (팔월)",
-      "en": "August",
-      "np": "अगस्ट (आठौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "9월 (구월)",
-      "en": "September",
-      "np": "सेप्टेम्बर (नवौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "10월 (시월)",
-      "en": "October",
-      "np": "अक्टोबर (दशौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "11월 (십일월)",
-      "en": "November",
-      "np": "नोभेम्बर (एघारौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "12월 (십이월)",
-      "en": "December",
-      "np": "डिसेम्बर (बाह्रौँ महिना)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "일",
-      "en": "day / one",
-      "np": "दिन / गते / एक",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "지난주",
-      "en": "last week",
-      "np": "गत हप्ता",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "이번 주",
-      "en": "this week",
-      "np": "यो हप्ता",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "다음 주",
-      "en": "next week",
-      "np": "अर्को हप्ता",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "숫자",
-      "en": "number",
-      "np": "अङ्क / संख्या",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "이",
-      "en": "two (Sino-Korean)",
-      "np": "दुई",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "삼",
-      "en": "three (Sino-Korean)",
-      "np": "तीन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "사",
-      "en": "four (Sino-Korean)",
-      "np": "चार",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "오",
-      "en": "five (Sino-Korean)",
-      "np": "पाँच",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "육",
-      "en": "six (Sino-Korean)",
-      "np": "छ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "칠",
-      "en": "seven (Sino-Korean)",
-      "np": "सात",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "팔",
-      "en": "eight (Sino-Korean)",
-      "np": "आठ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "구",
-      "en": "nine (Sino-Korean)",
-      "np": "नौ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "십",
-      "en": "ten (Sino-Korean)",
-      "np": "दश",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "이십",
-      "en": "twenty (Sino-Korean)",
-      "np": "बिस",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "삼십",
-      "en": "thirty (Sino-Korean)",
-      "np": "तिस",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "작년",
-      "en": "last year",
-      "np": "गत वर्ष",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "올해",
-      "en": "this year",
-      "np": "यो वर्ष",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "내년",
-      "en": "next year",
-      "np": "अर्को वर्ष",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "언제",
-      "en": "when",
-      "np": "कहिले",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "몇 월",
-      "en": "what month",
-      "np": "कुन महिना",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "며칠",
-      "en": "what date / how many days",
-      "np": "कति गते / कति दिन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "케이크",
-      "en": "cake",
-      "np": "केक",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "생일",
-      "en": "birthday",
-      "np": "जन्मदिन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "미역국",
-      "en": "seaweed soup",
-      "np": "समुद्री लेउको झोल (मियकगुक)",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "뭐 드시겠어요",
-      "en": "what would you like to eat?",
-      "np": "के खानुहुन्छ?",
-      "tag": "Expression"
-    },
-    {
-      "ko": "비빔밥",
-      "en": "bibimbap (mixed rice)",
-      "np": "बिबिम्बाप",
-      "tag": "Textbook"
+      "ko": "날짜와 요일",
+      "en": "Dates and days of the week",
+      "np": "मिति र बार",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "양력",
-      "en": "solar calendar",
-      "np": "सौर्य पात्रो (अङ्ग्रेजी मिति)",
-      "tag": "Culture"
+      "en": "Solar calendar",
+      "np": "सौर्य पात्रो",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "음력",
-      "en": "lunar calendar",
-      "np": "चन्द्र पात्रो (तिथि)",
-      "tag": "Culture"
+      "en": "Lunar calendar",
+      "np": "चन्द्र पात्रो",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "기준",
-      "en": "standard / basis",
-      "np": "आधार / मापदण्ड",
-      "tag": "Culture"
+      "ko": "지난달",
+      "en": "Last month",
+      "np": "गत महिना",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "표시하다",
-      "en": "to mark / display",
-      "np": "जनाउनु / देखाउनु",
-      "tag": "Culture"
+      "ko": "이번 달",
+      "en": "This month",
+      "np": "यो महिना",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "다음 달",
+      "en": "Next month",
+      "np": "अर्को महिना",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "지난주",
+      "en": "Last week",
+      "np": "गत हप्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "이번 주",
+      "en": "This week",
+      "np": "यो हप्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "다음 주",
+      "en": "Next week",
+      "np": "अर्को हप्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "작년",
+      "en": "Last year",
+      "np": "गत वर्ष",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "올해",
+      "en": "This year",
+      "np": "यो वर्ष",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "내년",
+      "en": "Next year",
+      "np": "अर्को वर्ष",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "언제",
+      "en": "When",
+      "np": "कहिले",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "생일",
+      "en": "Birthday",
+      "np": "जन्मदिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "케이크",
+      "en": "Cake",
+      "np": "केक",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "미역국",
+      "en": "Seaweed soup",
+      "np": "समुद्री सागको सुप",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "일정",
-      "en": "schedule / itinerary",
+      "en": "Schedule",
       "np": "कार्यतालिका",
-      "tag": "Culture"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "광복절",
-      "en": "National Liberation Day (Aug 15)",
-      "np": "राष्ट्रिय मुक्ति दिवस",
-      "tag": "Culture"
+      "en": "Liberation Day",
+      "np": "राष्ट्रिय स्वतन्त्रता दिवस",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "한글날",
-      "en": "Hangeul Day (Oct 9)",
-      "np": "हानगुल दिवस",
-      "tag": "Culture"
+      "en": "Hangeul Day",
+      "np": "कोरियन लिपि दिवस",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "국경일",
-      "en": "national holiday",
-      "np": "राष्ट्रिय पर्व",
-      "tag": "Culture"
+      "en": "National holiday",
+      "np": "राष्ट्रिय बिदा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "공휴일",
-      "en": "public holiday",
-      "np": "सार्वजनिक बिदा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "명절",
-      "en": "traditional holiday",
-      "np": "चाडपर्व",
-      "tag": "Culture"
+      "ko": "법정 공휴일",
+      "en": "Statutory public holiday",
+      "np": "कानुनी सार्वजनिक बिदा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "설날",
       "en": "Lunar New Year",
-      "np": "सल्नाल (नयाँ वर्ष)",
-      "tag": "Culture"
+      "np": "नयाँ वर्ष",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "추석",
-      "en": "Chuseok (Korean Thanksgiving)",
+      "en": "Chuseok",
       "np": "छुसक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "새해",
-      "en": "New Year",
-      "np": "नयाँ वर्ष",
-      "tag": "Culture"
-    },
-    {
-      "ko": "첫날",
-      "en": "first day",
-      "np": "पहिलो दिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "종교",
-      "en": "religion",
-      "np": "धर्म",
-      "tag": "Culture"
-    },
-    {
-      "ko": "존중하다",
-      "en": "to respect",
-      "np": "सम्मान गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "탄생일",
-      "en": "date of birth / birthday",
-      "np": "जन्मजयन्ती / जन्मदिन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "크리스마스",
-      "en": "Christmas",
-      "np": "क्रिसमस",
-      "tag": "Culture"
-    },
-    {
-      "ko": "부처님 오신 날",
-      "en": "Buddha's Birthday",
-      "np": "बुद्ध जयन्ती",
-      "tag": "Culture"
-    },
-    {
-      "ko": "기념하다",
-      "en": "to commemorate / celebrate",
-      "np": "मनाउनु / स्मरण गर्नु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "대체휴일",
-      "en": "substitute holiday",
-      "np": "सट्टा बिदा",
-      "tag": "Culture"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "축하하다",
-      "en": "to congratulate",
+      "en": "To congratulate",
       "np": "बधाई दिनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "그저께",
-      "en": "day before yesterday",
-      "np": "अस्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "모레",
-      "en": "day after tomorrow",
-      "np": "पर्सि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "글피",
-      "en": "three days from now",
-      "np": "निकोर्सि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "재작년",
-      "en": "year before last",
-      "np": "परार साल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "내후년",
-      "en": "year after next",
-      "np": "पर्सि साल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "년",
-      "en": "year (counter)",
-      "np": "वर्ष / साल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주",
-      "en": "week",
-      "np": "हप्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주일",
-      "en": "week (duration)",
-      "np": "हप्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "달",
-      "en": "month (native)",
-      "np": "महिना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "개월",
-      "en": "months (duration counter)",
-      "np": "महिना (अवधि)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "하루",
-      "en": "one day",
-      "np": "एक दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이틀",
-      "en": "two days",
-      "np": "दुई दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사흘",
-      "en": "three days",
-      "np": "तीन दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "나흘",
-      "en": "four days",
-      "np": "चार दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "닷새",
-      "en": "five days",
-      "np": "पाँच दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보름",
-      "en": "fifteen days / half a month",
-      "np": "पन्ध्र दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "한 달",
-      "en": "one month",
-      "np": "एक महिना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "일 년",
-      "en": "one year",
-      "np": "एक वर्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매주",
-      "en": "every week",
-      "np": "हरेक हप्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매월",
-      "en": "every month",
-      "np": "हरेक महिना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매달",
-      "en": "every month",
-      "np": "हरेक महिना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매년",
-      "en": "every year",
-      "np": "हरेक वर्ष",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연휴",
-      "en": "long holiday / consecutive holidays",
-      "np": "लगातारको बिदा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴일",
-      "en": "holiday / day off",
-      "np": "बिदाको दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴가",
-      "en": "vacation / leave",
-      "np": "बिदा / छुट्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "방학",
-      "en": "school vacation",
-      "np": "विद्यालय बिदा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "삼일절",
-      "en": "Independence Movement Day (Mar 1)",
-      "np": "स्वतन्त्रता आन्दोलन दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "개천절",
-      "en": "National Foundation Day (Oct 3)",
-      "np": "राष्ट्रिय स्थापना दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "어린이날",
-      "en": "Children's Day (May 5)",
-      "np": "बाल दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "어버이날",
-      "en": "Parents' Day (May 8)",
-      "np": "अभिभावक दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스승의 날",
-      "en": "Teachers' Day (May 15)",
-      "np": "शिक्षक दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근로자의 날",
-      "en": "Labor Day (May 1)",
-      "np": "श्रमिक दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "현충일",
-      "en": "Memorial Day (Jun 6)",
-      "np": "सहिद स्मृति दिवस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정월대보름",
-      "en": "First Full Moon Day",
-      "np": "पहिलो पूर्णिमा पर्व",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기념일",
-      "en": "anniversary / commemorative day",
-      "np": "विशेष दिन / वार्षिकोत्सव",
-      "tag": "Extra"
-    },
-    {
-      "ko": "월급날",
-      "en": "payday",
-      "np": "तलब आउने दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마감일",
-      "en": "deadline",
-      "np": "अन्तिम मिति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기간",
-      "en": "period / term",
-      "np": "अवधि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출근일",
-      "en": "workday",
-      "np": "काममा जाने दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "휴무일",
-      "en": "closed day / day off",
-      "np": "बन्द हुने दिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오전",
-      "en": "AM / morning",
-      "np": "बिहान (AM)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오후",
-      "en": "PM / afternoon",
-      "np": "दिउँसो/साँझ (PM)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "새벽",
-      "en": "dawn",
-      "np": "बिहानीपख",
-      "tag": "Extra"
-    },
-    {
-      "ko": "낮",
-      "en": "daytime",
-      "np": "दिउँसो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "밤",
-      "en": "night",
-      "np": "राति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "영",
-      "en": "zero",
-      "np": "शून्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공",
-      "en": "zero (phone/room numbers)",
-      "np": "शून्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "십일",
-      "en": "eleven",
-      "np": "एघार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "십이",
-      "en": "twelve",
-      "np": "बाह्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "십오",
-      "en": "fifteen",
-      "np": "पन्ध्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이십오",
-      "en": "twenty-five",
-      "np": "पच्चिस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사십",
-      "en": "forty",
-      "np": "चालिस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "오십",
-      "en": "fifty",
-      "np": "पचास",
-      "tag": "Extra"
-    },
-    {
-      "ko": "육십",
-      "en": "sixty",
-      "np": "साठी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "칠십",
-      "en": "seventy",
-      "np": "सत्तरी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팔십",
-      "en": "eighty",
-      "np": "असी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "구십",
-      "en": "ninety",
-      "np": "नब्बे",
-      "tag": "Extra"
-    },
-    {
-      "ko": "백",
-      "en": "hundred",
-      "np": "सय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "천",
-      "en": "thousand",
-      "np": "हजार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "만",
-      "en": "ten thousand",
-      "np": "दश हजार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "과거",
-      "en": "past",
-      "np": "भूतकाल / विगत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "현재",
-      "en": "present",
-      "np": "वर्तमान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미래",
-      "en": "future",
-      "np": "भविष्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "요즘",
-      "en": "these days / recently",
-      "np": "आजकल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "최근",
-      "en": "recently",
-      "np": "हालसालै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "예전",
-      "en": "in the past / formerly",
-      "np": "पहिले",
-      "tag": "Extra"
-    },
-    {
-      "ko": "곧",
-      "en": "soon",
-      "np": "चाँडै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "방금",
-      "en": "just now",
-      "np": "भर्खरै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아까",
-      "en": "earlier / a while ago",
-      "np": "अघि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "나중에",
-      "en": "later",
-      "np": "पछि",
-      "tag": "Extra"
-    },
-    {
-      "ko": "항상",
-      "en": "always",
-      "np": "सधैँ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가끔",
-      "en": "sometimes",
-      "np": "कहिलेकाहीँ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보통",
-      "en": "usually",
-      "np": "सामान्यतया",
-      "tag": "Extra"
-    },
-    {
-      "ko": "일찍",
-      "en": "early",
-      "np": "चाँडो / सबेरै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "늦게",
-      "en": "late",
-      "np": "ढिलो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미리",
-      "en": "in advance",
-      "np": "पहिले नै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "벌써",
-      "en": "already",
-      "np": "पहिले नै / भइसक्यो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "아직",
-      "en": "still / not yet",
-      "np": "अझै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이미",
-      "en": "already",
-      "np": "पहिले नै",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매번",
-      "en": "every time",
-      "np": "हरेक पटक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이번",
-      "en": "this time",
-      "np": "यस पटक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다음",
-      "en": "next",
-      "np": "अर्को",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지난번",
-      "en": "last time",
-      "np": "गत पटक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "파티",
-      "en": "party",
-      "np": "पार्टी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "선물",
-      "en": "gift / present",
-      "np": "उपहार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "초대하다",
-      "en": "to invite",
-      "np": "निमन्त्रणा गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "약속",
-      "en": "appointment / plan",
-      "np": "भेटघाट / वाचा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "계획",
-      "en": "plan",
-      "np": "योजना",
-      "tag": "Extra"
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "평일",
+      "en": "Weekday",
+      "np": "काम गर्ने दिन",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

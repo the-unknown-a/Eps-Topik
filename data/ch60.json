@@ -1,0 +1,106 @@
+{
+  "id": 60,
+  "ko": "근로자 보험",
+  "en": "Employment Insurance",
+  "np": "श्रमिक बीमा",
+  "words": [
+    {
+      "ko": "근로자 보험",
+      "en": "Worker insurance",
+      "np": "कामदारको बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "보험에 가입하다",
+      "en": "To subscribe to insurance",
+      "np": "बिमामा दर्ता हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "보험료를 납입하다",
+      "en": "To pay premiums",
+      "np": "बिमा रकम भुक्तानी गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "보험금을 청구하다",
+      "en": "To claim benefits",
+      "np": "बिमा रकम दाबी गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "산재보험",
+      "en": "Industrial accident insurance",
+      "np": "औद्योगिक दुर्घटना बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "고용보험",
+      "en": "Employment insurance",
+      "np": "रोजगार बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "4대 사회보험",
+      "en": "4 major social insurances",
+      "np": "४ ठूला सामाजिक बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "장해 보상금",
+      "en": "Disability compensation",
+      "np": "अपाङ्गता क्षतिपूर्ति रकम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출국만기보험",
+      "en": "Departure maturity insurance",
+      "np": "देश छाड्ने बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "귀국비용보험",
+      "en": "Repatriation cost insurance",
+      "np": "स्वदेश फर्कने खर्च बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "상해보험",
+      "en": "Injury insurance",
+      "np": "चोटपटक बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "임금체불보증보험",
+      "en": "Wage arrears guarantee",
+      "np": "तलब नपाएको ग्यारेन्टी बिमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "퇴직금",
+      "en": "Severance pay",
+      "np": "अवकाश तलब",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "진단서",
+      "en": "Medical certificate",
+      "np": "मेडिकल रिपोर्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

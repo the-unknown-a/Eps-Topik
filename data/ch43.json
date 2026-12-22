@@ -1,0 +1,127 @@
+{
+  "id": 43,
+  "ko": "건축 시공",
+  "en": "Building Construction",
+  "np": "भवन निर्माण",
+  "words": [
+    {
+      "ko": "건축 시공",
+      "en": "Building construction",
+      "np": "भवन निर्माण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "철근",
+      "en": "Rebar",
+      "np": "रड",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "배근하다",
+      "en": "To arrange rebar",
+      "np": "रड बिछ्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "결속선",
+      "en": "Binding wire",
+      "np": "बाँध्ने तार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "결속하다",
+      "en": "To tie / bind",
+      "np": "बाँध्नु / कस्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "시멘트",
+      "en": "Cement",
+      "np": "सिमेन्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "자갈",
+      "en": "Gravel",
+      "np": "गिट्टी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "콘크리트",
+      "en": "Concrete",
+      "np": "कङ्क्रिट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "타설하다",
+      "en": "To pour concrete",
+      "np": "खन्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "거푸집",
+      "en": "Formwork",
+      "np": "ढलानको फ्रेम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "거푸집을 설치하다",
+      "en": "To install formwork",
+      "np": "ढलानको फ्रेम बनाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "플랫타이",
+      "en": "Flat tie",
+      "np": "फ्ल्याट टाई",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "웨지핀",
+      "en": "Wedge pin",
+      "np": "अड्काउने पिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "철거하다",
+      "en": "To demolish / remove",
+      "np": "हटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "불도저",
+      "en": "Bulldozer",
+      "np": "बुलडोजर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "크레인",
+      "en": "Crane",
+      "np": "क्रेन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "굴착기",
+      "en": "Excavator",
+      "np": "एक्जाभेटर",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

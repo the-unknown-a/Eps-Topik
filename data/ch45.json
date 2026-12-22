@@ -1,0 +1,176 @@
+{
+  "id": 45,
+  "ko": "농작물 재배",
+  "en": "Crop Cultivation",
+  "np": "बाली खेती",
+  "words": [
+    {
+      "ko": "농작물 재배",
+      "en": "Crop cultivation",
+      "np": "बाली खेती",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "논",
+      "en": "Rice field",
+      "np": "खेत",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밭",
+      "en": "Dry field",
+      "np": "बारी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비닐하우스",
+      "en": "Vinyl greenhouse",
+      "np": "प्लास्टिक हाउस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "파종 상자",
+      "en": "Seedling tray",
+      "np": "बिउ उमाने ट्रे",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "모내기를 하다",
+      "en": "To plant rice seedlings",
+      "np": "धान रोप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "곡괭이",
+      "en": "Pickaxe",
+      "np": "गैँटी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "호미",
+      "en": "Hoe",
+      "np": "कुटो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "경운기",
+      "en": "Tiller",
+      "np": "जोत्ने ट्याक्टर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "낫",
+      "en": "Sickle",
+      "np": "हँसिया",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "모종을 심다",
+      "en": "To plant seedlings",
+      "np": "बिरुवा रोप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "씨앗을 뿌리다",
+      "en": "To sow seeds",
+      "np": "बिउ छर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "비료",
+      "en": "Fertilizer",
+      "np": "रासायनिक मल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "삽",
+      "en": "Shovel",
+      "np": "साबेल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "벼를 베다",
+      "en": "To harvest rice",
+      "np": "धान काट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "봉지를 씌우다",
+      "en": "To cover with a bag",
+      "np": "प्लास्टिकले ढाक्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "살짝 돌리다",
+      "en": "To twist slightly",
+      "np": "अलिकति घुमाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "손자국이 남다",
+      "en": "Handprint is left",
+      "np": "हातको छाप बस्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "잡초를 제거하다",
+      "en": "To remove weeds",
+      "np": "झार हटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "농약을 뿌리다",
+      "en": "To spray pesticide",
+      "np": "विषादी छर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "수확하다",
+      "en": "To harvest",
+      "np": "बाली भित्र्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "수확량",
+      "en": "Harvest yield",
+      "np": "उत्पादनको मात्रा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "절감하다",
+      "en": "To save / reduce",
+      "np": "बचत गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "향상시키다",
+      "en": "To improve",
+      "np": "सुधार गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

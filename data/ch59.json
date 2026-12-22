@@ -1,0 +1,92 @@
+{
+  "id": 59,
+  "ko": "출입국관리법",
+  "en": "Immigration Act",
+  "np": "अध्यागमन ऐन",
+  "words": [
+    {
+      "ko": "출입국관리법",
+      "en": "Immigration Control Act",
+      "np": "अध्यागमन नियन्त्रण ऐन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인 등록",
+      "en": "Alien registration",
+      "np": "विदेशी दर्ता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "체류 기간 연장",
+      "en": "Extension of stay",
+      "np": "बसाइ अवधि थप",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "통합신청서",
+      "en": "Integrated application form",
+      "np": "आवेदन फारम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "제출하다",
+      "en": "To submit",
+      "np": "पेस गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "방문 예약을 신청하다",
+      "en": "To book a visit",
+      "np": "भिजिटको लागि बुकिङ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "외국인 등록증을 발급받다",
+      "en": "To receive ARC",
+      "np": "विदेशी परिचयपत्र पाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "체류 만료일",
+      "en": "Stay expiration date",
+      "np": "बसाइ अवधि समाप्त हुने दिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "자진 출국 각서",
+      "en": "Voluntary departure form",
+      "np": "आफैँ देश छाड्ने फाराम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "만료되다",
+      "en": "To expire",
+      "np": "मिति सकिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "불법 체류",
+      "en": "Illegal stay",
+      "np": "गैरकानुनी बसाइ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "임대차 계약서",
+      "en": "Lease agreement",
+      "np": "घरभाडा सम्झौता",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

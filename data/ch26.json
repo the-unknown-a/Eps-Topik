@@ -8,889 +8,1037 @@
       "ko": "한옥",
       "en": "hanok (traditional Korean house)",
       "np": "हानोक (परम्परागत कोरियन घर)",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "대문",
       "en": "main gate",
       "np": "मूल ढोका / गेट",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "지붕",
       "en": "roof",
       "np": "छाना",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "마당",
       "en": "yard",
       "np": "आँगन",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "담",
       "en": "perimeter wall / fence",
       "np": "पर्खाल",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "마루",
       "en": "maru (wooden floor space)",
       "np": "काठको भुइँ (मारु)",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "방문",
       "en": "room door",
       "np": "कोठाको ढोका",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "온돌",
       "en": "ondol (floor heating)",
       "np": "ओन्दोल (भुइँ तताउने प्रणाली)",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "방바닥",
       "en": "room floor",
       "np": "कोठाको भुइँ",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "아파트",
       "en": "apartment",
       "np": "अपार्टमेन्ट",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "베란다",
       "en": "veranda / balcony",
       "np": "बार्दली",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "거실",
       "en": "living room",
       "np": "बैठक कोठा",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "현관",
       "en": "entrance / entryway",
       "np": "प्रवेशद्वार",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "현관문",
       "en": "front / entrance door",
       "np": "मुख्य प्रवेश ढोका",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "답답하다",
       "en": "to feel stifled / suffocated",
       "np": "उकुसमुकुस हुनु",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "verb"
     },
     {
       "ko": "마음에 들다",
       "en": "to like (something)",
       "np": "मन पर्नु",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "난방",
       "en": "heating",
       "np": "न्यानो बनाउने प्रणाली",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "other"
     },
     {
       "ko": "둘러보다",
       "en": "to look around",
       "np": "वरिपरि हेर्नु",
-      "tag": "Vocab 1"
+      "tag": "Vocab 1",
+      "pos": "verb"
     },
     {
       "ko": "한식",
       "en": "Korean food",
       "np": "कोरियन खाना",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "반찬",
       "en": "side dish",
       "np": "तरकारी / अचार (बान्छान)",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "밥",
       "en": "rice",
       "np": "भात",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "국",
       "en": "soup",
       "np": "सुप / झोल",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "숟가락",
       "en": "spoon",
       "np": "चम्चा",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "젓가락",
       "en": "chopsticks",
       "np": "चपस्टिक",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "깍두기",
       "en": "cubed radish kimchi",
       "np": "मूलाको किम्ची",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "김",
       "en": "dried seaweed",
       "np": "सुकेको लेउ (किम)",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "생선구이",
       "en": "grilled fish",
       "np": "पोलेको माछा",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "생일",
       "en": "birthday",
       "np": "जन्मदिन",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "미역국",
       "en": "seaweed soup",
       "np": "मियकगुक",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "정월대보름",
       "en": "first full moon day",
       "np": "पहिलो पूर्णिमा पर्व",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "오곡밥",
       "en": "five-grain rice",
       "np": "पाँच अन्नको भात",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "동지",
       "en": "winter solstice",
       "np": "हिउँदको सबैभन्दा छोटो दिन",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "팥죽",
       "en": "red bean porridge",
       "np": "रातो सिमीको जाउलो",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "복날",
       "en": "hottest days of summer",
       "np": "गर्मीको सबैभन्दा तातो दिन",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "삼계탕",
       "en": "ginseng chicken soup",
       "np": "साम्ग्येथाङ",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "예전",
       "en": "in the past",
       "np": "पहिले",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "포크",
       "en": "fork",
       "np": "काँटा चम्चा",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "특별하다",
       "en": "to be special",
       "np": "विशेष हुनु",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "verb"
     },
     {
       "ko": "생선회",
       "en": "raw fish (sashimi)",
       "np": "काँचो माछा",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "죽",
       "en": "porridge",
       "np": "जाउलो",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "other"
     },
     {
       "ko": "대접하다",
       "en": "to serve / treat (guests)",
       "np": "सत्कार गर्नु / खुवाउनु",
-      "tag": "Vocab 2"
+      "tag": "Vocab 2",
+      "pos": "verb"
     },
     {
       "ko": "구경 좀 할게요",
       "en": "can I take a look?",
       "np": "अलि हेर्न सक्छु?",
-      "tag": "Expression"
+      "tag": "Expression",
+      "pos": "other"
     },
     {
       "ko": "식사 예절",
       "en": "dining etiquette",
       "np": "खाना खाने शिष्टाचार",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "밥상",
       "en": "low dining table",
       "np": "खाना खाने सानो टेबुल",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "어른",
       "en": "elder / adult",
       "np": "ठूलाबडा",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "아랫사람",
       "en": "younger / junior person",
       "np": "आफूभन्दा साना व्यक्ति",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "수저",
       "en": "spoon and chopsticks",
       "np": "चम्चा र चपस्टिक",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "동시에",
       "en": "at the same time",
       "np": "एकै साथ",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "밥그릇",
       "en": "rice bowl",
       "np": "भातको कचौरा",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "국그릇",
       "en": "soup bowl",
       "np": "सुपको कचौरा",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "개인 접시",
       "en": "individual plate",
       "np": "व्यक्तिगत प्लेट",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "덜어 먹다",
       "en": "to serve onto one's own plate",
       "np": "आफ्नो प्लेटमा निकालेर खानु",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "verb"
     },
     {
       "ko": "씹는 소리",
       "en": "chewing sound",
       "np": "चपाएको आवाज",
-      "tag": "Culture"
+      "tag": "Culture",
+      "pos": "other"
     },
     {
       "ko": "안방",
       "en": "master bedroom",
       "np": "मुख्य सुत्ने कोठा",
-      "tag": "Textbook"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "화분",
       "en": "flowerpot",
       "np": "गमला",
-      "tag": "Textbook"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "냉방",
       "en": "air conditioning / cooling",
       "np": "चिसो बनाउने प्रणाली",
-      "tag": "Textbook"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "기와",
       "en": "roof tile (hanok)",
       "np": "झिँगटी / टायल",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "처마",
       "en": "eaves of a roof",
       "np": "छानाको पाली",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "창호지",
       "en": "traditional Korean paper (for doors)",
       "np": "परम्परागत कागज",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "사랑방",
       "en": "guest room / men's quarters",
       "np": "पाहुना कोठा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "대청마루",
       "en": "main wooden-floored hall",
       "np": "मुख्य काठको दलान",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "아궁이",
       "en": "traditional fireplace (ondol)",
       "np": "चुलो / आगो बाल्ने ठाउँ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "장독대",
       "en": "terrace for soy sauce crocks",
       "np": "अचार/मसलाको घैँटो राख्ने ठाउँ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "신발을 벗다",
       "en": "to take off shoes",
       "np": "जुत्ता फुकाल्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "실내화",
       "en": "indoor slippers",
       "np": "घरभित्र लगाउने चप्पल",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "좌식",
       "en": "floor-sitting style",
       "np": "भुइँमा बस्ने शैली",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "입식",
       "en": "chair-sitting style",
       "np": "कुर्सीमा बस्ने शैली",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "방석",
       "en": "floor cushion",
       "np": "चकटी / गद्दी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "이불장",
       "en": "bedding closet",
       "np": "सिरक-डस्ना राख्ने दराज",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "발효 음식",
       "en": "fermented food",
       "np": "गुन्द्रुक/किम्ची जस्तो कुहाएर बनाएको खाना",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "김장",
       "en": "kimchi-making for winter",
       "np": "हिउँदका लागि किम्ची बनाउने कार्य",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "배추김치",
       "en": "napa cabbage kimchi",
       "np": "बन्दाको किम्ची",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "열무김치",
       "en": "young radish kimchi",
       "np": "रायो/मूलाको पातको किम्ची",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "된장국",
       "en": "soybean paste soup",
       "np": "द्वेन्जाङ सुप",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "콩나물국",
       "en": "bean sprout soup",
       "np": "टुसा उम्रेको भटमासको सुप",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "육개장",
       "en": "spicy beef soup",
       "np": "पिरो मासुको झोल (युक्गेजाङ)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "갈비탕",
       "en": "short rib soup",
       "np": "गाल्बीथाङ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "곰탕",
       "en": "beef bone soup",
       "np": "गोम्थाङ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "수제비",
       "en": "hand-pulled dough soup",
       "np": "सुजेबी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "전",
       "en": "Korean savory pancake",
       "np": "जन (रोटी जस्तो परिकार)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "찜",
       "en": "steamed / braised dish",
       "np": "बफाएको परिकार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "조림",
       "en": "simmered / braised dish",
       "np": "रस सुकाएर पकाएको परिकार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "무침",
       "en": "seasoned dish",
       "np": "साँधेको अचार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "구이",
       "en": "grilled dish",
       "np": "पोलेको परिकार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "볶음",
       "en": "stir-fried dish",
       "np": "भुटेको परिकार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "젓갈",
       "en": "salted fermented seafood",
       "np": "नुनिलो माछाको अचार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "장아찌",
       "en": "pickled vegetables",
       "np": "नुन/सोया ससमा भिजाएको अचार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "식혜",
       "en": "sweet rice punch",
       "np": "सिखे (चामलको गुलियो पेय)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "수정과",
       "en": "cinnamon punch",
       "np": "सुजङग्वा (दालचिनीको पेय)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "보리차",
       "en": "barley tea",
       "np": "जौको चिया",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "옥수수차",
       "en": "corn tea",
       "np": "मकैको चिया",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "유자차",
       "en": "citron tea",
       "np": "युजा चिया",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "한과",
       "en": "traditional Korean sweets",
       "np": "परम्परागत कोरियन मिठाई",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "약과",
       "en": "honey cookie",
       "np": "महको मिठाई (याक्ग्वा)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "인절미",
       "en": "soybean powder rice cake",
       "np": "इन्जल्मी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "잡곡밥",
       "en": "multigrain rice",
       "np": "मिश्रित अन्नको भात",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "현미밥",
       "en": "brown rice",
       "np": "ब्राउन राइस",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "흰쌀밥",
       "en": "white rice",
       "np": "सेतो भात",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "누룽지",
       "en": "scorched rice",
       "np": "भातको खरायो / नुरुङजी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "숭늉",
       "en": "scorched rice tea",
       "np": "खरायोको पानी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "부럼",
       "en": "nuts cracked on Daeboreum",
       "np": "पूर्णिमामा खाने कडा बोक्रा भएको बदाम/ओखर",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "호두",
       "en": "walnut",
       "np": "ओखर",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "땅콩",
       "en": "peanut",
       "np": "बदाम",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "은행",
       "en": "ginkgo nut",
       "np": "जिङ्को फल",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "나이프",
       "en": "knife (tableware)",
       "np": "चक्कु (खाना खाने)",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "접시",
       "en": "plate / dish",
       "np": "प्लेट",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "종지",
       "en": "small sauce dish",
       "np": "अचार/सस राख्ने सानो कचौरा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "수저통",
       "en": "cutlery box",
       "np": "चम्चा-चपस्टिक राख्ने बाकस",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "쟁반",
       "en": "tray",
       "np": "ट्रे",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "상차림",
       "en": "table setting",
       "np": "खाना पस्कने तयारी",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "상을 차리다",
       "en": "to set the table",
       "np": "खानाको टेबुल सजाउनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "상을 치우다",
       "en": "to clear the table",
       "np": "खानाको टेबुल सफा गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "식사하다",
       "en": "to dine / eat a meal",
       "np": "भोजन गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "대접받다",
       "en": "to be treated / hosted",
       "np": "सत्कार पाउनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "비교하다",
       "en": "to compare",
       "np": "तुलना गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "차이점",
       "en": "difference",
       "np": "भिन्नता",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "공통점",
       "en": "similarity / common point",
       "np": "समानता",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "전통적",
       "en": "traditional",
       "np": "परम्परागत",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "현대적",
       "en": "modern",
       "np": "आधुनिक",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "편의성",
       "en": "convenience",
       "np": "सुविधा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "자연 친화적",
       "en": "eco-friendly / nature-friendly",
       "np": "प्रकृतिमैत्री",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "통풍이 잘 되다",
       "en": "well-ventilated",
       "np": "हावा राम्ररी खेल्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "시원하다",
       "en": "to be cool",
       "np": "शीतल हुनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "따뜻하다",
       "en": "to be warm",
       "np": "न्यानो हुनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "정겹다",
       "en": "to be affectionate / cozy",
       "np": "आत्मीय / रमाइलो लाग्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "정원",
       "en": "garden",
       "np": "बगैँचा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "울타리",
       "en": "fence",
       "np": "बार",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "대청",
       "en": "main hall (hanok)",
       "np": "दलान",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "부엌",
       "en": "kitchen",
       "np": "भान्सा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "다용도실",
       "en": "utility room",
       "np": "सामान राख्ने कोठा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "드레스룸",
       "en": "dressing room",
       "np": "लुगा राख्ने कोठा",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "복도",
       "en": "hallway",
       "np": "करिडोर",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "계단",
       "en": "stairs",
       "np": "भर्याङ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "놀러 가다",
       "en": "to go hang out / visit",
       "np": "घुम्न/भेट्न जानु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "구경하다",
       "en": "to look around",
       "np": "हेर्नु / अवलोकन गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "허락하다",
       "en": "to permit / allow",
       "np": "अनुमति दिनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "금지하다",
       "en": "to prohibit",
       "np": "निषेध गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "예의에 어긋나다",
       "en": "to be impolite / against etiquette",
       "np": "शिष्टाचार विरुद्ध हुनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "배려하다",
       "en": "to be considerate",
       "np": "ख्याल राख्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "존중하다",
       "en": "to respect",
       "np": "सम्मान गर्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "나눠 먹다",
       "en": "to share food",
       "np": "बाँडेर खानु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "국수",
       "en": "noodles",
       "np": "नुडल्स / चाउचाउ",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "결혼식 날",
       "en": "wedding day",
       "np": "विवाहको दिन",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "행복하게 살다",
       "en": "to live happily",
       "np": "खुसीसाथ जिउनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "오래 살다",
       "en": "to live a long life",
       "np": "लामो आयु बाँच्नु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "건강하다",
       "en": "to be healthy",
       "np": "स्वस्थ हुनु",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "verb"
     },
     {
       "ko": "영양",
       "en": "nutrition",
       "np": "पोषण",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     },
     {
       "ko": "보양식",
       "en": "stamina / health-boosting food",
       "np": "तागत दिने खाना",
-      "tag": "Extra"
+      "tag": "Extra",
+      "pos": "other"
     }
   ]
 }

@@ -1,0 +1,99 @@
+{
+  "id": 41,
+  "ko": "섬유 제조",
+  "en": "Textile Manufacturing",
+  "np": "कपडा उत्पादन",
+  "words": [
+    {
+      "ko": "섬유 제조",
+      "en": "Textile manufacturing",
+      "np": "कपडा उत्पादन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "원사",
+      "en": "Yarn",
+      "np": "धागो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "습도",
+      "en": "Humidity",
+      "np": "आर्द्रता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "변색되다",
+      "en": "To be discolored",
+      "np": "रङ्ग खुइलिने हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "오염되다",
+      "en": "To be contaminated",
+      "np": "दूषित हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "온습도계",
+      "en": "Hygrothermograph",
+      "np": "तापक्रम र आर्द्रता मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "천연 섬유",
+      "en": "Natural fibers",
+      "np": "प्राकृतिक फाइबर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "합성 섬유",
+      "en": "Synthetic fibers",
+      "np": "कृत्रिम फाइबर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "표백하다",
+      "en": "To bleach",
+      "np": "उज्यालो बनाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "염색하다",
+      "en": "To dye",
+      "np": "रङ्ग लगाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "세척하다",
+      "en": "To wash / clean",
+      "np": "धुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "건조하다",
+      "en": "To dry",
+      "np": "सुकाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "탈수",
+      "en": "Dehydrate / spin dry",
+      "np": "पानी निचोर्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

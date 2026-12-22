@@ -1,0 +1,113 @@
+{
+  "id": 37,
+  "ko": "기계 가공",
+  "en": "Machine Processing",
+  "np": "मेसिन प्रशोधन",
+  "words": [
+    {
+      "ko": "기계 가공",
+      "en": "Machine processing",
+      "np": "मेसिन प्रशोधन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "작동하다",
+      "en": "To operate",
+      "np": "सञ्चालन हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "멈추다",
+      "en": "To stop",
+      "np": "रोकिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "전원을 켜다",
+      "en": "To turn on power",
+      "np": "पावर अन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "전원을 끄다",
+      "en": "To turn off power",
+      "np": "पावर अफ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "레버를 당기다",
+      "en": "To pull a lever",
+      "np": "लेभर तान्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "레버를 밀다",
+      "en": "To push a lever",
+      "np": "लेभर धकेल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "부품을 장착하다",
+      "en": "To install a part",
+      "np": "पार्टपुर्जा राख्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "부품을 해체하다",
+      "en": "To remove parts",
+      "np": "पार्टपुर्जा निकाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "버튼을 누르다",
+      "en": "To press a button",
+      "np": "बटन थिच्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "핸들을 돌리다",
+      "en": "To turn the handle",
+      "np": "ह्यान्डल घुमाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "프레스 기계",
+      "en": "Press machine",
+      "np": "प्रेस मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "선반 기계",
+      "en": "Lathe machine",
+      "np": "लेथ मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밀링 머신",
+      "en": "Milling machine",
+      "np": "मिलिङ मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구멍을 뚫다",
+      "en": "To drill a hole",
+      "np": "प्वाल पार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

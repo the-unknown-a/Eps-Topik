@@ -6,903 +6,136 @@
   "words": [
     {
       "ko": "취미",
-      "en": "hobby",
-      "np": "रुचि / सोख",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "실내",
-      "en": "indoors",
-      "np": "भित्री / कोठाभित्र",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "실외",
-      "en": "outdoors",
-      "np": "बाहिरी / खुला ठाउँ",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "독서하다",
-      "en": "to read (books)",
-      "np": "पुस्तक पढ्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "외국어를 배우다",
-      "en": "to learn a foreign language",
-      "np": "विदेशी भाषा सिक्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "음악을 듣다",
-      "en": "to listen to music",
-      "np": "सङ्गीत सुन्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "기타를 치다",
-      "en": "to play the guitar",
-      "np": "गिटार बजाउनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "피아노를 치다",
-      "en": "to play the piano",
-      "np": "पियानो बजाउनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "노래하다",
-      "en": "to sing",
-      "np": "गीत गाउनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "영화를 보다",
-      "en": "to watch movies",
-      "np": "फिल्म हेर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "그림을 그리다",
-      "en": "to draw / paint",
-      "np": "चित्र कोर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "춤을 추다",
-      "en": "to dance",
-      "np": "नाच्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "낚시하다",
-      "en": "to fish",
-      "np": "माछा मार्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "여행하다",
-      "en": "to travel",
-      "np": "यात्रा गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "등산하다",
-      "en": "to hike",
-      "np": "पहाड चढ्नु / हाइकिङ गर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "운동 경기를 보다",
-      "en": "to watch sports games",
-      "np": "खेलकुद प्रतियोगिता हेर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "사진을 찍다",
-      "en": "to take photos",
-      "np": "फोटो खिच्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "콘서트를 보다",
-      "en": "to go to a concert",
-      "np": "कन्सर्ट हेर्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "힘들다",
-      "en": "to be difficult / hard",
-      "np": "गाह्रो हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "살다",
-      "en": "to live",
-      "np": "बस्नु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "자주",
-      "en": "often",
-      "np": "प्रायः",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "인터넷",
-      "en": "internet",
-      "np": "इन्टरनेट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "주로",
-      "en": "mainly / mostly",
-      "np": "मुख्यतया",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "운동",
-      "en": "sports / exercise",
-      "np": "खेलकुद / व्यायाम",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "축구",
-      "en": "soccer / football",
-      "np": "फुटबल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "농구",
-      "en": "basketball",
-      "np": "बास्केटबल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "야구",
-      "en": "baseball",
-      "np": "बेसबल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "수영",
-      "en": "swimming",
-      "np": "पौडी",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "조깅",
-      "en": "jogging",
-      "np": "जगिङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "테니스",
-      "en": "tennis",
-      "np": "टेनिस",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "배드민턴",
-      "en": "badminton",
-      "np": "ब्याडमिन्टन",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "볼링",
-      "en": "bowling",
-      "np": "बोलिङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "골프",
-      "en": "golf",
-      "np": "गल्फ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "스케이트",
-      "en": "skating",
-      "np": "स्केटिङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "스키",
-      "en": "skiing",
-      "np": "स्की",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "동호회",
-      "en": "club / hobby group",
-      "np": "क्लब / रुचि समूह",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "먼저 들어가세요",
-      "en": "you can leave first",
-      "np": "पहिले जानुहोस्",
-      "tag": "Expression"
+      "en": "Hobbies",
+      "np": "रुचि",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "여가 생활",
-      "en": "leisure activities / life",
-      "np": "फुर्सदको समयको गतिविधि",
-      "tag": "Culture"
+      "en": "Leisure life",
+      "np": "फुर्सदको जीवनयापन",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "만족도",
-      "en": "satisfaction level",
-      "np": "सन्तुष्टिको स्तर",
-      "tag": "Culture"
+      "ko": "독서하다",
+      "en": "To read books",
+      "np": "अध्ययन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "음악을 듣다",
+      "en": "To listen to music",
+      "np": "सङ्गीत सुन्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "영화를 보다",
+      "en": "To watch a movie",
+      "np": "फिल्म हेर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "그림을 그리다",
+      "en": "To draw a picture",
+      "np": "चित्र कोर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "기타를 치다",
+      "en": "To play guitar",
+      "np": "गितार बजाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "피아노를 치다",
+      "en": "To play piano",
+      "np": "पियानो बजाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "춤을 추다",
+      "en": "To dance",
+      "np": "नाच्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "낚시하다",
+      "en": "To fish",
+      "np": "माछा मार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "여행하다",
+      "en": "To travel",
+      "np": "भ्रमण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "등산하다",
+      "en": "To hike",
+      "np": "पहाड चढ्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "사진을 찍다",
+      "en": "To take photos",
+      "np": "फोटो खिच्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "수영",
+      "en": "Swimming",
+      "np": "पौडी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "배드민턴",
+      "en": "Badminton",
+      "np": "ब्याडमिन्टन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "볼링",
+      "en": "Bowling",
+      "np": "बलिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "동호회",
+      "en": "Club / interest group",
+      "np": "क्लब / समूह",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "주 52시간 근무제",
+      "en": "52-hour workweek system",
+      "np": "हप्ताको ५२ घण्टा कार्य प्रणाली",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "유연근무제",
-      "en": "flexible working hours system",
-      "np": "लचिलो कार्य समय प्रणाली",
-      "tag": "Culture"
-    },
-    {
-      "ko": "평균",
-      "en": "average",
-      "np": "औसत",
-      "tag": "Culture"
-    },
-    {
-      "ko": "시청",
-      "en": "watching (TV/content)",
-      "np": "हेर्ने कार्य",
-      "tag": "Culture"
-    },
-    {
-      "ko": "모바일 콘텐츠",
-      "en": "mobile content",
-      "np": "मोबाइल सामग्री",
-      "tag": "Culture"
-    },
-    {
-      "ko": "영상 편집",
-      "en": "video editing",
-      "np": "भिडियो एडिटिङ",
-      "tag": "Culture"
-    },
-    {
-      "ko": "균형",
-      "en": "balance",
-      "np": "सन्तुलन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "풋살",
-      "en": "futsal",
-      "np": "फुटसल",
-      "tag": "Culture"
-    },
-    {
-      "ko": "경기장",
-      "en": "stadium",
-      "np": "रङ्गशाला",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "물고기",
-      "en": "fish",
-      "np": "माछा",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "배구",
-      "en": "volleyball",
-      "np": "भलिबल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "탁구",
-      "en": "table tennis",
-      "np": "टेबल टेनिस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "태권도",
-      "en": "Taekwondo",
-      "np": "तेक्वान्दो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유도",
-      "en": "Judo",
-      "np": "जुडो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "복싱",
-      "en": "boxing",
-      "np": "बक्सिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "요가",
-      "en": "yoga",
-      "np": "योग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "필라테스",
-      "en": "Pilates",
-      "np": "पिलेट्स",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스트레칭",
-      "en": "stretching",
-      "np": "स्ट्रेचिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근력 운동",
-      "en": "strength training",
-      "np": "मांसपेशी बलियो बनाउने व्यायाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "달리기",
-      "en": "running",
-      "np": "दौड",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마라톤",
-      "en": "marathon",
-      "np": "म्याराथन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "줄넘기",
-      "en": "jump rope",
-      "np": "डोरी खेल्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자전거 타기",
-      "en": "cycling",
-      "np": "साइकल चलाउने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "인라인스케이트",
-      "en": "inline skating",
-      "np": "इनलाइन स्केटिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "보드게임",
-      "en": "board game",
-      "np": "बोर्ड गेम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "체스",
-      "en": "chess",
-      "np": "चेस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바둑",
-      "en": "Go (baduk)",
-      "np": "बादुक (बोर्ड खेल)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "장기",
-      "en": "Korean chess",
-      "np": "कोरियन चेस",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카드 게임",
-      "en": "card game",
-      "np": "तास खेल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "온라인 게임",
-      "en": "online game",
-      "np": "अनलाइन गेम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "애니메이션",
-      "en": "anime / animation",
-      "np": "एनिमे / कार्टुन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "만화",
-      "en": "comics / manga",
-      "np": "कमिक्स",
-      "tag": "Extra"
-    },
-    {
-      "ko": "웹툰",
-      "en": "webtoon",
-      "np": "वेबटुन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소설",
-      "en": "novel",
-      "np": "उपन्यास",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시",
-      "en": "poem / poetry",
-      "np": "कविता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "글쓰기",
-      "en": "writing",
-      "np": "लेखन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "블로그",
-      "en": "blog",
-      "np": "ब्लग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유튜브",
-      "en": "YouTube",
-      "np": "युट्युब",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팟캐스트",
-      "en": "podcast",
-      "np": "पोडकास्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "악기",
-      "en": "musical instrument",
-      "np": "बाजा / वाद्ययन्त्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연주하다",
-      "en": "to play (an instrument)",
-      "np": "बजाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "드럼",
-      "en": "drums",
-      "np": "ड्रम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바이올린",
-      "en": "violin",
-      "np": "भायोलिन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "플루트",
-      "en": "flute",
-      "np": "बाँसुरी / फ्लुट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "작곡하다",
-      "en": "to compose music",
-      "np": "सङ्गीत रचना गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "베이킹",
-      "en": "baking",
-      "np": "बेकिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뜨개질",
-      "en": "knitting",
-      "np": "ऊन बुन्ने काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바느질",
-      "en": "sewing",
-      "np": "सिलाइ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "종이접기",
-      "en": "origami",
-      "np": "कागज पट्याउने कला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도자기",
-      "en": "pottery / ceramics",
-      "np": "माटोको भाँडा बनाउने कला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "서예",
-      "en": "calligraphy",
-      "np": "सुलेखन कला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수집하다",
-      "en": "to collect (stamps/items)",
-      "np": "सङ्कलन गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "원예",
-      "en": "gardening",
-      "np": "बगैँचा बनाउने / फूल रोप्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "식물 키우기",
-      "en": "growing plants",
-      "np": "बोटबिरुवा हुर्काउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공",
-      "en": "ball",
-      "np": "बल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "라켓",
-      "en": "racket",
-      "np": "र्याकेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경기",
-      "en": "match / game",
-      "np": "खेल / प्रतियोगिता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시합",
-      "en": "contest / match",
-      "np": "प्रतियोगिता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대회",
-      "en": "tournament / competition",
-      "np": "महाप्रतियोगिता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "선수",
-      "en": "athlete / player",
-      "np": "खेलाडी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팀",
-      "en": "team",
-      "np": "टोली / टिम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "응원하다",
-      "en": "to cheer",
-      "np": "हौसला दिनु / चियर गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이기다",
-      "en": "to win",
-      "np": "जित्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지다",
-      "en": "to lose",
-      "np": "हार्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비기다",
-      "en": "to tie / draw",
-      "np": "बराबरी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "점수",
-      "en": "score / points",
-      "np": "अङ्क / स्कोर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "우승하다",
-      "en": "to win a championship",
-      "np": "विजेता बन्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가입하다",
-      "en": "to join (a club)",
-      "np": "सदस्य बन्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "탈퇴하다",
-      "en": "to withdraw / leave (a club)",
-      "np": "सदस्यता छोड्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "회원",
-      "en": "member",
-      "np": "सदस्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "회비",
-      "en": "membership fee",
-      "np": "सदस्यता शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정기 모임",
-      "en": "regular meeting",
-      "np": "नियमित भेटघाट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "참석하다",
-      "en": "to attend",
-      "np": "उपस्थित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "빠지다",
-      "en": "to be absent / to be deeply into",
-      "np": "अनुपस्थित हुनु / लत लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "실력",
-      "en": "skill / ability",
-      "np": "सीप / क्षमता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "늘다",
-      "en": "to improve / increase",
-      "np": "सुधार हुनु / बढ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "초보자",
-      "en": "beginner",
-      "np": "सुरुवातकर्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전문가",
-      "en": "expert",
-      "np": "विशेषज्ञ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "관심이 있다",
-      "en": "to be interested in",
-      "np": "चासो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "관심이 없다",
-      "en": "to have no interest in",
-      "np": "चासो नहुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "소질이 있다",
-      "en": "to have a talent for",
-      "np": "प्रतिभा हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "열중하다",
-      "en": "to be absorbed in / enthusiastic",
-      "np": "तल्लीन हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "체력",
-      "en": "physical strength / stamina",
-      "np": "शारीरिक शक्ति / स्ट्यामिना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "건강에 좋다",
-      "en": "to be good for health",
-      "np": "स्वास्थ्यका लागि राम्रो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다이어트",
-      "en": "diet / weight loss",
-      "np": "तौल घटाउने / डाइट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "살이 빠지다",
-      "en": "to lose weight",
-      "np": "तौल घट्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "살이 찌다",
-      "en": "to gain weight",
-      "np": "तौल बढ्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "근육",
-      "en": "muscle",
-      "np": "मांसपेशी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "땀을 흘리다",
-      "en": "to sweat",
-      "np": "पसिना बगाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다치다",
-      "en": "to get injured",
-      "np": "चोट लाग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "준비 운동",
-      "en": "warm-up exercise",
-      "np": "वार्म-अप व्यायाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "마무리 운동",
-      "en": "cool-down exercise",
-      "np": "व्यायामपछिको आराम व्यायाम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "실내 체육관",
-      "en": "indoor gymnasium",
-      "np": "इन्डोर कभर्ड हल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수영복",
-      "en": "swimsuit",
-      "np": "पौडी खेल्ने लुगा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "운동복",
-      "en": "workout clothes",
-      "np": "व्यायाम गर्ने लुगा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "낚싯대",
-      "en": "fishing rod",
-      "np": "बल्छी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "등산화",
-      "en": "hiking boots",
-      "np": "हाइकिङ जुत्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "배낭",
-      "en": "backpack",
-      "np": "पछाडि बोक्ने झोला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "카메라",
-      "en": "camera",
-      "np": "क्यामेरा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "악보",
-      "en": "sheet music",
-      "np": "सङ्गीत नोटेसन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전시",
-      "en": "exhibition",
-      "np": "प्रदर्शनी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연극",
-      "en": "play / theater",
-      "np": "नाटक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "뮤지컬",
-      "en": "musical",
-      "np": "म्युजिकल शो",
-      "tag": "Extra"
-    },
-    {
-      "ko": "클래식",
-      "en": "classical music",
-      "np": "शास्त्रीय सङ्गीत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팝송",
-      "en": "pop song",
-      "np": "पप गीत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가사",
-      "en": "lyrics",
-      "np": "गीतको शब्द",
-      "tag": "Extra"
-    },
-    {
-      "ko": "멜로디",
-      "en": "melody",
-      "np": "धुन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "활동적이다",
-      "en": "to be active",
-      "np": "सक्रिय हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "창의적이다",
-      "en": "to be creative",
-      "np": "सिर्जनशील हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스트레스 해소",
-      "en": "stress relief",
-      "np": "तनाव मुक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기분 전환",
-      "en": "change of mood / refresh",
-      "np": "मन ताजा बनाउने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "틈틈이",
-      "en": "whenever one has spare time",
-      "np": "फुर्सद मिल्दा",
-      "tag": "Extra"
+      "en": "Flexible work system",
+      "np": "लचिलो कार्य प्रणाली",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

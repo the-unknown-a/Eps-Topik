@@ -6,163 +6,192 @@
   "words": [
     {
       "ko": "가족과 친구",
-      "en": "Family and Friends",
+      "en": "Family and friends",
       "np": "परिवार र साथी",
-      "tag": "Topic"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "키가 크다",
+      "en": "Tall",
+      "np": "अग्लो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "키가 작다",
+      "en": "Short",
+      "np": "होचो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "멋있다",
+      "en": "Cool / handsome",
+      "np": "स्मार्ट हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "예쁘다",
+      "en": "Pretty",
+      "np": "सुन्दरी हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "귀엽다",
+      "en": "Cute",
+      "np": "प्यारो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "잘생기다",
+      "en": "Handsome",
+      "np": "राम्रो देखिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "친절하다",
+      "en": "Kind",
+      "np": "दयालु हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "착하다",
+      "en": "Good / nice",
+      "np": "असल हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "부지런하다",
+      "en": "Hardworking",
+      "np": "जाँगरिलो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "활발하다",
+      "en": "Active / lively",
+      "np": "क्रियाशील हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "얌전하다",
+      "en": "Quiet / calm",
+      "np": "शान्त हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "똑똑하다",
+      "en": "Smart",
+      "np": "चलाख हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "할아버지",
+      "en": "Grandfather",
+      "np": "हजुरबाबा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "할머니",
+      "en": "Grandmother",
+      "np": "हजुरआमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "부모님",
+      "en": "Parents",
+      "np": "बाबाआमा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "형/오빠",
+      "en": "Older brother",
+      "np": "दाजु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "누나/언니",
+      "en": "Older sister",
+      "np": "दिदी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "아내",
+      "en": "Wife",
+      "np": "श्रीमती",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "남편",
+      "en": "Husband",
+      "np": "श्रीमान्",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "아들",
+      "en": "Son",
+      "np": "छोरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "딸",
+      "en": "Daughter",
+      "np": "छोरी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "계시다",
+      "en": "To exist (honorific)",
+      "np": "हुनु / रहनु (आदरार्थी)",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "잡수시다/드시다",
+      "en": "To eat (honorific)",
+      "np": "खानु (आदरार्थी)",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "주무시다",
+      "en": "To sleep (honorific)",
+      "np": "सुत्नु (आदरार्थी)",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "말씀하시다",
+      "en": "To speak (honorific)",
+      "np": "बोल्नु (आदरार्थी)",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "편찮으시다",
+      "en": "To be unwell (honorific)",
+      "np": "अस्वस्थ हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
     }
-  ],
-  "culture": {
-    "title_ko": "한국의 가족 호칭과 문화",
-    "paragraphs": [
-      "한국에서는 가족 구성원 사이의 관계와 나이에 따라 부르는 호칭이 다릅니다. 부모님, 형제자매, 친척을 부를 때 알맞은 호칭을 사용합니다.",
-      "가족 모임이나 명절에는 함께 식사하며 안부를 묻고 서로를 챙기는 문화를 중요하게 생각합니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국에서는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "가족",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "구성원",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "사이의",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "관계와",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "나이에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "따라",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "부르는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "호칭이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "다릅니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "부모님",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "형제자매",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "친척을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "부를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "때",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "알맞은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "호칭을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "사용합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "모임이나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "명절에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "함께",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "식사하며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "안부를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "묻고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "서로를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "챙기는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "문화를",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "중요하게",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "생각합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      }
-    ]
-  }
+  ]
 }

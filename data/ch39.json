@@ -1,0 +1,120 @@
+{
+  "id": 39,
+  "ko": "금속 가공",
+  "en": "Metal Processing",
+  "np": "धातु प्रशोधन",
+  "words": [
+    {
+      "ko": "금속 가공",
+      "en": "Metal processing",
+      "np": "धातु प्रशोधन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "망치",
+      "en": "Hammer",
+      "np": "ह्याम्मर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "전기 드릴",
+      "en": "Electric drill",
+      "np": "विद्युतीय ड्रिल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "쇠톱",
+      "en": "Hacksaw",
+      "np": "फलामको आरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "줄",
+      "en": "File",
+      "np": "रेती",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "정",
+      "en": "Chisel",
+      "np": "छिनो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "바이스",
+      "en": "Vise",
+      "np": "च्याप्ने मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "못을 박다",
+      "en": "To drive a nail",
+      "np": "किला ठोक्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "절단하다",
+      "en": "To cut off",
+      "np": "काट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "판금 가위",
+      "en": "Sheet metal scissors",
+      "np": "पाता काट्ने कैँची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "전기 절단기",
+      "en": "Electric cutter",
+      "np": "विद्युतीय काट्ने मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "용접하다",
+      "en": "To weld",
+      "np": "वेल्डिङ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "용접봉",
+      "en": "Welding rod",
+      "np": "वेल्डिङ रड",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가스 용접기",
+      "en": "Gas welder",
+      "np": "ग्याँस वेल्डिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "불꽃이 튀다",
+      "en": "Sparks fly",
+      "np": "आगोको झिल्का उड्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가스가 새다",
+      "en": "Gas leaks",
+      "np": "ग्याँस चुहिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

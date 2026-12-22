@@ -1,0 +1,134 @@
+{
+  "id": 38,
+  "ko": "기계 조립",
+  "en": "Machine Assembly",
+  "np": "मेसिन जडान",
+  "words": [
+    {
+      "ko": "기계 조립",
+      "en": "Machine assembly",
+      "np": "मेसिन जडान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "플라이어",
+      "en": "Pliers",
+      "np": "पेन्चिस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "롱 노즈 플라이어",
+      "en": "Long nose pliers",
+      "np": "लामो चुच्चे पेन्चिस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "니퍼",
+      "en": "Nippers",
+      "np": "तार काट्ने पेन्चिस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "스패너",
+      "en": "Spanner / wrench",
+      "np": "रेन्ची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "몽키스패너",
+      "en": "Monkey wrench",
+      "np": "मङ्की रेन्ची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "토크 렌치",
+      "en": "Torque wrench",
+      "np": "टर्क रेन्ची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "육각렌치",
+      "en": "Hex wrench / Allen key",
+      "np": "हेक्स रेन्ची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "볼트",
+      "en": "Bolt",
+      "np": "बोल्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "너트",
+      "en": "Nut",
+      "np": "नट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "나사못",
+      "en": "Screw",
+      "np": "पेचकिला",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "조이다",
+      "en": "To tighten",
+      "np": "कस्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "풀다",
+      "en": "To loosen",
+      "np": "खोल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "조립하다",
+      "en": "To assemble",
+      "np": "जडान गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "분해하다",
+      "en": "To disassemble",
+      "np": "छुट्टाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "일자 드라이버",
+      "en": "Flathead screwdriver",
+      "np": "फ्ल्याट हेड पेचकस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "십자드라이버",
+      "en": "Phillips screwdriver",
+      "np": "फिलिप्स पेचकस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "베어링",
+      "en": "Bearing",
+      "np": "बेरिङ",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

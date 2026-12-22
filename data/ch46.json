@@ -1,0 +1,141 @@
+{
+  "id": 46,
+  "ko": "사육 관리",
+  "en": "Livestock Management",
+  "np": "पशुपालन व्यवस्थापन",
+  "words": [
+    {
+      "ko": "사육 관리",
+      "en": "Livestock management",
+      "np": "पशुपालन व्यवस्थापन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사료 급여",
+      "en": "Feeding livestock",
+      "np": "दाना खुवाउनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "축사 청소",
+      "en": "Barn cleaning",
+      "np": "गोठको सरसफाइ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양우",
+      "en": "Cattle farming",
+      "np": "गाई गोठ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양돈",
+      "en": "Pig farming",
+      "np": "बङ्गुर फार्म",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양계",
+      "en": "Poultry farming",
+      "np": "कुखुरा फार्म",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사료/먹이",
+      "en": "Feed",
+      "np": "दाना",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "짚",
+      "en": "Straw",
+      "np": "पराल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "급이기",
+      "en": "Feeder",
+      "np": "दाना खुवाउने भाँडो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "급수기",
+      "en": "Waterer",
+      "np": "पानी खुवाउने भाँडो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "배합 사료",
+      "en": "Mixed feed",
+      "np": "मिश्रित दाना",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "분뇨 탱크",
+      "en": "Manure tank",
+      "np": "गोबरको ट्याङ्की",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "건초",
+      "en": "Hay",
+      "np": "सुख्खा घाँस",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "소독약",
+      "en": "Disinfectant",
+      "np": "किटाणुनाशक औषधि",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "이동시키다",
+      "en": "To move / relocate",
+      "np": "सार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "식재료",
+      "en": "Food ingredients",
+      "np": "खानाको सामग्री",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "채식주의자",
+      "en": "Vegetarian",
+      "np": "शाकाहारी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식물성 고기",
+      "en": "Plant-based meat",
+      "np": "वनस्पतिजन्य मासु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비건 제품",
+      "en": "Vegan products",
+      "np": "भिगन उत्पादन",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

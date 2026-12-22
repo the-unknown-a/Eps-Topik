@@ -5,910 +5,102 @@
   "np": "विदेशी श्रमिक सहायता केन्द्र",
   "words": [
     {
-      "ko": "외국인근로자지원센터",
-      "en": "Foreign Workers Support Center",
-      "np": "विदेशी श्रमिक सहायता केन्द्र",
-      "tag": "Vocab 1"
+      "ko": "외국인 근로자 지원기관",
+      "en": "Foreign worker support center",
+      "np": "विदेशी कामदार सहयोगी संस्था",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "한국어 교육",
-      "en": "Korean language education",
-      "np": "कोरियन भाषा शिक्षा",
-      "tag": "Vocab 1"
+      "en": "Korean language class",
+      "np": "कोरियन भाषा तालिम",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "컴퓨터 교육",
-      "en": "computer education",
-      "np": "कम्प्युटर शिक्षा",
-      "tag": "Vocab 1"
+      "en": "Computer education",
+      "np": "कम्प्युटर तालिम",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "법률 교육",
-      "en": "legal education",
-      "np": "कानुनी शिक्षा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "직업 훈련",
-      "en": "job / vocational training",
-      "np": "व्यावसायिक तालिम",
-      "tag": "Vocab 1"
+      "en": "Legal training",
+      "np": "कानुनी तालिम",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "안전 교육",
-      "en": "safety education",
-      "np": "सुरक्षा शिक्षा",
-      "tag": "Vocab 1"
+      "en": "Safety training",
+      "np": "सुरक्षा तालिम",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "문화 체험",
-      "en": "cultural experience",
+      "en": "Cultural experience",
       "np": "सांस्कृतिक अनुभव",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "모집",
-      "en": "recruitment",
-      "np": "भर्ना / आह्वान",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "교육 기간",
-      "en": "education period",
-      "np": "शिक्षा अवधि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "교육 내용",
-      "en": "course content",
-      "np": "पाठ्यक्रम विवरण",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "초급",
-      "en": "beginner level",
-      "np": "प्रारम्भिक तह",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "중급",
-      "en": "intermediate level",
-      "np": "मध्यम तह",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "고급",
-      "en": "advanced level",
-      "np": "उच्च तह",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "회화",
-      "en": "conversation",
-      "np": "वार्तालाप",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "토픽(TOPIK) 준비반",
-      "en": "TOPIK preparation class",
-      "np": "टपिक तयारी कक्षा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "모집 기간",
-      "en": "recruitment period",
-      "np": "आवेदन अवधि",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "신청 방법",
-      "en": "application method",
-      "np": "आवेदन तरिका",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "방문 접수",
-      "en": "in-person registration",
-      "np": "स्वयं उपस्थित भई दर्ता",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "전화 접수",
-      "en": "phone registration",
-      "np": "फोनमार्फत दर्ता",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "문의",
-      "en": "inquiry",
-      "np": "सोधपुछ",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "상담",
-      "en": "consultation / counseling",
-      "np": "परामर्श",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "맞다",
-      "en": "to be right / correct",
-      "np": "सही हुनु",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "여러",
-      "en": "several / various",
-      "np": "विभिन्न / धेरै",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "다",
-      "en": "all / everything",
-      "np": "सबै",
-      "tag": "Vocab 1"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "수업을 듣다",
-      "en": "to take a class",
-      "np": "कक्षा लिनु",
-      "tag": "Vocab 2"
+      "en": "To take a class",
+      "np": "क्लास लिनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "상담을 받다",
-      "en": "to receive counseling",
+      "en": "To receive counseling",
       "np": "परामर्श लिनु",
-      "tag": "Vocab 2"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "통역 서비스를 이용하다",
-      "en": "to use interpretation services",
-      "np": "दोभाषे सेवा प्रयोग गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "행사에 참여하다",
-      "en": "to participate in an event",
-      "np": "कार्यक्रममा सहभागी हुनु",
-      "tag": "Vocab 2"
+      "en": "To use interpretation service",
+      "np": "अनुवाद सेवा प्रयोग गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "무료 진료를 받다",
-      "en": "to receive free medical treatment",
-      "np": "निःशुल्क स्वास्थ्य उपचार पाउनु",
-      "tag": "Vocab 2"
+      "en": "To receive free medical care",
+      "np": "निःशुल्क जाँच लिनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "자원봉사를 하다",
-      "en": "to volunteer",
+      "ko": "자원 봉사를 하다",
+      "en": "To volunteer",
       "np": "स्वयंसेवा गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "참가 대상",
-      "en": "participation eligibility",
-      "np": "सहभागी हुन पाउने व्यक्ति",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "접수 기간",
-      "en": "registration period",
-      "np": "दर्ता अवधि",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "접수 방법",
-      "en": "registration method",
-      "np": "दर्ता विधि",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "인터넷 접수",
-      "en": "online registration",
-      "np": "अनलाइन दर्ता",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "시상 내용",
-      "en": "prize details",
-      "np": "पुरस्कार विवरण",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "대상",
-      "en": "Grand Prize",
-      "np": "सर्वोत्कृष्ट पुरस्कार",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "인기상",
-      "en": "Popularity Award",
-      "np": "लोकप्रियता पुरस्कार",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "참가 분야",
-      "en": "competition category",
-      "np": "प्रतियोगिताको विधा",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "떨리다",
-      "en": "to be nervous / tremble",
-      "np": "नर्भस हुनु / काँप्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "걱정하다",
-      "en": "to be worried",
-      "np": "चिन्ता गर्नु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "갖다주다",
-      "en": "to bring (to someone)",
-      "np": "ल्याइदिनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "실례합니다",
-      "en": "excuse me",
-      "np": "माफ गर्नुहोला",
-      "tag": "Expression"
-    },
-    {
-      "ko": "외국인력상담센터",
-      "en": "Foreign Workers Counseling Center",
-      "np": "विदेशी जनशक्ति परामर्श केन्द्र",
-      "tag": "Culture"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "고용허가제",
       "en": "Employment Permit System (EPS)",
       "np": "रोजगार अनुमति प्रणाली",
-      "tag": "Culture"
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "사업주",
-      "en": "employer / business owner",
-      "np": "रोजगारदाता / साहु",
-      "tag": "Culture"
+      "ko": "입국하다",
+      "en": "To enter the country",
+      "np": "देश प्रवेश गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "기관",
-      "en": "institution / organization",
-      "np": "संस्था / निकाय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "체류",
-      "en": "stay / residence",
-      "np": "बसोबास",
-      "tag": "Culture"
-    },
-    {
-      "ko": "귀국",
-      "en": "returning to one's home country",
-      "np": "स्वदेश फिर्ती",
-      "tag": "Culture"
-    },
-    {
-      "ko": "고용노동부",
-      "en": "Ministry of Employment and Labor",
-      "np": "रोजगार तथा श्रम मन्त्रालय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "한국산업인력공단",
-      "en": "HRD Korea",
-      "np": "कोरिया मानव संसाधन विकास सेवा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "적응하다",
-      "en": "to adapt / adjust",
-      "np": "घुलमिल हुनु / अभ्यस्त हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "갈등",
-      "en": "conflict / dispute",
-      "np": "द्वन्द्व / विवाद",
-      "tag": "Culture"
-    },
-    {
-      "ko": "농촌",
-      "en": "rural area / farming village",
-      "np": "ग्रामीण क्षेत्र",
-      "tag": "Culture"
-    },
-    {
-      "ko": "권익 보호",
-      "en": "protection of rights and interests",
-      "np": "हकहित संरक्षण",
-      "tag": "Culture"
-    },
-    {
-      "ko": "지원",
-      "en": "support / assistance",
-      "np": "सहयोग / समर्थन",
-      "tag": "Culture"
-    },
-    {
-      "ko": "전화 상담",
-      "en": "phone consultation",
-      "np": "फोन परामर्श",
-      "tag": "Culture"
-    },
-    {
-      "ko": "상담 시간",
-      "en": "consultation hours",
-      "np": "परामर्श समय",
-      "tag": "Culture"
-    },
-    {
-      "ko": "노래자랑 대회",
-      "en": "singing contest",
-      "np": "गीत प्रतियोगिता",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "문화축제",
-      "en": "cultural festival",
-      "np": "सांस्कृतिक महोत्सव",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "시상식",
-      "en": "awards ceremony",
-      "np": "पुरस्कार वितरण समारोह",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "축하 공연",
-      "en": "celebratory performance",
-      "np": "शुभकामना प्रस्तुति",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "무료",
-      "en": "free of charge",
-      "np": "निःशुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유료",
-      "en": "paid / fee-based",
-      "np": "सशुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수업료",
-      "en": "tuition fee",
-      "np": "कक्षा शुल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교재",
-      "en": "textbook / teaching material",
-      "np": "पाठ्यपुस्तक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "강사",
-      "en": "instructor / lecturer",
-      "np": "प्रशिक्षक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수강생",
-      "en": "student / trainee",
-      "np": "प्रशिक्षार्थी / विद्यार्थी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "출석하다",
-      "en": "to attend (class)",
-      "np": "हाजिर हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "결석하다",
-      "en": "to be absent (class)",
-      "np": "अनुपस्थित हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수료하다",
-      "en": "to complete a course",
-      "np": "तालिम/कोर्स पूरा गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수료증",
-      "en": "certificate of completion",
-      "np": "तालिम सम्पन्न प्रमाणपत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자격증",
-      "en": "license / certificate",
-      "np": "लाइसेन्स / प्रमाणपत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시험",
-      "en": "exam / test",
-      "np": "परीक्षा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "합격하다",
-      "en": "to pass (an exam)",
-      "np": "उत्तीर्ण हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "불합격하다",
-      "en": "to fail (an exam)",
-      "np": "अनुत्तीर्ण हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신청 마감",
-      "en": "application deadline",
-      "np": "आवेदन बन्द हुने मिति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "선착순",
-      "en": "first-come, first-served",
-      "np": "पहिले आउनेलाई प्राथमिकता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정원",
-      "en": "capacity / quota (of people)",
-      "np": "कोटा / सिट संख्या",
-      "tag": "Extra"
-    },
-    {
-      "ko": "대기자",
-      "en": "person on waitlist",
-      "np": "प्रतीक्षा सूचीमा रहेको व्यक्ति",
-      "tag": "Extra"
-    },
-    {
-      "ko": "취소하다",
-      "en": "to cancel",
-      "np": "रद्द गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "변경하다",
-      "en": "to change / modify",
-      "np": "परिवर्तन गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "통역",
-      "en": "interpretation",
-      "np": "दोभाषे कार्य",
-      "tag": "Extra"
-    },
-    {
-      "ko": "번역",
-      "en": "translation",
-      "np": "अनुवाद",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상담원",
-      "en": "counselor",
-      "np": "परामर्शदाता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "고충",
-      "en": "grievance / difficulty",
-      "np": "गुनासो / समस्या",
-      "tag": "Extra"
-    },
-    {
-      "ko": "해결하다",
-      "en": "to solve / resolve",
-      "np": "समाधान गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도움을 요청하다",
-      "en": "to ask for help",
-      "np": "सहयोग माग्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "도움을 받다",
-      "en": "to receive help",
-      "np": "सहयोग पाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "임금 체불",
-      "en": "unpaid wages",
-      "np": "तलब नपाएको अवस्था",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부당 대우",
-      "en": "unfair treatment",
-      "np": "अन्यायपूर्ण व्यवहार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사업장 변경",
-      "en": "workplace transfer / change",
-      "np": "कार्यस्थल परिवर्तन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "산재",
-      "en": "industrial accident",
-      "np": "औद्योगिक दुर्घटना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신고하다",
-      "en": "to report (to authorities)",
-      "np": "उजुरी / रिपोर्ट गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "진정서",
-      "en": "petition / complaint letter",
-      "np": "उजुरी निवेदन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "법률 상담",
-      "en": "legal counseling",
-      "np": "कानुनी परामर्श",
-      "tag": "Extra"
-    },
-    {
-      "ko": "의료 지원",
-      "en": "medical support",
-      "np": "चिकित्सा सहायता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "쉼터",
-      "en": "shelter / rest center",
-      "np": "आश्रयस्थल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다문화가족지원센터",
-      "en": "Multicultural Family Support Center",
-      "np": "बहुसांस्कृतिक परिवार सहायता केन्द्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "사회통합프로그램",
-      "en": "Korea Immigration & Integration Program (KIIP)",
-      "np": "सामाजिक एकीकरण कार्यक्रम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "체육 대회",
-      "en": "sports day / athletic meet",
-      "np": "खेलकुद प्रतियोगिता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "장기자랑",
-      "en": "talent show",
-      "np": "प्रतिभा प्रदर्शनी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "경품",
-      "en": "raffle prize / giveaway",
-      "np": "उपहार / चिट्ठा पुरस्कार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "추첨",
-      "en": "lucky draw / raffle",
-      "np": "गोलाप्रथा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상금",
-      "en": "prize money",
-      "np": "नगद पुरस्कार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "트로피",
-      "en": "trophy",
-      "np": "ट्रफी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "1등",
-      "en": "1st place",
-      "np": "प्रथम स्थान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "2등",
-      "en": "2nd place",
-      "np": "द्वितीय स्थान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "3등",
-      "en": "3rd place",
-      "np": "तृतीय स्थान",
-      "tag": "Extra"
-    },
-    {
-      "ko": "상을 받다",
-      "en": "to receive an award",
-      "np": "पुरस्कार पाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "박수",
-      "en": "applause / clapping",
-      "np": "ताली",
-      "tag": "Extra"
-    },
-    {
-      "ko": "무대",
-      "en": "stage",
-      "np": "मञ्च",
-      "tag": "Extra"
-    },
-    {
-      "ko": "관객",
-      "en": "audience",
-      "np": "दर्शक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "참가자",
-      "en": "participant",
-      "np": "सहभागी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지원자",
-      "en": "applicant",
-      "np": "आवेदक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안내문",
-      "en": "notice / information sheet",
-      "np": "सूचनापत्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공지사항",
-      "en": "announcement / notice",
-      "np": "सूचना",
-      "tag": "Extra"
-    },
-    {
-      "ko": "게시판",
-      "en": "bulletin board",
-      "np": "सूचना पाटी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "홈페이지",
-      "en": "homepage / website",
-      "np": "वेबसाइट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팩스",
-      "en": "fax",
-      "np": "फ्याक्स",
-      "tag": "Extra"
-    },
-    {
-      "ko": "이메일 접수",
-      "en": "email registration",
-      "np": "इमेलमार्फत दर्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "외국인 등록번호",
-      "en": "foreigner registration number",
-      "np": "विदेशी दर्ता नम्बर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비자 연장",
-      "en": "visa extension",
-      "np": "भिसा म्याद थप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "재입국",
-      "en": "re-entry",
-      "np": "पुनः प्रवेश",
-      "tag": "Extra"
-    },
-    {
-      "ko": "귀국 지원",
-      "en": "return-home support",
-      "np": "स्वदेश फिर्ती सहयोग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "창업 교육",
-      "en": "entrepreneurship education",
-      "np": "उद्यमशीलता शिक्षा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "용접",
-      "en": "welding",
-      "np": "वेल्डिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "지게차 운전",
-      "en": "forklift driving",
-      "np": "फोर्कलिफ्ट चलाउने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "자동차 정비",
-      "en": "auto repair / maintenance",
-      "np": "गाडी मर्मत",
-      "tag": "Extra"
-    },
-    {
-      "ko": "바리스타",
-      "en": "barista",
-      "np": "बारिस्ता (कफी बनाउने)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "제과제빵",
-      "en": "baking and pastry",
-      "np": "बेकरी बनाउने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "미용",
-      "en": "beauty / hairdressing",
-      "np": "ब्युटी पार्लर / शृङ्गार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "봉사",
-      "en": "volunteer service",
-      "np": "सेवा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기부하다",
-      "en": "to donate",
-      "np": "दान गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "나눔",
-      "en": "sharing",
-      "np": "बाँडफाँड / सहयोग",
-      "tag": "Extra"
-    },
-    {
-      "ko": "공동체",
-      "en": "community",
-      "np": "समुदाय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "교류하다",
-      "en": "to exchange / interact",
-      "np": "आदानप्रदान गर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "친목을 다지다",
-      "en": "to strengthen friendship",
-      "np": "मित्रता बलियो बनाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "언어소통",
-      "en": "language communication",
-      "np": "भाषिक संवाद",
-      "tag": "Extra"
-    },
-    {
-      "ko": "국가별",
-      "en": "by country",
-      "np": "देश अनुसार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "네팔어",
-      "en": "Nepali language",
-      "np": "नेपाली भाषा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "별표",
-      "en": "asterisk / star key (*)",
-      "np": "तारा चिन्ह (*)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "누르다",
-      "en": "to press",
-      "np": "थिच्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연결되다",
-      "en": "to be connected",
-      "np": "जडान हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비밀 보장",
-      "en": "confidentiality guaranteed",
-      "np": "गोपनीयता सुरक्षित",
-      "tag": "Extra"
-    },
-    {
-      "ko": "전문 상담",
-      "en": "professional counseling",
-      "np": "विशेषज्ञ परामर्श",
-      "tag": "Extra"
-    },
-    {
-      "ko": "운영 시간",
-      "en": "operating hours",
-      "np": "सञ्चालन समय",
-      "tag": "Extra"
-    },
-    {
-      "ko": "주말 운영",
-      "en": "open on weekends",
-      "np": "सप्ताहन्तमा खुल्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매주 일요일",
-      "en": "every Sunday",
-      "np": "हरेक आइतबार",
-      "tag": "Extra"
-    },
-    {
-      "ko": "신청서 작성",
-      "en": "filling out an application",
-      "np": "निवेदन फारम भर्ने",
-      "tag": "Extra"
-    },
-    {
-      "ko": "참여",
-      "en": "participation",
-      "np": "सहभागिता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "기회",
-      "en": "opportunity",
-      "np": "अवसर",
-      "tag": "Extra"
+      "ko": "귀국하다",
+      "en": "To return home",
+      "np": "स्वदेश फर्किनु",
+      "tag": "Textbook",
+      "pos": "verb"
     }
   ]
 }

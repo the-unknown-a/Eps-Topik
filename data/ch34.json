@@ -1,0 +1,120 @@
+{
+  "id": 34,
+  "ko": "성희롱 및 성추행 예방",
+  "en": "Sexual Harassment Prevention",
+  "np": "यौन दुर्व्यवहार रोकथाम",
+  "words": [
+    {
+      "ko": "성희롱 예방",
+      "en": "Sexual harassment prevention",
+      "np": "यौन दुर्व्यवहारको रोकथाम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "성추행",
+      "en": "Sexual assault",
+      "np": "यौन दुराचार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "불쾌감",
+      "en": "Discomfort",
+      "np": "असहजता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수치심",
+      "en": "Humiliation",
+      "np": "लज्जास्पदता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "성적 농담",
+      "en": "Sexual jokes",
+      "np": "यौनजन्य ठट्टा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "신체 접촉",
+      "en": "Physical contact",
+      "np": "शरीर छुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "음란물",
+      "en": "Obscene material",
+      "np": "अश्लील तस्बिर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가해자",
+      "en": "Perpetrator",
+      "np": "दोषी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "피해자",
+      "en": "Victim",
+      "np": "पीडित",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "증거",
+      "en": "Evidence",
+      "np": "प्रमाण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "증인",
+      "en": "Witness",
+      "np": "साक्षी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "신고하다",
+      "en": "To report",
+      "np": "उजुरी गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "양성평등",
+      "en": "Gender equality",
+      "np": "लैङ्गिक समानता",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "경고",
+      "en": "Warning",
+      "np": "चेतावनी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "감봉",
+      "en": "Salary cut",
+      "np": "तलब कटौती",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "해고",
+      "en": "Dismissal",
+      "np": "बर्खास्त",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

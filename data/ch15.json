@@ -6,921 +6,171 @@
   "words": [
     {
       "ko": "옷차림",
-      "en": "clothing / attire / outfit",
-      "np": "पहिरन / लवाइ",
-      "tag": "Vocab 1"
+      "en": "Clothing / attire",
+      "np": "पहिरन",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
       "ko": "입다",
-      "en": "to wear (clothes)",
-      "np": "लगाउनु (लुगा)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "청바지",
-      "en": "jeans",
-      "np": "जिन्स पाइन्ट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "티셔츠",
-      "en": "t-shirt",
-      "np": "टिसर्ट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "잠바",
-      "en": "jacket / jumper",
-      "np": "ज्याकेट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "점퍼",
-      "en": "jumper / jacket",
-      "np": "ज्याकेट / जम्पर",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "치마",
-      "en": "skirt",
-      "np": "स्कर्ट / जामा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "반바지",
-      "en": "shorts",
-      "np": "हाफ पाइन्ट",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "원피스",
-      "en": "dress / one-piece",
-      "np": "वान पिस / जामा",
-      "tag": "Vocab 1"
+      "en": "To wear (clothes)",
+      "np": "पहिरनु",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "신다",
-      "en": "to wear (shoes/socks)",
+      "en": "To wear (shoes/socks)",
       "np": "लगाउनु (जुत्ता/मोजा)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "운동화",
-      "en": "sneakers",
-      "np": "स्पोर्ट्स जुत्ता",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "슬리퍼",
-      "en": "slippers",
-      "np": "चप्पल",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "구두",
-      "en": "dress / formal shoes",
-      "np": "पार्टी/औपचारिक जुत्ता",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "양말",
-      "en": "socks",
-      "np": "मोजा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "장화",
-      "en": "rain boots",
-      "np": "बर्सादी जुत्ता / गमबुट",
-      "tag": "Vocab 1"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "쓰다",
-      "en": "to wear (on head/face)",
-      "np": "लगाउनु (टाउको/अनुहारमा)",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "안경",
-      "en": "glasses",
-      "np": "चस्मा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "선글라스",
-      "en": "sunglasses",
-      "np": "घामको चस्मा",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "모자",
-      "en": "hat / cap",
-      "np": "टोपी",
-      "tag": "Vocab 1"
-    },
-    {
-      "ko": "색깔",
-      "en": "color",
-      "np": "रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "빨간색",
-      "en": "red",
-      "np": "रातो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "주황색",
-      "en": "orange (color)",
-      "np": "सुन्तला रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "노란색",
-      "en": "yellow",
-      "np": "पहेँलो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "초록색",
-      "en": "green",
-      "np": "हरियो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "하늘색",
-      "en": "sky blue",
-      "np": "आकासे नीलो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "파란색",
-      "en": "blue",
-      "np": "नीलो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "보라색",
-      "en": "purple / violet",
-      "np": "बैजनी रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "분홍색",
-      "en": "pink",
-      "np": "गुलाबी रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "회색",
-      "en": "gray",
-      "np": "खरानी रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "까만색",
-      "en": "black",
-      "np": "कालो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "하얀색",
-      "en": "white",
-      "np": "सेतो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "갈색",
-      "en": "brown",
-      "np": "खैरो रङ",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "쇼핑몰",
-      "en": "shopping mall",
-      "np": "सपिङ मल",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "결혼식",
-      "en": "wedding ceremony",
-      "np": "विवाह समारोह",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "밝다",
-      "en": "to be bright",
-      "np": "उज्यालो / चम्किलो हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "어둡다",
-      "en": "to be dark",
-      "np": "अँध्यारो / गाढा हुनु",
-      "tag": "Vocab 2"
-    },
-    {
-      "ko": "마음에 들어요",
-      "en": "I like it",
-      "np": "मन पर्यो",
-      "tag": "Expression"
-    },
-    {
-      "ko": "한복",
-      "en": "hanbok (traditional Korean clothing)",
-      "np": "हानबोक (कोरियन परम्परागत पोशाक)",
-      "tag": "Culture"
-    },
-    {
-      "ko": "전통 의상",
-      "en": "traditional clothing",
-      "np": "परम्परागत पोशाक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "화려하다",
-      "en": "to be colorful / splendid",
-      "np": "भव्य / रङ्गीचङ्गी हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "우아하다",
-      "en": "to be elegant",
-      "np": "सुन्दर / आकर्षक हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "저고리",
-      "en": "jeogori (hanbok jacket)",
-      "np": "जोगोरी (हानबोकको माथिल्लो भाग)",
-      "tag": "Culture"
-    },
-    {
-      "ko": "조끼",
-      "en": "vest",
-      "np": "इस्टकोट / भेस्ट",
-      "tag": "Culture"
-    },
-    {
-      "ko": "주름",
-      "en": "pleat / wrinkle",
-      "np": "मुजा / चाउरी",
-      "tag": "Culture"
-    },
-    {
-      "ko": "체형",
-      "en": "body shape / build",
-      "np": "शारीरिक बनावट",
-      "tag": "Culture"
-    },
-    {
-      "ko": "평상복",
-      "en": "everyday clothes",
-      "np": "दैनिक लगाउने लुगा",
-      "tag": "Culture"
-    },
-    {
-      "ko": "생활한복",
-      "en": "modernized everyday hanbok",
-      "np": "आधुनिक दैनिक हानबोक",
-      "tag": "Culture"
-    },
-    {
-      "ko": "단순하다",
-      "en": "to be simple",
-      "np": "साधारण हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "실용적이다",
-      "en": "to be practical",
-      "np": "व्यावहारिक हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "신랑",
-      "en": "groom",
-      "np": "बेहुला",
-      "tag": "Culture"
-    },
-    {
-      "ko": "신부",
-      "en": "bride",
-      "np": "बेहुली",
-      "tag": "Culture"
-    },
-    {
-      "ko": "단아하다",
-      "en": "to be graceful / modest",
-      "np": "शालीन / भद्र हुनु",
-      "tag": "Culture"
-    },
-    {
-      "ko": "셔츠",
-      "en": "shirt",
-      "np": "सर्ट",
-      "tag": "Textbook"
-    },
-    {
-      "ko": "검은색",
-      "en": "black (color)",
-      "np": "कालो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "흰색",
-      "en": "white (color)",
-      "np": "सेतो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "남색",
-      "en": "navy blue",
-      "np": "गाढा नीलो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "베이지색",
-      "en": "beige",
-      "np": "हल्का खैरो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연두색",
-      "en": "light green",
-      "np": "हल्का हरियो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "금색",
-      "en": "gold (color)",
-      "np": "सुनौलो रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "은색",
-      "en": "silver (color)",
-      "np": "चाँदी रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "무지개색",
-      "en": "rainbow colors",
-      "np": "इन्द्रेणी रङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "진하다",
-      "en": "to be dark / deep (color)",
-      "np": "गाढा हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "연하다",
-      "en": "to be light / pale (color)",
-      "np": "हल्का हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "정장",
-      "en": "formal wear / suit",
-      "np": "औपचारिक पोशाक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "양복",
-      "en": "business suit",
-      "np": "कोट-पाइन्ट / सुट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "작업복",
-      "en": "work clothes",
-      "np": "काम गर्ने पोशाक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유니폼",
-      "en": "uniform",
-      "np": "युनिफर्म",
-      "tag": "Extra"
-    },
-    {
-      "ko": "운동복",
-      "en": "sportswear / tracksuit",
-      "np": "खेलकुद पोशाक",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수영복",
-      "en": "swimsuit",
-      "np": "पौडी खेल्ने लुगा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "잠옷",
-      "en": "pajamas",
-      "np": "सुत्ने बेला लगाउने लुगा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "속옷",
-      "en": "underwear",
-      "np": "भित्री वस्त्र",
-      "tag": "Extra"
-    },
-    {
-      "ko": "와이셔츠",
-      "en": "dress shirt",
-      "np": "औपचारिक सर्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "블라우스",
-      "en": "blouse",
-      "np": "ब्लाउज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스웨터",
-      "en": "sweater",
-      "np": "स्वेटर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "니트",
-      "en": "knitwear",
-      "np": "बुनेको स्वेटर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "가디건",
-      "en": "cardigan",
-      "np": "कार्डिगन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "후드티",
-      "en": "hoodie",
-      "np": "हुडी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "맨투맨",
-      "en": "sweatshirt",
-      "np": "स्वेटसर्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "재킷",
-      "en": "jacket",
-      "np": "ज्याकेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "코트",
-      "en": "coat",
-      "np": "कोट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "패딩",
-      "en": "padded winter jacket",
-      "np": "जाडोको बाक्लो ज्याकेट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "면바지",
-      "en": "cotton pants",
-      "np": "कटन पाइन्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "긴바지",
-      "en": "long pants",
-      "np": "लामो पाइन्ट",
-      "tag": "Extra"
-    },
-    {
-      "ko": "레깅스",
-      "en": "leggings",
-      "np": "लेगिन्स",
-      "tag": "Extra"
-    },
-    {
-      "ko": "샌들",
-      "en": "sandals",
-      "np": "स्यान्डल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "부츠",
-      "en": "boots",
-      "np": "बुट जुत्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "안전화",
-      "en": "safety shoes",
-      "np": "सुरक्षा जुत्ता",
-      "tag": "Extra"
-    },
-    {
-      "ko": "넥타이",
-      "en": "necktie",
-      "np": "टाई",
-      "tag": "Extra"
-    },
-    {
-      "ko": "벨트",
-      "en": "belt",
-      "np": "बेल्ट / पेटी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스카프",
-      "en": "scarf",
-      "np": "स्कार्फ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "목도리",
-      "en": "winter muffler / scarf",
-      "np": "मफलर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "장갑",
-      "en": "gloves",
-      "np": "पञ्जा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "반지",
-      "en": "ring",
-      "np": "औँठी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "목걸이",
-      "en": "necklace",
-      "np": "सिक्री / माला",
-      "tag": "Extra"
-    },
-    {
-      "ko": "귀걸이",
-      "en": "earrings",
-      "np": "झुम्का / टप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "팔찌",
-      "en": "bracelet",
-      "np": "ब्रेसलेट / चुरा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시계",
-      "en": "watch",
-      "np": "घडी",
-      "tag": "Extra"
-    },
-    {
-      "ko": "차다",
-      "en": "to wear (watch/belt)",
-      "np": "लगाउनु (घडी/बेल्ट)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "끼다",
-      "en": "to wear (gloves/ring/glasses)",
-      "np": "लगाउनु (पञ्जा/औँठी)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "매다",
-      "en": "to tie (tie/shoelaces)",
-      "np": "बाँध्नु (टाई/तुना)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "메다",
-      "en": "to carry on shoulder (bag)",
-      "np": "काँधमा भिर्नु (झोला)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "두르다",
-      "en": "to wrap around (scarf)",
-      "np": "बेर्नु (मफलर)",
-      "tag": "Extra"
-    },
-    {
-      "ko": "하다",
-      "en": "to wear (necklace/earrings)",
-      "np": "लगाउनु (गहना)",
-      "tag": "Extra"
+      "en": "To wear (hat/glasses)",
+      "np": "लगाउनु (टोपी/चश्मा)",
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
       "ko": "벗다",
-      "en": "to take off",
+      "en": "To take off",
       "np": "फुकाल्नु",
-      "tag": "Extra"
+      "tag": "Textbook",
+      "pos": "verb"
     },
     {
-      "ko": "갈아입다",
-      "en": "to change clothes",
-      "np": "लुगा फेर्नु",
-      "tag": "Extra"
+      "ko": "청바지",
+      "en": "Jeans",
+      "np": "जिन्स पाइन्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "단추",
-      "en": "button",
-      "np": "टाँक",
-      "tag": "Extra"
+      "ko": "티셔츠",
+      "en": "T-shirt",
+      "np": "टिसर्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "단추를 잠그다",
-      "en": "to button up",
-      "np": "टाँक लगाउनु",
-      "tag": "Extra"
+      "ko": "잠바(점퍼)",
+      "en": "Jacket",
+      "np": "ज्याकेट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "단추를 풀다",
-      "en": "to unbutton",
-      "np": "टाँक खोल्नु",
-      "tag": "Extra"
+      "ko": "치마",
+      "en": "Skirt",
+      "np": "स्कर्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "지퍼",
-      "en": "zipper",
-      "np": "चेन / जिपर",
-      "tag": "Extra"
+      "ko": "반바지",
+      "en": "Shorts",
+      "np": "हाफपाइन्ट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "지퍼를 올리다",
-      "en": "to zip up",
-      "np": "चेन लगाउनु",
-      "tag": "Extra"
+      "ko": "운동화",
+      "en": "Sneakers",
+      "np": "स्पोर्ट जुत्ता",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "지퍼를 내리다",
-      "en": "to unzip",
-      "np": "चेन खोल्नु",
-      "tag": "Extra"
+      "ko": "구두",
+      "en": "Dress shoes",
+      "np": "छालाको जुत्ता",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "주머니",
-      "en": "pocket",
-      "np": "खल्ती / गोजी",
-      "tag": "Extra"
+      "ko": "양말",
+      "en": "Socks",
+      "np": "मोजा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "소매",
-      "en": "sleeve",
-      "np": "बाहुला",
-      "tag": "Extra"
+      "ko": "장화",
+      "en": "Boots",
+      "np": "बुट",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "칼라",
-      "en": "collar",
-      "np": "कलर",
-      "tag": "Extra"
+      "ko": "선글라스",
+      "en": "Sunglasses",
+      "np": "घाममा लगाउने चश्मा",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "신발 끈",
-      "en": "shoelace",
-      "np": "जुत्ताको तुना",
-      "tag": "Extra"
+      "ko": "모자",
+      "en": "Hat / cap",
+      "np": "टोपी",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "무늬",
-      "en": "pattern / print",
-      "np": "बुट्टा",
-      "tag": "Extra"
+      "ko": "빨간색",
+      "en": "Red",
+      "np": "रातो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "줄무늬",
-      "en": "striped pattern",
-      "np": "धर्के बुट्टा",
-      "tag": "Extra"
+      "ko": "노란색",
+      "en": "Yellow",
+      "np": "पहेँलो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "체크무늬",
-      "en": "checkered pattern",
-      "np": "चेक बुट्टा",
-      "tag": "Extra"
+      "ko": "초록색",
+      "en": "Green",
+      "np": "हरियो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "꽃무늬",
-      "en": "floral pattern",
-      "np": "फूल बुट्टा",
-      "tag": "Extra"
+      "ko": "파란색",
+      "en": "Blue",
+      "np": "निलो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "면",
-      "en": "cotton",
-      "np": "कटन / सुती",
-      "tag": "Extra"
+      "ko": "까만색",
+      "en": "Black",
+      "np": "कालो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "가죽",
-      "en": "leather",
-      "np": "छाला",
-      "tag": "Extra"
+      "ko": "하얀색",
+      "en": "White",
+      "np": "सेतो रङ्ग",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "모직",
-      "en": "wool",
-      "np": "ऊन",
-      "tag": "Extra"
+      "ko": "한복",
+      "en": "Hanbok",
+      "np": "परम्परागत पोसाक",
+      "tag": "Textbook",
+      "pos": "other"
     },
     {
-      "ko": "비단",
-      "en": "silk",
-      "np": "रेशम / सिल्क",
-      "tag": "Extra"
-    },
-    {
-      "ko": "단정하다",
-      "en": "to be neat / tidy",
-      "np": "सफा र चिटिक्क हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세련되다",
-      "en": "to be stylish / sophisticated",
-      "np": "आधुनिक / स्टाइलिस हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "유행하다",
-      "en": "to be in fashion / trendy",
-      "np": "चल्तीमा हुनु / फेसन हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "촌스럽다",
-      "en": "to be old-fashioned / tacky",
-      "np": "पुरानो ढङ्गको हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "헐렁하다",
-      "en": "to be loose-fitting",
-      "np": "खुकुलो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "꽉 끼다",
-      "en": "to be tight-fitting",
-      "np": "कसिलो / टाइट हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "길이가 길다",
-      "en": "length is long",
-      "np": "लम्बाइ लामो हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "수선하다",
-      "en": "to alter / mend (clothes)",
-      "np": "लुगा मिलाउनु / सिलाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "드라이클리닝",
-      "en": "dry cleaning",
-      "np": "ड्राई क्लिनिङ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "탈의실",
-      "en": "fitting room / changing room",
-      "np": "लुगा फेर्ने कोठा",
-      "tag": "Extra"
-    },
-    {
-      "ko": "거울을 보다",
-      "en": "to look in the mirror",
-      "np": "ऐना हेर्नु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "패션",
-      "en": "fashion",
-      "np": "फेसन",
-      "tag": "Extra"
-    },
-    {
-      "ko": "스타일",
-      "en": "style",
-      "np": "स्टाइल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "액세서리",
-      "en": "accessory",
-      "np": "गहना / एसेसोरिज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "화장",
-      "en": "makeup",
-      "np": "मेकअप",
-      "tag": "Extra"
-    },
-    {
-      "ko": "향수",
-      "en": "perfume",
-      "np": "अत्तर / पर्फ्युम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "머리 스타일",
-      "en": "hairstyle",
-      "np": "कपालको स्टाइल",
-      "tag": "Extra"
-    },
-    {
-      "ko": "염색하다",
-      "en": "to dye (hair)",
-      "np": "कपाल रङ्गाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "파마하다",
-      "en": "to get a perm",
-      "np": "कपाल घुम्र्याउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "어울리다",
-      "en": "to look good on / suit",
-      "np": "सुहाउनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "편안하다",
-      "en": "to be comfortable",
-      "np": "आरामदायी हुनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "깔끔하다",
-      "en": "to be clean / neat",
-      "np": "सफा देखिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "시원해 보이다",
-      "en": "to look cool / refreshing",
-      "np": "शीतल देखिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "따뜻해 보이다",
-      "en": "to look warm",
-      "np": "न्यानो देखिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "비싸 보이다",
-      "en": "to look expensive",
-      "np": "महँगो देखिनु",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옷장",
-      "en": "closet / wardrobe",
-      "np": "लुगा राख्ने दराज",
-      "tag": "Extra"
-    },
-    {
-      "ko": "옷걸이",
-      "en": "hanger",
-      "np": "ह्याङ्गर",
-      "tag": "Extra"
-    },
-    {
-      "ko": "다림질",
-      "en": "ironing",
-      "np": "इस्त्री गर्ने काम",
-      "tag": "Extra"
-    },
-    {
-      "ko": "세탁",
-      "en": "laundry / washing",
-      "np": "धुलाइ",
-      "tag": "Extra"
-    },
-    {
-      "ko": "색상",
-      "en": "color / shade",
-      "np": "रङ",
-      "tag": "Extra"
+      "ko": "생활한복",
+      "en": "Daily hanbok",
+      "np": "आधुनिक हान्बोक",
+      "tag": "Textbook",
+      "pos": "other"
     }
   ]
 }

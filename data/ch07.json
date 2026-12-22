@@ -6,198 +6,157 @@
   "words": [
     {
       "ko": "계절과 날씨",
-      "en": "Seasons and the Weather",
+      "en": "Seasons and weather",
       "np": "ऋतु र मौसम",
-      "tag": "Topic"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "따뜻하다",
+      "en": "To be warm",
+      "np": "न्यानो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "덥다",
+      "en": "To be hot",
+      "np": "गर्मी हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "춥다",
+      "en": "To be cold",
+      "np": "जाडो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "시원하다",
+      "en": "To be cool",
+      "np": "शीतल हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "차갑다",
+      "en": "To be cold (touch)",
+      "np": "चिसो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "뜨겁다",
+      "en": "To be hot (touch)",
+      "np": "तातो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "날씨가 좋다",
+      "en": "The weather is good",
+      "np": "मौसम राम्रो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "날씨가 나쁘다",
+      "en": "The weather is bad",
+      "np": "मौसम खराब हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "맑다",
+      "en": "Sunny / clear",
+      "np": "मौसम सफा हुनु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "흐리다",
+      "en": "Cloudy",
+      "np": "बादल लाग्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "눈이 오다",
+      "en": "It snows",
+      "np": "हिउँ झर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "눈이 그치다",
+      "en": "Snow stops",
+      "np": "हिउँ पर्न रोकिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "바람이 불다",
+      "en": "Wind blows",
+      "np": "हावा चल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "비가 오다",
+      "en": "It rains",
+      "np": "पानी पर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "비가 그치다",
+      "en": "Rain stops",
+      "np": "पानी रोकिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "벚꽃",
+      "en": "Cherry blossoms",
+      "np": "चेरी फूल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "장마",
+      "en": "Rainy season",
+      "np": "वर्षायाम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "무더워",
+      "en": "Very hot / sweltering",
+      "np": "अति गर्मी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "열대야",
+      "en": "Tropical night",
+      "np": "अति गर्मीको रात",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "단풍",
+      "en": "Autumn foliage / maple leaves",
+      "np": "रङ्गिन पातहरू",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "강물이 얼다",
+      "en": "River freezes",
+      "np": "खोलाको पानी जम्नु",
+      "tag": "Textbook",
+      "pos": "verb"
     }
-  ],
-  "culture": {
-    "title_ko": "한국의 사계절과 날씨",
-    "paragraphs": [
-      "한국에는 봄, 여름, 가을, 겨울의 사계절이 뚜렷하게 나타납니다. 봄에는 날씨가 따뜻해지고 꽃이 피며, 여름에는 기온이 높고 장마와 태풍이 오기도 합니다.",
-      "가을에는 하늘이 맑고 선선하며 단풍이 들고, 겨울에는 춥고 눈이 내립니다. 계절에 맞는 옷을 준비하는 것이 중요합니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "봄",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "여름",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "겨울의",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "사계절이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "뚜렷하게",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "나타납니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "봄에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "날씨가",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "따뜻해지고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "꽃이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "피며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "여름에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "기온이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "높고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "장마와",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "태풍이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "오기도",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "가을에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "하늘이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "맑고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "선선하며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "단풍이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "들고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "겨울에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "춥고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "눈이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "내립니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "계절에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "맞는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "옷을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "준비하는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "것이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "중요합니다",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      }
-    ]
-  }
+  ]
 }

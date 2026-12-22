@@ -1,0 +1,120 @@
+{
+  "id": 33,
+  "ko": "동료와의 관계",
+  "en": "Colleague Relationships",
+  "np": "सहकर्मीसँगको सम्बन्ध",
+  "words": [
+    {
+      "ko": "동료와의 관계",
+      "en": "Relationships with colleagues",
+      "np": "सहपाठीसँगको सम्बन्ध",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "직장의 분위기",
+      "en": "Workplace atmosphere",
+      "np": "कार्यस्थलको वातावरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "동료",
+      "en": "Colleague",
+      "np": "सहकर्मी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "상사",
+      "en": "Senior / boss",
+      "np": "उच्च कर्मचारी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "부하",
+      "en": "Subordinate",
+      "np": "तलको कर्मचारी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "사이가 좋다",
+      "en": "Good relationship",
+      "np": "सम्बन्ध राम्रो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "사이가 나쁘다",
+      "en": "Bad relationship",
+      "np": "सम्बन्ध नराम्रो हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "격려하다",
+      "en": "To encourage",
+      "np": "हौसला दिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "화를 내다",
+      "en": "To lose one's temper",
+      "np": "रिस पोख्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "짜증을 내다",
+      "en": "To get irritated",
+      "np": "दिक्क लाग्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "말다툼을 하다",
+      "en": "To argue",
+      "np": "भनाभन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "오해하다",
+      "en": "To misunderstand",
+      "np": "गलत बुझ्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "사과하다",
+      "en": "To apologize",
+      "np": "माफी माग्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "화해하다",
+      "en": "To reconcile",
+      "np": "मेलमिलाप गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "팀워크를 다지다",
+      "en": "To build teamwork",
+      "np": "टिमवर्क बलियो बनाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "거절하다",
+      "en": "To reject",
+      "np": "अस्वीकार गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

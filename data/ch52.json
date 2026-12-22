@@ -1,0 +1,113 @@
+{
+  "id": 52,
+  "ko": "음식 조리",
+  "en": "Food Preparation",
+  "np": "खाना तयारी",
+  "words": [
+    {
+      "ko": "음식 조리",
+      "en": "Food preparation",
+      "np": "खाना तयारी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식재료 관리",
+      "en": "Ingredient management",
+      "np": "खाद्य व्यवस्थापन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "냉장 보관",
+      "en": "Refrigerated storage",
+      "np": "फ्रिज स्टोर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "검수하다",
+      "en": "To inspect",
+      "np": "निरीक्षण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "소비 기한",
+      "en": "Expiration date",
+      "np": "म्याद सकिने मिति",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "실온",
+      "en": "Room temperature",
+      "np": "कोठाको तापक्रम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "부패하다/상하다",
+      "en": "To rot / spoil",
+      "np": "सड्नु / बिग्रनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "곰팡이가 피다",
+      "en": "Mold grows",
+      "np": "ढुसी लाग्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "식중독에 걸리다",
+      "en": "To get food poisoning",
+      "np": "खाना विषाक्त हुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "식칼",
+      "en": "Kitchen knife",
+      "np": "चक्कु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "도마",
+      "en": "Cutting board",
+      "np": "चपिङ बोर्ड",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "국자",
+      "en": "Ladle",
+      "np": "डाडु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "뒤집개",
+      "en": "Spatula",
+      "np": "पन्यु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "해동하다/녹이다",
+      "en": "To defrost / melt",
+      "np": "पगाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "냉동실",
+      "en": "Freezer",
+      "np": "चिसो कोठा",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

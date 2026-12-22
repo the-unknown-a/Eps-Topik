@@ -1,0 +1,127 @@
+{
+  "id": 36,
+  "ko": "출하 관리",
+  "en": "Shipment Management",
+  "np": "सामान पठाउने व्यवस्थापन",
+  "words": [
+    {
+      "ko": "출하 관리",
+      "en": "Shipment management",
+      "np": "ढुवानी व्यवस्थापन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "포장하다",
+      "en": "To package",
+      "np": "प्याकिङ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "분류하다",
+      "en": "To sort",
+      "np": "वर्गीकरण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "밀봉하다",
+      "en": "To seal",
+      "np": "सिल गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "라벨을 붙이다",
+      "en": "To attach a label",
+      "np": "लेबल टाँस्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "나르다",
+      "en": "To carry",
+      "np": "सामान सार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "쌓다",
+      "en": "To stack",
+      "np": "थुपार्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "완충재",
+      "en": "Cushioning material",
+      "np": "सुरक्षा गर्ने बाक्लो फोम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "방청지",
+      "en": "Rust-proof paper",
+      "np": "खिया प्रतिरोधी पेपर",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "파렛트",
+      "en": "Pallet",
+      "np": "काठको प्यालेट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "입고하다",
+      "en": "To receive goods",
+      "np": "सामान भित्र्याउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "출고하다",
+      "en": "To release goods",
+      "np": "सामान पठाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "검수하다",
+      "en": "To inspect",
+      "np": "निरीक्षण गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "지게차",
+      "en": "Forklift",
+      "np": "फोर्क लिफ्ट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "핸드 파렛트",
+      "en": "Hand pallet",
+      "np": "हाते प्यालेट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출하하다",
+      "en": "To ship",
+      "np": "ढुवानी गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "납품하다",
+      "en": "To deliver",
+      "np": "डेलिभर गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    }
+  ]
+}

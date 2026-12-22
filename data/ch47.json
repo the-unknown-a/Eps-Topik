@@ -1,0 +1,183 @@
+{
+  "id": 47,
+  "ko": "연안 어업과 양식",
+  "en": "Coastal Fishing and Aquaculture",
+  "np": "तटीय माछापालन",
+  "words": [
+    {
+      "ko": "연안 어업과 양식",
+      "en": "Coastal fishing and aquaculture",
+      "np": "तटीय माछा पालन र उत्पादन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양식업",
+      "en": "Aquaculture",
+      "np": "माछा उत्पादन व्यवसाय",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "그물",
+      "en": "Fishing net",
+      "np": "जाली",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "통발",
+      "en": "Fish trap",
+      "np": "ढडिया",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "양망기",
+      "en": "Net hauler",
+      "np": "जाली तान्ने मेसिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밧줄",
+      "en": "Rope",
+      "np": "नाइलन डोरी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "차광막",
+      "en": "Shade cloth",
+      "np": "सूर्यको किरण छेक्ने जाली",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "닻",
+      "en": "Anchor",
+      "np": "अड्याउने औजार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "부표/부자",
+      "en": "Buoy",
+      "np": "सङ्केत जनाउने स्पन्ज",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "끌어 올리다",
+      "en": "To pull up",
+      "np": "तानेर उठाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "세척하다",
+      "en": "To wash",
+      "np": "धुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "건조하다/말리다",
+      "en": "To dry",
+      "np": "सुकाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "수선하다",
+      "en": "To mend / repair",
+      "np": "मर्मत गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "찢어지다",
+      "en": "To tear",
+      "np": "च्यातिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "꼬이다",
+      "en": "To get tangled",
+      "np": "बटारिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "선별 작업",
+      "en": "Sorting work",
+      "np": "छुट्टाउने काम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "출하 작업",
+      "en": "Shipping work",
+      "np": "ढुवानीको काम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수조",
+      "en": "Tank",
+      "np": "ट्याङ्की",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "산소 공급기",
+      "en": "Oxygen supply",
+      "np": "अक्सिजन आपूर्ति उपकरण",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수질을 측정하다",
+      "en": "To measure water quality",
+      "np": "पानीको गुणस्तर मापन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "해조류",
+      "en": "Seaweed",
+      "np": "सामुद्रिक वनस्पति",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "친환경 양식",
+      "en": "Eco-friendly aquaculture",
+      "np": "वातावरणमैत्री माछापालन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "미래 세대",
+      "en": "Future generations",
+      "np": "भावी पुस्ताहरू",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "녹이다",
+      "en": "To melt",
+      "np": "पग्लनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "고부가가치",
+      "en": "High value-added",
+      "np": "उच्च स्तरका",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

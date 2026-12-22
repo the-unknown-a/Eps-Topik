@@ -1,0 +1,113 @@
+{
+  "id": 50,
+  "ko": "산림자원 조성",
+  "en": "Forest Resource Management",
+  "np": "वन स्रोत व्यवस्थापन",
+  "words": [
+    {
+      "ko": "산림 자원 조성",
+      "en": "Forest resource management",
+      "np": "वन स्रोत व्यवस्थापन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "벌목 작업",
+      "en": "Logging work",
+      "np": "काठ काट्ने काम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "나무",
+      "en": "Tree",
+      "np": "रुख",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "잎",
+      "en": "Leaf",
+      "np": "पात",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가지",
+      "en": "Branch",
+      "np": "हाँगा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "줄기",
+      "en": "Stem / trunk",
+      "np": "काण्ड",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "뿌리",
+      "en": "Root",
+      "np": "जरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "톱",
+      "en": "Saw",
+      "np": "आरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "뿌리 가위",
+      "en": "Root shears",
+      "np": "जरा काट्ने कैँची",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "마대",
+      "en": "Burlap bag",
+      "np": "थैला",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "체인톱",
+      "en": "Chainsaw",
+      "np": "चेन भएको आरा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "가지를 치다",
+      "en": "To trim branches",
+      "np": "हाँगा काट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "산불을 예방하다",
+      "en": "To prevent forest fires",
+      "np": "आगलागी रोकथाम गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "불법 벌목",
+      "en": "Illegal logging",
+      "np": "अवैध काठ कटान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "생물 다양성",
+      "en": "Biodiversity",
+      "np": "जैविक विविधता",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}

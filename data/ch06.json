@@ -6,193 +6,185 @@
   "words": [
     {
       "ko": "하루 일과",
-      "en": "Daily Routine",
+      "en": "Daily routine",
       "np": "दैनिक तालिका",
-      "tag": "Topic"
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "오전",
+      "en": "A.M.",
+      "np": "बिहानको समय",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "오후",
+      "en": "P.M.",
+      "np": "दिउँसोको समय",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "아침",
+      "en": "Morning",
+      "np": "बिहान",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "점심",
+      "en": "Afternoon / Lunch",
+      "np": "दिउँसो",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "저녁",
+      "en": "Evening / Dinner",
+      "np": "साँझ",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "새벽",
+      "en": "Dawn",
+      "np": "सबेरै",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "낮",
+      "en": "Daytime",
+      "np": "दिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "밤",
+      "en": "Night",
+      "np": "रात",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "일어나다",
+      "en": "To get up",
+      "np": "उठ्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "씻다",
+      "en": "To wash",
+      "np": "धुनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "이를 닦다",
+      "en": "To brush teeth",
+      "np": "दाँत माझ्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "식사하다",
+      "en": "To eat a meal",
+      "np": "खाना खानु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "출근하다",
+      "en": "To go to work",
+      "np": "काममा जानु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "퇴근하다",
+      "en": "To leave work",
+      "np": "कामबाट फर्किनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "장을 보다",
+      "en": "To buy groceries",
+      "np": "किराना सामान किन्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "산책하다",
+      "en": "To take a walk",
+      "np": "टहलिनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "샤워하다",
+      "en": "To take a shower",
+      "np": "नुहाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "친구를 만나다",
+      "en": "To meet a friend",
+      "np": "साथीलाई भेट्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "야근",
+      "en": "Overtime work",
+      "np": "साँझमा गरिने थप काम",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "스트레스를 풀다",
+      "en": "To relieve stress",
+      "np": "तनाव हटाउनु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "회식",
+      "en": "Company dinner",
+      "np": "कम्पनीको पार्टी",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "구내식당",
+      "en": "Cafeteria",
+      "np": "कम्पनीको क्यान्टिन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "자기 계발",
+      "en": "Self-development",
+      "np": "आत्म विकास",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "취침",
+      "en": "Sleep / bedtime",
+      "np": "सुत्नु",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "기상",
+      "en": "Wake up",
+      "np": "उठ्नु",
+      "tag": "Textbook",
+      "pos": "other"
     }
-  ],
-  "culture": {
-    "title_ko": "한국인의 하루 일과와 식사 시간",
-    "paragraphs": [
-      "한국에서는 보통 아침 일찍 일어나 출근하거나 등교하고, 낮 12시쯤 점심을 먹습니다. 직장인의 퇴근 시간은 보통 오후 6시쯤이며 저녁은 오후 6시에서 8시 사이에 많이 먹습니다.",
-      "야근이나 회식이 있는 날에는 퇴근 시간이 늦어질 수도 있으므로 약속 시간을 미리 맞추는 것이 좋습니다."
-    ],
-    "glossary": [
-      {
-        "ko": "한국에서는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "보통",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "아침",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "일찍",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "일어나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "출근하거나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "등교하고",
-        "en": "connecting clause (and / because)",
-        "np": "जोड्ने रूप (र / किनकि)"
-      },
-      {
-        "ko": "낮",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "12시쯤",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "점심을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "먹습니다",
-        "en": "formal statement ending",
-        "np": "औपचारिक वाक्यको अन्त्य"
-      },
-      {
-        "ko": "직장인의",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "퇴근",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "시간은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "오후",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "6시쯤이며",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "저녁은",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "6시에서",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "8시",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "사이에",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "많이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "야근이나",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "회식이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "있는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "날에는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "시간이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "늦어질",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "수도",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "있으므로",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "약속",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "시간을",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "미리",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "맞추는",
-        "en": "descriptive / modifying form",
-        "np": "विशेषण/विवरण बनाउने रूप"
-      },
-      {
-        "ko": "것이",
-        "en": "culture passage word",
-        "np": "संस्कृति पाठको शब्द"
-      },
-      {
-        "ko": "좋습니다",
-        "en": "formal statement ending",
-        "np": "औपचारिक वाक्यको अन्त्य"
-      }
-    ]
-  }
+  ]
 }

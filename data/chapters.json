@@ -8,7 +8,7 @@
     "file": "data/ch01.json",
     "cultureFile": "data/culture/ch01.json",
     "available": true,
-    "count": 214
+    "count": 52
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "file": "data/ch02.json",
     "cultureFile": "data/culture/ch02.json",
     "available": true,
-    "count": 200
+    "count": 37
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "file": "data/ch03.json",
     "cultureFile": "data/culture/ch03.json",
     "available": true,
-    "count": 165
+    "count": 39
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "file": "data/ch04.json",
     "cultureFile": "data/culture/ch04.json",
     "available": true,
-    "count": 199
+    "count": 28
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "file": "data/ch05.json",
     "cultureFile": "data/culture/ch05.json",
     "available": true,
-    "count": 173
+    "count": 25
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "file": "data/ch06.json",
     "cultureFile": "data/culture/ch06.json",
     "available": true,
-    "count": 138
+    "count": 26
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "file": "data/ch07.json",
     "cultureFile": "data/culture/ch07.json",
     "available": true,
-    "count": 174
+    "count": 22
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "file": "data/ch08.json",
     "cultureFile": "data/culture/ch08.json",
     "available": true,
-    "count": 150
+    "count": 27
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "file": "data/ch09.json",
     "cultureFile": "data/culture/ch09.json",
     "available": true,
-    "count": 166
+    "count": 21
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "file": "data/ch10.json",
     "cultureFile": "data/culture/ch10.json",
     "available": true,
-    "count": 180
+    "count": 23
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "file": "data/ch11.json",
     "cultureFile": "data/culture/ch11.json",
     "available": true,
-    "count": 146
+    "count": 21
   },
   {
     "id": 12,
@@ -129,7 +129,7 @@
     "file": "data/ch12.json",
     "cultureFile": "data/culture/ch12.json",
     "available": true,
-    "count": 155
+    "count": 22
   },
   {
     "id": 13,
@@ -140,7 +140,7 @@
     "file": "data/ch13.json",
     "cultureFile": "data/culture/ch13.json",
     "available": true,
-    "count": 165
+    "count": 18
   },
   {
     "id": 14,
@@ -151,7 +151,7 @@
     "file": "data/ch14.json",
     "cultureFile": "data/culture/ch14.json",
     "available": true,
-    "count": 153
+    "count": 24
   },
   {
     "id": 15,
@@ -162,7 +162,7 @@
     "file": "data/ch15.json",
     "cultureFile": "data/culture/ch15.json",
     "available": true,
-    "count": 170
+    "count": 24
   },
   {
     "id": 16,
@@ -173,7 +173,7 @@
     "file": "data/ch16.json",
     "cultureFile": "data/culture/ch16.json",
     "available": true,
-    "count": 150
+    "count": 20
   },
   {
     "id": 17,
@@ -184,7 +184,7 @@
     "file": "data/ch17.json",
     "cultureFile": "data/culture/ch17.json",
     "available": true,
-    "count": 150
+    "count": 22
   },
   {
     "id": 18,
@@ -195,7 +195,7 @@
     "file": "data/ch18.json",
     "cultureFile": "data/culture/ch18.json",
     "available": true,
-    "count": 150
+    "count": 19
   },
   {
     "id": 19,
@@ -206,7 +206,7 @@
     "file": "data/ch19.json",
     "cultureFile": "data/culture/ch19.json",
     "available": true,
-    "count": 147
+    "count": 26
   },
   {
     "id": 20,
@@ -217,7 +217,7 @@
     "file": "data/ch20.json",
     "cultureFile": "data/culture/ch20.json",
     "available": true,
-    "count": 148
+    "count": 17
   },
   {
     "id": 21,
@@ -228,7 +228,7 @@
     "file": "data/ch21.json",
     "cultureFile": "data/culture/ch21.json",
     "available": true,
-    "count": 149
+    "count": 23
   },
   {
     "id": 22,
@@ -239,7 +239,7 @@
     "file": "data/ch22.json",
     "cultureFile": "data/culture/ch22.json",
     "available": true,
-    "count": 148
+    "count": 19
   },
   {
     "id": 23,
@@ -250,7 +250,7 @@
     "file": "data/ch23.json",
     "cultureFile": "data/culture/ch23.json",
     "available": true,
-    "count": 148
+    "count": 15
   },
   {
     "id": 24,
@@ -261,7 +261,7 @@
     "file": "data/ch24.json",
     "cultureFile": "data/culture/ch24.json",
     "available": true,
-    "count": 150
+    "count": 17
   },
   {
     "id": 25,
@@ -272,7 +272,7 @@
     "file": "data/ch25.json",
     "cultureFile": "data/culture/ch25.json",
     "available": true,
-    "count": 151
+    "count": 14
   },
   {
     "id": 26,
@@ -294,7 +294,7 @@
     "file": "data/ch27.json",
     "cultureFile": "data/culture/ch27.json",
     "available": true,
-    "count": 152
+    "count": 18
   },
   {
     "id": 28,
@@ -305,7 +305,7 @@
     "file": "data/ch28.json",
     "cultureFile": "data/culture/ch28.json",
     "available": true,
-    "count": 141
+    "count": 15
   },
   {
     "id": 29,
@@ -316,7 +316,7 @@
     "file": "data/ch29.json",
     "cultureFile": "data/culture/ch29.json",
     "available": true,
-    "count": 148
+    "count": 16
   },
   {
     "id": 30,
@@ -327,7 +327,7 @@
     "file": "data/ch30.json",
     "cultureFile": "data/culture/ch30.json",
     "available": true,
-    "count": 152
+    "count": 15
   },
   {
     "id": 31,
@@ -337,8 +337,8 @@
     "np": "पोशाक र कार्य व्यवहार",
     "file": "data/ch31.json",
     "cultureFile": "data/culture/ch31.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 18
   },
   {
     "id": 32,
@@ -348,8 +348,8 @@
     "np": "कम्पनीको सुविधा प्रयोग",
     "file": "data/ch32.json",
     "cultureFile": "data/culture/ch32.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 16
   },
   {
     "id": 33,
@@ -359,8 +359,8 @@
     "np": "सहकर्मीसँगको सम्बन्ध",
     "file": "data/ch33.json",
     "cultureFile": "data/culture/ch33.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 16
   },
   {
     "id": 34,
@@ -370,8 +370,8 @@
     "np": "यौन दुर्व्यवहार रोकथाम",
     "file": "data/ch34.json",
     "cultureFile": "data/culture/ch34.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 16
   },
   {
     "id": 35,
@@ -381,8 +381,8 @@
     "np": "कार्यस्थल व्यवस्थापन",
     "file": "data/ch35.json",
     "cultureFile": "data/culture/ch35.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 36,
@@ -392,8 +392,8 @@
     "np": "सामान पठाउने व्यवस्थापन",
     "file": "data/ch36.json",
     "cultureFile": "data/culture/ch36.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 17
   },
   {
     "id": 37,
@@ -403,8 +403,8 @@
     "np": "मेसिन प्रशोधन",
     "file": "data/ch37.json",
     "cultureFile": "data/culture/ch37.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 38,
@@ -414,8 +414,8 @@
     "np": "मेसिन जडान",
     "file": "data/ch38.json",
     "cultureFile": "data/culture/ch38.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 18
   },
   {
     "id": 39,
@@ -425,8 +425,8 @@
     "np": "धातु प्रशोधन",
     "file": "data/ch39.json",
     "cultureFile": "data/culture/ch39.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 16
   },
   {
     "id": 40,
@@ -436,8 +436,8 @@
     "np": "प्लास्टिक र रबर मोल्डिङ",
     "file": "data/ch40.json",
     "cultureFile": "data/culture/ch40.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 41,
@@ -447,8 +447,8 @@
     "np": "कपडा उत्पादन",
     "file": "data/ch41.json",
     "cultureFile": "data/culture/ch41.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 13
   },
   {
     "id": 42,
@@ -458,8 +458,8 @@
     "np": "फर्निचर निर्माण",
     "file": "data/ch42.json",
     "cultureFile": "data/culture/ch42.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 14
   },
   {
     "id": 43,
@@ -469,8 +469,8 @@
     "np": "भवन निर्माण",
     "file": "data/ch43.json",
     "cultureFile": "data/culture/ch43.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 17
   },
   {
     "id": 44,
@@ -480,8 +480,8 @@
     "np": "सिभिल इन्जिनियरिङ निर्माण",
     "file": "data/ch44.json",
     "cultureFile": "data/culture/ch44.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 13
   },
   {
     "id": 45,
@@ -491,8 +491,8 @@
     "np": "बाली खेती",
     "file": "data/ch45.json",
     "cultureFile": "data/culture/ch45.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 24
   },
   {
     "id": 46,
@@ -502,8 +502,8 @@
     "np": "पशुपालन व्यवस्थापन",
     "file": "data/ch46.json",
     "cultureFile": "data/culture/ch46.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 19
   },
   {
     "id": 47,
@@ -513,8 +513,8 @@
     "np": "तटीय माछापालन",
     "file": "data/ch47.json",
     "cultureFile": "data/culture/ch47.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 25
   },
   {
     "id": 48,
@@ -524,8 +524,8 @@
     "np": "पानीजहाज निर्माण",
     "file": "data/ch48.json",
     "cultureFile": "data/culture/ch48.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 22
   },
   {
     "id": 49,
@@ -535,8 +535,8 @@
     "np": "खनिज स्रोत उत्पादन",
     "file": "data/ch49.json",
     "cultureFile": "data/culture/ch49.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 23
   },
   {
     "id": 50,
@@ -546,8 +546,8 @@
     "np": "वन स्रोत व्यवस्थापन",
     "file": "data/ch50.json",
     "cultureFile": "data/culture/ch50.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 51,
@@ -557,8 +557,8 @@
     "np": "आवास सेवा",
     "file": "data/ch51.json",
     "cultureFile": "data/culture/ch51.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 14
   },
   {
     "id": 52,
@@ -568,8 +568,8 @@
     "np": "खाना तयारी",
     "file": "data/ch52.json",
     "cultureFile": "data/culture/ch52.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 53,
@@ -579,8 +579,8 @@
     "np": "औद्योगिक सुरक्षा चिन्ह",
     "file": "data/ch53.json",
     "cultureFile": "data/culture/ch53.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 12
   },
   {
     "id": 54,
@@ -590,8 +590,8 @@
     "np": "औद्योगिक सुरक्षा नियम",
     "file": "data/ch54.json",
     "cultureFile": "data/culture/ch54.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 55,
@@ -601,8 +601,8 @@
     "np": "सुरक्षा र सरसफाइ उपकरण",
     "file": "data/ch55.json",
     "cultureFile": "data/culture/ch55.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 14
   },
   {
     "id": 56,
@@ -612,8 +612,8 @@
     "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
     "file": "data/ch56.json",
     "cultureFile": "data/culture/ch56.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 13
   },
   {
     "id": 57,
@@ -623,8 +623,8 @@
     "np": "रोजगार अनुमति प्रणाली (EPS)",
     "file": "data/ch57.json",
     "cultureFile": "data/culture/ch57.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 14
   },
   {
     "id": 58,
@@ -634,8 +634,8 @@
     "np": "श्रम मापदण्ड ऐन",
     "file": "data/ch58.json",
     "cultureFile": "data/culture/ch58.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 15
   },
   {
     "id": 59,
@@ -645,8 +645,8 @@
     "np": "अध्यागमन ऐन",
     "file": "data/ch59.json",
     "cultureFile": "data/culture/ch59.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 12
   },
   {
     "id": 60,
@@ -656,7 +656,7 @@
     "np": "श्रमिक बीमा",
     "file": "data/ch60.json",
     "cultureFile": "data/culture/ch60.json",
-    "available": false,
-    "count": 0
+    "available": true,
+    "count": 14
   }
 ]

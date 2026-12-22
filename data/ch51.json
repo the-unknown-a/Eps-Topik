@@ -1,0 +1,106 @@
+{
+  "id": 51,
+  "ko": "숙박 서비스",
+  "en": "Accommodation Services",
+  "np": "आवास सेवा",
+  "words": [
+    {
+      "ko": "숙박 서비스",
+      "en": "Accommodation services",
+      "np": "आवास सेवा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "객실 정비",
+      "en": "Room maintenance",
+      "np": "कोठा मर्मतसम्भार",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "비품실/린넨실",
+      "en": "Amenities / linen room",
+      "np": "कपडा र सामान राख्ने कोठा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "수건",
+      "en": "Towel",
+      "np": "टावेल",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "목욕가운",
+      "en": "Bathrobe",
+      "np": "बाथिङ गाउन",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "시트",
+      "en": "Bed sheet",
+      "np": "बेड सिट",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "대걸레",
+      "en": "Mop",
+      "np": "पोचा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "하우스키핑 카트",
+      "en": "Housekeeping cart",
+      "np": "हाउसकिपिङ गाडा",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "얼룩",
+      "en": "Stain",
+      "np": "दाग",
+      "tag": "Textbook",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰레기를 줍다",
+      "en": "To pick up trash",
+      "np": "फोहोर टिप्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "시트를 교체하다",
+      "en": "To change bed sheets",
+      "np": "बेडसिट परिवर्तन गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "스위치를 켜다/끄다",
+      "en": "To turn switch on/off",
+      "np": "स्विच अन/अफ गर्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "플러그를 꽂다/빼다",
+      "en": "To plug/unplug",
+      "np": "प्लग घुसार्नु/निकाल्नु",
+      "tag": "Textbook",
+      "pos": "verb"
+    },
+    {
+      "ko": "문화유산",
+      "en": "Cultural heritage",
+      "np": "सांस्कृतिक सम्पदा",
+      "tag": "Textbook",
+      "pos": "other"
+    }
+  ]
+}
