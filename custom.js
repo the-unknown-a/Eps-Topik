@@ -283,8 +283,49 @@
     return { ko: stem, en: en || '', np: np || '' };
   };
 
+  function collectCultureSentencesFallback() {
+    const nodes = Array.from(document.querySelectorAll('#cultureBodyContainer .culture-sentence, #cultureBodyContainer .munhwa-para-box'));
+    return nodes.map((el, idx) => ({
+      id: el.id || ('culture_p_' + idx),
+      text: (el.textContent || '').trim()
+    })).filter(item => item.text.length > 0);
+  }
+
+  function speakKoreanDeviceFallback(text, rate) {
+    return new Promise((resolve) => {
+      if (!text || !('speechSynthesis' in window)) return resolve(false);
+      try {
+        let settled = false;
+        const done = (ok) => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(guard);
+          resolve(ok);
+        };
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'ko-KR';
+        const voices = (window.speechSynthesis.getVoices && window.speechSynthesis.getVoices()) || [];
+        const koVoice = voices.find(v => v.lang && v.lang.toLowerCase().startsWith('ko'));
+        if (koVoice) u.voice = koVoice;
+        u.rate = Math.min(1.1, Math.max(0.7, rate || 0.9));
+        const guard = setTimeout(() => done(false), Math.min(18000, Math.max(4000, text.length * 140)));
+        u.onend = () => done(true);
+        u.onerror = () => done(false);
+        window.speechSynthesis.speak(u);
+      } catch (e) {
+        resolve(false);
+      }
+    });
+  }
+
   window.speakCulturePassage = async function (overrideRate) {
-    if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
+    let list = (Array.isArray(window.cultureSentencesList) && window.cultureSentencesList.length)
+      ? window.cultureSentencesList
+      : ((typeof cultureSentencesList !== 'undefined' && Array.isArray(cultureSentencesList) && cultureSentencesList.length)
+          ? cultureSentencesList
+          : collectCultureSentencesFallback());
+    if (!list || !list.length) return;
+
     if (typeof hardStopAudio === 'function') hardStopAudio();
     repoStopFlag = false;
     if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
@@ -295,24 +336,38 @@
     const manifest = await loadAudioManifest();
     const chId = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta) ? currentChapterMeta.id : 0;
     const chapterMp3s = getChapterCultureMp3Paths(manifest, chId);
-    const totalSteps = Math.max(cultureSentencesList.length, chapterMp3s.length);
 
-    for (let i = 0; i < totalSteps; i++) {
+    for (let i = 0; i < list.length; i++) {
       if (isAudioStopped() || token !== culturePlayToken) break;
-      const highlightIdx = cultureSentencesList.length > 0
-        ? Math.min(cultureSentencesList.length - 1, Math.floor((i / totalSteps) * cultureSentencesList.length))
-        : -1;
-      const item = highlightIdx >= 0 ? cultureSentencesList[highlightIdx] : null;
-      if (item) {
-        document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
-        const el = document.getElementById(item.id);
-        if (el) { el.classList.add('speaking-now'); el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }
+      const item = list[i];
+      document.querySelectorAll('.culture-sentence.speaking-now, .munhwa-para-box.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+      const el = item && item.id ? document.getElementById(item.id) : null;
+      if (el) {
+        el.classList.add('speaking-now');
+        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
-      await speakFullKoreanSentence((cultureSentencesList[i] && cultureSentencesList[i].text) || (item && item.text) || '', chapterMp3s[i] || '', chapterMp3s[i + 1] || '', rate);
+
+      const sentenceText = (item && item.text) || '';
+      const mp3Path = chapterMp3s[i] || '';
+      const nextMp3Path = chapterMp3s[i + 1] || '';
+      if (nextMp3Path) preloadRepoMp3(nextMp3Path);
+
+      let played = false;
+      if (mp3Path && !isAudioStopped()) {
+        played = await playRepoMp3(mp3Path, rate);
+      }
+      if (!played && !isAudioStopped() && sentenceText) {
+        played = await speakKoreanDeviceFallback(sentenceText, mapNaturalRate(rate));
+      }
+      if (!played && !isAudioStopped() && sentenceText) {
+        await speakFullKoreanSentence(sentenceText, '', '', rate);
+      }
+
       if (isAudioStopped() || token !== culturePlayToken) break;
-      if (typeof waitMs === 'function') await waitMs(180);
+      if (typeof waitMs === 'function') await waitMs(220);
     }
-    document.querySelectorAll('.culture-sentence.speaking-now').forEach(el => el.classList.remove('speaking-now'));
+
+    document.querySelectorAll('.culture-sentence.speaking-now, .munhwa-para-box.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     if (token === culturePlayToken && typeof setListenHighlight === 'function') setListenHighlight(false);
   };
 
@@ -1040,6 +1095,7 @@
   };
 
   window.exitVocabListen = function () {
+    hideMunhwaPopup();
     stopAnyPlayback();
     const sec = document.getElementById('vocabListenView');
     if (sec) sec.classList.add('hidden');
@@ -1051,6 +1107,7 @@
   if (typeof window.showView === 'function') {
     const origShowView = window.showView;
     window.showView = function (id) {
+      hideMunhwaPopup();
       stopAnyPlayback();
       ['vocabListenView', 'vocabHubView', 'vocabAllWordsView'].forEach(vid => {
         const el = document.getElementById(vid);
@@ -1235,20 +1292,27 @@
 
     const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
     container.innerHTML = pageItems.map((w, i) => {
-      const cachedNp = getCachedNp(w.ko) || w.np || '';
+      const cachedNp = getCachedNp(w.ko) || '';
       const enTxt = w.en || '';
-      let meanHtml = '';
-      if (langMode === 'en') meanHtml = enTxt;
-      else if (langMode === 'np') meanHtml = cachedNp || '<span style="opacity:.6;">Translating...</span>';
-      else meanHtml = `${enTxt}${cachedNp ? ' · ' + cachedNp : ' · <span style="opacity:.6;">...</span>'}`;
+      const isSaved = !!(state && state.savedWords && state.savedWords[w.ko]);
+      const enc = encodeURIComponent(JSON.stringify({ ko: w.ko, en: enTxt, np: cachedNp || w.np || '', ch: w.ch || 0 }));
+      let meanHtml = enTxt;
+      if (langMode === 'np') {
+        meanHtml = cachedNp || '<span style="opacity:.65;">Tap word for Nepali</span>';
+      } else if (cachedNp) {
+        meanHtml = `${enTxt} · ${cachedNp}`;
+      }
 
       return `
         <div class="study-item" id="vaw_item_${i}">
-          <div>
-            <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">${w.ko} <span class="gsearch-ch-pill">Ch ${w.ch}</span></div>
+          <div style="flex:1; cursor:pointer;" onclick="translateVocabRowNepali(${i}, '${w.ko.replace(/'/g, "\\'")}', '${enTxt.replace(/'/g, "\\'")}', ${w.ch || 0})">
+            <div class="study-ko">${w.ko} <span class="gsearch-ch-pill">Ch ${w.ch}</span></div>
             <div class="study-mean" id="vaw_mean_${i}">${meanHtml}</div>
           </div>
-          <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <button class="audio-btn" onclick="event.stopPropagation(); speakText('${w.ko.replace(/'/g, "\\'")}')">🔊</button>
+            <button class="star-btn ${isSaved ? 'saved' : ''}" data-star-ko="${w.ko.replace(/"/g, '&quot;')}" onclick="toggleSaveFromEncoded(event, '${enc}')">${isSaved ? '★ Saved' : '☆ Save'}</button>
+          </div>
         </div>
       `;
     }).join('');
@@ -1265,18 +1329,27 @@
       <span style="font-size:13px; color:var(--muted);">Page ${vocabAllPage} of ${totalPages}</span>
       <button class="btn" ${vocabAllPage >= totalPages ? 'disabled' : ''} onclick="setVocabAllPage(${vocabAllPage + 1})">Next →</button>
     `;
+  };
 
-    if (langMode !== 'en') {
-      pageItems.forEach((w, i) => {
-        if (getCachedNp(w.ko)) return;
-        lazyTranslateKoToNp(w.ko).then(np => {
-          if (!np) return;
-          const el = document.getElementById('vaw_mean_' + i);
-          if (!el) return;
-          if (langMode === 'np') el.textContent = np;
-          else el.textContent = `${w.en || ''} · ${np}`;
-        });
-      });
+  window.translateVocabRowNepali = async function (idx, ko, enTxt, chId) {
+    const el = document.getElementById('vaw_mean_' + idx);
+    if (!el) return;
+    const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
+    const existing = getCachedNp(ko);
+    if (existing) {
+      el.textContent = langMode === 'np' ? existing : (enTxt ? `${enTxt} · ${existing}` : existing);
+      return;
+    }
+    el.innerHTML = `${enTxt ? enTxt + ' · ' : ''}<span style="opacity:.7;">Translating Nepali...</span>`;
+    const np = await lazyTranslateKoToNp(ko);
+    if (!np) {
+      el.textContent = enTxt || 'Translation unavailable';
+      return;
+    }
+    el.textContent = langMode === 'np' ? np : (enTxt ? `${enTxt} · ${np}` : np);
+    if (state && state.savedWords && state.savedWords[ko]) {
+      state.savedWords[ko].np = np;
+      saveState();
     }
   };
 
@@ -1376,19 +1449,23 @@
       origRenderStudyList.apply(this, arguments);
       const chId = currentChapterMeta ? currentChapterMeta.id : 0;
       if (chId > 0) {
-        const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
         document.querySelectorAll('#studyListContainer .study-item').forEach((row, idx) => {
-          row.addEventListener('click', () => saveChProgress(chId, 'study', idx), { passive: true });
-          const w = (typeof currentChapterWords !== 'undefined' && currentChapterWords[idx]);
-          if (w && langMode !== 'en' && !getCachedNp(w.ko)) {
-            lazyTranslateKoToNp(w.ko).then(np => {
-              if (!np) return;
-              const meanEl = row.querySelector('.study-mean');
-              if (!meanEl) return;
-              if (langMode === 'np') meanEl.textContent = np;
-              else meanEl.textContent = `${w.en || ''} · ${np}`;
-            });
-          }
+          row.addEventListener('click', async () => {
+            saveChProgress(chId, 'study', idx);
+            const w = (typeof currentChapterWords !== 'undefined' && currentChapterWords[idx]);
+            if (!w || !w.ko) return;
+            const meanEl = row.querySelector('.study-mean');
+            if (!meanEl) return;
+            const cached = getCachedNp(w.ko);
+            if (cached) {
+              meanEl.textContent = w.en ? `${w.en} · ${cached}` : cached;
+              return;
+            }
+            const prevText = meanEl.textContent;
+            meanEl.innerHTML = `${w.en || ''} · <span style="opacity:.7;">Translating Nepali...</span>`;
+            const np = await lazyTranslateKoToNp(w.ko);
+            meanEl.textContent = np ? (w.en ? `${w.en} · ${np}` : np) : prevText;
+          }, { passive: true });
         });
       }
     };
@@ -1565,7 +1642,13 @@
     return el && !el.classList.contains('hidden');
   }
 
+  function hideMunhwaPopup() {
+    const pop = document.getElementById('munhwaWordPopup');
+    if (pop) pop.classList.add('hidden');
+  }
+
   function handleSmartBack() {
+    hideMunhwaPopup();
     if (isViewVisible('globalSearchOverlay')) { closeGlobalSearchModal(); return; }
     if (isViewVisible('resumePromptOverlay')) { document.getElementById('resumePromptOverlay').classList.add('hidden'); return; }
     if (isViewVisible('vocabListenView')) { exitVocabListen(); return; }
