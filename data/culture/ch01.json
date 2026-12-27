@@ -4,7 +4,6 @@
   "ko": "한국의 인사예절",
   "en": "Korean Greeting Etiquette",
   "np": "कोरियाको अभिवादन शिष्टाचार",
-  "image": "images/culture/ch01_greetings.png",
   "blocks": [
     {
       "type": "title",
@@ -23,30 +22,6 @@
     {
       "type": "paragraph",
       "text": "공적인 상황에서는 주로 악수를 하며 인사합니다. 다만, 자신보다 나이가 훨씬 많거나 지위가 높은 사람에게 인사할 때는 왼손으로 오른팔이나 오른손을 받치고 악수를 하는 것이 예의입니다."
-    },
-    {
-      "type": "image_grid",
-      "columns": 2,
-      "src": "images/culture/ch01_greetings.png",
-      "caption": "한국의 인사예절 (Korean Greeting Etiquette)",
-      "items": [
-        {
-          "label": "고개를 숙여 인사하기",
-          "en": "Bowing to an elder"
-        },
-        {
-          "label": "허리를 굽혀 인사하기",
-          "en": "Formal bow at work"
-        },
-        {
-          "label": "손을 흔들어 인사하기",
-          "en": "Waving to a friend"
-        },
-        {
-          "label": "두 손으로 악수하기",
-          "en": "Respectful handshake"
-        }
-      ]
     }
   ]
 }
