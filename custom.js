@@ -517,26 +517,69 @@
     card.insertBefore(box, wordsContainer);
   }
 
-  async function translateTextAny(text, targetLang) {
+  // House Rulebook: curated overrides for tricky / polysemous EPS-TOPIK words
+  const CUSTOM_OVERRIDES = {
+    '관심': { en: 'interest / attention', np: 'चासो' },
+    '이자': { en: 'interest (on money)', np: 'ब्याज' },
+    '다리': { en: 'leg / bridge', np: 'खुट्टा / पुल' },
+    '확신하다': { en: 'to be sure / certain', np: 'निश्चित गर्नु / पक्का हुनु' },
+    '배': { en: 'stomach / ship / pear', np: 'पेट / पानीजहाज / नासपाती' },
+    '눈': { en: 'eye / snow', np: 'आँखा / हिउँ' },
+    '말': { en: 'word / language / horse', np: 'शब्द / भाषा / घोडा' },
+    '차': { en: 'car / tea', np: 'गाडी / चिया' },
+    '사과': { en: 'apple / apology', np: 'स्याउ / माफी' }
+  };
+
+  function isBadTranslation(str) {
+    if (!str) return true;
+    const up = String(str).toUpperCase();
+    return (
+      up.includes('PLEASE SELECT TWO DISTINCT LANGUAGES') ||
+      up.includes('MYMEMORY WARNING') ||
+      up.includes('INVALID LANGUAGE PAIR') ||
+      up.includes('QUERY LENGTH LIMIT')
+    );
+  }
+
+  function detectSourceLang(text) {
+    if (/[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/.test(text)) return 'ko';
+    if (/[\u0900-\u097F]/.test(text)) return 'ne';
+    return 'en';
+  }
+
+  async function translateTextAny(text, targetLang, forcedSourceLang) {
+    const clean = (text || '').trim();
+    if (!clean) return '';
+    const srcLang = forcedSourceLang || detectSourceLang(clean);
+
+    // Never ask translator to translate a language into itself
+    if (srcLang === targetLang) return clean;
+
+    // Primary: Google gtx (direct source -> target)
     try {
-      const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=${targetLang}&dt=t&q=${encodeURIComponent(text)}`;
+      const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${srcLang}&tl=${targetLang}&dt=t&q=${encodeURIComponent(clean)}`;
       const res = await fetch(url);
       if (res.ok) {
         const data = await res.json();
         if (Array.isArray(data) && Array.isArray(data[0])) {
-          return data[0].map(s => (s && s[0]) ? s[0] : '').join('').trim();
+          const joined = data[0].map(s => (s && s[0]) ? s[0] : '').join('').trim();
+          if (joined && !isBadTranslation(joined)) return joined;
         }
       }
     } catch (e) {}
-    try {
-      const url2 = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|${targetLang}`;
-      const res2 = await fetch(url2);
-      if (res2.ok) {
-        const d2 = await res2.json();
-        const t = d2 && d2.responseData && d2.responseData.translatedText;
-        if (t && !t.includes('MYMEMORY')) return t.trim();
-      }
-    } catch (e) {}
+
+    // Fallback: MyMemory with explicit distinct source|target pair (e.g. ko|ne, never ko|ko or wrong en|ne)
+    if (srcLang !== targetLang) {
+      try {
+        const url2 = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean)}&langpair=${srcLang}|${targetLang}`;
+        const res2 = await fetch(url2);
+        if (res2.ok) {
+          const d2 = await res2.json();
+          const t = d2 && d2.responseData && d2.responseData.translatedText;
+          if (t && !isBadTranslation(t)) return t.trim();
+        }
+      } catch (e) {}
+    }
     return '';
   }
 
@@ -551,19 +594,29 @@
     preview.classList.remove('hidden');
     preview.innerHTML = 'Translating...';
 
-    const hasHangul = /[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/.test(raw);
-    const [ko, en, np] = await Promise.all([
-      hasHangul ? Promise.resolve(raw) : translateTextAny(raw, 'ko'),
-      translateTextAny(raw, 'en'),
-      translateTextAny(raw, 'ne')
-    ]);
+    const srcLang = detectSourceLang(raw);
+    const hasHangul = srcLang === 'ko';
+    const override = CUSTOM_OVERRIDES[raw];
+
+    let ko, en, np;
+    if (override) {
+      ko = raw;
+      en = override.en;
+      np = override.np;
+    } else {
+      [ko, en, np] = await Promise.all([
+        hasHangul ? Promise.resolve(raw) : translateTextAny(raw, 'ko', srcLang),
+        translateTextAny(raw, 'en', srcLang),
+        translateTextAny(raw, 'ne', srcLang)
+      ]);
+    }
 
     pendingCustomTranslation = {
-      ko: ko || raw,
-      en: en || raw,
-      np: np || raw,
+      ko: (ko && !isBadTranslation(ko)) ? ko : raw,
+      en: (en && !isBadTranslation(en)) ? en : '',
+      np: (np && !isBadTranslation(np)) ? np : '',
       ch: 0,
-      pos: classifyPos({ ko: ko || raw }),
+      pos: classifyPos({ ko: (ko && !isBadTranslation(ko)) ? ko : raw }),
       custom: true
     };
 
