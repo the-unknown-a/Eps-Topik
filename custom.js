@@ -1405,4 +1405,364 @@
   ensureVocabListenView();
   renameHomeRandomToVocabulary();
   updateSetupActionButtons();
+
+  // ==========================================================================
+  // V5 UPGRADES:
+  // 1. Kill blinking text cursor outside real inputs (caret-color: transparent)
+  // 2. Fixed top-left sticky header Back button (←) + left-edge swipe-back
+  // 3. Structured Munhwa (문화) blocks renderer (title, paragraph, image, image_grid)
+  //    with clickable Korean words -> live ko->ne / ko->en translation
+  // ==========================================================================
+
+  // 1. Inject CSS for no blinking caret, fixed back button, and Munhwa blocks
+  function injectV5Styles() {
+    if (document.getElementById('epsV5Styles')) return;
+    const style = document.createElement('style');
+    style.id = 'epsV5Styles';
+    style.textContent = `
+      /* Prevent blinking caret outside real text inputs */
+      *:not(input):not(textarea):not([contenteditable="true"]) {
+        caret-color: transparent !important;
+      }
+      button, .btn, .pill-btn, .audio-btn, .star-btn, .ch-card, .top-action-card,
+      .vocab-hub-card, .study-ko, .vlisten-ko, .munhwa-word {
+        user-select: none;
+        -webkit-user-select: none;
+      }
+
+      /* Fixed top-left Back button */
+      #globalFixedBackBtn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        background: var(--card-2, #1f2937);
+        color: #fff;
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 10px;
+        padding: 6px 12px;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+        margin-right: 8px;
+        transition: opacity 0.15s ease, transform 0.1s ease;
+      }
+      #globalFixedBackBtn:active { transform: scale(0.95); }
+      #globalFixedBackBtn.hidden { display: none !important; }
+
+      /* Structured Munhwa (문화) blocks */
+      .munhwa-block-wrap {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      .munhwa-title-box {
+        text-align: center;
+        padding: 14px 16px;
+        background: rgba(255,255,255,0.04);
+        border: 1px solid rgba(255,255,255,0.12);
+        border-radius: 12px;
+      }
+      .munhwa-title-ko {
+        font-size: 20px;
+        font-weight: 800;
+        color: #fff;
+      }
+      .munhwa-title-num {
+        color: var(--accent, #f97316);
+        margin-right: 6px;
+      }
+      .munhwa-title-en {
+        font-size: 13px;
+        color: var(--muted, #9ca3af);
+        margin-top: 4px;
+      }
+      .munhwa-para-box {
+        padding: 14px 16px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+        line-height: 1.85;
+        font-size: 16px;
+        color: #f3f4f6;
+      }
+      .munhwa-para-box.speaking-now {
+        border-color: var(--accent, #f97316);
+        background: rgba(249,115,22,0.08);
+      }
+      .munhwa-word {
+        cursor: pointer;
+        border-radius: 4px;
+        padding: 0 1px;
+        transition: background 0.12s ease;
+      }
+      .munhwa-word:hover, .munhwa-word:active {
+        background: rgba(249,115,22,0.22);
+      }
+      .munhwa-image-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        background: rgba(255,255,255,0.03);
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 12px;
+        padding: 12px;
+      }
+      .munhwa-image-full {
+        grid-column: 1 / -1;
+        width: 100%;
+        border-radius: 10px;
+        display: block;
+      }
+      .munhwa-img-caption {
+        font-size: 12px;
+        color: var(--muted, #9ca3af);
+        text-align: center;
+        grid-column: 1 / -1;
+        margin-top: 2px;
+      }
+      .munhwa-img-label-card {
+        background: rgba(255,255,255,0.04);
+        border-radius: 8px;
+        padding: 6px 8px;
+        text-align: center;
+      }
+      .munhwa-img-label-ko {
+        font-size: 13px;
+        font-weight: 700;
+        color: #fff;
+      }
+      .munhwa-img-label-en {
+        font-size: 11px;
+        color: var(--muted, #9ca3af);
+      }
+      .munhwa-word-popup {
+        position: fixed;
+        bottom: 18px;
+        left: 50%;
+        transform: translateX(-50%);
+        background: #111827;
+        border: 1px solid rgba(255,255,255,0.18);
+        border-radius: 14px;
+        padding: 12px 16px;
+        min-width: 240px;
+        max-width: 92vw;
+        box-shadow: 0 12px 32px rgba(0,0,0,0.5);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .munhwa-word-popup.hidden { display: none !important; }
+    `;
+    document.head.appendChild(style);
+  }
+
+  // 2. Fixed Top-Left Back Button + Left-Edge Swipe-Back
+  function isViewVisible(id) {
+    const el = document.getElementById(id);
+    return el && !el.classList.contains('hidden');
+  }
+
+  function handleSmartBack() {
+    if (isViewVisible('globalSearchOverlay')) { closeGlobalSearchModal(); return; }
+    if (isViewVisible('resumePromptOverlay')) { document.getElementById('resumePromptOverlay').classList.add('hidden'); return; }
+    if (isViewVisible('vocabListenView')) { exitVocabListen(); return; }
+    if (isViewVisible('vocabAllWordsView')) { openVocabularyHub(); return; }
+    if (isViewVisible('vocabHubView')) { if (typeof goHome === 'function') goHome(); return; }
+    if (isViewVisible('studyView') || isViewVisible('cultureView') || isViewVisible('quizView') || isViewVisible('resultsView')) {
+      if (typeof openChapterSetup === 'function' && typeof currentChapterMeta !== 'undefined' && currentChapterMeta && currentChapterMeta.id > 0) {
+        openChapterSetup(currentChapterMeta);
+      } else if (typeof goHome === 'function') {
+        goHome();
+      }
+      return;
+    }
+    if (isViewVisible('setupView') || isViewVisible('poolView')) {
+      if (typeof goHome === 'function') goHome();
+      return;
+    }
+  }
+
+  function ensureFixedHeaderBackBtn() {
+    const header = document.querySelector('header');
+    if (!header) return null;
+    let btn = document.getElementById('globalFixedBackBtn');
+    if (!btn) {
+      btn = document.createElement('button');
+      btn.id = 'globalFixedBackBtn';
+      btn.className = 'hidden';
+      btn.setAttribute('aria-label', 'Go back');
+      btn.textContent = '← Back';
+      btn.onclick = handleSmartBack;
+      header.insertBefore(btn, header.firstChild);
+    }
+    return btn;
+  }
+
+  function syncFixedBackBtnVisibility() {
+    const btn = ensureFixedHeaderBackBtn();
+    if (!btn) return;
+    const onHome = isViewVisible('homeView') || isViewVisible('authView');
+    btn.classList.toggle('hidden', onHome);
+  }
+
+  // Hook showView / openVocabularyHub / openVocabAllWords / startVocabListeningPractice
+  const _prevShowView = window.showView;
+  if (typeof _prevShowView === 'function') {
+    window.showView = function () {
+      const r = _prevShowView.apply(this, arguments);
+      setTimeout(syncFixedBackBtnVisibility, 0);
+      return r;
+    };
+  }
+  ['openVocabularyHub', 'openVocabAllWords', 'startVocabListeningPractice', 'startVocabHubListening'].forEach(fn => {
+    if (typeof window[fn] === 'function') {
+      const orig = window[fn];
+      window[fn] = function () {
+        const r = orig.apply(this, arguments);
+        setTimeout(syncFixedBackBtnVisibility, 20);
+        return r;
+      };
+    }
+  });
+
+  // Left-edge swipe-back for phones
+  let swipeStartX = 0;
+  let swipeStartY = 0;
+  let swipeActive = false;
+  document.addEventListener('touchstart', (e) => {
+    if (!e.touches || !e.touches[0]) return;
+    const t = e.touches[0];
+    if (t.clientX <= 30) {
+      swipeStartX = t.clientX;
+      swipeStartY = t.clientY;
+      swipeActive = true;
+    } else {
+      swipeActive = false;
+    }
+  }, { passive: true });
+
+  document.addEventListener('touchend', (e) => {
+    if (!swipeActive || !e.changedTouches || !e.changedTouches[0]) return;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - swipeStartX;
+    const dy = Math.abs(t.clientY - swipeStartY);
+    swipeActive = false;
+    if (dx > 75 && dy < 60) {
+      const onHome = isViewVisible('homeView') || isViewVisible('authView');
+      if (!onHome) handleSmartBack();
+    }
+  }, { passive: true });
+
+  // 3. Structured Munhwa (문화) Blocks Renderer + Live Clickable Word Popup
+  function ensureMunhwaPopup() {
+    let pop = document.getElementById('munhwaWordPopup');
+    if (pop) return pop;
+    pop = document.createElement('div');
+    pop.id = 'munhwaWordPopup';
+    pop.className = 'munhwa-word-popup hidden';
+    document.body.appendChild(pop);
+    return pop;
+  }
+
+  window.showMunhwaWordMeaning = async function (rawWord) {
+    const clean = String(rawWord || '').replace(/[.,?!“”"'‘’()[\]{}:;·]/g, '').trim();
+    if (!clean) return;
+    const pop = ensureMunhwaPopup();
+    pop.classList.remove('hidden');
+    pop.innerHTML = `
+      <div>
+        <div style="font-size:17px; font-weight:800; color:#fff;">${clean}</div>
+        <div style="font-size:13px; color:var(--muted);">Translating...</div>
+      </div>
+      <div style="display:flex; gap:6px;">
+        <button class="audio-btn" onclick="speakWordWithFallback('${clean.replace(/'/g, "\\'")}')">🔊</button>
+        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="document.getElementById('munhwaWordPopup').classList.add('hidden')">✕</button>
+      </div>
+    `;
+    const res = await window.liveTranslateKoreanWord(clean);
+    const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
+    let meanText = '';
+    if (langMode === 'en') meanText = res.en || res.np || '';
+    else if (langMode === 'np') meanText = res.np || res.en || '';
+    else meanText = [res.en, res.np].filter(Boolean).join(' · ');
+    pop.innerHTML = `
+      <div>
+        <div style="font-size:17px; font-weight:800; color:#fff;">${clean}</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:2px;">${meanText || 'No translation found'}</div>
+      </div>
+      <div style="display:flex; gap:6px;">
+        <button class="audio-btn" onclick="speakWordWithFallback('${clean.replace(/'/g, "\\'")}')">🔊</button>
+        <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="document.getElementById('munhwaWordPopup').classList.add('hidden')">✕</button>
+      </div>
+    `;
+  };
+
+  function makeClickableKoreanHtml(text) {
+    return String(text || '').split(/(\s+)/).map(tok => {
+      if (/^\s+$/.test(tok)) return tok;
+      const escaped = tok.replace(/'/g, "\\'").replace(/"/g, '&quot;');
+      return `<span class="munhwa-word" onclick="showMunhwaWordMeaning('${escaped}')">${tok}</span>`;
+    }).join('');
+  }
+
+  window.renderMunhwaBlocks = function (data, targetContainer) {
+    if (!data || !Array.isArray(data.blocks) || !targetContainer) return false;
+    window.cultureSentencesList = [];
+    const parts = [];
+    let pIdx = 0;
+
+    for (const blk of data.blocks) {
+      if (!blk || !blk.type) continue;
+      if (blk.type === 'title') {
+        parts.push(`
+          <div class="munhwa-title-box">
+            <div class="munhwa-title-ko">
+              ${blk.number ? `<span class="munhwa-title-num">${blk.number}.</span>` : ''}${blk.ko || blk.text || ''}
+            </div>
+            ${blk.en ? `<div class="munhwa-title-en">${blk.en}</div>` : ''}
+          </div>
+        `);
+      } else if (blk.type === 'paragraph') {
+        const pid = `culture_p_${pIdx++}`;
+        window.cultureSentencesList.push({ id: pid, text: blk.text || '' });
+        parts.push(`
+          <div class="munhwa-para-box culture-sentence" id="${pid}">
+            ${makeClickableKoreanHtml(blk.text || '')}
+          </div>
+        `);
+      } else if (blk.type === 'image') {
+        parts.push(`
+          <div class="munhwa-image-grid" style="grid-template-columns:1fr;">
+            <img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" />
+            ${blk.caption ? `<div class="munhwa-img-caption">${blk.caption}</div>` : ''}
+          </div>
+        `);
+      } else if (blk.type === 'image_grid') {
+        const itemsHtml = Array.isArray(blk.items) ? blk.items.map(it => `
+          <div class="munhwa-img-label-card">
+            <div class="munhwa-img-label-ko">${it.label || ''}</div>
+            ${it.en ? `<div class="munhwa-img-label-en">${it.en}</div>` : ''}
+          </div>
+        `).join('') : '';
+        parts.push(`
+          <div class="munhwa-image-grid">
+            ${blk.src ? `<img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" />` : ''}
+            ${itemsHtml}
+            ${blk.caption ? `<div class="munhwa-img-caption">${blk.caption}</div>` : ''}
+          </div>
+        `);
+      }
+    }
+
+    targetContainer.innerHTML = `<div class="munhwa-block-wrap">${parts.join('')}</div>`;
+    return true;
+  };
+
+  // Boot V5 UI upgrades
+  injectV5Styles();
+  ensureFixedHeaderBackBtn();
+  syncFixedBackBtnVisibility();
 })();
