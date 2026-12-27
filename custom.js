@@ -167,9 +167,7 @@
   }
 
   function mapNaturalRate(uiSpeed) {
-    if (uiSpeed <= 0.5) return 0.72;
-    if (uiSpeed <= 0.65) return 0.88;
-    return 1.05;
+    return getEffectivePlaybackRate(uiSpeed);
   }
 
   function playRepoMp3(relUrl, rate) {
@@ -327,6 +325,20 @@
 
   let lastCultureIdx = 0;
 
+  const SPEED_BASELINE = 0.96;
+  function normalizeSpeedPreset(rate) {
+    const r = parseFloat(rate);
+    if (r <= 0.6) return 0.5;
+    if (r >= 1.25) return 1.5;
+    return 1;
+  }
+  function getEffectivePlaybackRate(preset) {
+    const p = normalizeSpeedPreset(preset);
+    if (p === 0.5) return SPEED_BASELINE * 0.7;
+    if (p === 1.5) return SPEED_BASELINE * 1.3;
+    return SPEED_BASELINE;
+  }
+
   function getWordPauseMs(uiSpeed) {
     if (uiSpeed <= 0.5) return 520;
     if (uiSpeed <= 0.65) return 380;
@@ -345,9 +357,7 @@
   }
 
   function mapPacedDeviceRate(uiSpeed) {
-    if (uiSpeed <= 0.5) return 0.68;
-    if (uiSpeed <= 0.65) return 0.82;
-    return 0.98;
+    return getEffectivePlaybackRate(uiSpeed);
   }
 
   window.speakCulturePassage = async function (overrideRate) {
@@ -408,46 +418,37 @@
       if (!played && !isAudioStopped() && sentenceText) {
         const sentences = sentenceText.match(/[^.!?]+[.!?]+["”’']?|[^.!?]+$/g) || [sentenceText];
         const devRate = mapPacedDeviceRate(rate);
-        const wordPause = getWordPauseMs(rate);
         for (let s = 0; s < sentences.length; s++) {
           if (isAudioStopped() || token !== culturePlayToken) break;
           const sent = sentences[s].trim();
           if (!sent) continue;
-          const parts = sent.split(/([,،·…]+)/).filter(p => p && p.trim());
-          for (let p = 0; p < parts.length; p++) {
+          const clauses = sent.split(/([,،·…]+)/).filter(p => p && p.trim());
+          for (let c = 0; c < clauses.length; c++) {
             if (isAudioStopped() || token !== culturePlayToken) break;
-            const part = parts[p].trim();
-            if (/^[,،·…]+$/.test(part)) {
-              if (typeof waitMs === 'function') await waitMs(getClausePauseMs(rate, false));
+            const cl = clauses[c].trim();
+            if (/^[,،·…]+$/.test(cl)) {
+              if (typeof waitMs === 'function') await waitMs(280);
               continue;
             }
-            const words = part.split(/\s+/).map(w => w.trim()).filter(Boolean);
-            for (let w = 0; w < words.length; w++) {
-              if (isAudioStopped() || token !== culturePlayToken) break;
-              const word = words[w];
-              let ok = await speakKoreanDeviceFallback(word, devRate);
-              if (!ok && !isAudioStopped()) {
-                await playTimedExternalTts(word, devRate);
-              }
-              if (isAudioStopped() || token !== culturePlayToken) break;
-              if (w < words.length - 1 && typeof waitMs === 'function') {
-                await waitMs(wordPause);
-              }
+            let ok = await speakKoreanDeviceFallback(cl, devRate);
+            if (!ok && !isAudioStopped()) {
+              await playTimedExternalTts(cl, devRate);
             }
-            const nextPart = parts[p + 1] ? parts[p + 1].trim() : '';
-            if (/^[,،·…]+$/.test(nextPart)) {
-              if (typeof waitMs === 'function') await waitMs(getClausePauseMs(rate, false));
+            if (isAudioStopped() || token !== culturePlayToken) break;
+            const nextCl = clauses[c + 1] ? clauses[c + 1].trim() : '';
+            if (/^[,،·…]+$/.test(nextCl)) {
+              if (typeof waitMs === 'function') await waitMs(280);
             }
           }
           if (s < sentences.length - 1 && typeof waitMs === 'function') {
-            await waitMs(getClausePauseMs(rate, true));
+            await waitMs(520);
           }
         }
         played = true;
       }
 
       if (isAudioStopped() || token !== culturePlayToken) break;
-      if (typeof waitMs === 'function') await waitMs(380);
+      if (typeof waitMs === 'function') await waitMs(650);
     }
 
     if (token === culturePlayToken && !isAudioStopped()) {
@@ -1598,18 +1599,46 @@
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        gap: 4px;
         background: var(--card-2, #1f2937);
         color: #fff;
         border: 1px solid rgba(255,255,255,0.12);
         border-radius: 10px;
-        padding: 6px 12px;
-        font-size: 14px;
-        font-weight: 700;
+        padding: 6px 11px;
+        font-size: 16px;
+        font-weight: 800;
         cursor: pointer;
         margin-right: 8px;
         transition: opacity 0.15s ease, transform 0.1s ease;
       }
+      /* Speed popover button & panel */
+      #headerSpeedBtn {
+        background: var(--card-2, #1f2937);
+        color: #fff;
+        border: 1px solid rgba(255,255,255,0.14);
+        border-radius: 10px;
+        padding: 6px 10px;
+        font-size: 12px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      #speedPopover {
+        position: fixed;
+        top: 62px;
+        right: 16px;
+        background: #13111c;
+        border: 1px solid rgba(192,132,252,0.45);
+        border-radius: 12px;
+        padding: 10px;
+        z-index: 9998;
+        box-shadow: 0 12px 28px rgba(0,0,0,0.65);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        min-width: 150px;
+      }
+      #speedPopover.hidden { display: none !important; }
+      .speed-pop-title { font-size: 11px; color: var(--muted, #a1a1aa); font-weight: 700; }
+      .speed-pop-row { display: flex; gap: 4px; }
       #globalFixedBackBtn:active { transform: scale(0.95); }
       #globalFixedBackBtn.hidden { display: none !important; }
 
@@ -1951,6 +1980,117 @@
 
     targetContainer.innerHTML = `<div class="munhwa-block-wrap">${parts.join('')}</div>`;
     return true;
+  };
+
+
+  function cleanupDuplicateBackButtons() {
+    const selectors = [
+      '#vocabHubView button[onclick*="goHome"]',
+      '#vocabAllWordsView button[onclick*="openVocabularyHub"]',
+      '#vocabListenView button[onclick*="exitVocabListen"]',
+      '#poolView button[onclick*="goHome"]',
+      '#setupView button[onclick*="goHome"]',
+      '#studyView button[onclick*="openChapterSetup"]',
+      '#cultureView button[onclick*="openChapterSetup"]'
+    ];
+    selectors.forEach(sel => {
+      document.querySelectorAll(sel).forEach(btn => {
+        if ((btn.textContent || '').includes('Back')) btn.remove();
+      });
+    });
+  }
+
+  function ensureHeaderSpeedPopover() {
+    const controls = document.querySelector('header .controls-row');
+    if (!controls) return;
+
+    // Hide inline speed-mini-groups everywhere so speed stays tucked away until needed
+    document.querySelectorAll('.speed-mini-group').forEach(g => { g.style.display = 'none'; });
+
+    if (!document.getElementById('headerSpeedBtn')) {
+      const btn = document.createElement('button');
+      btn.id = 'headerSpeedBtn';
+      btn.title = 'Playback speed';
+      btn.onclick = (e) => {
+        e.stopPropagation();
+        const pop = document.getElementById('speedPopover');
+        if (pop) pop.classList.toggle('hidden');
+      };
+      controls.insertBefore(btn, controls.firstChild);
+    }
+
+    if (!document.getElementById('speedPopover')) {
+      const pop = document.createElement('div');
+      pop.id = 'speedPopover';
+      pop.className = 'hidden';
+      pop.innerHTML = `
+        <div class="speed-pop-title">Reading Speed</div>
+        <div class="speed-pop-row">
+          <button class="pill-btn" data-preset="0.5" onclick="applyGlobalSpeedPreset(0.5)">0.5x</button>
+          <button class="pill-btn active" data-preset="1" onclick="applyGlobalSpeedPreset(1)">1x</button>
+          <button class="pill-btn" data-preset="1.5" onclick="applyGlobalSpeedPreset(1.5)">1.5x</button>
+        </div>
+      `;
+      document.body.appendChild(pop);
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('#speedPopover') && !e.target.closest('#headerSpeedBtn')) {
+          pop.classList.add('hidden');
+        }
+      });
+    }
+    syncSpeedPopoverUI();
+  }
+
+  function syncSpeedPopoverUI() {
+    const preset = normalizeSpeedPreset((typeof state !== 'undefined' && state.speed) || 1);
+    const btn = document.getElementById('headerSpeedBtn');
+    if (btn) btn.textContent = `⚡ ${preset}x`;
+    document.querySelectorAll('#speedPopover .pill-btn').forEach(b => {
+      b.classList.toggle('active', parseFloat(b.dataset.preset) === preset);
+    });
+  }
+
+  window.applyGlobalSpeedPreset = function (preset) {
+    const p = normalizeSpeedPreset(preset);
+    if (typeof state !== 'undefined') {
+      state.speed = p;
+      if (typeof saveState === 'function') saveState();
+    }
+    syncSpeedPopoverUI();
+    const pop = document.getElementById('speedPopover');
+    if (pop) pop.classList.add('hidden');
+
+    // If currently reading Munhwa, restart current/selected paragraph at new speed without 안녕하세요
+    const activePara = document.querySelector('#cultureBodyContainer .speaking-now, #cultureBodyContainer .selected-para');
+    if (activePara && typeof window.speakCulturePassage === 'function') {
+      if (activePara.classList.contains('speaking-now')) {
+        activePara.classList.add('selected-para');
+      }
+      window.hardStopAudio();
+      repoStopFlag = false;
+      if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
+      window.speakCulturePassage(p);
+    }
+  };
+
+  // Override global setSpeed so no 안녕하세요 test sound ever plays
+  window.setSpeed = function (rate) {
+    window.applyGlobalSpeedPreset(rate);
+  };
+
+  // Make header Back button arrow-only
+  const fixedBack = ensureFixedHeaderBackBtn();
+  if (fixedBack) fixedBack.textContent = '←';
+  if (typeof state !== 'undefined' && (!state.speed || state.speed === 0.65)) {
+    state.speed = 1;
+  }
+  cleanupDuplicateBackButtons();
+  ensureHeaderSpeedPopover();
+  const _prevSyncBack2 = syncFixedBackBtnVisibility;
+  syncFixedBackBtnVisibility = function () {
+    _prevSyncBack2();
+    cleanupDuplicateBackButtons();
+    ensureHeaderSpeedPopover();
   };
 
   // Boot V5 UI upgrades
