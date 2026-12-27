@@ -1733,14 +1733,14 @@
             ${makeClickableKoreanHtml(blk.text || '')}
           </div>
         `);
-      } else if (blk.type === 'image') {
+      } else if (blk.type === 'image' && blk.src) {
         parts.push(`
           <div class="munhwa-image-grid" style="grid-template-columns:1fr;">
-            <img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" />
+            <img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" onerror="this.closest('.munhwa-image-grid').style.display='none'" />
             ${blk.caption ? `<div class="munhwa-img-caption">${blk.caption}</div>` : ''}
           </div>
         `);
-      } else if (blk.type === 'image_grid') {
+      } else if (blk.type === 'image_grid' && (blk.src || (Array.isArray(blk.items) && blk.items.length))) {
         const itemsHtml = Array.isArray(blk.items) ? blk.items.map(it => `
           <div class="munhwa-img-label-card">
             <div class="munhwa-img-label-ko">${it.label || ''}</div>
@@ -1749,7 +1749,7 @@
         `).join('') : '';
         parts.push(`
           <div class="munhwa-image-grid">
-            ${blk.src ? `<img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" />` : ''}
+            ${blk.src ? `<img class="munhwa-image-full" src="./${blk.src}" alt="${blk.caption || ''}" onerror="this.style.display='none'" />` : ''}
             ${itemsHtml}
             ${blk.caption ? `<div class="munhwa-img-caption">${blk.caption}</div>` : ''}
           </div>
