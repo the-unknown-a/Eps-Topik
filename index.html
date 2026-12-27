@@ -1486,6 +1486,10 @@
       }
 
       const container = document.getElementById('cultureBodyContainer');
+      if (Array.isArray(currentChapterCulture.blocks) && typeof window.renderMunhwaBlocks === 'function') {
+        window.renderMunhwaBlocks(currentChapterCulture, container);
+        return;
+      }
       const paragraphs = currentChapterCulture.paragraphs || [];
       let sCounter = 0;
 
