@@ -161,6 +161,9 @@
     repoStopFlag = true;
     culturePlayToken++;
     cleanupRepoAudioElement();
+    if ('speechSynthesis' in window) {
+      try { window.speechSynthesis.cancel(); } catch (e) {}
+    }
   }
 
   function mapNaturalRate(uiSpeed) {
@@ -195,14 +198,18 @@
     });
   }
 
-  if (typeof window.hardStopAudio === 'function') {
-    const origHardStopAudio = window.hardStopAudio;
-    window.hardStopAudio = function () { stopRepoAudio(); origHardStopAudio.apply(this, arguments); };
-  }
-  if (typeof window.requestStopAudio === 'function') {
-    const origRequestStopAudio = window.requestStopAudio;
-    window.requestStopAudio = function () { stopRepoAudio(); origRequestStopAudio.apply(this, arguments); };
-  }
+  const origHardStopAudio = window.hardStopAudio;
+  window.hardStopAudio = function () {
+    stopRepoAudio();
+    if (typeof stopRequested !== 'undefined') { try { stopRequested = true; } catch (e) {} }
+    if (typeof origHardStopAudio === 'function') origHardStopAudio.apply(this, arguments);
+  };
+  const origRequestStopAudio = window.requestStopAudio;
+  window.requestStopAudio = function () {
+    stopRepoAudio();
+    if (typeof stopRequested !== 'undefined') { try { stopRequested = true; } catch (e) {} }
+    if (typeof origRequestStopAudio === 'function') origRequestStopAudio.apply(this, arguments);
+  };
 
   const origSpeakWordWithFallback = window.speakWordWithFallback;
   window.speakWordWithFallback = async function (word, rate) {
@@ -318,6 +325,29 @@
     });
   }
 
+  let lastCultureIdx = 0;
+
+  function splitClausePauses(text) {
+    return String(text || '')
+      .split(/([,،·…]+|[.!?]+["”’']?)/)
+      .reduce((acc, part) => {
+        if (!part) return acc;
+        if (/^([,،·…]+|[.!?]+["”’']?)$/.test(part) && acc.length) {
+          acc[acc.length - 1].text += part;
+          acc[acc.length - 1].pauseMs = /[.!?]/.test(part) ? 650 : 360;
+        } else if (part.trim()) {
+          acc.push({ text: part.trim(), pauseMs: 180 });
+        }
+        return acc;
+      }, []);
+  }
+
+  function mapPacedDeviceRate(uiSpeed) {
+    if (uiSpeed <= 0.5) return 0.72;
+    if (uiSpeed <= 0.65) return 0.82;
+    return 0.92;
+  }
+
   window.speakCulturePassage = async function (overrideRate) {
     let list = (Array.isArray(window.cultureSentencesList) && window.cultureSentencesList.length)
       ? window.cultureSentencesList
@@ -326,7 +356,23 @@
           : collectCultureSentencesFallback());
     if (!list || !list.length) return;
 
-    if (typeof hardStopAudio === 'function') hardStopAudio();
+    // If already speaking, clicking Listen acts as Stop
+    if (!isAudioStopped() && (('speechSynthesis' in window && window.speechSynthesis.speaking) || repoActiveAudio)) {
+      window.hardStopAudio();
+      return;
+    }
+
+    // Start from highlighted/selected paragraph if present, else remembered position
+    let startIdx = 0;
+    const selectedEl = document.querySelector('#cultureBodyContainer .selected-para, #cultureBodyContainer .speaking-now');
+    if (selectedEl && selectedEl.id) {
+      const found = list.findIndex(item => item && item.id === selectedEl.id);
+      if (found >= 0) startIdx = found;
+    } else if (lastCultureIdx > 0 && lastCultureIdx < list.length) {
+      startIdx = lastCultureIdx;
+    }
+
+    window.hardStopAudio();
     repoStopFlag = false;
     if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
     const token = ++culturePlayToken;
@@ -337,8 +383,9 @@
     const chId = (typeof currentChapterMeta !== 'undefined' && currentChapterMeta) ? currentChapterMeta.id : 0;
     const chapterMp3s = getChapterCultureMp3Paths(manifest, chId);
 
-    for (let i = 0; i < list.length; i++) {
+    for (let i = startIdx; i < list.length; i++) {
       if (isAudioStopped() || token !== culturePlayToken) break;
+      lastCultureIdx = i;
       const item = list[i];
       document.querySelectorAll('.culture-sentence.speaking-now, .munhwa-para-box.speaking-now').forEach(el => el.classList.remove('speaking-now'));
       const el = item && item.id ? document.getElementById(item.id) : null;
@@ -357,16 +404,28 @@
         played = await playRepoMp3(mp3Path, rate);
       }
       if (!played && !isAudioStopped() && sentenceText) {
-        played = await speakKoreanDeviceFallback(sentenceText, mapNaturalRate(rate));
-      }
-      if (!played && !isAudioStopped() && sentenceText) {
-        await speakFullKoreanSentence(sentenceText, '', '', rate);
+        const clauses = splitClausePauses(sentenceText);
+        const devRate = mapPacedDeviceRate(rate);
+        for (let c = 0; c < clauses.length; c++) {
+          if (isAudioStopped() || token !== culturePlayToken) break;
+          const cl = clauses[c];
+          let ok = await speakKoreanDeviceFallback(cl.text, devRate);
+          if (!ok && !isAudioStopped()) {
+            await speakFullKoreanSentence(cl.text, '', '', rate);
+          }
+          if (isAudioStopped() || token !== culturePlayToken) break;
+          if (typeof waitMs === 'function') await waitMs(cl.pauseMs || 260);
+        }
+        played = true;
       }
 
       if (isAudioStopped() || token !== culturePlayToken) break;
-      if (typeof waitMs === 'function') await waitMs(220);
+      if (typeof waitMs === 'function') await waitMs(520);
     }
 
+    if (token === culturePlayToken && !isAudioStopped()) {
+      lastCultureIdx = 0;
+    }
     document.querySelectorAll('.culture-sentence.speaking-now, .munhwa-para-box.speaking-now').forEach(el => el.classList.remove('speaking-now'));
     if (token === culturePlayToken && typeof setListenHighlight === 'function') setListenHighlight(false);
   };
@@ -1563,9 +1622,13 @@
         font-size: 16px;
         color: #f3f4f6;
       }
-      .munhwa-para-box.speaking-now {
+      .munhwa-para-box.speaking-now, .culture-sentence.speaking-now {
         border-color: var(--accent, #f97316);
-        background: rgba(249,115,22,0.08);
+        background: rgba(249,115,22,0.14);
+      }
+      .munhwa-para-box.selected-para, .culture-sentence.selected-para {
+        border-color: #c084fc;
+        background: rgba(168, 85, 247, 0.14);
       }
       .munhwa-word {
         cursor: pointer;
@@ -1750,10 +1813,29 @@
     return pop;
   }
 
-  window.showMunhwaWordMeaning = async function (rawWord) {
+  window.playMunhwaWordAudio = async function (cleanWord) {
+    const w = String(cleanWord || '').trim();
+    if (!w) return;
+    if (typeof speakText === 'function') {
+      await speakText(w);
+      return;
+    }
+    repoStopFlag = false;
+    if (typeof stopRequested !== 'undefined') { try { stopRequested = false; } catch (e) {} }
+    await speakWordWithFallback(w, (typeof state !== 'undefined' && state.speed) || 0.65);
+  };
+
+  window.showMunhwaWordMeaning = async function (rawWord, el) {
     const clean = String(rawWord || '').replace(/[.,?!“”"'‘’()[\]{}:;·]/g, '').trim();
     if (!clean) return;
+
+    // Highlight the paragraph containing the clicked word so Listen starts there
+    document.querySelectorAll('.munhwa-para-box.selected-para, .culture-sentence.selected-para').forEach(p => p.classList.remove('selected-para'));
+    const paraEl = el && el.closest ? el.closest('.munhwa-para-box, .culture-sentence') : null;
+    if (paraEl) paraEl.classList.add('selected-para');
+
     const pop = ensureMunhwaPopup();
+    const safeArg = clean.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
     pop.classList.remove('hidden');
     pop.innerHTML = `
       <div>
@@ -1761,7 +1843,7 @@
         <div style="font-size:13px; color:var(--muted);">Translating...</div>
       </div>
       <div style="display:flex; gap:6px;">
-        <button class="audio-btn" onclick="speakWordWithFallback('${clean.replace(/'/g, "\\'")}')">🔊</button>
+        <button class="audio-btn" onclick="playMunhwaWordAudio('${safeArg}')">▶</button>
         <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="document.getElementById('munhwaWordPopup').classList.add('hidden')">✕</button>
       </div>
     `;
@@ -1777,7 +1859,7 @@
         <div style="font-size:13px; color:var(--muted); margin-top:2px;">${meanText || 'No translation found'}</div>
       </div>
       <div style="display:flex; gap:6px;">
-        <button class="audio-btn" onclick="speakWordWithFallback('${clean.replace(/'/g, "\\'")}')">🔊</button>
+        <button class="audio-btn" onclick="playMunhwaWordAudio('${safeArg}')">▶</button>
         <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="document.getElementById('munhwaWordPopup').classList.add('hidden')">✕</button>
       </div>
     `;
@@ -1787,7 +1869,7 @@
     return String(text || '').split(/(\s+)/).map(tok => {
       if (/^\s+$/.test(tok)) return tok;
       const escaped = tok.replace(/'/g, "\\'").replace(/"/g, '&quot;');
-      return `<span class="munhwa-word" onclick="showMunhwaWordMeaning('${escaped}')">${tok}</span>`;
+      return `<span class="munhwa-word" onclick="showMunhwaWordMeaning('${escaped}', this)">${tok}</span>`;
     }).join('');
   }
 
