@@ -268,6 +268,21 @@
     }
   }
 
+  // Pure live Munhwa (문화) translator: bypasses static lookups, works for Ch 1-60
+  window.liveTranslateKoreanWord = async function (cleanWord) {
+    const stem = String(cleanWord || '').trim();
+    if (!stem) return { ko: '', en: '', np: '' };
+    const ov = CUSTOM_OVERRIDES[stem];
+    if (ov) {
+      return { ko: stem, en: ov.en || '', np: ov.np || '' };
+    }
+    const [en, np] = await Promise.all([
+      translateTextAny(stem, 'en', 'ko'),
+      lazyTranslateKoToNp(stem)
+    ]);
+    return { ko: stem, en: en || '', np: np || '' };
+  };
+
   window.speakCulturePassage = async function (overrideRate) {
     if (typeof cultureSentencesList === 'undefined' || !cultureSentencesList.length) return;
     if (typeof hardStopAudio === 'function') hardStopAudio();
@@ -530,6 +545,16 @@
     '사과': { en: 'apple / apology', np: 'स्याउ / माफी' }
   };
 
+  const NP_CACHE_KEY = 'eps_topik_np_cache_v4';
+  const NP_CACHE_MAX = 1500;
+  let npCache = {};
+  try {
+    const rawCache = JSON.parse(localStorage.getItem(NP_CACHE_KEY) || '{}');
+    if (rawCache && typeof rawCache === 'object') npCache = rawCache;
+  } catch (e) {
+    npCache = {};
+  }
+
   function isBadTranslation(str) {
     if (!str) return true;
     const up = String(str).toUpperCase();
@@ -547,15 +572,66 @@
     return 'en';
   }
 
+  function getCachedNp(ko) {
+    const key = String(ko || '').trim();
+    if (!key) return '';
+    if (CUSTOM_OVERRIDES[key] && CUSTOM_OVERRIDES[key].np) return CUSTOM_OVERRIDES[key].np;
+    const entry = npCache[key];
+    if (!entry) return '';
+    const val = typeof entry === 'string' ? entry : entry.np;
+    if (!val || isBadTranslation(val)) return '';
+    npCache[key] = { np: val, ts: Date.now() };
+    return val;
+  }
+
+  function setCachedNp(ko, np) {
+    const key = String(ko || '').trim();
+    const val = String(np || '').trim();
+    if (!key || !val || isBadTranslation(val)) return;
+    if (CUSTOM_OVERRIDES[key] && CUSTOM_OVERRIDES[key].np) return;
+    npCache[key] = { np: val, ts: Date.now() };
+    const keys = Object.keys(npCache);
+    if (keys.length > NP_CACHE_MAX) {
+      keys.sort((a, b) => ((npCache[a] && npCache[a].ts) || 0) - ((npCache[b] && npCache[b].ts) || 0));
+      const excess = keys.length - NP_CACHE_MAX;
+      for (let i = 0; i < excess; i++) delete npCache[keys[i]];
+    }
+    try { localStorage.setItem(NP_CACHE_KEY, JSON.stringify(npCache)); } catch (e) {}
+  }
+
+  window.clearNpCache = function () {
+    npCache = {};
+    try { localStorage.removeItem(NP_CACHE_KEY); } catch (e) {}
+    if (typeof renderVocabAllWordsList === 'function') renderVocabAllWordsList();
+    if (typeof renderGlobalSearchResults === 'function') renderGlobalSearchResults();
+    alert('Nepali translation cache cleared (bookmarks & overrides kept).');
+  };
+
+  const inflightNpMap = new Map();
+  async function lazyTranslateKoToNp(ko) {
+    const key = String(ko || '').trim();
+    if (!key) return '';
+    const cached = getCachedNp(key);
+    if (cached) return cached;
+    if (inflightNpMap.has(key)) return inflightNpMap.get(key);
+    const promise = (async () => {
+      const translated = await translateTextAny(key, 'ne', 'ko');
+      if (translated && !isBadTranslation(translated)) {
+        setCachedNp(key, translated);
+        return translated;
+      }
+      return '';
+    })().finally(() => inflightNpMap.delete(key));
+    inflightNpMap.set(key, promise);
+    return promise;
+  }
+
   async function translateTextAny(text, targetLang, forcedSourceLang) {
     const clean = (text || '').trim();
     if (!clean) return '';
     const srcLang = forcedSourceLang || detectSourceLang(clean);
-
-    // Never ask translator to translate a language into itself
     if (srcLang === targetLang) return clean;
 
-    // Primary: Google gtx (direct source -> target)
     try {
       const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${srcLang}&tl=${targetLang}&dt=t&q=${encodeURIComponent(clean)}`;
       const res = await fetch(url);
@@ -568,7 +644,6 @@
       }
     } catch (e) {}
 
-    // Fallback: MyMemory with explicit distinct source|target pair (e.g. ko|ne, never ko|ko or wrong en|ne)
     if (srcLang !== targetLang) {
       try {
         const url2 = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean)}&langpair=${srcLang}|${targetLang}`;
@@ -609,6 +684,7 @@
         translateTextAny(raw, 'en', srcLang),
         translateTextAny(raw, 'ne', srcLang)
       ]);
+      if (ko && np && !isBadTranslation(np)) setCachedNp(ko, np);
     }
 
     pendingCustomTranslation = {
@@ -628,7 +704,7 @@
           <div style="font-size:13px; color:var(--muted); margin-top:2px;">${pendingCustomTranslation.en} · ${pendingCustomTranslation.np}</div>
         </div>
         <div style="display:flex; gap:6px;">
-          <button class="audio-btn" onclick="speakText('${pendingCustomTranslation.ko.replace(/'/g, "\\'")}')">🔊</button>
+          <button class="audio-btn" onclick="speakText('${pendingCustomTranslation.ko.replace(/'/g, "\'")}')">🔊</button>
           <button class="btn" style="padding:8px 14px; font-size:13px;" onclick="savePendingCustomWord()">★ Save Word</button>
         </div>
       </div>
@@ -1018,10 +1094,14 @@
           <div style="font-size:13px; color:var(--muted); margin-bottom:10px;">
             Filter by <strong>Verbs</strong> or <strong>Others</strong> (phrases with a verb go to Verbs):
           </div>
-          <div class="pos-filter-row" id="vocabHubPosRow">
+          <div class="pos-filter-row" id="vocabHubPosRow" style="flex-wrap:wrap; gap:8px;">
             <button class="pill-btn active" data-pos="all" onclick="setVocabHubPos('all')">All</button>
             <button class="pill-btn" data-pos="verb" onclick="setVocabHubPos('verb')">Verbs</button>
             <button class="pill-btn" data-pos="other" onclick="setVocabHubPos('other')">Others</button>
+            <select id="vocabHubChapterSelect" class="auth-input" style="width:auto; min-width:150px; margin-bottom:0; padding:6px 10px;" onchange="setVocabHubChapter(this.value)">
+              <option value="all">All Chapters (1–60)</option>
+            </select>
+            <button class="pill-btn" style="background:var(--card-2); color:#fff;" onclick="clearNpCache()">🧹 Clear NP Cache</button>
           </div>
           <div class="vocab-hub-grid">
             <div class="vocab-hub-card" onclick="openVocabAllWords()">
@@ -1044,6 +1124,15 @@
       </div>
     `;
     container.appendChild(sec);
+    const sel = sec.querySelector('#vocabHubChapterSelect');
+    if (sel && sel.options.length <= 1) {
+      for (let i = 1; i <= 60; i++) {
+        const opt = document.createElement('option');
+        opt.value = String(i);
+        opt.textContent = `Chapter ${i}`;
+        sel.appendChild(opt);
+      }
+    }
     return sec;
   }
 
@@ -1102,26 +1191,93 @@
     renderVocabAllWordsList();
   };
 
+  let vocabHubChapterFilter = 'all';
+  let vocabAllPage = 1;
+  const VOCAB_PAGE_SIZE = 100;
+
+  window.setVocabHubChapter = function (val) {
+    vocabHubChapterFilter = val || 'all';
+    vocabAllPage = 1;
+    if (document.getElementById('vocabAllWordsView') && !document.getElementById('vocabAllWordsView').classList.contains('hidden')) {
+      renderVocabAllWordsList();
+    }
+  };
+
+  window.setVocabAllPage = function (p) {
+    vocabAllPage = Math.max(1, p | 0);
+    renderVocabAllWordsList();
+    window.scrollTo(0, 0);
+  };
+
   window.renderVocabAllWordsList = function () {
-    const q = (document.getElementById('vocabAllWordsSearch').value || '').trim().toLowerCase();
-    const base = filterByPos(allWordsCache || []);
-    const filtered = !q ? base.slice(0, 200) : base.filter(w =>
+    const searchEl = document.getElementById('vocabAllWordsSearch');
+    const q = (searchEl && searchEl.value || '').trim().toLowerCase();
+    let baseList = filterByPos(allWordsCache || []);
+    if (vocabHubChapterFilter !== 'all') {
+      const cid = parseInt(vocabHubChapterFilter, 10);
+      baseList = baseList.filter(w => w.ch === cid);
+    }
+    const filtered = !q ? baseList : baseList.filter(w =>
       (w.ko || '').toLowerCase().includes(q) || (w.en || '').toLowerCase().includes(q) || (w.np || '').toLowerCase().includes(q)
-    ).slice(0, 200);
+    );
+    const totalPages = Math.max(1, Math.ceil(filtered.length / VOCAB_PAGE_SIZE));
+    if (vocabAllPage > totalPages) vocabAllPage = totalPages;
+    const start = (vocabAllPage - 1) * VOCAB_PAGE_SIZE;
+    const pageItems = filtered.slice(start, start + VOCAB_PAGE_SIZE);
+
     const label = vocabHubPosFilter === 'all' ? 'All Words' : (vocabHubPosFilter === 'verb' ? 'Verbs' : 'Others');
-    document.getElementById('vocabAllWordsTitle').textContent = `${label} (${base.length} total, showing ${filtered.length})`;
-    document.getElementById('vocabAllWordsContainer').innerHTML = filtered.map(w => {
-      const m = (typeof formatMeaning === 'function') ? formatMeaning(w) : { main: w.en || '', sub: w.np || '' };
+    const chLabel = vocabHubChapterFilter === 'all' ? 'Ch 1–60' : `Ch ${vocabHubChapterFilter}`;
+    const titleEl = document.getElementById('vocabAllWordsTitle');
+    if (titleEl) titleEl.textContent = `${label} (${chLabel}) · ${filtered.length} words · Page ${vocabAllPage}/${totalPages}`;
+
+    const container = document.getElementById('vocabAllWordsContainer');
+    if (!container) return;
+
+    const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
+    container.innerHTML = pageItems.map((w, i) => {
+      const cachedNp = getCachedNp(w.ko) || w.np || '';
+      const enTxt = w.en || '';
+      let meanHtml = '';
+      if (langMode === 'en') meanHtml = enTxt;
+      else if (langMode === 'np') meanHtml = cachedNp || '<span style="opacity:.6;">Translating...</span>';
+      else meanHtml = `${enTxt}${cachedNp ? ' · ' + cachedNp : ' · <span style="opacity:.6;">...</span>'}`;
+
       return `
-        <div class="study-item">
+        <div class="study-item" id="vaw_item_${i}">
           <div>
-            <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\\'")}')">${w.ko} <span class="gsearch-ch-pill">Ch ${w.ch}</span></div>
-            <div class="study-mean">${m.main}${m.sub ? ' · ' + m.sub : ''}</div>
+            <div class="study-ko" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">${w.ko} <span class="gsearch-ch-pill">Ch ${w.ch}</span></div>
+            <div class="study-mean" id="vaw_mean_${i}">${meanHtml}</div>
           </div>
-          <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\\'")}')">🔊</button>
+          <button class="audio-btn" onclick="speakText('${w.ko.replace(/'/g, "\'")}')">🔊</button>
         </div>
       `;
     }).join('');
+
+    let pager = document.getElementById('vocabAllPager');
+    if (!pager) {
+      pager = document.createElement('div');
+      pager.id = 'vocabAllPager';
+      pager.style.cssText = 'display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:14px; flex-wrap:wrap;';
+      container.parentNode.appendChild(pager);
+    }
+    pager.innerHTML = `
+      <button class="btn secondary" ${vocabAllPage <= 1 ? 'disabled' : ''} onclick="setVocabAllPage(${vocabAllPage - 1})">← Prev</button>
+      <span style="font-size:13px; color:var(--muted);">Page ${vocabAllPage} of ${totalPages}</span>
+      <button class="btn" ${vocabAllPage >= totalPages ? 'disabled' : ''} onclick="setVocabAllPage(${vocabAllPage + 1})">Next →</button>
+    `;
+
+    if (langMode !== 'en') {
+      pageItems.forEach((w, i) => {
+        if (getCachedNp(w.ko)) return;
+        lazyTranslateKoToNp(w.ko).then(np => {
+          if (!np) return;
+          const el = document.getElementById('vaw_mean_' + i);
+          if (!el) return;
+          if (langMode === 'np') el.textContent = np;
+          else el.textContent = `${w.en || ''} · ${np}`;
+        });
+      });
+    }
   };
 
   window.startVocabHubQuiz = async function () {
@@ -1220,8 +1376,19 @@
       origRenderStudyList.apply(this, arguments);
       const chId = currentChapterMeta ? currentChapterMeta.id : 0;
       if (chId > 0) {
+        const langMode = (typeof state !== 'undefined' && state.lang) || 'both';
         document.querySelectorAll('#studyListContainer .study-item').forEach((row, idx) => {
           row.addEventListener('click', () => saveChProgress(chId, 'study', idx), { passive: true });
+          const w = (typeof currentChapterWords !== 'undefined' && currentChapterWords[idx]);
+          if (w && langMode !== 'en' && !getCachedNp(w.ko)) {
+            lazyTranslateKoToNp(w.ko).then(np => {
+              if (!np) return;
+              const meanEl = row.querySelector('.study-mean');
+              if (!meanEl) return;
+              if (langMode === 'np') meanEl.textContent = np;
+              else meanEl.textContent = `${w.en || ''} · ${np}`;
+            });
+          }
         });
       }
     };
