@@ -2,97 +2,566 @@
   "id": 44,
   "ko": "토목 시공",
   "en": "Civil Engineering",
-  "np": "सिभिल इन्जिनियरिङ निर्माण",
+  "np": "",
   "words": [
     {
       "ko": "토목 시공",
-      "en": "Civil engineering",
-      "np": "सिभिल इन्जिनियरिङ निर्माण",
-      "tag": "Textbook",
+      "en": "civil engineering construction",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "준설",
-      "en": "Dredging",
-      "np": "पानीमुनिको जमिन उत्खनन",
-      "tag": "Textbook",
+      "en": "dredging",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "상하수도 시공",
-      "en": "Water & sewage system",
-      "np": "पानी निकासी र ढल निर्माण",
-      "tag": "Textbook",
+      "ko": "하천",
+      "en": "river / stream",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "토사",
-      "en": "Soil / sediment",
-      "np": "माटो गेग्रेटो",
-      "tag": "Textbook",
+      "ko": "강바닥",
+      "en": "riverbed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "퇴적물",
+      "en": "sediment / deposit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "흙/토사",
+      "en": "soil / earth and sand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진흙",
+      "en": "mud",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "모래",
+      "en": "sand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자갈",
+      "en": "gravel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "준설선",
+      "en": "dredger / dredging vessel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "준설토",
+      "en": "dredged soil",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파내다",
+      "en": "to dig out / excavate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "퍼 올리다",
+      "en": "to scoop up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "빨아들이다",
+      "en": "to suck up / pump out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수심",
+      "en": "water depth",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "깊다/얕다",
+      "en": "to be deep / shallow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "확보하다",
+      "en": "to secure / ensure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "홍수",
+      "en": "flood",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방하다",
+      "en": "to prevent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "물길/수로",
+      "en": "waterway / channel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정비하다",
+      "en": "to maintain / improve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제방",
+      "en": "levee / embankment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쌓다",
+      "en": "to build up / pile",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보강하다",
+      "en": "to reinforce",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상하수도",
+      "en": "water supply and sewage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "상수도",
+      "en": "water supply (clean water)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "하수도",
+      "en": "sewage / drainage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "배관",
+      "en": "piping / plumbing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관/파이프",
+      "en": "pipe / conduit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "땅을 파다",
+      "en": "to dig the ground",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "묻다/매설하다",
+      "en": "to bury / lay underground",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "되메우다",
+      "en": "to backfill",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다지다",
+      "en": "to compact / tamp soil",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "연결하다",
+      "en": "to connect / join",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "접합하다",
+      "en": "to join / weld together",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "누수",
+      "en": "water leak",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "새다",
+      "en": "to leak",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보수하다",
+      "en": "to repair / maintain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "맨홀",
+      "en": "manhole",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밸브",
+      "en": "valve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "펌프",
+      "en": "pump",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "배수하다",
+      "en": "to drain water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "막히다",
+      "en": "to be clogged / blocked",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "뚫다",
+      "en": "to unclog / clear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "오수",
+      "en": "wastewater / sewage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "우수",
+      "en": "rainwater",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정수장",
+      "en": "water purification plant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "하수처리장",
+      "en": "sewage treatment plant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대규모 토목 공사",
+      "en": "large-scale civil engineering project",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도로",
+      "en": "road / highway",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고속도로",
+      "en": "expressway",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다리/교량",
+      "en": "bridge",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "터널",
+      "en": "tunnel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "댐",
+      "en": "dam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "항만",
+      "en": "port / harbor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "철도",
+      "en": "railway",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지하철",
+      "en": "subway",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to pave (a road)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     },
     {
       "ko": "아스팔트",
-      "en": "Asphalt",
-      "np": "अलकत्र",
-      "tag": "Textbook",
+      "en": "asphalt",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "롤러",
-      "en": "Roller",
-      "np": "रोलर",
-      "tag": "Textbook",
+      "ko": "기반 시설",
+      "en": "infrastructure",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "압축하다",
-      "en": "To compact",
-      "np": "थिच्नु",
-      "tag": "Textbook",
+      "ko": "건설하다",
+      "en": "to construct / build",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "지면을 다지다",
-      "en": "To tamp the ground",
-      "np": "जमिन सम्याउनु",
-      "tag": "Textbook",
+      "ko": "완공하다",
+      "en": "to complete construction",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "누수가 발생하다",
-      "en": "Leakage occurs",
-      "np": "चुहावट देखिनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "되메우기",
-      "en": "Backfill",
-      "np": "ब्याकफिल पुराइ",
-      "tag": "Textbook",
+      "ko": "기간",
+      "en": "period / duration",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "관을 배치하다",
-      "en": "To lay a pipe",
-      "np": "पाइप बिछ्याउनु",
-      "tag": "Textbook",
+      "ko": "안전 표지판",
+      "en": "safety sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통제하다",
+      "en": "to control / restrict (traffic)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "관을 연결하다",
-      "en": "To connect a pipe",
-      "np": "पाइप जडान गर्नु",
-      "tag": "Textbook",
+      "ko": "우회하다",
+      "en": "to detour",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "다지기 작업",
-      "en": "Compacting work",
-      "np": "माटो थिच्ने काम",
-      "tag": "Textbook",
+      "ko": "굴착 작업",
+      "en": "excavation work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "붕괴",
+      "en": "collapse / cave-in",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "매몰",
+      "en": "burial (accident)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to be cautious",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "방수",
+      "en": "waterproofing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀폐 공간",
+      "en": "confined space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "질식",
+      "en": "suffocation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "측량하다",
+      "en": "to survey (land)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기울기/경사",
+      "en": "slope / gradient",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수평",
+      "en": "horizontal level",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장비",
+      "en": "equipment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "점검",
+      "en": "inspection",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

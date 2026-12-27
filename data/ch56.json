@@ -2,98 +2,567 @@
   "id": 56,
   "ko": "산업 재해 및 응급 처치",
   "en": "Industrial Accidents and First Aid",
-  "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
+  "np": "",
   "words": [
     {
+      "ko": "산업 재해",
+      "en": "industrial accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "응급 처치",
+      "en": "first aid",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소방 장비 표지",
+      "en": "fire safety equipment sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "소화기",
-      "en": "Fire extinguisher",
-      "np": "आगो निभाउने उपकरण",
-      "tag": "Textbook",
+      "en": "fire extinguisher",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "소화전",
-      "en": "Fire hydrant",
-      "np": "अग्नि नियन्त्रक स्टेसन",
-      "tag": "Textbook",
+      "en": "fire hydrant",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "화재 경보기",
-      "en": "Fire alarm",
-      "np": "फायर आलाराम",
-      "tag": "Textbook",
+      "en": "fire alarm",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "방화문",
-      "en": "Fire door",
-      "np": "फायर डोर",
-      "tag": "Textbook",
+      "ko": "비상벨",
+      "en": "emergency bell",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "감전",
-      "en": "Electric shock",
-      "np": "करेन्ट",
-      "tag": "Textbook",
+      "ko": "안전핀",
+      "en": "safety pin (on extinguisher)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "질식",
-      "en": "Suffocation",
-      "np": "निसास्सिनु",
-      "tag": "Textbook",
+      "ko": "호스",
+      "en": "hose",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "밸브 차단",
-      "en": "Shut off valves",
-      "np": "भल्भ बन्द गर्नु",
-      "tag": "Textbook",
+      "ko": "손잡이",
+      "en": "handle / lever",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "삐다",
-      "en": "To sprain",
-      "np": "मर्किनु",
-      "tag": "Textbook",
+      "ko": "바람을 등지다",
+      "en": "to turn one's back to the wind",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "베이다",
-      "en": "To get cut",
-      "np": "काटिनु",
-      "tag": "Textbook",
+      "ko": "불을 끄다/진화하다",
+      "en": "to extinguish a fire",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "누출되다",
-      "en": "To leak",
-      "np": "चुहावट हुनु",
-      "tag": "Textbook",
+      "ko": "응급 상황",
+      "en": "emergency situation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대처 요령",
+      "en": "response guidelines",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "초기 대응",
+      "en": "initial response",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화재가 발생하다",
+      "en": "a fire breaks out",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "응급 처치하다",
-      "en": "To give first aid",
-      "np": "प्राथमिक उपचार दिनु",
-      "tag": "Textbook",
+      "ko": "불이 나다",
+      "en": "a fire starts",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "신고하다",
+      "en": "to report (to 119 / authorities)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "119 (소방서)",
+      "en": "119 (fire/ambulance emergency)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구급차",
+      "en": "ambulance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대피하다",
+      "en": "to evacuate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "비상구",
+      "en": "emergency exit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비상계단",
+      "en": "emergency stairs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연기",
+      "en": "smoke",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "젖은 수건",
+      "en": "wet towel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "입과 코를 막다",
+      "en": "to cover mouth and nose",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "낮은 자세",
+      "en": "low posture (crouching)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "엘리베이터 금지",
+      "en": "do not use elevator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화상을 입다",
+      "en": "to suffer a burn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "찬물로 식히다",
+      "en": "to cool with cold water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "감전되다",
+      "en": "to get electrocuted",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "전원을 차단하다",
+      "en": "to cut off power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "절단되다/베이다",
+      "en": "to be cut / severed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "피가 나다/출혈",
+      "en": "to bleed / bleeding",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지혈하다",
+      "en": "to stop bleeding",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "압박하다",
+      "en": "to apply pressure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "붕대/거즈",
+      "en": "bandage / gauze",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감다",
+      "en": "to wrap (a bandage)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소독하다",
+      "en": "to disinfect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소독약",
+      "en": "disinfectant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연고를 바르다",
+      "en": "to apply ointment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "골절되다/부러지다",
+      "en": "to be fractured / broken",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부목",
+      "en": "splint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고정하다",
+      "en": "to immobilize / fix",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "움직이지 않다",
+      "en": "to not move",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "추락하다/떨어지다",
+      "en": "to fall from height",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "의식을 잃다",
+      "en": "to lose consciousness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "의식을 확인하다",
+      "en": "to check consciousness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "호흡을 확인하다",
+      "en": "to check breathing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "심폐소생술(CPR)",
+      "en": "cardiopulmonary resuscitation (CPR)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가슴 압박",
+      "en": "chest compression",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인공호흡",
+      "en": "artificial respiration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자동심장충격기(AED)",
+      "en": "automated external defibrillator (AED)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기도를 확보하다",
+      "en": "to clear / secure the airway",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "질식하다",
+      "en": "to suffocate / choke",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "눈에 들어가다",
+      "en": "to get into one's eye",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "비비지 않다",
+      "en": "to not rub",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "깨끗한 물로 씻다",
+      "en": "to rinse with clean water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세안기",
+      "en": "eyewash station",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "응급 키트/구급함",
+      "en": "first aid kit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비상 상황 표지",
+      "en": "emergency situation sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "응급 치료",
+      "en": "emergency medical care",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "들것",
-      "en": "Stretcher",
-      "np": "स्ट्रेचर",
-      "tag": "Textbook",
+      "en": "stretcher",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "구급 가방",
-      "en": "First aid kit",
-      "np": "फस्ट एड बक्स",
-      "tag": "Textbook",
+      "ko": "이송하다",
+      "en": "to transport (a patient)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "응급실",
+      "en": "emergency room (ER)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "사고 현장",
+      "en": "accident scene",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "현장 보존",
+      "en": "preserving the scene",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "2차 사고",
+      "en": "secondary accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방하다",
+      "en": "to prevent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보고하다",
+      "en": "to report",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다행이다",
+      "en": "to be fortunate / a relief",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "큰일 날 뻔하다",
+      "en": "almost had a serious accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "침착하다",
+      "en": "to be calm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "신속하게",
+      "en": "quickly / promptly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정확하게",
+      "en": "accurately",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위치",
+      "en": "location",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환자 상태",
+      "en": "patient's condition",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부상",
+      "en": "injury",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "치료하다",
+      "en": "to treat medically",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "회복하다",
+      "en": "to recover",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

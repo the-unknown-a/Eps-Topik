@@ -2,112 +2,567 @@
   "id": 58,
   "ko": "근로기준법",
   "en": "Labor Standards Act",
-  "np": "श्रम मापदण्ड ऐन",
+  "np": "",
   "words": [
     {
       "ko": "근로기준법",
       "en": "Labor Standards Act",
-      "np": "श्रम मापदण्ड कानुन",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "근로 조건",
-      "en": "Working conditions",
-      "np": "श्रम सर्त",
-      "tag": "Textbook",
+      "en": "working conditions",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
+      "ko": "표준근로계약서",
+      "en": "standard labor contract",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계약 기간",
+      "en": "contract period",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수습 기간",
+      "en": "probation period",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근무 장소",
+      "en": "workplace location",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업무 내용",
+      "en": "job description / duties",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근로 시간",
+      "en": "working hours",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휴게 시간",
+      "en": "break / rest time",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휴일",
+      "en": "day off / holiday",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주휴일",
+      "en": "weekly paid holiday",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유급 휴가",
+      "en": "paid leave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무급 휴가",
+      "en": "unpaid leave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연차 휴가",
+      "en": "annual paid leave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임금/급여/월급",
+      "en": "wage / pay / monthly salary",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "최저임금",
+      "en": "minimum wage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "시급/일급",
+      "en": "hourly wage / daily wage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통상임금",
+      "en": "ordinary wage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지급일/월급날",
+      "en": "payday",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지급 방법",
+      "en": "payment method",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계좌 이체",
+      "en": "bank transfer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직접 지급",
+      "en": "direct payment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "숙식",
+      "en": "room and board",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부담하다",
+      "en": "to bear / pay (costs)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
       "ko": "급여 명세서",
-      "en": "Salary statement",
-      "np": "तलब विवरण पत्र",
-      "tag": "Textbook",
+      "en": "pay stub / wage statement",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "기본급",
-      "en": "Basic salary",
-      "np": "बेसिक तलब",
-      "tag": "Textbook",
+      "en": "base salary",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수당",
+      "en": "allowance / extra pay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "연장 근로 수당",
-      "en": "Overtime allowance",
-      "np": "थप कामको भत्ता",
-      "tag": "Textbook",
+      "en": "overtime pay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "야간 근로 수당",
-      "en": "Night work allowance",
-      "np": "रात्रि कामको भत्ता",
-      "tag": "Textbook",
+      "en": "night-shift pay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "휴일 근로 수당",
-      "en": "Holiday work allowance",
-      "np": "बिदाको कामको भत्ता",
-      "tag": "Textbook",
+      "en": "holiday work pay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "상여금",
-      "en": "Bonus",
-      "np": "बोनस",
-      "tag": "Textbook",
+      "ko": "주휴수당",
+      "en": "weekly holiday allowance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "상여금/보너스",
+      "en": "bonus",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "식대 / 교통비",
+      "en": "meal / transportation allowance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지급 총액/총액",
+      "en": "gross pay / total amount",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "공제 내역",
-      "en": "Deduction details",
-      "np": "कटौती रकम",
-      "tag": "Textbook",
+      "en": "deduction details",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "소득세",
-      "en": "Income tax",
-      "np": "आयकर",
-      "tag": "Textbook",
+      "ko": "공제하다",
+      "en": "to deduct",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세금",
+      "en": "tax",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소득세/지방소득세",
+      "en": "income tax / local income tax",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보험료",
+      "en": "insurance premium",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "국민연금",
-      "en": "National pension",
-      "np": "राष्ट्रिय पेन्सन बिमा",
-      "tag": "Textbook",
+      "en": "national pension",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "건강보험",
-      "en": "Health insurance",
-      "np": "स्वास्थ्य बिमा",
-      "tag": "Textbook",
+      "en": "health insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "고용보험",
-      "en": "Employment insurance",
-      "np": "रोजगार बिमा",
-      "tag": "Textbook",
+      "en": "employment insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장기요양보험",
+      "en": "long-term care insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "실수령액",
-      "en": "Net pay",
-      "np": "वास्तविक नेट तलब",
-      "tag": "Textbook",
+      "en": "net pay / take-home pay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "휴게시간",
-      "en": "Break time",
-      "np": "आराम गर्ने समय",
-      "tag": "Textbook",
+      "ko": "잔업/연장 근로",
+      "en": "overtime work",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "야근 / 야간 근로",
+      "en": "night work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휴일 근로",
+      "en": "holiday work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "특근",
+      "en": "special duty / weekend work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "퇴직금",
+      "en": "severance pay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임금 체불",
+      "en": "unpaid wages / wage delay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체불되다",
+      "en": "to be overdue / unpaid",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "진정하다",
+      "en": "to file a petition / complaint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지방고용노동청",
+      "en": "regional labor office",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "상담하다",
+      "en": "to consult / get counseling",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조퇴하다",
+      "en": "to leave work early",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "결근하다",
+      "en": "to be absent from work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "무단결근",
+      "en": "unexcused absence",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지각하다",
+      "en": "to be late",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "병가",
+      "en": "sick leave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출근부",
+      "en": "attendance sheet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근무 일수",
+      "en": "number of working days",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "합의하다",
+      "en": "to agree mutually",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "동의하다",
+      "en": "to consent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "서명/도장",
+      "en": "signature / seal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "교부하다",
+      "en": "to hand over / provide a copy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to keep / retain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / verify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "변경하다",
+      "en": "to modify / change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "위반하다",
+      "en": "to violate (the law)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벌금",
+      "en": "fine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호하다",
+      "en": "to protect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "권리",
+      "en": "right",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의무",
+      "en": "duty / obligation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계산하다",
+      "en": "to calculate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "틀리다",
+      "en": "to be wrong / incorrect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "문의하다",
+      "en": "to inquire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "설명하다",
+      "en": "to explain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정확하다",
+      "en": "to be accurate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "명확하다",
+      "en": "to be clear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "존중하다",
+      "en": "to respect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

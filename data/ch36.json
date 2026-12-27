@@ -2,125 +2,566 @@
   "id": 36,
   "ko": "출하 관리",
   "en": "Shipment Management",
-  "np": "सामान पठाउने व्यवस्थापन",
+  "np": "",
   "words": [
     {
       "ko": "출하 관리",
-      "en": "Shipment management",
-      "np": "ढुवानी व्यवस्थापन",
-      "tag": "Textbook",
+      "en": "shipment management",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "포장하다",
-      "en": "To package",
-      "np": "प्याकिङ गर्नु",
-      "tag": "Textbook",
+      "ko": "포장 작업",
+      "en": "packaging work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "적재 작업",
+      "en": "loading work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "싸다/포장하다",
+      "en": "to package / wrap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "담다/넣다",
+      "en": "to put in / pack into",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "분류하다",
-      "en": "To sort",
-      "np": "वर्गीकरण गर्नु",
-      "tag": "Textbook",
+      "en": "to sort / classify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "묶다",
+      "en": "to tie / bind",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "밀봉하다",
-      "en": "To seal",
-      "np": "सिल गर्नु",
-      "tag": "Textbook",
+      "en": "to seal",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "라벨을 붙이다",
-      "en": "To attach a label",
-      "np": "लेबल टाँस्नु",
-      "tag": "Textbook",
+      "en": "to attach a label",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "나르다",
-      "en": "To carry",
-      "np": "सामान सार्नु",
-      "tag": "Textbook",
+      "en": "to carry / haul",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "쌓다",
-      "en": "To stack",
-      "np": "थुपार्नु",
-      "tag": "Textbook",
+      "en": "to stack / pile up",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "포장 기준서",
+      "en": "packaging instructions / standard sheet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "품명",
+      "en": "product name",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "품번",
+      "en": "product / item number",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재질",
+      "en": "material quality / type",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "내부 포장",
+      "en": "inner packaging",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외부 포장",
+      "en": "outer packaging",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "완충재",
-      "en": "Cushioning material",
-      "np": "सुरक्षा गर्ने बाक्लो फोम",
-      "tag": "Textbook",
+      "en": "cushioning material",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "방청지",
-      "en": "Rust-proof paper",
-      "np": "खिया प्रतिरोधी पेपर",
-      "tag": "Textbook",
+      "en": "rust-proof paper",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "파렛트",
-      "en": "Pallet",
-      "np": "काठको प्यालेट",
-      "tag": "Textbook",
+      "ko": "파렛트 (팰릿)",
+      "en": "pallet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "깨지다",
+      "en": "to break / shatter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "녹슬다",
+      "en": "to rust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업체",
+      "en": "company / client firm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지시하다",
+      "en": "to instruct / direct",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "갖다 놓다",
+      "en": "to bring and place",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "꼼꼼하다",
+      "en": "to be meticulous / thorough",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "운송하다",
+      "en": "to ship / transport",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "손상되다",
+      "en": "to get damaged",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "신경을 쓰다",
+      "en": "to pay attention / care about",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "크기",
+      "en": "size",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "크기별로",
+      "en": "by size",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이물질",
+      "en": "foreign substance / debris",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "테이프",
+      "en": "tape",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "포장지",
+      "en": "wrapping paper / packaging material",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "입고하다",
-      "en": "To receive goods",
-      "np": "सामान भित्र्याउनु",
-      "tag": "Textbook",
+      "en": "to receive goods (into warehouse)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "출고하다",
-      "en": "To release goods",
-      "np": "सामान पठाउनु",
-      "tag": "Textbook",
+      "en": "to take out goods (from warehouse)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "검수하다",
-      "en": "To inspect",
-      "np": "निरीक्षण गर्नु",
-      "tag": "Textbook",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "지게차",
-      "en": "Forklift",
-      "np": "फोर्क लिफ्ट",
-      "tag": "Textbook",
-      "pos": "other"
+      "ko": "운반하다",
+      "en": "to transport / convey",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     },
     {
-      "ko": "핸드 파렛트",
-      "en": "Hand pallet",
-      "np": "हाते प्यालेट",
-      "tag": "Textbook",
-      "pos": "other"
+      "ko": "싣다/적재하다",
+      "en": "to load (onto a vehicle)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "내리다",
+      "en": "to unload",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     },
     {
       "ko": "출하하다",
-      "en": "To ship",
-      "np": "ढुवानी गर्नु",
-      "tag": "Textbook",
+      "en": "to ship out",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "납품하다",
-      "en": "To deliver",
-      "np": "डेलिभर गर्नु",
-      "tag": "Textbook",
+      "en": "to deliver (to a client)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지게차",
+      "en": "forklift",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "핸드 파렛트 (핸드 팰릿)",
+      "en": "hand pallet jack",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "핸드 카트",
+      "en": "hand trolley / cart",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대차",
+      "en": "dolly / platform truck",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출하량",
+      "en": "shipment volume",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수량",
+      "en": "quantity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "빠짐없이",
+      "en": "without exception / completely",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수고하다",
+      "en": "to put in effort / work hard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "맞추다",
+      "en": "to adjust / match / meet (time)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "떨어지다",
+      "en": "to fall / drop",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "밧줄",
+      "en": "rope",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "중량",
+      "en": "weight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "적재 중량",
+      "en": "load weight / capacity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to take caution / be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안부 전해 주세요",
+      "en": "pass my regards",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무역 특성",
+      "en": "characteristics of trade",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의존도",
+      "en": "degree of dependence",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "천연자원",
+      "en": "natural resources",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "내수시장",
+      "en": "domestic market",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수출",
+      "en": "export",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수입",
+      "en": "import",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정책",
+      "en": "policy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "규모",
+      "en": "scale / volume",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "돌파하다",
+      "en": "to surpass / break through",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "가공하다",
+      "en": "to process / manufacture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "품목",
+      "en": "item / category",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원유",
+      "en": "crude oil",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "천연가스",
+      "en": "natural gas",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "철강 원자재",
+      "en": "steel raw materials",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "반도체",
+      "en": "semiconductor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "배터리",
+      "en": "battery",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자유무역협정(FTA)",
+      "en": "Free Trade Agreement (FTA)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체결하다",
+      "en": "to sign / conclude (an agreement)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "장벽",
+      "en": "barrier",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "강화하다",
+      "en": "to strengthen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다변화",
+      "en": "diversification",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진출하다",
+      "en": "to advance / expand into",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "교환하다",
+      "en": "to exchange",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     }
   ]

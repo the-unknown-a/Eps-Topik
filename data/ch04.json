@@ -5,200 +5,466 @@
   "np": "क्रिया र वस्तुहरू",
   "words": [
     {
-      "ko": "동작과 사물",
-      "en": "Actions and objects",
-      "np": "कार्य र वस्तुहरू",
-      "tag": "Textbook",
+      "ko": "동작",
+      "en": "action / movement",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "지금",
-      "en": "Now",
-      "np": "अहिले",
-      "tag": "Textbook",
+      "ko": "사물",
+      "en": "object / thing",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "쇼핑하다",
-      "en": "To shop",
-      "np": "सपिङ गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "일상",
+      "en": "everyday life",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "동사/명사",
+      "en": "verb / noun",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "일하다",
-      "en": "To work",
-      "np": "काम गर्नु",
-      "tag": "Textbook",
+      "en": "to work",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "공부하다",
-      "en": "To study",
-      "np": "अध्ययन गर्नु",
-      "tag": "Textbook",
+      "en": "to study",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "운동하다",
-      "en": "To exercise",
-      "np": "व्यायाम गर्नु",
-      "tag": "Textbook",
+      "en": "to exercise",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "전화하다",
-      "en": "To call",
-      "np": "फोन गर्नु",
-      "tag": "Textbook",
+      "en": "to call / phone",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "요리하다",
-      "en": "To cook",
-      "np": "खाना बनाउनु",
-      "tag": "Textbook",
+      "en": "to cook",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "쇼핑하다",
+      "en": "to shop",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "쉬다",
-      "en": "To rest",
-      "np": "आराम गर्नु",
-      "tag": "Textbook",
+      "en": "to rest / take a break",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "자다",
-      "en": "To sleep",
-      "np": "सुत्नु",
-      "tag": "Textbook",
+      "en": "to sleep",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "가다",
-      "en": "To go",
-      "np": "जानु",
-      "tag": "Textbook",
+      "ko": "가다/오다",
+      "en": "to go / to come",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "오다",
-      "en": "To come",
-      "np": "आउनु",
-      "tag": "Textbook",
+      "ko": "하다",
+      "en": "to do",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "휴게실",
+      "en": "lounge / break room",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공원",
+      "en": "park",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "밥",
-      "en": "Rice",
-      "np": "भात",
-      "tag": "Textbook",
+      "en": "cooked rice / meal",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "빵",
-      "en": "Bread",
-      "np": "पाउरोटी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "물",
-      "en": "Water",
-      "np": "पानी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "주스",
-      "en": "Juice",
-      "np": "जुस",
-      "tag": "Textbook",
+      "en": "bread",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "사과",
-      "en": "Apple",
-      "np": "स्याउ",
-      "tag": "Textbook",
+      "en": "apple",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "과자",
-      "en": "Cookie / Snack",
-      "np": "कुकीज",
-      "tag": "Textbook",
+      "en": "snack / cookie",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "먹다",
+      "en": "to eat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "물",
+      "en": "water",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주스",
+      "en": "juice",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "우유",
-      "en": "Milk",
-      "np": "दूध",
-      "tag": "Textbook",
+      "en": "milk",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "커피",
+      "en": "coffee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "마시다",
+      "en": "to drink",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     },
     {
       "ko": "영화",
-      "en": "Movie",
-      "np": "चलचित्र",
-      "tag": "Textbook",
+      "en": "movie",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "보다",
+      "en": "to watch / see",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "책",
-      "en": "Book",
-      "np": "पुस्तक",
-      "tag": "Textbook",
+      "en": "book",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "신문",
-      "en": "Newspaper",
-      "np": "पत्रिका",
-      "tag": "Textbook",
+      "en": "newspaper",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "읽다",
+      "en": "to read",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지금",
+      "en": "now",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오늘",
-      "en": "Today",
-      "np": "आज",
-      "tag": "Textbook",
+      "en": "today",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "목적어",
+      "en": "object (grammar)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "탈락하다",
+      "en": "to drop / be omitted",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "축약되다",
+      "en": "to be contracted / shortened",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어서 오세요",
+      "en": "Welcome",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "찾다",
+      "en": "to look for / find",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "병",
+      "en": "bottle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "마루",
+      "en": "wooden floor (Korean house)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "바닥",
+      "en": "floor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "앉다",
+      "en": "to sit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "휴식을 취하다",
-      "en": "To take a rest",
-      "np": "विश्राम लिनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "소통하다",
-      "en": "To communicate",
-      "np": "कुराकानी गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "생활하다",
-      "en": "To live",
-      "np": "जीवनयापन गर्नु",
-      "tag": "Textbook",
+      "en": "to take a rest",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "좌식 문화",
-      "en": "Floor-sitting culture",
-      "np": "भुइँमा बस्ने संस्कृति",
-      "tag": "Textbook",
+      "en": "floor-sitting culture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소통하다",
+      "en": "to communicate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "유대감",
+      "en": "sense of bonding",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "형성하다",
+      "en": "to form / build",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "신발을 벗다",
+      "en": "to take off shoes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "생활하다",
+      "en": "to live / lead a life",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "현대",
+      "en": "modern times",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지속되다",
+      "en": "to continue / persist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "전통",
+      "en": "tradition",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "난방",
+      "en": "heating",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "온돌",
+      "en": "ondol (Korean floor heating)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영향",
+      "en": "influence / effect",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "따뜻하다",
+      "en": "to be warm",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "파이프",
+      "en": "pipe",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "깔다",
+      "en": "to lay / install (on floor)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "뜨거운 물",
+      "en": "hot water",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "순환시키다",
-      "en": "To circulate",
-      "np": "सर्कुलेट गर्नु",
-      "tag": "Textbook",
+      "en": "to circulate",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "익숙하다",
+      "en": "to be familiar / used to",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "의미",
+      "en": "meaning",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의지",
+      "en": "will / determination",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "희망",
+      "en": "hope",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "흰색",
+      "en": "white color",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "띄어쓰기",
+      "en": "word spacing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     }
   ]
 }

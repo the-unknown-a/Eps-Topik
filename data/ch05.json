@@ -5,178 +5,388 @@
   "np": "मिति र बार",
   "words": [
     {
-      "ko": "날짜와 요일",
-      "en": "Dates and days of the week",
-      "np": "मिति र बार",
-      "tag": "Textbook",
+      "ko": "날짜",
+      "en": "date",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "양력",
-      "en": "Solar calendar",
-      "np": "सौर्य पात्रो",
-      "tag": "Textbook",
+      "ko": "요일",
+      "en": "day of the week",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "음력",
-      "en": "Lunar calendar",
-      "np": "चन्द्र पात्रो",
-      "tag": "Textbook",
+      "ko": "월요일",
+      "en": "Monday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화요일",
+      "en": "Tuesday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수요일",
+      "en": "Wednesday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "목요일",
+      "en": "Thursday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "금요일",
+      "en": "Friday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "토요일",
+      "en": "Saturday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일요일",
+      "en": "Sunday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "매일",
+      "en": "every day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어제",
+      "en": "yesterday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "내일",
+      "en": "tomorrow",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "평일",
+      "en": "weekday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주말",
+      "en": "weekend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "무슨",
+      "en": "what/which (kind of)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지난달",
-      "en": "Last month",
-      "np": "गत महिना",
-      "tag": "Textbook",
+      "en": "last month",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "이번 달",
-      "en": "This month",
-      "np": "यो महिना",
-      "tag": "Textbook",
+      "en": "this month",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "다음 달",
-      "en": "Next month",
-      "np": "अर्को महिना",
-      "tag": "Textbook",
+      "en": "next month",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지난주",
-      "en": "Last week",
-      "np": "गत हप्ता",
-      "tag": "Textbook",
+      "en": "last week",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "이번 주",
-      "en": "This week",
-      "np": "यो हप्ता",
-      "tag": "Textbook",
+      "en": "this week",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "다음 주",
-      "en": "Next week",
-      "np": "अर्को हप्ता",
-      "tag": "Textbook",
+      "en": "next week",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "작년",
-      "en": "Last year",
-      "np": "गत वर्ष",
-      "tag": "Textbook",
+      "en": "last year",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "올해",
-      "en": "This year",
-      "np": "यो वर्ष",
-      "tag": "Textbook",
+      "en": "this year",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "내년",
-      "en": "Next year",
-      "np": "अर्को वर्ष",
-      "tag": "Textbook",
+      "en": "next year",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "언제",
-      "en": "When",
-      "np": "कहिले",
-      "tag": "Textbook",
+      "en": "when",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "몇 월 며칠",
+      "en": "what month and day",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "생일",
-      "en": "Birthday",
-      "np": "जन्मदिन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "케이크",
-      "en": "Cake",
-      "np": "केक",
-      "tag": "Textbook",
+      "en": "birthday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "미역국",
-      "en": "Seaweed soup",
-      "np": "समुद्री सागको सुप",
-      "tag": "Textbook",
+      "en": "seaweed soup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "양력",
+      "en": "solar calendar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음력",
+      "en": "lunar calendar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "표시하다",
+      "en": "to mark / display / indicate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기준",
+      "en": "standard / basis",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "일정",
-      "en": "Schedule",
-      "np": "कार्यतालिका",
-      "tag": "Textbook",
+      "en": "schedule",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국경일",
+      "en": "national holiday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "광복절",
-      "en": "Liberation Day",
-      "np": "राष्ट्रिय स्वतन्त्रता दिवस",
-      "tag": "Textbook",
+      "en": "National Liberation Day",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "한글날",
       "en": "Hangeul Day",
-      "np": "कोरियन लिपि दिवस",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "국경일",
-      "en": "National holiday",
-      "np": "राष्ट्रिय बिदा",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "법정 공휴일",
-      "en": "Statutory public holiday",
-      "np": "कानुनी सार्वजनिक बिदा",
-      "tag": "Textbook",
+      "en": "legal public holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "명절",
+      "en": "traditional holiday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "설날",
-      "en": "Lunar New Year",
-      "np": "नयाँ वर्ष",
-      "tag": "Textbook",
+      "en": "Lunar New Year (Seollal)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "추석",
-      "en": "Chuseok",
-      "np": "छुसक",
-      "tag": "Textbook",
+      "en": "Korean Thanksgiving (Chuseok)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "새해 첫날",
+      "en": "first day of the New Year",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "종교",
+      "en": "religion",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "존중되다",
+      "en": "to be respected",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "탄생일",
+      "en": "date of birth (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기념하다",
+      "en": "to commemorate / celebrate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "대체 휴일",
+      "en": "substitute holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "백화점",
+      "en": "department store",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고객님",
+      "en": "customer (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "축하하다",
-      "en": "To congratulate",
-      "np": "बधाई दिनु",
-      "tag": "Textbook",
+      "en": "to congratulate",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "평일",
-      "en": "Weekday",
-      "np": "काम गर्ने दिन",
-      "tag": "Textbook",
+      "ko": "문자",
+      "en": "text message",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "해프닝",
+      "en": "happening / amusing incident",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일어나다",
+      "en": "to happen / occur",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주의",
+      "en": "caution / attention",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "강의",
+      "en": "lecture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예의",
+      "en": "manners / courtesy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

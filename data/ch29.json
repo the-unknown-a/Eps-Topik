@@ -5,115 +5,451 @@
   "np": "कोरियाको शिष्टाचार",
   "words": [
     {
-      "ko": "한국의 예절",
-      "en": "Korean etiquette",
-      "np": "कोरियाको शिष्टाचार",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
       "ko": "공공장소",
-      "en": "Public places",
-      "np": "सार्वजनिक ठाउँ",
-      "tag": "Textbook",
+      "en": "public place",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "떠들다",
-      "en": "To make noise",
-      "np": "हल्ला गर्नु",
-      "tag": "Textbook",
+      "en": "to make noise / chatter loudly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "뛰어다니다",
+      "en": "to run around",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "새치기하다",
-      "en": "To cut in line",
-      "np": "लाइन मिच्नु",
-      "tag": "Textbook",
+      "en": "to cut in line",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "침을 뱉다",
-      "en": "To spit",
-      "np": "थुक्नु",
-      "tag": "Textbook",
+      "en": "to spit",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "담배를 피우다",
-      "en": "To smoke",
-      "np": "चुरोट पिउनु",
-      "tag": "Textbook",
+      "en": "to smoke a cigarette",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "담배꽁초를 버리다",
+      "en": "to toss away cigarette butts",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "무단 횡단을 하다",
-      "en": "To jaywalk",
-      "np": "जथाभावी बाटो काट्नु",
-      "tag": "Textbook",
+      "en": "to jaywalk",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "신호를 위반하다",
-      "en": "To violate traffic signals",
-      "np": "ट्राफिक सङ्केत उल्लङ्घन गर्नु",
-      "tag": "Textbook",
+      "en": "to violate traffic signals",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "주차하다",
+      "en": "to park",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주차 금지 구역",
+      "en": "no-parking zone",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음식물을 반입하다",
+      "en": "to bring in food or drinks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "전시품을 만지다",
+      "en": "to touch exhibits",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "도서관",
+      "en": "library",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "박물관",
+      "en": "museum",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "미술관",
+      "en": "art gallery",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "길",
+      "en": "street / road",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "흡연 구역",
-      "en": "Smoking area",
-      "np": "धूम्रपान क्षेत्र",
-      "tag": "Textbook",
+      "en": "smoking area",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "금연 구역",
-      "en": "No-smoking zone",
-      "np": "धूम्रपान निषेधित क्षेत्र",
-      "tag": "Textbook",
+      "en": "non-smoking area",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "과태료 부과",
+      "en": "imposition of a fine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잠깐",
+      "en": "for a moment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "먼저",
+      "en": "first",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예의에 어긋난 행동",
+      "en": "disrespectful action",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손을 흔들다",
+      "en": "to wave one's hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "반말을 하다",
-      "en": "To speak informally",
-      "np": "ठाडो भाषा बोल्नु",
-      "tag": "Textbook",
+      "en": "to speak in non-honorific language",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "다리를 꼬고 앉다",
-      "en": "To sit with legs crossed",
-      "np": "उपरखुट्टी लगाएर बस्नु",
-      "tag": "Textbook",
+      "en": "to sit cross-legged",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "이름을 부르다",
+      "en": "to call by name",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "한 손으로 물건을 주다",
-      "en": "To give with one hand",
-      "np": "एक हातले सामान दिनु",
-      "tag": "Textbook",
+      "en": "to give things with one hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "소리를 내다",
+      "en": "to make noise",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "밥그릇을 들고 먹다",
+      "en": "to hold the rice bowl while eating",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "코를 풀다",
-      "en": "To blow one's nose",
-      "np": "सिँगान फाल्नु",
-      "tag": "Textbook",
+      "en": "to blow one's nose",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "수저를 같이 들다",
+      "en": "to hold spoon and chopsticks together",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어른보다 먼저 식사하다",
+      "en": "to start eating before elders",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "인사하다",
+      "en": "to greet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "또",
+      "en": "also / again",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "실수",
+      "en": "mistake",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지키다",
+      "en": "to follow (rules/etiquette)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "자리",
+      "en": "seat / place",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그동안 잘 지내셨어요?",
+      "en": "How have you been?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "피해를 주다",
-      "en": "To cause harm / bother",
-      "np": "बाधा पुर्याउनु",
-      "tag": "Textbook",
+      "en": "to cause harm / inconvenience",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "조화롭게",
+      "en": "harmoniously",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "교통 약자",
-      "en": "Mobility-impaired / vulnerable",
-      "np": "यातायात असहजकर्ता",
-      "tag": "Textbook",
+      "en": "mobility-impaired / vulnerable passengers",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다리를 벌리고 앉다",
+      "en": "to sit with legs spread out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "공동 주택",
+      "en": "shared / multi-unit residence",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이웃",
+      "en": "neighbor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공공시설",
+      "en": "public facility",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "차례를 지키다",
+      "en": "to wait one's turn",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "줄을 서다",
+      "en": "to stand in line",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "임산부",
+      "en": "pregnant woman",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지정된 자리",
+      "en": "designated seat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "노약자석",
+      "en": "priority seating",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "크게 틀어 놓다",
+      "en": "to turn up loudly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피해를 주지 않다",
+      "en": "not to cause inconvenience",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예의 없다",
+      "en": "to be impolite / rude",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "배려하는 자세",
+      "en": "considerate attitude",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어르신",
+      "en": "senior / elderly person (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신경 쓰다",
+      "en": "to pay attention / be mindful",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "이른 아침/늦은 밤",
+      "en": "early morning / late night",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "큰소리로 떠들다",
+      "en": "to chat loudly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "실수하다",
+      "en": "to make a mistake",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "무단 횡단",
+      "en": "jaywalking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전시품",
+      "en": "exhibit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반입 금지",
+      "en": "no bringing in",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "금연 표시",
+      "en": "no-smoking sign",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

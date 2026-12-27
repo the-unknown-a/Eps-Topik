@@ -2,91 +2,567 @@
   "id": 53,
   "ko": "산업 안전 및 보건 표지",
   "en": "Industrial Safety and Health Signs",
-  "np": "औद्योगिक सुरक्षा चिन्ह",
+  "np": "",
   "words": [
     {
+      "ko": "산업 안전",
+      "en": "industrial safety",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보건 표지",
+      "en": "health sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전 표지",
+      "en": "safety sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "경고 표지",
-      "en": "Warning signs",
-      "np": "चेतावनी सङ्केतहरू",
-      "tag": "Textbook",
+      "en": "warning sign",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "금지 표지",
-      "en": "Prohibition signs",
-      "np": "निषेधित सङ्केतहरू",
-      "tag": "Textbook",
+      "en": "prohibition sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지시 표지",
+      "en": "directive / mandatory sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안내 표지",
+      "en": "information / guidance sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인화성 물질 경고",
+      "en": "flammable substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "산화성 물질 경고",
+      "en": "oxidizing substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "폭발성 물질 경고",
+      "en": "explosive substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "급성 독성 물질 경고",
+      "en": "acute toxic substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부식성 물질 경고",
+      "en": "corrosive substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방사성 물질 경고",
+      "en": "radioactive substance warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고압 전기 경고",
+      "en": "high voltage warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "매달린 물체 경고",
+      "en": "suspended load warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "낙하물 경고",
+      "en": "falling object warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고온 경고",
+      "en": "high temperature warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "저온 경고",
+      "en": "low temperature warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "몸 균형 상실 경고",
+      "en": "slip / trip warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위험 장소 경고",
+      "en": "danger area warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "레이저 광선 경고",
+      "en": "laser beam warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "발암성 물질 경고",
+      "en": "carcinogen warning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출입 금지",
+      "en": "no entry / do not enter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보행 금지",
+      "en": "no walking / no pedestrians",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "차량 통행 금지",
+      "en": "no vehicles",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사용 금지",
+      "en": "do not use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "탑승 금지",
+      "en": "no riding / boarding",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "금연",
-      "en": "No smoking",
-      "np": "धूम्रपान निषेध",
-      "tag": "Textbook",
+      "en": "no smoking",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "착화 금지",
-      "en": "No ignition",
-      "np": "आगो निषेध",
-      "tag": "Textbook",
+      "ko": "화기 금지",
+      "en": "no open flame / no fire",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "통행 금지",
-      "en": "No traffic / entry",
-      "np": "आवागमन निषेध",
-      "tag": "Textbook",
+      "ko": "물체 이동 금지",
+      "en": "do not move objects",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "접근 금지",
-      "en": "No access",
-      "np": "नजिक जान निषेध",
-      "tag": "Textbook",
+      "ko": "접촉 금지",
+      "en": "do not touch",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "추락",
-      "en": "Falling from height",
-      "np": "अग्लो ठाउँबाट खस्नु",
-      "tag": "Textbook",
+      "ko": "기대지 마시오",
+      "en": "do not lean",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "감전되다",
-      "en": "To be electrocuted",
-      "np": "करेन्ट लाग्नु",
-      "tag": "Textbook",
+      "ko": "작동 금지",
+      "en": "do not operate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전원 차단 금지",
+      "en": "do not cut off power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "식음 금지",
+      "en": "no eating or drinking",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "뛰지 마시오",
+      "en": "do not run",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불꽃",
+      "en": "spark / flame",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "폭발",
+      "en": "explosion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "독성",
+      "en": "toxicity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부식",
+      "en": "corrosion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감전",
+      "en": "electric shock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "미끄럽다",
+      "en": "to be slippery",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "넘어지다",
+      "en": "to fall down / trip",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "미끄러운 표면",
-      "en": "Slippery surface",
-      "np": "चिप्लो सतह",
-      "tag": "Textbook",
+      "ko": "부딪히다/충돌하다",
+      "en": "to bump into / collide",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "맞다",
+      "en": "to be struck / hit by",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "화상을 입다",
+      "en": "to get burned",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "동상에 걸리다",
+      "en": "to get frostbite",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "만지다",
+      "en": "to touch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다가가다/접근하다",
+      "en": "to approach",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "올라가다",
+      "en": "to climb up / get on",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "켜다 / 끄다",
+      "en": "to turn on / off",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부착하다",
+      "en": "to attach / post (a sign)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / confirm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "준수하다/지키다",
+      "en": "to comply with / follow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "위반하다",
+      "en": "to violate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "노란색/검은색",
+      "en": "yellow / black",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "독성 물질",
-      "en": "Toxic substances",
-      "np": "विषाक्त पदार्थ",
-      "tag": "Textbook",
+      "ko": "빨간색/흰색",
+      "en": "red / white",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "인화 물질",
-      "en": "Inflammable substance",
-      "np": "ज्वलनशील पदार्थ",
-      "tag": "Textbook",
+      "ko": "파란색 / 녹색",
+      "en": "blue / green",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "낙하물",
-      "en": "Falling objects",
-      "np": "खस्ने वस्तु",
-      "tag": "Textbook",
+      "ko": "삼각형",
+      "en": "triangle",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "원형",
+      "en": "circle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사각형",
+      "en": "rectangle / square",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "그림",
+      "en": "pictogram / picture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의미 / 뜻",
+      "en": "meaning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위험 요소",
+      "en": "hazard factor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사고 예방",
+      "en": "accident prevention",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전 수칙",
+      "en": "safety rules",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작업 구역",
+      "en": "work zone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관계자 외",
+      "en": "unauthorized personnel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휘발유/시너",
+      "en": "gasoline / paint thinner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불을 붙이다",
+      "en": "to ignite / light a fire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "경고하다",
+      "en": "to warn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "금지하다",
+      "en": "to prohibit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관소",
+      "en": "storage area",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위험물",
+      "en": "hazardous material",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전기실",
+      "en": "electrical room",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기계실",
+      "en": "machine room",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통로",
+      "en": "passageway / aisle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비워 두다",
+      "en": "to keep clear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안내하다",
+      "en": "to guide / direct",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

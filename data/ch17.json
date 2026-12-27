@@ -6,157 +6,521 @@
   "words": [
     {
       "ko": "휴가",
-      "en": "Vacation",
-      "np": "बिदा",
-      "tag": "Textbook",
+      "en": "vacation / leave",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "여행지",
-      "en": "Travel destination",
-      "np": "भ्रमणस्थल",
-      "tag": "Textbook",
+      "ko": "여행",
+      "en": "travel / trip",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "문화유산",
-      "en": "Cultural heritage",
-      "np": "सांस्कृतिक सम्पदा",
-      "tag": "Textbook",
+      "ko": "여행사",
+      "en": "travel agency",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "여행을 계획하다",
-      "en": "To plan a trip",
-      "np": "भ्रमणको योजना बनाउनु",
-      "tag": "Textbook",
+      "en": "to plan a trip",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "표를 사다",
-      "en": "To buy a ticket",
-      "np": "टिकट किन्नु",
-      "tag": "Textbook",
+      "en": "to buy tickets",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "숙소를 예약하다",
-      "en": "To book accommodation",
-      "np": "लज बुकिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to book accommodation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "짐을 싸다",
-      "en": "To pack bags",
-      "np": "सामान प्याकिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to pack luggage",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "짐을 풀다",
+      "en": "to unpack luggage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "출발하다",
-      "en": "To depart",
-      "np": "प्रस्थान गर्नु",
-      "tag": "Textbook",
+      "en": "to depart",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "도착하다",
-      "en": "To arrive",
-      "np": "पुग्नु",
-      "tag": "Textbook",
+      "en": "to arrive",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "짐을 풀다",
-      "en": "To unpack",
-      "np": "सामान खोल्नु",
-      "tag": "Textbook",
+      "ko": "묵다",
+      "en": "to stay (at lodging)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "호텔",
+      "en": "hotel",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "콘도",
-      "en": "Condominium resort",
-      "np": "ठूलो होटल",
-      "tag": "Textbook",
+      "en": "membership resort / condo",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "민박",
-      "en": "Homestay",
-      "np": "होमस्टे",
-      "tag": "Textbook",
+      "en": "B&B / private lodging",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "펜션",
-      "en": "Pension / resort",
-      "np": "रिसोर्ट",
-      "tag": "Textbook",
+      "en": "pension / cottage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "유스 호스텔",
+      "en": "youth hostel",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이번",
+      "en": "this time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다음",
+      "en": "next",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그래요?",
+      "en": "really?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여행지",
+      "en": "travel destination",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "산",
-      "en": "Mountain",
-      "np": "पहाड",
-      "tag": "Textbook",
+      "en": "mountain",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "호수",
-      "en": "Lake",
-      "np": "ताल",
-      "tag": "Textbook",
+      "en": "lake",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "강",
-      "en": "River",
-      "np": "नदी",
-      "tag": "Textbook",
+      "en": "river",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "바다",
-      "en": "Sea",
-      "np": "समुद्र",
-      "tag": "Textbook",
+      "en": "sea / ocean",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "섬",
-      "en": "Island",
-      "np": "टापु",
-      "tag": "Textbook",
+      "en": "island",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "온천",
-      "en": "Hot spring",
-      "np": "तातोपानी",
-      "tag": "Textbook",
+      "en": "hot spring",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "유적지",
-      "en": "Historic site",
-      "np": "ऐतिहासिक क्षेत्र",
-      "tag": "Textbook",
+      "en": "historic site",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "민속촌",
+      "en": "folk village",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "놀이공원",
+      "en": "amusement park",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "해수욕장",
-      "en": "Beach",
-      "np": "सामुद्रिक बगर",
-      "tag": "Textbook",
+      "en": "beach",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "경복궁",
-      "en": "Gyeongbokgung Palace",
-      "np": "ख्यङ्बोक दरबार",
-      "tag": "Textbook",
+      "ko": "아름답다",
+      "en": "to be beautiful",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "유명하다",
+      "en": "to be famous",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "관람하다",
+      "en": "to watch / view",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "경치가 좋다",
+      "en": "to be scenic",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "구경하다",
+      "en": "to sightsee / look around",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "아주",
+      "en": "very",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "등산",
+      "en": "hiking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "꼭",
+      "en": "definitely / surely",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연등축제",
+      "en": "Lotus Lantern Festival",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이따가 전화 드릴게요",
+      "en": "I will call you later",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "문화유산",
+      "en": "cultural heritage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "역사",
+      "en": "history",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "풍부하다",
+      "en": "to be rich / abundant",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "수도",
+      "en": "capital city",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "궁궐",
+      "en": "royal palace",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보존되다",
+      "en": "to be preserved",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "건축 양식",
+      "en": "architectural style",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정원",
+      "en": "garden",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어우러지다",
+      "en": "to harmonize / blend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "상징하다",
+      "en": "to symbolize",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "전설",
+      "en": "legend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "불상",
+      "en": "Buddha statue",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예술적 감각",
+      "en": "artistic sense",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전통 가옥",
+      "en": "traditional house",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교육 기관",
+      "en": "educational institution",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "양보하다",
+      "en": "to yield / give up one's seat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "처방하다",
+      "en": "to prescribe",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "박물관",
+      "en": "museum",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "증상",
+      "en": "symptom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여름휴가",
+      "en": "summer vacation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여행지",
+      "en": "travel destination",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "관광객",
+      "en": "tourist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기념품",
+      "en": "souvenir",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여권/비자",
+      "en": "passport / visa",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "환전하다",
+      "en": "to exchange currency",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "항공권",
+      "en": "plane ticket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일정",
+      "en": "itinerary / schedule",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "체크인/체크아웃",
+      "en": "check-in / check-out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "유교 문화",
+      "en": "Confucian culture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "불교문화",
+      "en": "Buddhist culture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "석탑",
+      "en": "stone pagoda",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "미적 감각",
+      "en": "aesthetic sense",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "방문하다",
+      "en": "to visit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "뛰어나다",
+      "en": "to be outstanding / excellent",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     }
   ]
 }

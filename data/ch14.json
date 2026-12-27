@@ -6,170 +6,471 @@
   "words": [
     {
       "ko": "길 찾기",
-      "en": "Getting directions",
-      "np": "बाटो खोजाइ",
-      "tag": "Textbook",
+      "en": "getting / finding directions",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "사거리",
-      "en": "Intersection",
-      "np": "चौबाटो",
-      "tag": "Textbook",
+      "ko": "위치",
+      "en": "location",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "도로명 주소",
-      "en": "Street name address",
-      "np": "बाटोको ठेगाना",
-      "tag": "Textbook",
+      "ko": "방향",
+      "en": "direction",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "위",
-      "en": "Up / above",
-      "np": "माथि",
-      "tag": "Textbook",
+      "en": "on / above",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "아래/밑",
-      "en": "Down / bottom",
-      "np": "तल",
-      "tag": "Textbook",
+      "en": "under / beneath",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "앞",
-      "en": "Front",
-      "np": "अगाडि",
-      "tag": "Textbook",
+      "en": "in front of",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "뒤",
-      "en": "Back",
-      "np": "पछाडि",
-      "tag": "Textbook",
+      "en": "behind",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "안",
-      "en": "Inside",
-      "np": "भित्र",
-      "tag": "Textbook",
+      "en": "inside",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "밖",
-      "en": "Outside",
-      "np": "बाहिर",
-      "tag": "Textbook",
+      "en": "outside",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "옆",
-      "en": "Side",
-      "np": "छेउ",
-      "tag": "Textbook",
+      "en": "next to / beside",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "사이",
-      "en": "Between",
-      "np": "बिचमा",
-      "tag": "Textbook",
+      "en": "between",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "왼쪽",
-      "en": "Left",
-      "np": "बायाँ",
-      "tag": "Textbook",
+      "en": "left hand side",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오른쪽",
-      "en": "Right",
-      "np": "दायाँ",
-      "tag": "Textbook",
+      "en": "right hand side",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "건너편/맞은편",
-      "en": "Across / opposite",
-      "np": "पारिपट्टि",
-      "tag": "Textbook",
+      "ko": "건너편 / 맞은편",
+      "en": "across from / opposite",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "올라가다",
-      "en": "To go up",
-      "np": "माथि जानु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "이쪽",
+      "en": "this way",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저쪽",
+      "en": "that way (far)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그쪽",
+      "en": "over there",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어느 쪽",
+      "en": "which way",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "층",
+      "en": "floor / story",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건물",
+      "en": "building",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "내려가다",
-      "en": "To go down",
-      "np": "तल जानु",
-      "tag": "Textbook",
+      "en": "to go down",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "내려오다",
+      "en": "to come down",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "올라가다",
+      "en": "to go up",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "올라오다",
+      "en": "to come up",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "들어가다",
-      "en": "To go in",
-      "np": "भित्र जानु",
-      "tag": "Textbook",
+      "en": "to go in / enter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "들어오다",
+      "en": "to come in",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "나가다",
-      "en": "To go out",
-      "np": "बाहिर निस्कनु",
-      "tag": "Textbook",
+      "en": "to go out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "나오다",
+      "en": "to come out",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "건너가다",
-      "en": "To cross over",
-      "np": "पार गर्नु",
-      "tag": "Textbook",
+      "en": "to cross (the street)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "횡단보도",
-      "en": "Crosswalk",
-      "np": "जेब्रा क्रसिङ",
-      "tag": "Textbook",
+      "en": "crosswalk",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "육교",
-      "en": "Overpass",
-      "np": "आकाशे पुल",
-      "tag": "Textbook",
+      "en": "overpass / pedestrian bridge",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "옥상",
-      "en": "Rooftop",
-      "np": "छत",
-      "tag": "Textbook",
+      "en": "rooftop",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지하",
-      "en": "Underground",
-      "np": "अन्डरग्राउन्ड",
-      "tag": "Textbook",
+      "en": "underground / basement",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "신분증",
-      "en": "ID card",
-      "np": "परिचय पत्र",
-      "tag": "Textbook",
+      "ko": "근처",
+      "en": "nearby / vicinity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사거리",
+      "en": "intersection",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "마트",
+      "en": "mart / supermarket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "계단",
+      "en": "stairs",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "말씀 좀 여쭙겠습니다",
+      "en": "Excuse me, may I ask you something?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "도로명 주소",
+      "en": "street name address",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "표기하다",
+      "en": "to write / indicate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "단위",
+      "en": "unit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구성되다",
+      "en": "to be composed of",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "하위 행정구역",
+      "en": "sub-administrative district",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구분되다",
+      "en": "to be classified / divided",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "차로",
+      "en": "lane (road)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건물 번호",
+      "en": "building number",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "홀수/짝수",
+      "en": "odd number / even number",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "파악하다",
+      "en": "to grasp / figure out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주차장",
+      "en": "parking lot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자주",
+      "en": "often",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "짜다",
+      "en": "to be salty",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "치마",
+      "en": "skirt",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "똑바로 가다",
+      "en": "to go straight",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "우회전하다",
+      "en": "to turn right",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "좌회전하다",
+      "en": "to turn left",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "골목길",
+      "en": "alleyway",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "삼거리/오거리",
+      "en": "3-way / 5-way intersection",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신호등",
+      "en": "traffic light",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지하도",
+      "en": "underpass",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "출구/입구",
+      "en": "exit / entrance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "직진하다",
+      "en": "to go straight ahead",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "길을 잃다",
+      "en": "to get lost",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "길을 묻다",
+      "en": "to ask for directions",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "지도 앱",
+      "en": "map app",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "표지판",
+      "en": "signpost / road sign",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "행정구역",
+      "en": "administrative district",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "특별자치시",
+      "en": "special self-governing city",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

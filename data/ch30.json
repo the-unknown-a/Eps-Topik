@@ -5,108 +5,458 @@
   "np": "कोरियाको लोकप्रिय संस्कृति",
   "words": [
     {
-      "ko": "한국의 대중문화",
-      "en": "Korean popular culture",
-      "np": "कोरियाको लोकप्रिय संस्कृति",
-      "tag": "Textbook",
+      "ko": "대중문화",
+      "en": "popular culture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경기 관람",
+      "en": "watching a sports match",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "경기장",
-      "en": "Stadium",
-      "np": "रङ्गशाला",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "인기가 많다",
-      "en": "Popular",
-      "np": "लोकप्रिय हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "한류 문화",
-      "en": "Korean Wave (Hallyu)",
-      "np": "हाल्यु संस्कृति",
-      "tag": "Textbook",
+      "en": "stadium",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "관람하다",
-      "en": "To watch / view",
-      "np": "अवलोकन गर्नु",
-      "tag": "Textbook",
+      "en": "to watch / view",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "관중",
+      "en": "spectator",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "관중석",
-      "en": "Grandstand",
-      "np": "दर्शक सिट",
-      "tag": "Textbook",
+      "en": "spectator seat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "프로 팀",
+      "en": "professional team",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "응원단",
+      "en": "cheering squad",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "응원가",
+      "en": "cheering chant / song",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "응원하다",
-      "en": "To cheer",
-      "np": "चियरिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to cheer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "유니폼",
+      "en": "uniform",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "팬 클럽",
+      "en": "fan club",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "입장권",
-      "en": "Ticket",
-      "np": "प्रवेश टिकट",
-      "tag": "Textbook",
+      "en": "entry ticket",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "예매하다",
-      "en": "To reserve / book ahead",
-      "np": "बुकिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to reserve / book tickets",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "인기",
+      "en": "popularity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "한류",
+      "en": "Hallyu (the Korean Wave)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-팝",
+      "en": "K-pop",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-댄스",
+      "en": "K-dance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-드라마",
+      "en": "K-drama",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-푸드",
+      "en": "K-food",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-뷰티",
+      "en": "K-beauty",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-웹툰",
+      "en": "K-webtoon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "K-예능",
+      "en": "K-variety show",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "가수",
-      "en": "Singer",
-      "np": "गायक-गायिका",
-      "tag": "Textbook",
+      "en": "singer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아이돌",
+      "en": "K-pop idol",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "배우",
-      "en": "Actor",
-      "np": "कलाकार",
-      "tag": "Textbook",
+      "en": "actor / actress",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "따라 부르다",
-      "en": "To sing along",
-      "np": "सँगै गाउनु",
-      "tag": "Textbook",
+      "ko": "인기를 끌다",
+      "en": "to gain popularity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영향을 주다",
+      "en": "to influence",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "따라 추다",
-      "en": "To dance along",
-      "np": "सँगै नाच्नु",
-      "tag": "Textbook",
+      "en": "to dance along",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "따라 부르다",
+      "en": "to sing along",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "가사",
+      "en": "lyrics",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "단체",
+      "en": "group",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다음에 뵙겠습니다",
+      "en": "See you next time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "콘텐츠",
-      "en": "Content",
-      "np": "सामग्री",
-      "tag": "Textbook",
+      "en": "content",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소비되다",
+      "en": "to be consumed",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "다양성",
+      "en": "diversity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "매력",
+      "en": "charm / appeal",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "장르",
+      "en": "genre",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안무",
+      "en": "choreography",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화려한 무대",
+      "en": "dazzling stage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "흥미진진하다",
+      "en": "to be exciting / intriguing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "실감 나는 연기",
+      "en": "realistic acting",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "작품",
+      "en": "work (of art / drama / film)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "트렌드",
-      "en": "Trend",
-      "np": "ट्रेन्ड",
-      "tag": "Textbook",
+      "en": "trend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스킨케어 제품",
+      "en": "skincare product",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "속상하다",
+      "en": "to be upset",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "공연/콘서트",
+      "en": "performance / concert",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "프로 스포츠",
+      "en": "professional sports",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "프로 야구",
+      "en": "professional baseball",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아이돌 그룹",
+      "en": "idol group",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대표적인 작품",
+      "en": "representative work",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화장품",
+      "en": "cosmetics",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "메이크업",
+      "en": "makeup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "패션 스타일",
+      "en": "fashion style",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "해외",
+      "en": "overseas / abroad",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중심",
+      "en": "center / core",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세계적인",
+      "en": "worldwide / global",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이끌다",
+      "en": "to lead",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "구매하다",
+      "en": "to purchase",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "응원하다",
+      "en": "to cheer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "입장권을 예매하다",
+      "en": "to book an entry ticket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "인기를 얻다",
+      "en": "to gain popularity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "멋있는 안무",
+      "en": "impressive choreography",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "역할을 하다",
+      "en": "to play a role",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "만화",
+      "en": "comic / cartoon",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

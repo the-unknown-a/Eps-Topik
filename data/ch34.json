@@ -2,118 +2,601 @@
   "id": 34,
   "ko": "성희롱 및 성추행 예방",
   "en": "Sexual Harassment Prevention",
-  "np": "यौन दुर्व्यवहार रोकथाम",
+  "np": "",
   "words": [
     {
-      "ko": "성희롱 예방",
-      "en": "Sexual harassment prevention",
-      "np": "यौन दुर्व्यवहारको रोकथाम",
-      "tag": "Textbook",
+      "ko": "성희롱",
+      "en": "sexual harassment",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "성추행",
-      "en": "Sexual assault",
-      "np": "यौन दुराचार",
-      "tag": "Textbook",
+      "en": "sexual assault / molestation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방",
+      "en": "prevention",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "불쾌감",
-      "en": "Discomfort",
-      "np": "असहजता",
-      "tag": "Textbook",
+      "en": "discomfort / displeasure",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "수치심",
-      "en": "Humiliation",
-      "np": "लज्जास्पदता",
-      "tag": "Textbook",
+      "en": "shame / humiliation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "거부감",
+      "en": "sense of repulsion / aversion",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "성적 농담",
-      "en": "Sexual jokes",
-      "np": "यौनजन्य ठट्टा",
-      "tag": "Textbook",
+      "en": "sexual joke",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성차별적 언어",
+      "en": "sexist language",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "신체 접촉",
-      "en": "Physical contact",
-      "np": "शरीर छुनु",
-      "tag": "Textbook",
+      "en": "physical contact",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "음담패설",
+      "en": "lewd / obscene comments",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "음란물",
-      "en": "Obscene material",
-      "np": "अश्लील तस्बिर",
-      "tag": "Textbook",
+      "en": "pornography / obscene material",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "느끼다",
+      "en": "to feel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상대방",
+      "en": "the other person",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "심하다",
+      "en": "to be severe / excessive",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "아까",
+      "en": "earlier / a moment ago",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표정",
+      "en": "facial expression",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "깜짝",
+      "en": "with a startle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "놀라다",
+      "en": "to be shocked / surprised",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "의도",
+      "en": "intention",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예민하다",
+      "en": "to be sensitive",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "문제",
+      "en": "problem / issue",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조심하다",
+      "en": "to be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "성 인지 감수성",
+      "en": "gender sensitivity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "양성평등",
+      "en": "gender equality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성별 차이",
+      "en": "gender difference",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "가해자",
-      "en": "Perpetrator",
-      "np": "दोषी",
-      "tag": "Textbook",
+      "en": "perpetrator / offender",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "피해자",
-      "en": "Victim",
-      "np": "पीडित",
-      "tag": "Textbook",
+      "en": "victim",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "증거",
-      "en": "Evidence",
-      "np": "प्रमाण",
-      "tag": "Textbook",
+      "en": "evidence / proof",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "증인",
-      "en": "Witness",
-      "np": "साक्षी",
-      "tag": "Textbook",
+      "en": "witness",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "신고하다",
-      "en": "To report",
-      "np": "उजुरी गर्नु",
-      "tag": "Textbook",
+      "ko": "의사를 표현하다",
+      "en": "to express one's intention",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "양성평등",
-      "en": "Gender equality",
-      "np": "लैङ्गिक समानता",
-      "tag": "Textbook",
+      "ko": "신고하다",
+      "en": "to report (to authorities)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "요구하다",
+      "en": "to demand / request",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "발생하다",
+      "en": "to occur / happen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "이해하다",
+      "en": "to understand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "행동하다",
+      "en": "to act / behave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상황",
+      "en": "situation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "알아차리다",
+      "en": "to realize / notice",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분명하다",
+      "en": "to be clear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "당하다",
+      "en": "to suffer / undergo",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "확보하다",
+      "en": "to secure / obtain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "성범죄",
+      "en": "sex crime",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대처 방법",
+      "en": "how to respond / handle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "강연자",
+      "en": "lecturer / speaker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신경 좀 써 주세요",
+      "en": "Please pay attention",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "굴욕감",
+      "en": "sense of humiliation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용상 불이익",
+      "en": "employment disadvantage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "피해를 입히다",
+      "en": "to inflict harm / damage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "언어적 행위",
+      "en": "verbal act",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "시각적 행위",
+      "en": "visual act",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외모",
+      "en": "appearance / looks",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비유/평가",
+      "en": "comparison / evaluation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "낙서",
+      "en": "graffiti / scribble",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "게시하다",
+      "en": "to post / display",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "야유회",
+      "en": "company outing / picnic",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "술을 따르다",
+      "en": "to pour alcohol",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "강요하다",
+      "en": "to force / coerce",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "절차",
+      "en": "procedure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호하다",
+      "en": "to protect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "적절히",
+      "en": "appropriately",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조치하다",
+      "en": "to take measures / action",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "형사 처벌",
+      "en": "criminal punishment / penalty",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "손해배상",
+      "en": "compensation for damages",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "법적 처벌",
+      "en": "legal punishment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도덕적 비난",
+      "en": "moral criticism / blame",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "명예 손상",
+      "en": "damage to reputation",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "경고",
-      "en": "Warning",
-      "np": "चेतावनी",
-      "tag": "Textbook",
+      "en": "warning",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "감봉",
-      "en": "Salary cut",
-      "np": "तलब कटौती",
-      "tag": "Textbook",
+      "en": "pay cut / wage reduction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직위 해제",
+      "en": "removal from position",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "해고",
-      "en": "Dismissal",
-      "np": "बर्खास्त",
-      "tag": "Textbook",
+      "en": "dismissal / firing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "삼가다",
+      "en": "to refrain from / avoid",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "동의",
+      "en": "consent / agreement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "모욕하다",
+      "en": "to insult / humiliate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "인격",
+      "en": "character / personality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "존엄성",
+      "en": "dignity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "침해하다",
+      "en": "to infringe upon / violate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "근무 환경",
+      "en": "working environment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조성하다",
+      "en": "to create / foster",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "민형사소송",
+      "en": "civil and criminal lawsuit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정신적 고통",
+      "en": "mental / psychological distress",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "괴롭힘",
+      "en": "harassment / bullying",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "실시하다",
+      "en": "to conduct / implement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상의하다",
+      "en": "to consult / discuss",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조언",
+      "en": "advice",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "어깨를 만지다",
+      "en": "to touch someone's shoulder",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "옷차림",
+      "en": "clothing / outfit",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

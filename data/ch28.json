@@ -5,108 +5,388 @@
   "np": "कोरियाका चाडपर्व",
   "words": [
     {
-      "ko": "한국의 명절",
-      "en": "Korean traditional holidays",
-      "np": "कोरियाका चाडपर्व",
-      "tag": "Textbook",
+      "ko": "명절",
+      "en": "traditional holiday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "설날",
-      "en": "Lunar New Year",
-      "np": "नयाँ वर्ष",
-      "tag": "Textbook",
+      "en": "Lunar New Year (Jan 1 lunar)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "세배하다",
-      "en": "To give New Year's bow",
-      "np": "नयाँ वर्षको ढोग गर्नु",
-      "tag": "Textbook",
+      "ko": "한복을 입다",
+      "en": "to wear hanbok",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "세뱃돈을 받다",
-      "en": "To receive New Year's money",
-      "np": "दक्षिणा पाउनु",
-      "tag": "Textbook",
+      "ko": "세배하다",
+      "en": "to do the New Year's bow",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "덕담을 하다/듣다",
+      "en": "to give / receive well-wishing remarks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "세뱃돈을 주다/받다",
+      "en": "to give / receive New Year's cash gift",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "차례를 지내다",
+      "en": "to hold a memorial service for ancestors",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "떡국을 먹다",
-      "en": "To eat rice cake soup",
-      "np": "राइस केकको सुप खानु",
-      "tag": "Textbook",
+      "en": "to eat tteokguk (rice cake soup)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "절하다",
+      "en": "to bow deeply",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "윷놀이",
-      "en": "Yutnori game",
-      "np": "पासा खेल",
-      "tag": "Textbook",
+      "en": "Yunnori (traditional board game)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "제기차기",
-      "en": "Jegichagi",
-      "np": "चुङ्गी खेल्नु",
-      "tag": "Textbook",
+      "en": "Jegichagi (hacky-sack game)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "연날리기",
-      "en": "Kite flying",
-      "np": "चङ्गा उडाउनु",
-      "tag": "Textbook",
+      "en": "kite flying",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "추석",
-      "en": "Chuseok",
-      "np": "छुसक",
-      "tag": "Textbook",
+      "ko": "전통",
+      "en": "tradition",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연휴",
+      "en": "long holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "추석 (한가위)",
+      "en": "Chuseok (Aug 15 lunar)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "고향에 내려가다",
-      "en": "To go down to hometown",
-      "np": "जन्मथलोमा जानु",
-      "tag": "Textbook",
+      "en": "to go down to one's hometown",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "부모님을 찾아뵙다",
+      "en": "to visit parents",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "친척집에 가다",
+      "en": "to visit relatives' homes",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "성묘하다",
-      "en": "To visit ancestors' graves",
-      "np": "पुर्खाको चिहानमा प्रार्थना गर्नु",
-      "tag": "Textbook",
+      "en": "to visit ancestral graves",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "추석 음식을 장만하다",
+      "en": "to prepare Chuseok food",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "송편을 만들다",
-      "en": "To make songpyeon",
-      "np": "योमरी बनाउनु",
-      "tag": "Textbook",
+      "en": "to make songpyeon (rice cakes)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "줄다리기",
-      "en": "Tug of war",
-      "np": "डोरी तान्ने खेल",
-      "tag": "Textbook",
+      "ko": "차례상을 차리다",
+      "en": "to set up the memorial table",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "보름달을 보다",
-      "en": "To see the full moon",
-      "np": "पूर्णचन्द्रमा हेर्नु",
-      "tag": "Textbook",
+      "en": "to look at the full moon",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "소원을 빌다",
-      "en": "To make a wish",
-      "np": "वर माग्नु",
-      "tag": "Textbook",
+      "en": "to make a wish",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "줄다리기",
+      "en": "tug-of-war",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "강강술래",
+      "en": "Ganggangsullae (traditional circle dance)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전날",
+      "en": "the day before",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모이다",
+      "en": "to gather",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "뵙다",
+      "en": "to see / visit (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "별일 없지요?",
+      "en": "Everything alright?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "새해 복 많이 받으세요",
+      "en": "Happy New Year",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "곡식",
+      "en": "grain",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "말린 나물",
+      "en": "dried vegetables",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "땅콩/호두",
+      "en": "peanuts / walnuts",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "부럼",
+      "en": "bureom (hard-shelled nuts)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "피부병",
+      "en": "skin disease",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "햅쌀",
+      "en": "newly harvested rice",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수확하다",
+      "en": "to harvest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "달빛",
+      "en": "moonlight",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음력 1월 1일",
+      "en": "1st day of the 1st lunar month",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음력 8월 15일",
+      "en": "15th day of the 8th lunar month",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대표적인 명절",
+      "en": "representative traditional holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세배를 드리다",
+      "en": "to offer New Year's bow (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "나눠 먹다",
+      "en": "to share food",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주고받다",
+      "en": "to exchange (greetings)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "보름달이 뜨다",
+      "en": "the full moon rises",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "견과류",
+      "en": "nuts",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "껍질이 딱딱하다",
+      "en": "the shell is hard",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "깨물어 먹다",
+      "en": "to crack and eat with teeth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "손을 잡다",
+      "en": "to hold hands",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "빙글빙글 돌다",
+      "en": "to spin around in a circle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "동그랗다",
+      "en": "to be round",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "떡국을 끓이다",
+      "en": "to boil rice cake soup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "가끔",
+      "en": "sometimes / occasionally",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조상님",
+      "en": "ancestors (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

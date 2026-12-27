@@ -6,108 +6,458 @@
   "words": [
     {
       "ko": "우체국",
-      "en": "Post office",
-      "np": "हुलाक",
-      "tag": "Textbook",
+      "en": "post office",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "편지 봉투",
-      "en": "Letter envelope",
-      "np": "चिठीको खाम",
-      "tag": "Textbook",
+      "en": "letter envelope",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "발신인",
-      "en": "Sender",
-      "np": "पठाउने मान्छे",
-      "tag": "Textbook",
+      "ko": "보내는 사람/발신인",
+      "en": "sender",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "수취인",
-      "en": "Recipient",
-      "np": "पाउने मान्छे",
-      "tag": "Textbook",
+      "ko": "받는 사람/수취인",
+      "en": "recipient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주소",
+      "en": "address",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "우표",
-      "en": "Stamp",
-      "np": "हुलाक टिकट",
-      "tag": "Textbook",
+      "en": "stamp",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "우편번호",
-      "en": "Postal code",
-      "np": "पोस्ट बक्स नम्बर",
-      "tag": "Textbook",
+      "en": "postal / zip code",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "우편물",
+      "en": "mail / postal item",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "우체통",
+      "en": "mailbox",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "일반 우편",
-      "en": "Regular mail",
-      "np": "साधारण डाँक",
-      "tag": "Textbook",
+      "en": "standard mail",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "등기 우편",
-      "en": "Registered mail",
-      "np": "रजिस्ट्री डाँक",
-      "tag": "Textbook",
+      "en": "registered mail",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국내 소포",
+      "en": "domestic package",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국제 우편",
+      "en": "international mail",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "택배",
-      "en": "Courier",
-      "np": "कुरियर",
-      "tag": "Textbook",
+      "en": "package delivery service",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "등기 소포",
+      "en": "registered package",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "익일 특급",
+      "en": "next-day delivery",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일반 소포",
+      "en": "regular package",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "항공 우편",
-      "en": "Airmail",
-      "np": "हवाई डाँक",
-      "tag": "Textbook",
+      "en": "air mail",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "선박 우편",
-      "en": "Seamail",
-      "np": "जलमार्ग डाँक",
-      "tag": "Textbook",
+      "en": "surface / sea mail",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "국제 특급 우편",
-      "en": "International express mail (EMS)",
-      "np": "अन्तर्राष्ट्रिय द्रुत डाँक सेवा",
-      "tag": "Textbook",
+      "ko": "국제 특급 우편 (EMS)",
+      "en": "Express Mail Service (EMS)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "하루",
+      "en": "one day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이틀",
+      "en": "two days",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사흘",
+      "en": "three days",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "나흘",
+      "en": "four days",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "부치다",
-      "en": "To mail / send",
-      "np": "पठाउनु",
-      "tag": "Textbook",
+      "en": "to send / mail",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주소를 쓰다",
+      "en": "to write an address",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to pack / wrap",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "배송하다",
+      "en": "to deliver",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "받다",
+      "en": "to receive",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "요금을 내다",
+      "en": "to pay a fee / postage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "킬로그램 (kg)",
+      "en": "kilogram (kg)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저울에 올리다",
+      "en": "to place on a scale",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "무게를 재다",
-      "en": "To weigh",
-      "np": "जोख्नु",
-      "tag": "Textbook",
+      "en": "to weigh",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "저울에 올리다",
-      "en": "To put on a scale",
-      "np": "तराजुमा राख्नु",
-      "tag": "Textbook",
+      "ko": "오랜만이에요",
+      "en": "Long time no see",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "문서",
+      "en": "document",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배달 상황",
+      "en": "delivery status",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조회하다",
+      "en": "to track / look up",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "동식물",
+      "en": "animals and plants",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인화성 물질",
+      "en": "flammable materials",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "폭발물",
+      "en": "explosives",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고가 물품",
+      "en": "expensive / high-value items",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수령 확인",
+      "en": "receipt confirmation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "서명하다",
+      "en": "to sign",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "계좌를 개설하다",
+      "en": "to open a bank account",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "보험/적금",
+      "en": "insurance / installment savings",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공과금",
+      "en": "utility bills",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "납부하다",
+      "en": "to pay (bills/taxes)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "깨지다",
+      "en": "to break",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "발송",
+      "en": "dispatch / sending",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "항공편/선편",
+      "en": "air mail / sea mail route",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "실시간",
+      "en": "real-time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배송 조회",
+      "en": "delivery tracking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수령 사실",
+      "en": "fact of receipt",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세관신고서",
+      "en": "customs declaration form",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "내용품명",
+      "en": "description of contents",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보험가입",
+      "en": "insurance enrollment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "우편 요금",
+      "en": "postage fee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "서류 작성",
+      "en": "filling out documents",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배송 비용",
+      "en": "shipping cost",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배송 방법",
+      "en": "shipping method",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "발송인/수취인",
+      "en": "sender / recipient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전달하다",
+      "en": "to deliver / convey",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "불가능하다",
+      "en": "to be impossible",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "작성하다",
+      "en": "to fill out / write",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전하게",
+      "en": "safely",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     }
   ]
 }

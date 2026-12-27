@@ -2,111 +2,566 @@
   "id": 50,
   "ko": "산림자원 조성",
   "en": "Forest Resource Management",
-  "np": "वन स्रोत व्यवस्थापन",
+  "np": "",
   "words": [
     {
-      "ko": "산림 자원 조성",
-      "en": "Forest resource management",
-      "np": "वन स्रोत व्यवस्थापन",
-      "tag": "Textbook",
+      "ko": "산림자원",
+      "en": "forest resources",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "벌목 작업",
-      "en": "Logging work",
-      "np": "काठ काट्ने काम",
-      "tag": "Textbook",
+      "ko": "조성",
+      "en": "creation / development / cultivation",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "나무",
-      "en": "Tree",
-      "np": "रुख",
-      "tag": "Textbook",
+      "ko": "임업",
+      "en": "forestry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "잎",
-      "en": "Leaf",
-      "np": "पात",
-      "tag": "Textbook",
+      "ko": "산림/숲",
+      "en": "forest / woods",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "가지",
-      "en": "Branch",
-      "np": "हाँगा",
-      "tag": "Textbook",
+      "ko": "나무/수목",
+      "en": "tree",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "줄기",
-      "en": "Stem / trunk",
-      "np": "काण्ड",
-      "tag": "Textbook",
+      "ko": "묘목",
+      "en": "sapling / young tree",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "뿌리",
-      "en": "Root",
-      "np": "जरा",
-      "tag": "Textbook",
+      "en": "root",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "톱",
-      "en": "Saw",
-      "np": "आरा",
-      "tag": "Textbook",
+      "ko": "줄기",
+      "en": "trunk / stem",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "뿌리 가위",
-      "en": "Root shears",
-      "np": "जरा काट्ने कैँची",
-      "tag": "Textbook",
+      "ko": "가지",
+      "en": "branch",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "마대",
-      "en": "Burlap bag",
-      "np": "थैला",
-      "tag": "Textbook",
+      "ko": "잎",
+      "en": "leaf",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "체인톱",
-      "en": "Chainsaw",
-      "np": "चेन भएको आरा",
-      "tag": "Textbook",
+      "ko": "굴취",
+      "en": "trenching / digging up a tree",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "가지를 치다",
-      "en": "To trim branches",
-      "np": "हाँगा काट्नु",
-      "tag": "Textbook",
+      "ko": "굴취하다",
+      "en": "to dig up (a tree with root ball)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "산불을 예방하다",
-      "en": "To prevent forest fires",
-      "np": "आगलागी रोकथाम गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "불법 벌목",
-      "en": "Illegal logging",
-      "np": "अवैध काठ कटान",
-      "tag": "Textbook",
+      "ko": "분 감기",
+      "en": "root ball wrapping",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "생물 다양성",
-      "en": "Biodiversity",
-      "np": "जैविक विविधता",
-      "tag": "Textbook",
+      "ko": "분",
+      "en": "root ball (soil around roots)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파다",
+      "en": "to dig",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "도랑을 파다",
+      "en": "to dig a trench",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "자르다",
+      "en": "to cut (roots)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다듬다",
+      "en": "to trim / shape",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "녹화 마대",
+      "en": "burlap / jute wrap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감싸다",
+      "en": "to wrap up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "새끼줄/노끈",
+      "en": "straw rope / twine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "묶다/감다",
+      "en": "to tie / wind",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고무 밴드",
+      "en": "rubber band / strap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "단단하게",
+      "en": "tightly / firmly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부서지다",
+      "en": "to crumble / break apart",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "운반하다",
+      "en": "to transport",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "이식하다/옮겨 심다",
+      "en": "to transplant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지주목",
+      "en": "support stake / pole",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "세우다",
+      "en": "to set up / erect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓰러지다",
+      "en": "to fall over / topple",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벌목",
+      "en": "logging / felling trees",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "벌목하다",
+      "en": "to cut down trees",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조재 작업",
+      "en": "bucking / cutting logs into lengths",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가지치기",
+      "en": "pruning / limbing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원목",
+      "en": "raw log / timber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "토막 내다",
+      "en": "to cut into sections / logs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "집재하다",
+      "en": "to gather / yard logs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "엔진톱/기계톱",
+      "en": "chainsaw",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "톱날",
+      "en": "saw blade / chain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도끼",
+      "en": "axe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쐐기",
+      "en": "wedge",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "삽",
+      "en": "shovel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "곡괭이",
+      "en": "pickaxe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전지가위",
+      "en": "pruning shears",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예초기",
+      "en": "brush cutter / weed trimmer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "풀을 베다",
+      "en": "to cut grass / weeds",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제초 작업",
+      "en": "weeding / clearing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수구/꺾기",
+      "en": "undercut / notch (felling)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "따라베기",
+      "en": "back cut / felling cut",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "넘어지다",
+      "en": "to fall down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "방향",
+      "en": "direction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / verify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "대피로",
+      "en": "escape / evacuation route",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확보하다",
+      "en": "to secure / keep clear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "신호를 보내다",
+      "en": "to give a signal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "산불",
+      "en": "forest fire / wildfire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방하다",
+      "en": "to prevent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "진화하다",
+      "en": "to extinguish (a fire)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "병해충 방제",
+      "en": "pest control",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소나무",
+      "en": "pine tree",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "참나무",
+      "en": "oak tree",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "잣나무",
+      "en": "Korean pine tree",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "산림 녹화",
+      "en": "reforestation / forest greening",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국토",
+      "en": "national territory / land",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "면적",
+      "en": "area / acreage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "차지하다",
+      "en": "to occupy / account for",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "생태계",
+      "en": "ecosystem",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "탄소 흡수",
+      "en": "carbon absorption",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기후 변화",
+      "en": "climate change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대응하다",
+      "en": "to respond to",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "휴양림",
+      "en": "recreational forest",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임산물",
+      "en": "forest products",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "버섯/밤/잣",
+      "en": "mushroom / chestnut / pine nut",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호복",
+      "en": "protective clothing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전화",
+      "en": "safety boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보안면",
+      "en": "face shield",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귀덮개",
+      "en": "earmuffs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장갑",
+      "en": "gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연료",
+      "en": "fuel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "오일",
+      "en": "oil",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

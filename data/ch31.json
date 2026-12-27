@@ -2,133 +2,637 @@
   "id": 31,
   "ko": "복장과 근무 태도",
   "en": "Attire and Work Attitude",
-  "np": "पोशाक र कार्य व्यवहार",
+  "np": "",
   "words": [
     {
       "ko": "복장",
-      "en": "Outfit / attire",
-      "np": "पोसाक",
-      "tag": "Textbook",
+      "en": "attire / dress code",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "태도",
-      "en": "Attitude",
-      "np": "प्रवृत्ति",
-      "tag": "Textbook",
+      "ko": "근무 태도",
+      "en": "work attitude",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "작업복",
-      "en": "Work clothes",
-      "np": "काम गर्दा लगाउने पोसाक",
-      "tag": "Textbook",
+      "en": "work clothes / uniform",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유니폼",
+      "en": "uniform",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "정장",
-      "en": "Formal suit",
-      "np": "औपचारिक पोसाक",
-      "tag": "Textbook",
+      "en": "formal wear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "양복",
+      "en": "business suit",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "갈아입다",
-      "en": "To change clothes",
-      "np": "कपडा बदल्नु",
-      "tag": "Textbook",
+      "en": "to change one's clothes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벗다",
+      "en": "to take off (clothes)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "단추를 잠그다",
-      "en": "To button up",
-      "np": "टाँक लगाउनु",
-      "tag": "Textbook",
+      "en": "to button up",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "단추를 풀다",
-      "en": "To unbutton",
-      "np": "टाँक खोल्नु",
-      "tag": "Textbook",
+      "en": "to unbutton",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "지퍼를 올리다",
-      "en": "To zip up",
-      "np": "फस्नर लगाउनु",
-      "tag": "Textbook",
+      "en": "to zip up",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "지퍼를 내리다",
-      "en": "To zip down",
-      "np": "फस्नर खोल्नु",
-      "tag": "Textbook",
+      "en": "to unzip",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "넥타이를 매다",
-      "en": "To tie a tie",
-      "np": "टाई लगाउनु",
-      "tag": "Textbook",
+      "en": "to tie a tie",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "넥타이를 풀다",
-      "en": "To untie a tie",
-      "np": "टाई खोल्नु",
-      "tag": "Textbook",
+      "en": "to untie a tie",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "단정하다",
-      "en": "Neat and tidy",
-      "np": "मिलाएर लगाउनु",
-      "tag": "Textbook",
+      "en": "to be neat / tidy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "깔끔하다",
+      "en": "to be clean / neat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "새",
+      "en": "new",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예전",
+      "en": "old / former",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "그렇다",
+      "en": "to be like that",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "익숙해지다",
+      "en": "to become accustomed to",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업하다",
+      "en": "to work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전하다",
+      "en": "to be safe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "위험하다",
+      "en": "to be dangerous",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "가볍다",
+      "en": "to be light (weight)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "불편하다",
+      "en": "to be uncomfortable",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "편하다",
+      "en": "to be comfortable",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "시원해 보이다",
+      "en": "to look cool",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "마음에 들다",
+      "en": "to like (something)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "예의가 있다",
+      "en": "to be polite",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "예의가 없다",
+      "en": "to be rude / impolite",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "반말을 하다",
+      "en": "to speak in non-honorifics",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "존댓말을 하다",
+      "en": "to speak in honorifics",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "칭찬하다",
-      "en": "To praise",
-      "np": "प्रशंसा गर्नु",
-      "tag": "Textbook",
+      "en": "to compliment / praise",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "존중하다",
-      "en": "To respect",
-      "np": "सम्मान गर्नु",
-      "tag": "Textbook",
+      "en": "to respect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "배려하다",
-      "en": "To be considerate",
-      "np": "ध्यान दिनु",
-      "tag": "Textbook",
+      "en": "to act considerately",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "성실하다",
-      "en": "Sincere / diligent",
-      "np": "मेहनती हुनु",
-      "tag": "Textbook",
+      "en": "to be diligent / sincere",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "긍정적이다",
+      "en": "to be positive",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부정적이다",
+      "en": "to be negative",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "함부로 하다",
+      "en": "to act carelessly / disrespectfully",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "피해를 주다",
+      "en": "to cause harm / inconvenience",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "무시하다",
-      "en": "To ignore",
-      "np": "बेवास्ता गर्नु",
-      "tag": "Textbook",
+      "en": "to ignore / disregard",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "불쾌하다",
-      "en": "Unpleasant",
-      "np": "बेखुसी पार्नु",
-      "tag": "Textbook",
+      "en": "to be displeased / unpleasant",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "서로",
+      "en": "each other",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의견",
+      "en": "opinion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사용하다",
+      "en": "to use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "공장",
+      "en": "factory",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "공장장",
+      "en": "factory manager",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다행",
+      "en": "fortunate thing / relief",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "참",
+      "en": "really / truly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "항상",
+      "en": "always",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "앞으로",
+      "en": "in the future / from now on",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "열심히",
+      "en": "hard / diligently",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지저분하다",
+      "en": "to be messy / dirty",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "치우다",
+      "en": "to clear up / put away",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작은 소리",
+      "en": "quiet / low voice",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덕분이에요",
+      "en": "it is thanks to you",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가르쳐 주다",
+      "en": "to teach / guide",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "언어 예절",
+      "en": "language etiquette",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직위/직책",
+      "en": "position / title",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직급",
+      "en": "rank / grade",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "호칭",
+      "en": "title / form of address",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구별하다",
+      "en": "to distinguish",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "윗사람",
+      "en": "superior / senior",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부장님",
+      "en": "department head",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "과장님",
+      "en": "general manager / section chief",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "팀장님",
+      "en": "team leader",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "반장님",
+      "en": "group leader / foreman",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구분",
+      "en": "distinction / division",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성",
+      "en": "surname / family name",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "동료",
+      "en": "colleague / coworker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "후배",
+      "en": "junior (at work/school)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선배님",
+      "en": "senior (honorific)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "친근함",
+      "en": "familiarity / friendliness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "바람직하다",
+      "en": "to be desirable / appropriate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정중한 표현",
+      "en": "polite expression",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부탁드립니다",
+      "en": "please / I ask your favor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사과",
+      "en": "apology",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "축하",
+      "en": "congratulation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인사",
+      "en": "greeting",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "잘 어울리다",
+      "en": "to suit / look good on someone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사무실",
+      "en": "office",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직원",
+      "en": "employee / staff member",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "즐겁다",
+      "en": "to be enjoyable / pleasant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "피곤하다",
+      "en": "to be tired",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "목까지",
+      "en": "up to the neck",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조금만",
+      "en": "just a little",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "늦게 끝나다",
+      "en": "to finish late",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "같이 들다",
+      "en": "to lift / carry together",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상사",
+      "en": "boss / superior",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가족 호칭",
+      "en": "family-like terms of address",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

@@ -2,105 +2,567 @@
   "id": 51,
   "ko": "숙박 서비스",
   "en": "Accommodation Services",
-  "np": "आवास सेवा",
+  "np": "",
   "words": [
     {
       "ko": "숙박 서비스",
-      "en": "Accommodation services",
-      "np": "आवास सेवा",
-      "tag": "Textbook",
+      "en": "accommodation services",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "객실 정비",
-      "en": "Room maintenance",
-      "np": "कोठा मर्मतसम्भार",
-      "tag": "Textbook",
+      "ko": "호텔",
+      "en": "hotel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "콘도/리조트",
+      "en": "condo / resort",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "객실",
+      "en": "guest room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "비품실/린넨실",
-      "en": "Amenities / linen room",
-      "np": "कपडा र सामान राख्ने कोठा",
-      "tag": "Textbook",
+      "en": "supply room / linen room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "수건",
-      "en": "Towel",
-      "np": "टावेल",
-      "tag": "Textbook",
+      "ko": "청소 도구함",
+      "en": "cleaning tool box",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "목욕가운",
-      "en": "Bathrobe",
-      "np": "बाथिङ गाउन",
-      "tag": "Textbook",
+      "ko": "청소 카트",
+      "en": "housekeeping cart",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "시트",
-      "en": "Bed sheet",
-      "np": "बेड सिट",
-      "tag": "Textbook",
+      "ko": "비품/어메니티",
+      "en": "amenity / room supply",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "대걸레",
-      "en": "Mop",
-      "np": "पोचा",
-      "tag": "Textbook",
+      "ko": "소모품",
+      "en": "consumable supply",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "하우스키핑 카트",
-      "en": "Housekeeping cart",
-      "np": "हाउसकिपिङ गाडा",
-      "tag": "Textbook",
+      "ko": "수건/타월",
+      "en": "towel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "목욕 가운",
+      "en": "bathrobe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "침대 시트",
+      "en": "bed sheet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이불 커버",
+      "en": "duvet / blanket cover",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "베갯잇/베개 커버",
+      "en": "pillowcase",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "슬리퍼",
+      "en": "slippers",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "샴푸",
+      "en": "shampoo",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "린스/컨디셔너",
+      "en": "conditioner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "바디워시",
+      "en": "body wash",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비누",
+      "en": "soap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "칫솔/치약",
+      "en": "toothbrush / toothpaste",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "면도기",
+      "en": "razor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "빗",
+      "en": "comb",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "헤어드라이어",
+      "en": "hair dryer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화장지/휴지",
+      "en": "toilet paper / tissue",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생수",
+      "en": "bottled water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "커피/차",
+      "en": "coffee / tea",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전기포트",
+      "en": "electric kettle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "객실 정비",
+      "en": "room cleaning / housekeeping",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정비하다",
+      "en": "to clean / maintain a room",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "침대를 정리하다",
+      "en": "to make the bed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "시트를 갈다",
+      "en": "to change the bed sheets",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "교체하다",
+      "en": "to replace / change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보충하다/채우다",
+      "en": "to replenish / refill",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수거하다",
+      "en": "to collect (used linens/trash)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분리수거하다",
+      "en": "to separate recyclables",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "청소기를 돌리다",
+      "en": "to vacuum",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "걸레질하다",
+      "en": "to mop the floor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "먼지를 털다",
+      "en": "to dust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "욕실",
+      "en": "bathroom",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "변기",
+      "en": "toilet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "세면대",
+      "en": "washbasin / sink",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "욕조",
+      "en": "bathtub",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "거울",
+      "en": "mirror",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "물기를 닦다",
+      "en": "to wipe off water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "배수구",
+      "en": "drain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "막히다",
+      "en": "to be clogged",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세제",
+      "en": "detergent / cleaner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소독하다",
+      "en": "to disinfect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "탈취제/방향제",
+      "en": "deodorizer / air freshener",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분실물",
+      "en": "lost and found item",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to keep / store",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "프런트/안내 데스크",
+      "en": "front desk / reception",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보고하다",
+      "en": "to report",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "체크인/체크아웃",
+      "en": "check-in / check-out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "투숙객/고객",
+      "en": "hotel guest / customer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예약",
+      "en": "reservation",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "얼룩",
-      "en": "Stain",
-      "np": "दाग",
-      "tag": "Textbook",
+      "en": "stain",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "쓰레기를 줍다",
-      "en": "To pick up trash",
-      "np": "फोहोर टिप्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "시트를 교체하다",
-      "en": "To change bed sheets",
-      "np": "बेडसिट परिवर्तन गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "스위치를 켜다/끄다",
-      "en": "To turn switch on/off",
-      "np": "स्विच अन/अफ गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "플러그를 꽂다/빼다",
-      "en": "To plug/unplug",
-      "np": "प्लग घुसार्नु/निकाल्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "문화유산",
-      "en": "Cultural heritage",
-      "np": "सांस्कृतिक सम्पदा",
-      "tag": "Textbook",
+      "ko": "지워지지 않다",
+      "en": "does not come out (stain)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "파손되다",
+      "en": "to be damaged / broken",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고장 나다",
+      "en": "to be out of order / broken",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수리 요청",
+      "en": "repair request",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "리모컨",
+      "en": "remote control",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냉난방기/에어컨",
+      "en": "air conditioner / HVAC",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "온도를 조절하다",
+      "en": "to adjust temperature",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정돈하다",
+      "en": "to tidy up / arrange",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect / check",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "청소 완료",
+      "en": "cleaning completed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방해 금지",
+      "en": "do not disturb",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관광지",
+      "en": "tourist attraction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "명소",
+      "en": "famous spot / landmark",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "경복궁",
+      "en": "Gyeongbokgung Palace",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제주도",
+      "en": "Jeju Island",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "해운대",
+      "en": "Haeundae Beach",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전주 한옥마을",
+      "en": "Jeonju Hanok Village",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기념품",
+      "en": "souvenir",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "친절하다",
+      "en": "to be kind / polite",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "불만/컴플레인",
+      "en": "complaint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신속하게",
+      "en": "promptly / quickly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "처리하다",
+      "en": "to handle / process",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

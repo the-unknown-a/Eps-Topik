@@ -6,142 +6,527 @@
   "words": [
     {
       "ko": "집 구하기",
-      "en": "Finding a house",
-      "np": "घर खोजाइ",
-      "tag": "Textbook",
+      "en": "finding a house",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "조용하다",
-      "en": "Quiet",
-      "np": "शान्त हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "깨끗하다",
-      "en": "Clean",
-      "np": "सफा हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "주거 형태",
+      "en": "housing type",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "아파트",
-      "en": "Apartment",
-      "np": "अपार्टमेन्ट",
-      "tag": "Textbook",
+      "en": "apartment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "빌라",
-      "en": "Villa",
-      "np": "भिल्ला",
-      "tag": "Textbook",
+      "en": "villa / small multi-family apartment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "주택",
-      "en": "House",
-      "np": "आवासीय घर",
-      "tag": "Textbook",
+      "en": "house / residential building",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "단독 주택",
+      "en": "single-family house",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다세대주택/연립주택",
+      "en": "multi-family house / townhouse",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전원주택",
+      "en": "rural / country house",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오피스텔",
-      "en": "Officetel",
-      "np": "अफिस र आवास भवन",
-      "tag": "Textbook",
+      "en": "officetel (residential/office unit)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "기숙사",
-      "en": "Dormitory",
-      "np": "होस्टेल",
-      "tag": "Textbook",
+      "en": "dormitory",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "원룸",
-      "en": "One-room studio",
-      "np": "एक कोठे अपार्टमेन्ट",
-      "tag": "Textbook",
+      "en": "studio apartment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "고시원",
-      "en": "Goshiwon",
-      "np": "सस्तो डेरा",
-      "tag": "Textbook",
+      "en": "goshiwon (small rented room)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "부동산",
-      "en": "Real estate agency",
-      "np": "घर जग्गा कारोबार केन्द्र",
-      "tag": "Textbook",
+      "en": "real estate agency",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "집을 알아보다",
-      "en": "To look for a house",
-      "np": "घर खोज्नु",
-      "tag": "Textbook",
+      "en": "to look for / inquire about a house",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "이사하다",
-      "en": "To move house",
-      "np": "घर सर्नु",
-      "tag": "Textbook",
+      "ko": "집을 보다",
+      "en": "to view a house",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "계약하다",
-      "en": "To sign a contract",
-      "np": "सम्झौता गर्नु",
-      "tag": "Textbook",
+      "en": "to sign a contract",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "계약금",
+      "en": "holding deposit / down payment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "계약금을 내다",
-      "en": "To pay contract deposit",
-      "np": "सम्झौता रकम तिर्नु",
-      "tag": "Textbook",
+      "en": "to pay the holding deposit",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "이사하다",
+      "en": "to move (house)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "부탁",
+      "en": "favor / request",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "월세",
-      "en": "Monthly rent",
-      "np": "मासिक भाडा",
-      "tag": "Textbook",
+      "en": "monthly rent",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "보증금",
-      "en": "Security deposit",
-      "np": "डिपोजिट रकम",
-      "tag": "Textbook",
+      "en": "security deposit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구하다",
+      "en": "to find / look for",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "끝나다",
+      "en": "to expire / end",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "편하다",
+      "en": "to be comfortable",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주거 환경",
+      "en": "residential environment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "넓다",
-      "en": "Wide / spacious",
-      "np": "फराकिलो हुनु",
-      "tag": "Textbook",
+      "en": "to be spacious / wide",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "좁다",
-      "en": "Narrow / cramped",
-      "np": "साँघुरो हुनु",
-      "tag": "Textbook",
+      "en": "to be narrow / small",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "깨끗하다",
+      "en": "to be clean",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "더럽다",
+      "en": "to be dirty",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조용하다",
+      "en": "to be quiet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "시끄럽다",
+      "en": "to be noisy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교통",
+      "en": "transportation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "편리하다",
+      "en": "to be convenient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "불편하다",
+      "en": "to be inconvenient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "전망",
+      "en": "view / prospect",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "좋다/나쁘다",
+      "en": "to be good / bad",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "편의 시설",
+      "en": "convenience facilities / amenities",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "많다/부족하다",
+      "en": "to be many / lacking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "아무거나 잘 먹어요",
+      "en": "I can eat anything well",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대규모",
+      "en": "large-scale",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아파트 단지",
+      "en": "apartment complex",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고층 아파트",
+      "en": "high-rise apartment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "거주 비율",
+      "en": "residential ratio / percentage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가구",
+      "en": "household",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "절반",
+      "en": "half",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "보안 시스템",
-      "en": "Security system",
-      "np": "सुरक्षित प्रणाली",
-      "tag": "Textbook",
+      "en": "security system",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "갖추어지다",
+      "en": "to be equipped with",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "선호하다",
+      "en": "to prefer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "노년층",
+      "en": "elderly / older generation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "도시 근교",
+      "en": "suburbs / outskirts of a city",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "1인 가구",
+      "en": "single-person household",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "침실/주방",
+      "en": "bedroom / kitchen",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "필수적이다",
+      "en": "to be essential",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "구비되다",
+      "en": "to be furnished / equipped",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "옥상 주차장",
+      "en": "rooftop parking lot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지하 주차장",
+      "en": "underground parking lot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지상 주차장",
+      "en": "ground-level parking lot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전기차",
+      "en": "electric vehicle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공사",
+      "en": "construction",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주민",
+      "en": "resident",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "옮기다",
+      "en": "to move / relocate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "감소하다",
+      "en": "to decrease",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "시원하다",
+      "en": "to be cool / refreshing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "씨앗",
+      "en": "seed",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전세",
+      "en": "jeonse (lump-sum lease)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "관리비",
+      "en": "maintenance fee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "집주인/임대인",
+      "en": "landlord",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세입자/임차인",
+      "en": "tenant",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공인중개사",
+      "en": "licensed real estate agent",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중개 수수료",
+      "en": "brokerage fee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이삿짐센터",
+      "en": "moving company",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "입주하다",
+      "en": "to move in",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "계약 기간",
+      "en": "contract period",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "채광/통풍",
+      "en": "natural light / ventilation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

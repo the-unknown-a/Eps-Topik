@@ -2,119 +2,567 @@
   "id": 39,
   "ko": "금속 가공",
   "en": "Metal Processing",
-  "np": "धातु प्रशोधन",
+  "np": "",
   "words": [
     {
       "ko": "금속 가공",
-      "en": "Metal processing",
-      "np": "धातु प्रशोधन",
-      "tag": "Textbook",
+      "en": "metal processing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작업용 공구",
+      "en": "workplace tools",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "망치",
-      "en": "Hammer",
-      "np": "ह्याम्मर",
-      "tag": "Textbook",
+      "en": "hammer",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "전기 드릴",
-      "en": "Electric drill",
-      "np": "विद्युतीय ड्रिल",
-      "tag": "Textbook",
+      "en": "electric drill",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "쇠톱",
-      "en": "Hacksaw",
-      "np": "फलामको आरा",
-      "tag": "Textbook",
+      "en": "hacksaw",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "줄",
-      "en": "File",
-      "np": "रेती",
-      "tag": "Textbook",
+      "en": "file (tool)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "정",
-      "en": "Chisel",
-      "np": "छिनो",
-      "tag": "Textbook",
+      "en": "chisel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "리머",
+      "en": "reamer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "금 긋기 바늘",
+      "en": "scriber",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "바이스",
-      "en": "Vise",
-      "np": "च्याप्ने मेसिन",
-      "tag": "Textbook",
+      "en": "vise",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "못을 박다",
-      "en": "To drive a nail",
-      "np": "किला ठोक्नु",
-      "tag": "Textbook",
+      "en": "to hammer a nail",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "구멍을 뚫다",
+      "en": "to drill a hole",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "파이프를 자르다",
+      "en": "to cut a pipe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "금속을 깎다",
+      "en": "to shave / file metal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "돌을 쪼다",
+      "en": "to chisel stone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구멍을 다듬다",
+      "en": "to smooth / finish a hole",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "금을 긋다",
+      "en": "to draw / scribe a line",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "물체를 고정하다",
+      "en": "to fix / fasten an object",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "미끄럽다",
+      "en": "to be slippery",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가죽 장갑",
+      "en": "leather gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀링 작업",
+      "en": "milling work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "절단",
+      "en": "cutting",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "절단하다",
-      "en": "To cut off",
-      "np": "काट्नु",
-      "tag": "Textbook",
+      "en": "to cut",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "판금 가위",
-      "en": "Sheet metal scissors",
-      "np": "पाता काट्ने कैँची",
-      "tag": "Textbook",
+      "en": "sheet metal shears",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "절단기",
+      "en": "cutter",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "전기 절단기",
-      "en": "Electric cutter",
-      "np": "विद्युतीय काट्ने मेसिन",
-      "tag": "Textbook",
+      "en": "chop saw / electric cutter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "굵다 / 가늘다",
+      "en": "to be thick / thin (in diameter)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "두껍다/얇다",
+      "en": "to be thick / thin (flat object)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "용접",
+      "en": "welding",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "용접하다",
-      "en": "To weld",
-      "np": "वेल्डिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to weld",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "토치",
+      "en": "torch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "용접봉",
-      "en": "Welding rod",
-      "np": "वेल्डिङ रड",
-      "tag": "Textbook",
+      "en": "welding rod",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "가스 용접기",
-      "en": "Gas welder",
-      "np": "ग्याँस वेल्डिङ",
-      "tag": "Textbook",
+      "en": "gas welder",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
+      "ko": "전기 용접기",
+      "en": "electric welder",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불꽃을 조절하다",
+      "en": "to adjust the flame",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
       "ko": "불꽃이 튀다",
-      "en": "Sparks fly",
-      "np": "आगोको झिल्का उड्नु",
-      "tag": "Textbook",
+      "en": "sparks fly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "두께",
+      "en": "thickness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "속도",
+      "en": "speed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소화기",
+      "en": "fire extinguisher",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "세다/약하다",
+      "en": "to be strong / weak",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "밀리미터(mm)",
+      "en": "millimeter (mm)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "가스가 새다",
-      "en": "Gas leaks",
-      "np": "ग्याँस चुहिनु",
-      "tag": "Textbook",
+      "en": "gas leaks",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "조절기",
+      "en": "regulator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "그라인더",
+      "en": "grinder",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "회전하다",
+      "en": "to rotate / spin",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "원반 형태",
+      "en": "disc shape",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "날",
+      "en": "blade / disc",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전동 공구",
+      "en": "power tool",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표면",
+      "en": "surface",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "매끄럽게 갈다",
+      "en": "to grind / smooth down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상해",
+      "en": "injury / bodily harm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "반드시",
+      "en": "must / necessarily",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보안경",
+      "en": "safety goggles",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방진마스크",
+      "en": "dust mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호구",
+      "en": "protective gear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "착용하다",
+      "en": "to wear (gear)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전커버 (방호덮개)",
+      "en": "protective shield / guard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장착하다",
+      "en": "to attach / install",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "화재",
+      "en": "fire (disaster)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비치하다",
+      "en": "to equip / keep on hand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "과부하",
+      "en": "overload",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "솟구쳐 오르다",
+      "en": "to surge / kick upward",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "튕겨 나가다",
+      "en": "to bounce / fly out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "킥백(Kickback)",
+      "en": "kickback phenomenon",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안쪽 / 바깥쪽",
+      "en": "inside / outside",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "향하다",
+      "en": "to face / point toward",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보호하다",
+      "en": "to protect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "그게 정말이에요?",
+      "en": "is that true?",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "명심하다",
+      "en": "to keep in mind",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "불꽃에 다치다",
+      "en": "to get injured by sparks",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "철판",
+      "en": "metal / steel plate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "목재",
+      "en": "wood / lumber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "금속판",
+      "en": "sheet metal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이을 부분",
+      "en": "part to be joined",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "용접 면",
+      "en": "welding mask / shield",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작업 규칙",
+      "en": "work rules",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store / keep",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "길이/깊이/무게",
+      "en": "length / depth / weight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주의 사항",
+      "en": "safety precautions",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "올바른 사용법",
+      "en": "proper usage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

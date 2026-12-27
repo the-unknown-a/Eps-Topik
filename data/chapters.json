@@ -8,7 +8,7 @@
     "file": "data/ch01.json",
     "cultureFile": "data/culture/ch01.json",
     "available": true,
-    "count": 52
+    "count": 110
   },
   {
     "id": 2,
@@ -19,7 +19,7 @@
     "file": "data/ch02.json",
     "cultureFile": "data/culture/ch02.json",
     "available": true,
-    "count": 37
+    "count": 85
   },
   {
     "id": 3,
@@ -30,7 +30,7 @@
     "file": "data/ch03.json",
     "cultureFile": "data/culture/ch03.json",
     "available": true,
-    "count": 39
+    "count": 80
   },
   {
     "id": 4,
@@ -41,7 +41,7 @@
     "file": "data/ch04.json",
     "cultureFile": "data/culture/ch04.json",
     "available": true,
-    "count": 28
+    "count": 66
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@
     "file": "data/ch05.json",
     "cultureFile": "data/culture/ch05.json",
     "available": true,
-    "count": 25
+    "count": 55
   },
   {
     "id": 6,
@@ -63,7 +63,7 @@
     "file": "data/ch06.json",
     "cultureFile": "data/culture/ch06.json",
     "available": true,
-    "count": 26
+    "count": 76
   },
   {
     "id": 7,
@@ -74,7 +74,7 @@
     "file": "data/ch07.json",
     "cultureFile": "data/culture/ch07.json",
     "available": true,
-    "count": 22
+    "count": 75
   },
   {
     "id": 8,
@@ -85,7 +85,7 @@
     "file": "data/ch08.json",
     "cultureFile": "data/culture/ch08.json",
     "available": true,
-    "count": 27
+    "count": 62
   },
   {
     "id": 9,
@@ -96,7 +96,7 @@
     "file": "data/ch09.json",
     "cultureFile": "data/culture/ch09.json",
     "available": true,
-    "count": 21
+    "count": 66
   },
   {
     "id": 10,
@@ -107,7 +107,7 @@
     "file": "data/ch10.json",
     "cultureFile": "data/culture/ch10.json",
     "available": true,
-    "count": 23
+    "count": 63
   },
   {
     "id": 11,
@@ -118,7 +118,7 @@
     "file": "data/ch11.json",
     "cultureFile": "data/culture/ch11.json",
     "available": true,
-    "count": 21
+    "count": 80
   },
   {
     "id": 12,
@@ -129,7 +129,7 @@
     "file": "data/ch12.json",
     "cultureFile": "data/culture/ch12.json",
     "available": true,
-    "count": 22
+    "count": 78
   },
   {
     "id": 13,
@@ -140,7 +140,7 @@
     "file": "data/ch13.json",
     "cultureFile": "data/culture/ch13.json",
     "available": true,
-    "count": 18
+    "count": 72
   },
   {
     "id": 14,
@@ -151,7 +151,7 @@
     "file": "data/ch14.json",
     "cultureFile": "data/culture/ch14.json",
     "available": true,
-    "count": 24
+    "count": 67
   },
   {
     "id": 15,
@@ -162,7 +162,7 @@
     "file": "data/ch15.json",
     "cultureFile": "data/culture/ch15.json",
     "available": true,
-    "count": 24
+    "count": 70
   },
   {
     "id": 16,
@@ -173,7 +173,7 @@
     "file": "data/ch16.json",
     "cultureFile": "data/culture/ch16.json",
     "available": true,
-    "count": 20
+    "count": 75
   },
   {
     "id": 17,
@@ -184,7 +184,7 @@
     "file": "data/ch17.json",
     "cultureFile": "data/culture/ch17.json",
     "available": true,
-    "count": 22
+    "count": 74
   },
   {
     "id": 18,
@@ -195,7 +195,7 @@
     "file": "data/ch18.json",
     "cultureFile": "data/culture/ch18.json",
     "available": true,
-    "count": 19
+    "count": 70
   },
   {
     "id": 19,
@@ -206,7 +206,7 @@
     "file": "data/ch19.json",
     "cultureFile": "data/culture/ch19.json",
     "available": true,
-    "count": 26
+    "count": 70
   },
   {
     "id": 20,
@@ -217,7 +217,7 @@
     "file": "data/ch20.json",
     "cultureFile": "data/culture/ch20.json",
     "available": true,
-    "count": 17
+    "count": 65
   },
   {
     "id": 21,
@@ -228,7 +228,7 @@
     "file": "data/ch21.json",
     "cultureFile": "data/culture/ch21.json",
     "available": true,
-    "count": 23
+    "count": 80
   },
   {
     "id": 22,
@@ -239,7 +239,7 @@
     "file": "data/ch22.json",
     "cultureFile": "data/culture/ch22.json",
     "available": true,
-    "count": 19
+    "count": 70
   },
   {
     "id": 23,
@@ -250,7 +250,7 @@
     "file": "data/ch23.json",
     "cultureFile": "data/culture/ch23.json",
     "available": true,
-    "count": 15
+    "count": 65
   },
   {
     "id": 24,
@@ -261,18 +261,18 @@
     "file": "data/ch24.json",
     "cultureFile": "data/culture/ch24.json",
     "available": true,
-    "count": 17
+    "count": 65
   },
   {
     "id": 25,
     "vol": 1,
-    "ko": "외국인 근로자 지원 기관",
+    "ko": "외국인 근로자 지원기관",
     "en": "Foreign Workers Support Center",
     "np": "विदेशी श्रमिक सहायता केन्द्र",
     "file": "data/ch25.json",
     "cultureFile": "data/culture/ch25.json",
     "available": true,
-    "count": 14
+    "count": 70
   },
   {
     "id": 26,
@@ -283,7 +283,7 @@
     "file": "data/ch26.json",
     "cultureFile": "data/culture/ch26.json",
     "available": true,
-    "count": 148
+    "count": 80
   },
   {
     "id": 27,
@@ -294,7 +294,7 @@
     "file": "data/ch27.json",
     "cultureFile": "data/culture/ch27.json",
     "available": true,
-    "count": 18
+    "count": 75
   },
   {
     "id": 28,
@@ -305,7 +305,7 @@
     "file": "data/ch28.json",
     "cultureFile": "data/culture/ch28.json",
     "available": true,
-    "count": 15
+    "count": 55
   },
   {
     "id": 29,
@@ -316,7 +316,7 @@
     "file": "data/ch29.json",
     "cultureFile": "data/culture/ch29.json",
     "available": true,
-    "count": 16
+    "count": 64
   },
   {
     "id": 30,
@@ -327,336 +327,336 @@
     "file": "data/ch30.json",
     "cultureFile": "data/culture/ch30.json",
     "available": true,
-    "count": 15
+    "count": 65
   },
   {
     "id": 31,
     "vol": 2,
     "ko": "복장과 근무 태도",
     "en": "Attire and Work Attitude",
-    "np": "पोशाक र कार्य व्यवहार",
+    "np": "",
     "file": "data/ch31.json",
     "cultureFile": "data/culture/ch31.json",
     "available": true,
-    "count": 18
+    "count": 90
   },
   {
     "id": 32,
     "vol": 2,
     "ko": "회사 시설 이용",
     "en": "Use of Company Facilities",
-    "np": "कम्पनीको सुविधा प्रयोग",
+    "np": "",
     "file": "data/ch32.json",
     "cultureFile": "data/culture/ch32.json",
     "available": true,
-    "count": 16
+    "count": 90
   },
   {
     "id": 33,
     "vol": 2,
     "ko": "동료와의 관계",
     "en": "Colleague Relationships",
-    "np": "सहकर्मीसँगको सम्बन्ध",
+    "np": "",
     "file": "data/ch33.json",
     "cultureFile": "data/culture/ch33.json",
     "available": true,
-    "count": 16
+    "count": 88
   },
   {
     "id": 34,
     "vol": 2,
     "ko": "성희롱 및 성추행 예방",
     "en": "Sexual Harassment Prevention",
-    "np": "यौन दुर्व्यवहार रोकथाम",
+    "np": "",
     "file": "data/ch34.json",
     "cultureFile": "data/culture/ch34.json",
     "available": true,
-    "count": 16
+    "count": 85
   },
   {
     "id": 35,
     "vol": 2,
     "ko": "작업장 관리",
     "en": "Workplace Management",
-    "np": "कार्यस्थल व्यवस्थापन",
+    "np": "",
     "file": "data/ch35.json",
     "cultureFile": "data/culture/ch35.json",
     "available": true,
-    "count": 15
+    "count": 85
   },
   {
     "id": 36,
     "vol": 2,
     "ko": "출하 관리",
     "en": "Shipment Management",
-    "np": "सामान पठाउने व्यवस्थापन",
+    "np": "",
     "file": "data/ch36.json",
     "cultureFile": "data/culture/ch36.json",
     "available": true,
-    "count": 17
+    "count": 80
   },
   {
     "id": 37,
     "vol": 2,
     "ko": "기계 가공",
     "en": "Machine Processing",
-    "np": "मेसिन प्रशोधन",
+    "np": "",
     "file": "data/ch37.json",
     "cultureFile": "data/culture/ch37.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 38,
     "vol": 2,
     "ko": "기계 조립",
     "en": "Machine Assembly",
-    "np": "मेसिन जडान",
+    "np": "",
     "file": "data/ch38.json",
     "cultureFile": "data/culture/ch38.json",
     "available": true,
-    "count": 18
+    "count": 80
   },
   {
     "id": 39,
     "vol": 2,
     "ko": "금속 가공",
     "en": "Metal Processing",
-    "np": "धातु प्रशोधन",
+    "np": "",
     "file": "data/ch39.json",
     "cultureFile": "data/culture/ch39.json",
     "available": true,
-    "count": 16
+    "count": 80
   },
   {
     "id": 40,
     "vol": 2,
     "ko": "플라스틱 고무 성형",
     "en": "Plastic and Rubber Molding",
-    "np": "प्लास्टिक र रबर मोल्डिङ",
+    "np": "",
     "file": "data/ch40.json",
     "cultureFile": "data/culture/ch40.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 41,
     "vol": 2,
     "ko": "섬유 제조",
     "en": "Textile Manufacturing",
-    "np": "कपडा उत्पादन",
+    "np": "",
     "file": "data/ch41.json",
     "cultureFile": "data/culture/ch41.json",
     "available": true,
-    "count": 13
+    "count": 80
   },
   {
     "id": 42,
     "vol": 2,
     "ko": "가구 제작",
     "en": "Furniture Making",
-    "np": "फर्निचर निर्माण",
+    "np": "",
     "file": "data/ch42.json",
     "cultureFile": "data/culture/ch42.json",
     "available": true,
-    "count": 14
+    "count": 80
   },
   {
     "id": 43,
     "vol": 2,
     "ko": "건축 시공",
     "en": "Building Construction",
-    "np": "भवन निर्माण",
+    "np": "",
     "file": "data/ch43.json",
     "cultureFile": "data/culture/ch43.json",
     "available": true,
-    "count": 17
+    "count": 80
   },
   {
     "id": 44,
     "vol": 2,
     "ko": "토목 시공",
     "en": "Civil Engineering",
-    "np": "सिभिल इन्जिनियरिङ निर्माण",
+    "np": "",
     "file": "data/ch44.json",
     "cultureFile": "data/culture/ch44.json",
     "available": true,
-    "count": 13
+    "count": 80
   },
   {
     "id": 45,
     "vol": 2,
     "ko": "농작물 재배",
     "en": "Crop Cultivation",
-    "np": "बाली खेती",
+    "np": "",
     "file": "data/ch45.json",
     "cultureFile": "data/culture/ch45.json",
     "available": true,
-    "count": 24
+    "count": 80
   },
   {
     "id": 46,
     "vol": 2,
     "ko": "사육 관리",
     "en": "Livestock Management",
-    "np": "पशुपालन व्यवस्थापन",
+    "np": "",
     "file": "data/ch46.json",
     "cultureFile": "data/culture/ch46.json",
     "available": true,
-    "count": 19
+    "count": 80
   },
   {
     "id": 47,
     "vol": 2,
     "ko": "연안 어업과 양식",
     "en": "Coastal Fishing and Aquaculture",
-    "np": "तटीय माछापालन",
+    "np": "",
     "file": "data/ch47.json",
     "cultureFile": "data/culture/ch47.json",
     "available": true,
-    "count": 25
+    "count": 80
   },
   {
     "id": 48,
     "vol": 2,
     "ko": "선체 건조",
     "en": "Ship Hull Construction",
-    "np": "पानीजहाज निर्माण",
+    "np": "",
     "file": "data/ch48.json",
     "cultureFile": "data/culture/ch48.json",
     "available": true,
-    "count": 22
+    "count": 80
   },
   {
     "id": 49,
     "vol": 2,
     "ko": "광물 자원 개발 생산",
     "en": "Mineral Resource Production",
-    "np": "खनिज स्रोत उत्पादन",
+    "np": "",
     "file": "data/ch49.json",
     "cultureFile": "data/culture/ch49.json",
     "available": true,
-    "count": 23
+    "count": 80
   },
   {
     "id": 50,
     "vol": 2,
     "ko": "산림자원 조성",
     "en": "Forest Resource Management",
-    "np": "वन स्रोत व्यवस्थापन",
+    "np": "",
     "file": "data/ch50.json",
     "cultureFile": "data/culture/ch50.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 51,
     "vol": 2,
     "ko": "숙박 서비스",
     "en": "Accommodation Services",
-    "np": "आवास सेवा",
+    "np": "",
     "file": "data/ch51.json",
     "cultureFile": "data/culture/ch51.json",
     "available": true,
-    "count": 14
+    "count": 80
   },
   {
     "id": 52,
     "vol": 2,
     "ko": "음식 조리",
     "en": "Food Preparation",
-    "np": "खाना तयारी",
+    "np": "",
     "file": "data/ch52.json",
     "cultureFile": "data/culture/ch52.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 53,
     "vol": 2,
     "ko": "산업 안전 및 보건 표지",
     "en": "Industrial Safety and Health Signs",
-    "np": "औद्योगिक सुरक्षा चिन्ह",
+    "np": "",
     "file": "data/ch53.json",
     "cultureFile": "data/culture/ch53.json",
     "available": true,
-    "count": 12
+    "count": 80
   },
   {
     "id": 54,
     "vol": 2,
     "ko": "산업 안전 및 보건 수칙",
     "en": "Industrial Safety Regulations",
-    "np": "औद्योगिक सुरक्षा नियम",
+    "np": "",
     "file": "data/ch54.json",
     "cultureFile": "data/culture/ch54.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 55,
     "vol": 2,
     "ko": "산업 안전 및 위생 장비",
     "en": "Safety and Hygiene Equipment",
-    "np": "सुरक्षा र सरसफाइ उपकरण",
+    "np": "",
     "file": "data/ch55.json",
     "cultureFile": "data/culture/ch55.json",
     "available": true,
-    "count": 14
+    "count": 80
   },
   {
     "id": 56,
     "vol": 2,
     "ko": "산업 재해 및 응급 처치",
     "en": "Industrial Accidents and First Aid",
-    "np": "औद्योगिक दुर्घटना र प्राथमिक उपचार",
+    "np": "",
     "file": "data/ch56.json",
     "cultureFile": "data/culture/ch56.json",
     "available": true,
-    "count": 13
+    "count": 80
   },
   {
     "id": 57,
     "vol": 2,
     "ko": "고용허가제",
     "en": "Employment Permit System",
-    "np": "रोजगार अनुमति प्रणाली (EPS)",
+    "np": "",
     "file": "data/ch57.json",
     "cultureFile": "data/culture/ch57.json",
     "available": true,
-    "count": 14
+    "count": 80
   },
   {
     "id": 58,
     "vol": 2,
     "ko": "근로기준법",
     "en": "Labor Standards Act",
-    "np": "श्रम मापदण्ड ऐन",
+    "np": "",
     "file": "data/ch58.json",
     "cultureFile": "data/culture/ch58.json",
     "available": true,
-    "count": 15
+    "count": 80
   },
   {
     "id": 59,
     "vol": 2,
     "ko": "출입국관리법",
     "en": "Immigration Act",
-    "np": "अध्यागमन ऐन",
+    "np": "",
     "file": "data/ch59.json",
     "cultureFile": "data/culture/ch59.json",
     "available": true,
-    "count": 12
+    "count": 80
   },
   {
     "id": 60,
     "vol": 2,
     "ko": "근로자 보험",
     "en": "Employment Insurance",
-    "np": "श्रमिक बीमा",
+    "np": "",
     "file": "data/ch60.json",
     "cultureFile": "data/culture/ch60.json",
     "available": true,
-    "count": 14
+    "count": 80
   }
 ]

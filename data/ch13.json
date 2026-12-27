@@ -6,128 +6,506 @@
   "words": [
     {
       "ko": "주말 활동",
-      "en": "Weekend activities",
-      "np": "सप्ताहन्तका क्रियाकलाप",
-      "tag": "Textbook",
+      "en": "weekend activities",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "탁구를 치다",
-      "en": "To play table tennis",
-      "np": "टेबल टेनिस खेल्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
       "ko": "축구하다",
-      "en": "To play soccer",
-      "np": "फुटबल खेल्नु",
-      "tag": "Textbook",
+      "en": "to play soccer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "헬스를 하다",
-      "en": "To work out",
-      "np": "व्यायाम गर्नु",
-      "tag": "Textbook",
+      "en": "to work out (at the gym)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "낮잠을 자다",
-      "en": "To take a nap",
-      "np": "दिउँसो निदाउनु",
-      "tag": "Textbook",
+      "ko": "탁구를 치다",
+      "en": "to play table tennis",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "게임을 하다",
-      "en": "To play games",
-      "np": "गेम खेल्नु",
-      "tag": "Textbook",
+      "ko": "운동",
+      "en": "exercise / sports",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운동장",
+      "en": "sports field",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "헬스장",
+      "en": "gym",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "탁구장",
+      "en": "table tennis hall",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모임",
+      "en": "gathering / meeting",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고향 사람을 만나다",
+      "en": "to meet hometown people",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "노래를 부르다",
-      "en": "To sing a song",
-      "np": "गीत गाउनु",
-      "tag": "Textbook",
+      "ko": "고향 음식을 먹다",
+      "en": "to eat hometown food",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "친구 집을 방문하다",
+      "en": "to visit a friend's house",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "종교 생활",
+      "en": "religious life",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "교회",
-      "en": "Church",
-      "np": "चर्च",
-      "tag": "Textbook",
+      "en": "church",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "절",
       "en": "Buddhist temple",
-      "np": "गुम्बा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "성당",
-      "en": "Catholic church",
-      "np": "क्याथोलिक चर्च",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "사원",
-      "en": "Mosque / temple",
-      "np": "मस्जिद / मन्दिर",
-      "tag": "Textbook",
+      "en": "mosque / temple",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "성당",
+      "en": "Catholic church / cathedral",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "기도를 하다",
-      "en": "To pray",
-      "np": "प्रार्थना गर्नु",
-      "tag": "Textbook",
+      "en": "to pray",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "예불을 드리다",
-      "en": "To offer worship to Buddha",
-      "np": "बुद्धलाई ढोग्नु",
-      "tag": "Textbook",
+      "en": "to attend a Buddhist service",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "예배를 드리다",
+      "en": "to worship (Christian)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "미사를 드리다",
+      "en": "to attend Mass (Catholic)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "휴식",
+      "en": "rest / relaxation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "낮잠을 자다",
+      "en": "to take a nap",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피시방 (PC방)",
+      "en": "PC room / internet cafe",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "게임을 하다",
+      "en": "to play games",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "노래방",
+      "en": "karaoke room",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "노래를 부르다",
+      "en": "to sing a song",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "시간이 있다/없다",
+      "en": "to have / not have time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "일이 많다 / 적다",
+      "en": "to have a lot of / little work",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "약속이 있다/없다",
+      "en": "to have / not have an appointment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "바쁘다",
-      "en": "Busy",
-      "np": "व्यस्त हुनु",
-      "tag": "Textbook",
+      "en": "to be busy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "한가하다",
-      "en": "Free / not busy",
-      "np": "फुर्सद हुनु",
-      "tag": "Textbook",
+      "en": "to not be busy / have free time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기분이 좋다",
+      "en": "to feel good",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기쁘다",
+      "en": "to be happy / glad",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "슬프다",
+      "en": "to be sad",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "피곤하다",
-      "en": "Tired",
-      "np": "थकित हुनु",
-      "tag": "Textbook",
+      "en": "to be tired",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "재미없다",
+      "en": "to be uninteresting / boring",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "즐겁다",
-      "en": "Enjoyable / happy",
-      "np": "रमाइलो हुनु",
-      "tag": "Textbook",
+      "en": "to be enjoyable / pleasant",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "심심하다",
-      "en": "Bored",
-      "np": "बोर लाग्नु",
-      "tag": "Textbook",
+      "en": "to be bored",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "술",
+      "en": "alcohol",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "돼지고기",
+      "en": "pork",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주말 잘 지내셨어요?",
+      "en": "Did you have a good weekend?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다종교 국가",
+      "en": "multi-religious country",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "개신교",
+      "en": "Protestant Christianity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "불교",
+      "en": "Buddhism",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "천주교",
+      "en": "Catholicism",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이슬람교",
+      "en": "Islam",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신자",
+      "en": "believer / follower",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "비율",
+      "en": "ratio / proportion",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신앙생활",
+      "en": "life of faith / religious life",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "부처님 오신 날",
+      "en": "Buddha's Birthday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "크리스마스",
+      "en": "Christmas",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지정되다",
+      "en": "to be designated",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "찬송가",
+      "en": "hymn",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고장이 나다",
+      "en": "to break down",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "일정표",
+      "en": "schedule / timetable",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "활동",
+      "en": "activity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기분이 나쁘다",
+      "en": "to feel bad",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "우울하다",
+      "en": "to feel depressed / gloomy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "외롭다",
+      "en": "to be lonely",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "행복하다",
+      "en": "to be happy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "신나다",
+      "en": "to be excited",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "스트레스를 받다",
+      "en": "to get stressed",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "스트레스를 풀다",
+      "en": "to relieve stress",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "모임을 갖다",
+      "en": "to have a gathering",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "공휴일",
+      "en": "public holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "양력 / 음력",
+      "en": "solar calendar / lunar calendar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "존중받다",
+      "en": "to be respected",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기타 종교",
+      "en": "other religions",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "찬송가를 부르다",
+      "en": "to sing hymns",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "고장이 나다",
+      "en": "to break down",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "산책하다",
+      "en": "to take a walk",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     }
   ]

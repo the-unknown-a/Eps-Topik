@@ -2,161 +2,567 @@
   "id": 48,
   "ko": "선체 건조",
   "en": "Ship Hull Construction",
-  "np": "पानीजहाज निर्माण",
+  "np": "",
   "words": [
     {
       "ko": "선체 건조",
-      "en": "Ship hull construction",
-      "np": "पानीजहाजको हल निर्माण",
-      "tag": "Textbook",
+      "en": "ship hull construction",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "선박 도장",
-      "en": "Ship painting",
-      "np": "पानीजहाज पेन्टिङ",
-      "tag": "Textbook",
+      "ko": "조선소",
+      "en": "shipyard",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "조선업",
-      "en": "Shipbuilding",
-      "np": "सिपबिल्डिङ",
-      "tag": "Textbook",
+      "en": "shipbuilding industry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "강관 비계 설치",
-      "en": "Steel pipe scaffolding installation",
-      "np": "स्काफोल्डिङ जडान",
-      "tag": "Textbook",
+      "ko": "선박/배",
+      "en": "ship / vessel",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "선체",
-      "en": "Hull",
-      "np": "पानीजहाजको हल",
-      "tag": "Textbook",
+      "en": "hull (body of a ship)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "조타실",
-      "en": "Wheelhouse",
-      "np": "ह्विलहाउस / कन्ट्रोल रूम",
-      "tag": "Textbook",
+      "ko": "도크",
+      "en": "dock / dry dock",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "선원실",
-      "en": "Crew cabin",
-      "np": "चालक दल कोठा",
-      "tag": "Textbook",
+      "ko": "안벽",
+      "en": "quay wall / wharf",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "갑판",
-      "en": "Deck",
-      "np": "समतल सतह",
-      "tag": "Textbook",
+      "ko": "블록",
+      "en": "ship block / section",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "프로펠러",
-      "en": "Propeller",
-      "np": "प्रोपेलर",
-      "tag": "Textbook",
+      "ko": "선박 도장",
+      "en": "ship painting",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "선미부",
-      "en": "Stern section",
-      "np": "पछाडिको भाग",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "중앙부",
-      "en": "Mid section",
-      "np": "बिचको भाग",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "선수부",
-      "en": "Bow section",
-      "np": "अगाडिको भाग",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "변색",
-      "en": "Discoloration",
-      "np": "रङ्ग खुइलिनु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "분사하다",
-      "en": "To spray",
-      "np": "कलर स्प्रे गर्नु",
-      "tag": "Textbook",
+      "ko": "도장하다",
+      "en": "to paint / coat",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "균열",
-      "en": "Crack",
-      "np": "क्र्याक",
-      "tag": "Textbook",
+      "ko": "도료/페인트",
+      "en": "paint / coating",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방청 도료",
+      "en": "anti-rust paint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방오 도료",
+      "en": "anti-fouling paint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "하도/중도/상도",
+      "en": "primer / intermediate / top coat",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "녹",
-      "en": "Rust",
-      "np": "खिया",
-      "tag": "Textbook",
+      "en": "rust",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "에어 스프레이 건",
-      "en": "Air spray gun",
-      "np": "एयर स्प्रे गन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "부식",
-      "en": "Corrosion",
-      "np": "खियाद्वारा खपत हुनु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "선체의 녹을 제거하다",
-      "en": "To remove hull rust",
-      "np": "हलको खिया फाल्नु",
-      "tag": "Textbook",
+      "ko": "부식되다",
+      "en": "to corrode",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "녹을 제거하다",
+      "en": "to remove rust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "블라스팅",
+      "en": "blasting (surface prep)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표면 처리",
+      "en": "surface treatment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이물질",
+      "en": "foreign matter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "탈지하다",
+      "en": "to degrease / remove oil",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "스프레이건",
+      "en": "spray gun",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분사하다",
+      "en": "to spray",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "붓/롤러",
+      "en": "brush / roller",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "두께",
+      "en": "thickness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도막 두께",
+      "en": "coating film thickness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "측정하다",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "균일하게",
+      "en": "evenly / uniformly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "칠하다",
+      "en": "to paint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "흘러내리다",
+      "en": "to drip / run down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기포가 생기다",
+      "en": "bubbles form",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "건조하다",
+      "en": "to dry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "경화되다",
+      "en": "to cure / harden",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "강관비계",
+      "en": "steel pipe scaffold",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비계",
+      "en": "scaffolding",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "설치하다",
+      "en": "to install / erect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "해체하다",
+      "en": "to dismantle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "강관",
+      "en": "steel pipe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "클램프",
+      "en": "clamp / coupler",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연결 핀",
+      "en": "joint pin",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "받침 철물",
+      "en": "base plate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작업 발판",
+      "en": "work platform / plank",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "안전난간",
-      "en": "Safety railing",
-      "np": "सुरक्षित रेलिङ",
-      "tag": "Textbook",
+      "en": "safety guardrail",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "안전 로프",
-      "en": "Safety rope",
-      "np": "सुरक्षित डोरी",
-      "tag": "Textbook",
+      "ko": "가새",
+      "en": "diagonal brace",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "한정되다",
-      "en": "To be limited",
-      "np": "सीमित हुनु",
-      "tag": "Textbook",
+      "ko": "벽 연결",
+      "en": "wall tie",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사다리",
+      "en": "ladder",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "오르다/내려가다",
+      "en": "to climb up / down",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "고소 작업",
+      "en": "high-altitude / elevated work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "추락 방지",
+      "en": "fall prevention",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전대/안전고리",
+      "en": "safety harness / hook",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "걸다",
+      "en": "to fasten / hook onto",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고정하다",
+      "en": "to secure / fix",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "흔들리다",
+      "en": "to sway / shake",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "무너지다",
+      "en": "to collapse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "적재 하중",
+      "en": "load capacity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "초과하다",
+      "en": "to exceed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "낙하물방지망",
+      "en": "safety net for falling objects",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방독마스크",
+      "en": "respirator / gas mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "송기마스크",
+      "en": "air-supplied respirator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호복",
+      "en": "protective suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유기 용제",
+      "en": "organic solvent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "증기/가스",
+      "en": "vapor / gas",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "질식",
+      "en": "suffocation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화재/폭발",
+      "en": "fire / explosion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기 장치",
+      "en": "ventilation system",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "컨테이너선",
+      "en": "container ship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유조선",
+      "en": "oil tanker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "액화천연가스(LNG)선",
+      "en": "LNG carrier",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고부가가치 선박",
+      "en": "high value-added vessel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수주하다",
+      "en": "to win an order",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "진수하다",
+      "en": "to launch a ship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "인도하다",
+      "en": "to deliver a vessel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "친환경 선박",
+      "en": "eco-friendly ship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자율운항선박",
+      "en": "autonomous ship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기술력",
+      "en": "technological capability",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "경쟁력",
+      "en": "competitiveness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정비하다",
+      "en": "to maintain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "밀폐 공간",
+      "en": "confined space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출입 금지",
+      "en": "no entry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

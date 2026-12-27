@@ -2,139 +2,566 @@
   "id": 46,
   "ko": "사육 관리",
   "en": "Livestock Management",
-  "np": "पशुपालन व्यवस्थापन",
+  "np": "",
   "words": [
     {
       "ko": "사육 관리",
-      "en": "Livestock management",
-      "np": "पशुपालन व्यवस्थापन",
-      "tag": "Textbook",
+      "en": "livestock management",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사료 급여",
-      "en": "Feeding livestock",
-      "np": "दाना खुवाउनु",
-      "tag": "Textbook",
+      "ko": "축산업",
+      "en": "livestock industry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "축사 청소",
-      "en": "Barn cleaning",
-      "np": "गोठको सरसफाइ",
-      "tag": "Textbook",
+      "ko": "가축",
+      "en": "livestock / farm animals",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "양우",
-      "en": "Cattle farming",
-      "np": "गाई गोठ",
-      "tag": "Textbook",
+      "ko": "소",
+      "en": "cow / cattle",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "양돈",
-      "en": "Pig farming",
-      "np": "बङ्गुर फार्म",
-      "tag": "Textbook",
+      "ko": "돼지",
+      "en": "pig / hog",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "양계",
-      "en": "Poultry farming",
-      "np": "कुखुरा फार्म",
-      "tag": "Textbook",
+      "ko": "닭",
+      "en": "chicken / poultry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사료/먹이",
-      "en": "Feed",
-      "np": "दाना",
-      "tag": "Textbook",
+      "ko": "오리",
+      "en": "duck",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "짚",
-      "en": "Straw",
-      "np": "पराल",
-      "tag": "Textbook",
+      "ko": "양/염소",
+      "en": "sheep / goat",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "급이기",
-      "en": "Feeder",
-      "np": "दाना खुवाउने भाँडो",
-      "tag": "Textbook",
+      "ko": "말",
+      "en": "horse",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "급수기",
-      "en": "Waterer",
-      "np": "पानी खुवाउने भाँडो",
-      "tag": "Textbook",
+      "ko": "송아지 / 망아지",
+      "en": "calf / foal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "축사",
+      "en": "livestock barn / shed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외양간/우사",
+      "en": "cowshed / cattle barn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "돈사",
+      "en": "pigsty / swine barn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계사",
+      "en": "chicken coop / poultry house",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사료",
+      "en": "animal feed / fodder",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "배합 사료",
-      "en": "Mixed feed",
-      "np": "मिश्रित दाना",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "분뇨 탱크",
-      "en": "Manure tank",
-      "np": "गोबरको ट्याङ्की",
-      "tag": "Textbook",
+      "en": "compound / mixed feed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "건초",
-      "en": "Hay",
-      "np": "सुख्खा घाँस",
-      "tag": "Textbook",
+      "en": "hay",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "소독약",
-      "en": "Disinfectant",
-      "np": "किटाणुनाशक औषधि",
-      "tag": "Textbook",
+      "ko": "사료 급여",
+      "en": "feeding livestock",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "이동시키다",
-      "en": "To move / relocate",
-      "np": "सार्नु",
-      "tag": "Textbook",
+      "ko": "먹이를 주다",
+      "en": "to feed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "식재료",
-      "en": "Food ingredients",
-      "np": "खानाको सामग्री",
-      "tag": "Textbook",
+      "ko": "급이기",
+      "en": "feeder / feeding trough",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "채식주의자",
-      "en": "Vegetarian",
-      "np": "शाकाहारी",
-      "tag": "Textbook",
+      "ko": "급수기",
+      "en": "waterer / watering trough",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "식물성 고기",
-      "en": "Plant-based meat",
-      "np": "वनस्पतिजन्य मासु",
-      "tag": "Textbook",
+      "ko": "여물",
+      "en": "cattle fodder / slop",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "비건 제품",
-      "en": "Vegan products",
-      "np": "भिगन उत्पादन",
-      "tag": "Textbook",
+      "ko": "배합하다/섞다",
+      "en": "to mix feed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "양을 조절하다",
+      "en": "to adjust the amount",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정해진 시간",
+      "en": "designated / set time",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "먹다/남기다",
+      "en": "to eat / leave leftover",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "신선한 물",
+      "en": "fresh water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "채우다",
+      "en": "to fill up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "축사 청소",
+      "en": "barn cleaning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분뇨/똥오줌",
+      "en": "livestock waste / manure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "치우다",
+      "en": "to clear away / clean out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓸다",
+      "en": "to sweep",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "씻어 내다",
+      "en": "to wash / hose down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고압 세척기",
+      "en": "high-pressure washer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소독하다",
+      "en": "to disinfect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소독약",
+      "en": "disinfectant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "뿌리다",
+      "en": "to spray",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "깔짚",
+      "en": "bedding straw / litter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "톱밥",
+      "en": "sawdust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "갈아 주다/교체하다",
+      "en": "to replace / change (bedding)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "건조하다/말리다",
+      "en": "to dry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "습기",
+      "en": "moisture / dampness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "환풍기",
+      "en": "exhaust fan / ventilator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "온도를 유지하다",
+      "en": "to maintain temperature",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "냄새/악취",
+      "en": "smell / foul odor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제거하다",
+      "en": "to remove / eliminate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "질병",
+      "en": "disease",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전염병",
+      "en": "contagious / infectious disease",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방 접종",
+      "en": "vaccination",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주사를 놓다",
+      "en": "to give an injection",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수의사",
+      "en": "veterinarian",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진찰하다",
+      "en": "to examine medically",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "건강 상태",
+      "en": "health condition",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관찰하다",
+      "en": "to observe / monitor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "격리하다",
+      "en": "to isolate / quarantine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "출입을 통제하다",
+      "en": "to restrict entry / access",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "방역",
+      "en": "quarantine / disease control",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "착유",
+      "en": "milking (dairy cows)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "우유를 짜다",
+      "en": "to milk a cow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "달걀/계란",
+      "en": "egg",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "모으다/수거하다",
+      "en": "to collect / gather",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "선별하다",
+      "en": "to sort / grade",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "육류 소비",
+      "en": "meat consumption",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소고기/한우",
+      "en": "beef / Korean beef",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "돼지고기",
+      "en": "pork",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "닭고기",
+      "en": "chicken meat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "오리고기",
+      "en": "duck meat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "증가하다",
+      "en": "to increase",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "선호하다",
+      "en": "to prefer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "영양소/단백질",
+      "en": "nutrient / protein",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위생",
+      "en": "hygiene / sanitation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장화",
+      "en": "rubber boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방역복",
+      "en": "protective biosecurity suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "마스크",
+      "en": "mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고무장갑",
+      "en": "rubber gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "삽",
+      "en": "shovel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쇠스랑",
+      "en": "pitchfork",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "손수레/외발수레",
+      "en": "wheelbarrow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "퇴비",
+      "en": "compost / manure fertilizer",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

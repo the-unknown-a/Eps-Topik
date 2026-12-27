@@ -5,157 +5,528 @@
   "np": "ऋतु र मौसम",
   "words": [
     {
-      "ko": "계절과 날씨",
-      "en": "Seasons and weather",
-      "np": "ऋतु र मौसम",
-      "tag": "Textbook",
+      "ko": "계절",
+      "en": "season",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "날씨",
+      "en": "weather",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "봄",
+      "en": "spring",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여름",
+      "en": "summer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가을",
+      "en": "fall / autumn",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "겨울",
+      "en": "winter",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "따뜻하다",
-      "en": "To be warm",
-      "np": "न्यानो हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "덥다",
-      "en": "To be hot",
-      "np": "गर्मी हुनु",
-      "tag": "Textbook",
+      "en": "to be warm",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "춥다",
-      "en": "To be cold",
-      "np": "जाडो हुनु",
-      "tag": "Textbook",
+      "en": "to be cold (weather)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "덥다",
+      "en": "to be hot (weather)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "시원하다",
-      "en": "To be cool",
-      "np": "शीतल हुनु",
-      "tag": "Textbook",
+      "en": "to be cool / refreshing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "쉽다",
+      "en": "to be easy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어렵다",
+      "en": "to be difficult",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "차갑다",
-      "en": "To be cold (touch)",
-      "np": "चिसो हुनु",
-      "tag": "Textbook",
+      "en": "to be cold (to touch)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "뜨겁다",
-      "en": "To be hot (touch)",
-      "np": "तातो हुनु",
-      "tag": "Textbook",
+      "en": "to be hot (to touch)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "너무",
+      "en": "too (much) / very",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조금",
+      "en": "a little",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영어",
+      "en": "English",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어때요?",
+      "en": "How is it?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "날씨가 좋다",
-      "en": "The weather is good",
-      "np": "मौसम राम्रो हुनु",
-      "tag": "Textbook",
+      "en": "to have good weather",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "날씨가 나쁘다",
-      "en": "The weather is bad",
-      "np": "मौसम खराब हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "맑다",
-      "en": "Sunny / clear",
-      "np": "मौसम सफा हुनु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "흐리다",
-      "en": "Cloudy",
-      "np": "बादल लाग्नु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "눈이 오다",
-      "en": "It snows",
-      "np": "हिउँ झर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "눈이 그치다",
-      "en": "Snow stops",
-      "np": "हिउँ पर्न रोकिनु",
-      "tag": "Textbook",
+      "en": "to have bad weather",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "바람이 불다",
-      "en": "Wind blows",
-      "np": "हावा चल्नु",
-      "tag": "Textbook",
+      "en": "to be windy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "맑다",
+      "en": "to be clear / sunny",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "흐리다",
+      "en": "to be cloudy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "비가 오다",
-      "en": "It rains",
-      "np": "पानी पर्नु",
-      "tag": "Textbook",
+      "en": "to rain",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "비가 그치다",
-      "en": "Rain stops",
-      "np": "पानी रोकिनु",
-      "tag": "Textbook",
+      "en": "to stop raining",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "눈이 오다",
+      "en": "to snow",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "눈이 그치다",
+      "en": "to stop snowing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "많이",
+      "en": "a lot / much",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정말",
+      "en": "really / truly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "별로",
+      "en": "not really",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여보세요?",
+      "en": "hello? (on the phone)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "불규칙 활용",
+      "en": "irregular conjugation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어간/어미",
+      "en": "word stem / ending",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "부정 표현",
+      "en": "negative expression",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그게 좋겠어요",
+      "en": "That sounds good",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사계절",
+      "en": "four seasons",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "뚜렷하다",
+      "en": "to be distinct / clear",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "벚꽃",
-      "en": "Cherry blossoms",
-      "np": "चेरी फूल",
-      "tag": "Textbook",
+      "en": "cherry blossom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영산홍",
+      "en": "royal azalea",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "꽃이 피다",
+      "en": "flowers bloom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "꽃구경",
+      "en": "flower viewing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경치",
+      "en": "scenery / view",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "장마",
-      "en": "Rainy season",
-      "np": "वर्षायाम",
-      "tag": "Textbook",
+      "en": "monsoon / rainy season",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "무더워",
-      "en": "Very hot / sweltering",
-      "np": "अति गर्मी",
-      "tag": "Textbook",
+      "ko": "무더위",
+      "en": "sweltering heat",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "계곡",
+      "en": "valley",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "휴가",
+      "en": "vacation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "떠나다",
+      "en": "to leave / depart",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     },
     {
       "ko": "열대야",
-      "en": "Tropical night",
-      "np": "अति गर्मीको रात",
-      "tag": "Textbook",
+      "en": "tropical night",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "잠을 설치다",
+      "en": "to have a restless sleep",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "형형색색",
+      "en": "all colors / colorful",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "곱게 물들다",
+      "en": "to be beautifully colored",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     },
     {
       "ko": "단풍",
-      "en": "Autumn foliage / maple leaves",
-      "np": "रङ्गिन पातहरू",
-      "tag": "Textbook",
+      "en": "autumn foliage",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "강물이 얼다",
-      "en": "River freezes",
-      "np": "खोलाको पानी जम्नु",
-      "tag": "Textbook",
+      "ko": "운동회",
+      "en": "sports day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "축제",
+      "en": "festival",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "행사",
+      "en": "event",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영하",
+      "en": "below zero (temperature)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "강물",
+      "en": "river water",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "얼다",
+      "en": "to freeze",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "높은 지대",
+      "en": "high altitude / highland",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스키/스노보드",
+      "en": "ski / snowboard",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "3한4온",
+      "en": "3 cold days, 4 warm days",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "현상",
+      "en": "phenomenon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이상 기온",
+      "en": "abnormal temperature",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "짧아지다",
+      "en": "to become shorter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "일기예보",
+      "en": "weather forecast",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "깜짝 놀라다",
+      "en": "to be startled / surprised",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경험하다",
+      "en": "to experience",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "야외 활동",
+      "en": "outdoor activity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예약",
+      "en": "reservation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예습",
+      "en": "preview / preparation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세례",
+      "en": "baptism",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "계란",
+      "en": "egg",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지혜",
+      "en": "wisdom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "은혜",
+      "en": "grace / kindness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수영하다",
+      "en": "to swim",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     }
   ]

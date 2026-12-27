@@ -6,184 +6,492 @@
   "words": [
     {
       "ko": "요리",
-      "en": "Cooking",
-      "np": "खाना पकाउनु",
-      "tag": "Textbook",
+      "en": "cooking / dish",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "재료",
-      "en": "Ingredients",
-      "np": "सामग्री",
-      "tag": "Textbook",
+      "ko": "음식의 맛",
+      "en": "taste of food",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "조리법",
-      "en": "Recipe",
-      "np": "पकाउने तरिका",
-      "tag": "Textbook",
-      "pos": "other"
+      "ko": "맛이 좋다",
+      "en": "to be tasty",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     },
     {
       "ko": "맵다",
-      "en": "Spicy",
-      "np": "पिरो हुनु",
-      "tag": "Textbook",
+      "en": "to be spicy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "달다",
-      "en": "Sweet",
-      "np": "गुलियो हुनु",
-      "tag": "Textbook",
+      "en": "to be sweet",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "짜다",
-      "en": "Salty",
-      "np": "नुन चर्को हुनु",
-      "tag": "Textbook",
+      "en": "to be salty",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "싱겁다",
-      "en": "Bland",
-      "np": "अलिनो हुनु",
-      "tag": "Textbook",
+      "en": "to be bland",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "쓰다",
-      "en": "Bitter",
-      "np": "तीतो हुनु",
-      "tag": "Textbook",
+      "en": "to be bitter",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "시다",
-      "en": "Sour",
-      "np": "अमिलो हुनु",
-      "tag": "Textbook",
+      "en": "to be sour",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "고소하다",
-      "en": "Nutty / savory",
-      "np": "स्वादिष्ट स्वाद हुनु",
-      "tag": "Textbook",
+      "en": "to be nutty / savory",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "레몬",
+      "en": "lemon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "한번",
+      "en": "once / try (doing)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "요리법/조리법",
+      "en": "cooking method / recipe",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "요리 교실",
+      "en": "cooking class",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다니다",
+      "en": "to attend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "떡볶이",
+      "en": "tteokbokki (spicy rice cakes)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "재료",
+      "en": "ingredient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "소고기",
-      "en": "Beef",
-      "np": "गाईको मासु",
-      "tag": "Textbook",
+      "en": "beef",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "돼지고기",
-      "en": "Pork",
-      "np": "बङ्गुरको मासु",
-      "tag": "Textbook",
+      "en": "pork",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "닭고기",
-      "en": "Chicken",
-      "np": "कुखुराको मासु",
-      "tag": "Textbook",
+      "en": "chicken",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "생선",
+      "en": "fish",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "채소",
+      "en": "vegetables",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "파",
+      "en": "green onion",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "양파",
-      "en": "Onion",
-      "np": "प्याज",
-      "tag": "Textbook",
+      "en": "onion",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "마늘",
-      "en": "Garlic",
-      "np": "लसुन",
-      "tag": "Textbook",
+      "en": "garlic",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "당근",
-      "en": "Carrot",
-      "np": "गाजर",
-      "tag": "Textbook",
+      "en": "carrot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "양념",
+      "en": "seasoning",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "소금",
-      "en": "Salt",
-      "np": "नुन",
-      "tag": "Textbook",
+      "en": "salt",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "설탕",
-      "en": "Sugar",
-      "np": "चिनी",
-      "tag": "Textbook",
+      "en": "sugar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "후추",
+      "en": "pepper",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "간장",
-      "en": "Soy sauce",
-      "np": "सोयासस",
-      "tag": "Textbook",
+      "en": "soy sauce",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "깎다",
+      "en": "to peel",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "썰다",
-      "en": "To chop / slice",
-      "np": "काट्नु",
-      "tag": "Textbook",
+      "en": "to slice / chop",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "끓이다",
-      "en": "To boil",
-      "np": "उमाल्नु",
-      "tag": "Textbook",
+      "en": "to boil (in broth)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "삶다",
-      "en": "To simmer / boil",
-      "np": "उसिन्नु",
-      "tag": "Textbook",
+      "en": "to boil (in water)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "찌다",
-      "en": "To steam",
-      "np": "स्टिम गर्नु",
-      "tag": "Textbook",
+      "en": "to steam",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "굽다",
-      "en": "To bake / grill",
-      "np": "पोल्नु",
-      "tag": "Textbook",
+      "en": "to grill / bake",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "볶다",
-      "en": "To stir-fry",
-      "np": "भुट्नु",
-      "tag": "Textbook",
+      "en": "to stir-fry",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "튀기다",
-      "en": "To fry",
-      "np": "तार्नु",
-      "tag": "Textbook",
+      "en": "to deep-fry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "만두",
+      "en": "dumplings",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "데우다",
+      "en": "to reheat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "계란",
+      "en": "egg",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "떡",
+      "en": "rice cake",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여기 무슨 고기 들어갔어요?",
+      "en": "What kind of meat is in this?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "특별한 날",
+      "en": "special occasion / day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "멸치",
+      "en": "anchovy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "낳다",
+      "en": "to give birth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "은혜",
+      "en": "grace / kindness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "삼계탕",
+      "en": "ginseng chicken soup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "복날",
+      "en": "hottest days of summer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인삼/찹쌀",
+      "en": "ginseng / glutinous rice",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "땀을 흘리다",
+      "en": "to sweat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기운이 없다",
+      "en": "to have no energy / feel weak",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "떡국",
+      "en": "sliced rice cake soup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "덕담",
+      "en": "well-wishing remarks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "2인분",
+      "en": "two servings",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고추장",
+      "en": "red chili paste",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "된장",
+      "en": "soybean paste",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "참기름",
+      "en": "sesame oil",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "식초",
+      "en": "vinegar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "도마",
+      "en": "cutting board",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "식칼",
+      "en": "kitchen knife",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국자",
+      "en": "ladle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "불리다",
+      "en": "to soak (seaweed/rice)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "계란 지단",
+      "en": "egg garnish strips",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기념하다",
+      "en": "to commemorate / celebrate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "주고받다",
+      "en": "to exchange (greetings/wishes)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기운이 나다",
+      "en": "to regain energy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "습하다",
+      "en": "to be humid",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "푹 끓이다",
+      "en": "to simmer thoroughly",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     }
   ]

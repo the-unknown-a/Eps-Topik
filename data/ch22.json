@@ -6,135 +6,492 @@
   "words": [
     {
       "ko": "약국",
-      "en": "Pharmacy",
-      "np": "फार्मेसी",
-      "tag": "Textbook",
+      "en": "pharmacy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "열이 나다",
-      "en": "To have a fever",
-      "np": "ज्वरो आउनु",
-      "tag": "Textbook",
+      "ko": "약사",
+      "en": "pharmacist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "증상",
+      "en": "symptom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "열이 나다/있다",
+      "en": "to have a fever",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "콧물이 나다",
-      "en": "To have a runny nose",
-      "np": "सिँगान बग्नु",
-      "tag": "Textbook",
+      "en": "to have a runny nose",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "목이 붓다",
-      "en": "To have a sore throat",
-      "np": "घाँटी सुन्निनु",
-      "tag": "Textbook",
+      "en": "to have a sore / swollen throat",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "기침을 하다",
-      "en": "To cough",
-      "np": "खोकी लाग्नु",
-      "tag": "Textbook",
+      "en": "to cough",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "어지럽다",
-      "en": "To feel dizzy",
-      "np": "रिङ्गटा लाग्नु",
-      "tag": "Textbook",
+      "en": "to feel dizzy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가렵다",
+      "en": "to feel itchy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "소화가 안 되다",
-      "en": "To have indigestion",
-      "np": "अपच हुनु",
-      "tag": "Textbook",
+      "en": "to have indigestion",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "배탈이 나다",
+      "en": "to have an upset stomach",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "설사를 하다",
-      "en": "To have diarrhea",
-      "np": "पखाला लाग्नु",
-      "tag": "Textbook",
+      "en": "to have diarrhea",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "토하다",
-      "en": "To vomit",
-      "np": "बान्ता गर्नु",
-      "tag": "Textbook",
+      "en": "to vomit",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "뼈가 부러지다",
-      "en": "To break a bone",
-      "np": "हड्डी भाँचिनु",
-      "tag": "Textbook",
+      "en": "to have a broken bone",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "연고",
-      "en": "Ointment",
-      "np": "मलम",
-      "tag": "Textbook",
+      "ko": "손이 베이다",
+      "en": "to cut one's hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "마스크",
+      "en": "mask",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "파스",
-      "en": "Pain relief patch",
-      "np": "दुखेको ठाउँमा टाँस्ने टेप",
-      "tag": "Textbook",
+      "ko": "비상약",
+      "en": "emergency medicine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "소독약",
-      "en": "Antiseptic",
-      "np": "घाउ सफा गर्ने औषधि",
-      "tag": "Textbook",
+      "ko": "졸리다",
+      "en": "to feel drowsy / sleepy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store / keep",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기침약/콧물약",
+      "en": "cough medicine / runny nose medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의약품",
+      "en": "medications / pharmaceuticals",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "치료법",
+      "en": "treatment method",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "알약",
+      "en": "pill / tablet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영양제",
+      "en": "nutritional supplements",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "붕대",
-      "en": "Bandage",
-      "np": "ब्यान्डेज",
-      "tag": "Textbook",
+      "en": "gauze bandage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연고",
+      "en": "ointment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "파스",
+      "en": "pain relief patch / spray",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "밴드",
+      "en": "band-aid",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반창고",
+      "en": "adhesive plaster",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소독약",
+      "en": "disinfectant / antiseptic",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "약을 먹다",
-      "en": "To take medicine",
-      "np": "औषधि खानु",
-      "tag": "Textbook",
+      "en": "to take medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "약을 뿌리다",
+      "en": "to spray medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "소독을 하다",
+      "en": "to disinfect",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "연고를 바르다",
-      "en": "To apply ointment",
-      "np": "मलम दल्नु",
-      "tag": "Textbook",
+      "en": "to apply ointment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "밴드를 붙이다",
+      "en": "to apply a band-aid",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "파스를 붙이다",
+      "en": "to apply a pain relief patch",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "찜질을 하다",
+      "en": "to apply a heat/cold compress",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "붕대를 감다",
+      "en": "to wrap a bandage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피가 나다",
+      "en": "to bleed",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "따뜻한 차",
+      "en": "warm tea",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "뭘 도와드릴까요?",
+      "en": "How can I help you?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조제하다",
+      "en": "to prepare / dispense medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "복용 방법/복용법",
+      "en": "dosage instructions / how to take",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "약 봉투",
+      "en": "medication envelope",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주의사항",
+      "en": "precautions",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "식전 / 식후",
+      "en": "before meals / after meals",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "취침 전",
+      "en": "before bedtime",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "휴일지킴이약국",
+      "en": "Holiday Guardian Pharmacy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안전상비의약품",
+      "en": "over-the-counter medications",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "해열제",
-      "en": "Fever reducer",
-      "np": "ज्वरोको औषधि",
-      "tag": "Textbook",
+      "en": "fever reducer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "진통제",
-      "en": "Pain reliever",
-      "np": "पेन किलर",
-      "tag": "Textbook",
+      "en": "pain reliever",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "감기약",
+      "en": "cold medicine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "소화제",
-      "en": "Digestive medicine",
-      "np": "पाचक",
-      "tag": "Textbook",
+      "en": "digestive medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지사제",
+      "en": "anti-diarrheal medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "통증",
+      "en": "pain",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "과식",
+      "en": "overeating",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근육/관절",
+      "en": "muscle / joint",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이틀",
+      "en": "two days",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "치료 횟수",
+      "en": "number of treatments",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "처방전",
+      "en": "prescription",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "내복약",
+      "en": "oral / internal medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "바르는 약",
+      "en": "topical medicine",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "환부",
+      "en": "affected area",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조제일자",
+      "en": "dispensing date",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "투약 일수",
+      "en": "number of dosage days",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "명칭",
+      "en": "name / title (of medicine)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지역별/시간대별",
+      "en": "by region / by time slot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손쉽게",
+      "en": "easily / conveniently",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "멈추게 하다",
+      "en": "to make stop",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "치통/두통",
+      "en": "toothache / headache",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

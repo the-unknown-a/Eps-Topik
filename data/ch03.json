@@ -5,277 +5,564 @@
   "np": "स्थान र ठेगाना",
   "words": [
     {
-      "ko": "위치와 장소",
-      "en": "Locations and places",
-      "np": "अवस्थिति र स्थान",
-      "tag": "Textbook",
+      "ko": "위치",
+      "en": "location / position",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "거실",
-      "en": "Living room",
-      "np": "बैठक कोठा",
-      "tag": "Textbook",
+      "ko": "장소",
+      "en": "place",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가구",
-      "en": "Furniture",
-      "np": "फर्निचर",
-      "tag": "Textbook",
+      "en": "furniture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전자제품",
+      "en": "electronics",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "에어컨",
-      "en": "Air conditioner",
-      "np": "एयर कन्डिसनर",
-      "tag": "Textbook",
+      "en": "air conditioner",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "침대",
-      "en": "Bed",
-      "np": "बिस्तारा",
-      "tag": "Textbook",
+      "en": "bed",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "의자",
-      "en": "Chair",
-      "np": "कुर्सी",
-      "tag": "Textbook",
+      "en": "chair",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "책상",
-      "en": "Desk",
-      "np": "टेबुल",
-      "tag": "Textbook",
+      "en": "desk",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "옷장",
-      "en": "Closet / Wardrobe",
-      "np": "दराज",
-      "tag": "Textbook",
+      "en": "closet / wardrobe",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "소파",
-      "en": "Sofa",
-      "np": "सोफा",
-      "tag": "Textbook",
+      "en": "sofa",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "텔레비전",
-      "en": "Television",
-      "np": "टेलिभिजन",
-      "tag": "Textbook",
+      "en": "television",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "전자레인지",
-      "en": "Microwave",
-      "np": "माइक्रोवेभ ओभन",
-      "tag": "Textbook",
+      "en": "microwave",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "세탁기",
-      "en": "Washing machine",
-      "np": "कपडा धुने मेसिन",
-      "tag": "Textbook",
+      "en": "washing machine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "냉장고",
-      "en": "Refrigerator",
-      "np": "फ्रिज",
-      "tag": "Textbook",
+      "en": "refrigerator",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "청소기",
-      "en": "Vacuum cleaner",
-      "np": "भ्याकुम क्लिनर",
-      "tag": "Textbook",
+      "en": "vacuum cleaner",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "식탁",
-      "en": "Dining table",
-      "np": "डाइनिङ टेबुल",
-      "tag": "Textbook",
+      "en": "dining table",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "선풍기",
+      "en": "electric fan",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "회사",
-      "en": "Company",
-      "np": "कम्पनी",
-      "tag": "Textbook",
+      "en": "company / workplace",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "식당",
-      "en": "Restaurant",
-      "np": "रेस्टुरेन्ट",
-      "tag": "Textbook",
+      "en": "restaurant",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "은행",
-      "en": "Bank",
-      "np": "बैंक",
-      "tag": "Textbook",
+      "en": "bank",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "커피숍",
-      "en": "Coffee shop",
-      "np": "कफीसप",
-      "tag": "Textbook",
+      "en": "coffee shop / cafe",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "편의점",
-      "en": "Convenience store",
-      "np": "चौबीसै घण्टा खुल्ने पसल",
-      "tag": "Textbook",
+      "en": "convenience store",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "시장",
-      "en": "Market",
-      "np": "बजार",
-      "tag": "Textbook",
+      "en": "market",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "미용실",
-      "en": "Beauty salon",
-      "np": "ब्यूटीपार्लर",
-      "tag": "Textbook",
+      "en": "hair salon",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "슈퍼마켓",
-      "en": "Supermarket",
-      "np": "सुपरमार्केट",
-      "tag": "Textbook",
+      "en": "supermarket",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "약국",
-      "en": "Pharmacy",
-      "np": "फार्मेसी",
-      "tag": "Textbook",
+      "en": "pharmacy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "병원",
-      "en": "Hospital",
-      "np": "अस्पताल",
-      "tag": "Textbook",
+      "en": "hospital",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "우체국",
-      "en": "Post office",
-      "np": "हुलाक",
-      "tag": "Textbook",
+      "en": "post office",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "집",
-      "en": "Home",
-      "np": "घर",
-      "tag": "Textbook",
+      "en": "house / home",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "방",
-      "en": "Room",
-      "np": "कोठा",
-      "tag": "Textbook",
+      "en": "room",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "화장실",
-      "en": "Bathroom",
-      "np": "शौचालय",
-      "tag": "Textbook",
+      "en": "restroom / bathroom",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "거실",
+      "en": "living room",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "부엌",
-      "en": "Kitchen",
-      "np": "भान्साकोठा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "여기",
-      "en": "Here",
-      "np": "यहाँ",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "거기",
-      "en": "There",
-      "np": "त्यहाँ",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "저기",
-      "en": "Over there",
-      "np": "ऊ त्यहाँ",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "어디",
-      "en": "Where",
-      "np": "कहाँ",
-      "tag": "Textbook",
+      "en": "kitchen",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "기숙사",
-      "en": "Dormitory",
-      "np": "होस्टेल",
-      "tag": "Textbook",
+      "en": "dormitory",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여기",
+      "en": "here",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "거기",
+      "en": "there",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저기",
+      "en": "over there",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어디",
+      "en": "where",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "존재",
+      "en": "existence",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소유",
+      "en": "possession",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "추가적으로",
+      "en": "additionally",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "포함되다",
+      "en": "to be included",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "알겠습니다",
+      "en": "Understood / I got it",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "특별시",
-      "en": "Special city",
-      "np": "विशेष सहर",
-      "tag": "Textbook",
+      "en": "special city (Seoul)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "특별자치시",
+      "en": "special self-governing city (Sejong)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "광역시",
-      "en": "Metropolitan city",
-      "np": "महानगर",
-      "tag": "Textbook",
+      "en": "metropolitan city",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "거주하다",
-      "en": "To reside",
-      "np": "बसोबास गर्नु",
-      "tag": "Textbook",
+      "ko": "정치",
+      "en": "politics",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경제",
+      "en": "economy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "문화",
+      "en": "culture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중심지",
+      "en": "center / hub",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주변",
+      "en": "surroundings / vicinity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수도권",
+      "en": "capital area (Seoul metropolitan area)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이루다",
+      "en": "to form / make up",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "위치하다",
-      "en": "To be located",
-      "np": "अवस्थित हुनु",
-      "tag": "Textbook",
+      "ko": "거주하다",
+      "en": "to reside / live",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "관문",
+      "en": "gateway",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국제공항",
+      "en": "international airport",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "위치하다",
+      "en": "to be located",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "세계적인 규모",
+      "en": "world-class scale",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "해변",
+      "en": "beach / coast",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "관광객",
+      "en": "tourist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "방문하다",
+      "en": "to visit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "인근",
+      "en": "nearby / vicinity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자동차",
+      "en": "automobile / car",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조선",
+      "en": "shipbuilding",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중화학 산업",
+      "en": "heavy and chemical industry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "발달하다",
+      "en": "to develop / advance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "공업 도시",
+      "en": "industrial city",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "남동쪽/남서쪽",
+      "en": "southeast / southwest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지방",
+      "en": "region / province",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "섬유 산업",
+      "en": "textile industry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예술",
+      "en": "art",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "행정 업무",
+      "en": "administrative work",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "효율적으로",
+      "en": "efficiently",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수행하다",
+      "en": "to carry out / perform",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "정부 부처",
+      "en": "government ministry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고용노동부",
+      "en": "Ministry of Employment and Labor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교통",
+      "en": "transportation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "과학",
+      "en": "science",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외국/해외",
+      "en": "foreign country / overseas",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외모",
+      "en": "appearance / looks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     }
   ]
 }

@@ -5,193 +5,438 @@
   "np": "परिवार र साथी",
   "words": [
     {
-      "ko": "가족과 친구",
-      "en": "Family and friends",
-      "np": "परिवार र साथी",
-      "tag": "Textbook",
+      "ko": "가족",
+      "en": "family",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "키가 크다",
-      "en": "Tall",
-      "np": "अग्लो हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "키가 작다",
-      "en": "Short",
-      "np": "होचो हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "멋있다",
-      "en": "Cool / handsome",
-      "np": "स्मार्ट हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "예쁘다",
-      "en": "Pretty",
-      "np": "सुन्दरी हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "귀엽다",
-      "en": "Cute",
-      "np": "प्यारो हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "잘생기다",
-      "en": "Handsome",
-      "np": "राम्रो देखिनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "친절하다",
-      "en": "Kind",
-      "np": "दयालु हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "착하다",
-      "en": "Good / nice",
-      "np": "असल हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "부지런하다",
-      "en": "Hardworking",
-      "np": "जाँगरिलो हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "활발하다",
-      "en": "Active / lively",
-      "np": "क्रियाशील हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "얌전하다",
-      "en": "Quiet / calm",
-      "np": "शान्त हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "똑똑하다",
-      "en": "Smart",
-      "np": "चलाख हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
       "ko": "할아버지",
-      "en": "Grandfather",
-      "np": "हजुरबाबा",
-      "tag": "Textbook",
+      "en": "grandfather",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "할머니",
-      "en": "Grandmother",
-      "np": "हजुरआमा",
-      "tag": "Textbook",
+      "en": "grandmother",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아버지 (아빠)",
+      "en": "father (dad)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어머니 (엄마)",
+      "en": "mother (mom)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "부모님",
-      "en": "Parents",
-      "np": "बाबाआमा",
-      "tag": "Textbook",
+      "en": "parents",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "형/오빠",
-      "en": "Older brother",
-      "np": "दाजु",
-      "tag": "Textbook",
+      "en": "older brother (male/female speaker)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "누나/언니",
-      "en": "Older sister",
-      "np": "दिदी",
-      "tag": "Textbook",
+      "en": "older sister (male/female speaker)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "남동생",
+      "en": "younger brother",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여동생",
+      "en": "younger sister",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "아내",
-      "en": "Wife",
-      "np": "श्रीमती",
-      "tag": "Textbook",
+      "en": "wife",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "남편",
-      "en": "Husband",
-      "np": "श्रीमान्",
-      "tag": "Textbook",
+      "en": "husband",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "아들",
-      "en": "Son",
-      "np": "छोरा",
-      "tag": "Textbook",
+      "en": "son",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "딸",
-      "en": "Daughter",
-      "np": "छोरी",
-      "tag": "Textbook",
+      "en": "daughter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "형제",
+      "en": "brothers",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자매",
+      "en": "sisters",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "남매",
+      "en": "brother and sister",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "성함",
+      "en": "name (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "댁",
+      "en": "house / home (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연세",
+      "en": "age (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "계시다",
-      "en": "To exist (honorific)",
-      "np": "हुनु / रहनु (आदरार्थी)",
-      "tag": "Textbook",
+      "en": "to exist / stay (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "잡수시다/드시다",
-      "en": "To eat (honorific)",
-      "np": "खानु (आदरार्थी)",
-      "tag": "Textbook",
+      "en": "to eat (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "주무시다",
-      "en": "To sleep (honorific)",
-      "np": "सुत्नु (आदरार्थी)",
-      "tag": "Textbook",
+      "en": "to sleep (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "말씀하시다",
-      "en": "To speak (honorific)",
-      "np": "बोल्नु (आदरार्थी)",
-      "tag": "Textbook",
+      "en": "to speak (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "편찮으시다",
-      "en": "To be unwell (honorific)",
-      "np": "अस्वस्थ हुनु",
-      "tag": "Textbook",
+      "en": "to be sick (honorific)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "외모",
+      "en": "appearance / looks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "성격",
+      "en": "personality",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예쁘다",
+      "en": "to be pretty",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "멋있다",
+      "en": "to be good-looking / cool",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "귀엽다",
+      "en": "to be cute",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "잘생기다",
+      "en": "to be handsome",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "키가 크다",
+      "en": "to be tall",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "키가 작다",
+      "en": "to be short",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "머리가 길다",
+      "en": "to have long hair",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "머리가 짧다",
+      "en": "to have short hair",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "재미있다",
+      "en": "to be interesting / fun",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "친절하다",
+      "en": "to be kind",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "착하다",
+      "en": "to be nice / good-hearted",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "부지런하다",
+      "en": "to be diligent",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "활발하다",
+      "en": "to be active / outgoing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "얌전하다",
+      "en": "to be calm / well-behaved",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "똑똑하다",
+      "en": "to be smart",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "성격이 급하다",
+      "en": "to be impatient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피자",
+      "en": "pizza",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "비빔밥",
+      "en": "bibimbap",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "마당",
+      "en": "yard",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "닦다",
+      "en": "to wipe / clean",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "높임말 (존댓말)",
+      "en": "honorific / polite language",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반말",
+      "en": "non-honorific / casual language",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구별하다",
+      "en": "to distinguish",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "불편하게 하다",
+      "en": "to make uncomfortable",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "관계",
+      "en": "relationship",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "친밀감",
+      "en": "intimacy / closeness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "드러내다",
+      "en": "to reveal / show",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "한 번 더 말씀해 주시겠어요?",
+      "en": "Could you say that again?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "빠르다",
+      "en": "to be fast",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "바다",
+      "en": "sea / ocean",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "파도",
+      "en": "wave",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "나열하다",
+      "en": "to list / enumerate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "비슷한 말",
+      "en": "synonym / similar word",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반대말",
+      "en": "antonym / opposite word",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "취미",
+      "en": "hobby",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     }
   ]
 }

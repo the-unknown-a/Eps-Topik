@@ -2,104 +2,566 @@
   "id": 42,
   "ko": "가구 제작",
   "en": "Furniture Making",
-  "np": "फर्निचर निर्माण",
+  "np": "",
   "words": [
     {
       "ko": "가구 제작",
-      "en": "Furniture making",
-      "np": "फर्निचर निर्माण",
-      "tag": "Textbook",
+      "en": "furniture making",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "원목/목재",
-      "en": "Hardwood / timber",
-      "np": "काठ",
-      "tag": "Textbook",
+      "ko": "제작 준비",
+      "en": "production preparation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "목재",
+      "en": "wood / lumber / timber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원목",
+      "en": "solid wood / natural timber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "합판",
+      "en": "plywood",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "집성목",
+      "en": "laminated wood",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "활엽수/경재",
+      "en": "hardwood",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "침엽수/연재",
+      "en": "softwood",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재질",
+      "en": "material quality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "결",
+      "en": "wood grain",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도면",
+      "en": "blueprint / drawing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "설계도",
+      "en": "design drawing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "치수",
+      "en": "dimension / measurement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "줄자",
+      "en": "tape measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직각자",
+      "en": "try square / right-angle ruler",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재다",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "표시하다",
+      "en": "to mark",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재단하다",
+      "en": "to cut to size",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "톱",
+      "en": "saw",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원형톱",
+      "en": "circular saw",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직소기",
+      "en": "jigsaw",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "대패",
-      "en": "Plane",
-      "np": "रन्दा",
-      "tag": "Textbook",
+      "en": "plane (woodworking tool)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
+      "ko": "깎다",
+      "en": "to plane / shave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
       "ko": "끌",
-      "en": "Chisel",
-      "np": "रुखान",
-      "tag": "Textbook",
+      "en": "chisel (woodworking)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파다",
+      "en": "to dig / carve out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "드릴",
+      "en": "drill",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "클램프",
-      "en": "Clamp",
-      "np": "क्लाम्प",
-      "tag": "Textbook",
+      "en": "clamp",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사포질을 하다",
-      "en": "To sand",
-      "np": "काठ चिल्लो पार्नु",
-      "tag": "Textbook",
+      "ko": "고정하다",
+      "en": "to fasten / clamp",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "맞추다",
+      "en": "to fit / align",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조립하다",
+      "en": "to assemble",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "목공풀/접착제",
+      "en": "wood glue / adhesive",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "바르다",
+      "en": "to apply / spread",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "붙이다",
+      "en": "to stick / attach",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "연마 작업",
+      "en": "sanding / polishing work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연마하다/샌딩하다",
+      "en": "to sand / polish",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "사포",
-      "en": "Sandpaper",
-      "np": "खाक्सी",
-      "tag": "Textbook",
+      "en": "sandpaper",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "퍼티",
-      "en": "Putty",
-      "np": "पुटिङ",
-      "tag": "Textbook",
+      "ko": "샌더기",
+      "en": "sander (power tool)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "초벌재를 칠하다",
-      "en": "To apply primer",
-      "np": "प्राइमर लगाउनु",
-      "tag": "Textbook",
+      "ko": "거칠다",
+      "en": "to be rough",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "매끄럽다",
+      "en": "to be smooth",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표면",
+      "en": "surface",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다듬다",
+      "en": "to trim / finish smoothly",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "페인트를 칠하다",
-      "en": "To paint",
-      "np": "पेन्ट लगाउनु",
-      "tag": "Textbook",
+      "ko": "톱밥",
+      "en": "sawdust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "먼지",
+      "en": "dust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "털다",
+      "en": "to brush / dust off",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도장 작업",
+      "en": "painting / varnishing work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도장하다",
+      "en": "to paint / coat",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "마감재를 칠하다",
-      "en": "To apply finish coat",
-      "np": "अन्तिम कोट लगाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "도료/페인트",
+      "en": "paint / coating",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "바니시",
-      "en": "Varnish",
-      "np": "पारदर्शी रङ्ग",
-      "tag": "Textbook",
+      "en": "varnish",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "옷장",
-      "en": "Wardrobe",
-      "np": "कपडा राख्ने दराज",
-      "tag": "Textbook",
+      "ko": "스테인",
+      "en": "wood stain",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "수납장",
-      "en": "Storage cabinet",
-      "np": "सामान राख्ने दराज",
-      "tag": "Textbook",
+      "ko": "붓",
+      "en": "brush",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "롤러",
+      "en": "roller",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "스프레이건",
+      "en": "spray gun",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "칠하다",
+      "en": "to paint / coat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "말리다/건조하다",
+      "en": "to dry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "덧칠하다",
+      "en": "to apply an extra coat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벗겨지다",
+      "en": "to peel off",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "얼룩지다",
+      "en": "to get stained / blotchy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "광택",
+      "en": "gloss / shine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유광/무광",
+      "en": "glossy / matte",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "빌트인 가구",
+      "en": "built-in furniture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "붙박이장",
+      "en": "built-in wardrobe / closet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "싱크대",
+      "en": "kitchen sink cabinet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수납공간",
+      "en": "storage space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "공간 활용",
+      "en": "space utilization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "효율적이다",
+      "en": "to be efficient",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "인테리어",
+      "en": "interior design",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "맞춤형",
+      "en": "custom-made",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "설치하다",
+      "en": "to install",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "이동하다",
+      "en": "to move",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수리하다",
+      "en": "to repair",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "방진마스크",
+      "en": "dust mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방독마스크",
+      "en": "respirator / gas mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환풍기",
+      "en": "exhaust fan",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "유해 가스",
+      "en": "harmful gas / fumes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냄새",
+      "en": "odor / smell",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화재 위험",
+      "en": "fire hazard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조심하다",
+      "en": "to be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업대",
+      "en": "workbench",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

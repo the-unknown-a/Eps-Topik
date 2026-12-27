@@ -1,105 +1,497 @@
 {
   "id": 25,
-  "ko": "외국인 근로자 지원 기관",
+  "ko": "외국인 근로자 지원기관",
   "en": "Foreign Workers Support Center",
   "np": "विदेशी श्रमिक सहायता केन्द्र",
   "words": [
     {
-      "ko": "외국인 근로자 지원기관",
-      "en": "Foreign worker support center",
-      "np": "विदेशी कामदार सहयोगी संस्था",
-      "tag": "Textbook",
+      "ko": "외국인근로자지원센터",
+      "en": "Foreign Workers Support Center",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교육 프로그램",
+      "en": "educational program",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "한국어 교육",
-      "en": "Korean language class",
-      "np": "कोरियन भाषा तालिम",
-      "tag": "Textbook",
+      "en": "Korean language education",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "컴퓨터 교육",
-      "en": "Computer education",
-      "np": "कम्प्युटर तालिम",
-      "tag": "Textbook",
+      "en": "computer education",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "법률 교육",
-      "en": "Legal training",
-      "np": "कानुनी तालिम",
-      "tag": "Textbook",
+      "en": "legal education",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "직업 훈련",
+      "en": "job / vocational training",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "안전 교육",
-      "en": "Safety training",
-      "np": "सुरक्षा तालिम",
-      "tag": "Textbook",
+      "en": "safety education",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "문화 체험",
-      "en": "Cultural experience",
-      "np": "सांस्कृतिक अनुभव",
-      "tag": "Textbook",
+      "en": "cultural experience",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모집",
+      "en": "recruitment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교육 기간",
+      "en": "education period",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교육 내용",
+      "en": "course content",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "초/중/고급 회화",
+      "en": "beginner / intermediate / advanced conversation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "토픽 준비반",
+      "en": "TOPIK preparation class",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모집 기간",
+      "en": "recruitment period",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신청 방법",
+      "en": "application method",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "방문 접수",
+      "en": "in-person registration",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전화 접수",
+      "en": "phone registration",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "문의/상담",
+      "en": "inquiries / consultation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "맞다",
+      "en": "to be right / correct",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "여러",
+      "en": "several / various",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다",
+      "en": "all",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "수업을 듣다",
-      "en": "To take a class",
-      "np": "क्लास लिनु",
-      "tag": "Textbook",
+      "en": "to take a class",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "상담을 받다",
-      "en": "To receive counseling",
-      "np": "परामर्श लिनु",
-      "tag": "Textbook",
+      "en": "to receive counseling",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "통역 서비스를 이용하다",
-      "en": "To use interpretation service",
-      "np": "अनुवाद सेवा प्रयोग गर्नु",
-      "tag": "Textbook",
+      "en": "to use interpretation services",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "행사에 참여하다",
+      "en": "to participate in an event",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "무료 진료를 받다",
-      "en": "To receive free medical care",
-      "np": "निःशुल्क जाँच लिनु",
-      "tag": "Textbook",
+      "en": "to receive free medical treatment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "자원 봉사를 하다",
-      "en": "To volunteer",
-      "np": "स्वयंसेवा गर्नु",
-      "tag": "Textbook",
+      "ko": "자원봉사를 하다",
+      "en": "to volunteer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "참가 대상",
+      "en": "eligibility for participation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "접수 기간/방법",
+      "en": "registration period / method",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시상 내용",
+      "en": "prize details",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대상/인기상",
+      "en": "grand prize / popularity award",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "증정",
+      "en": "presentation / gift giving",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "참가 분야",
+      "en": "competition categories",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "떨리다",
+      "en": "to be nervous",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "걱정하다",
+      "en": "to be worried",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "갖다주다",
+      "en": "to bring (something to someone)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "노래자랑 대회",
+      "en": "singing contest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연습하다",
+      "en": "to practice",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "실례합니다",
+      "en": "Excuse me",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인력상담센터",
+      "en": "Foreign Workers Counseling Center",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "고용허가제",
       "en": "Employment Permit System (EPS)",
-      "np": "रोजगार अनुमति प्रणाली",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "입국하다",
-      "en": "To enter the country",
-      "np": "देश प्रवेश गर्नु",
-      "tag": "Textbook",
+      "en": "to enter the country",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "귀국하다",
-      "en": "To return home",
-      "np": "स्वदेश फर्किनु",
-      "tag": "Textbook",
+      "ko": "사업주",
+      "en": "employer / business owner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "언어소통",
+      "en": "language communication",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "체류/귀국",
+      "en": "stay / return to home country",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "설립하다",
+      "en": "to establish / found",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "적응",
+      "en": "adaptation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "갈등",
+      "en": "conflict",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "농촌 지역",
+      "en": "rural area",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중소 도시",
+      "en": "small to medium-sized city",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "체계적이다 / 효율적이다",
+      "en": "to be systematic / efficient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "권익 보호",
+      "en": "protection of rights and interests",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사회 안전망",
+      "en": "social safety net",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구축",
+      "en": "building / establishment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "별표",
+      "en": "asterisk / star key (*)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "문화축제",
+      "en": "cultural festival",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시상식",
+      "en": "awards ceremony",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일시/장소",
+      "en": "date and time / venue",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "축하 공연",
+      "en": "celebratory performance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "축구 경기",
+      "en": "soccer match",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수업료",
+      "en": "tuition fee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신청 기간",
+      "en": "application period",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "국가별 번호",
+      "en": "country code number",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상담시간",
+      "en": "consultation hours",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어려움을 겪다",
+      "en": "to experience difficulties",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "꾸준히 힘쓰다",
+      "en": "to make steady efforts",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "지원되다",
+      "en": "to be supported / provided",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "고용노동부",
+      "en": "Ministry of Employment and Labor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "한국산업인력공단",
+      "en": "HRD Korea",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "취소하다",
+      "en": "to cancel",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     }
   ]

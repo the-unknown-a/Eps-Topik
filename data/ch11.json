@@ -6,149 +6,562 @@
   "words": [
     {
       "ko": "집안일",
-      "en": "Household chores",
-      "np": "घरभित्रको काम",
-      "tag": "Textbook",
+      "en": "household chores",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰레기",
+      "en": "trash / waste / garbage",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "쓰레기 분리배출",
-      "en": "Waste sorting disposal",
-      "np": "फोहोरको छुट्टै व्यवस्थापन",
-      "tag": "Textbook",
+      "en": "waste separation and disposal",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "일반쓰레기",
-      "en": "General waste",
-      "np": "साधारण फोहोर",
-      "tag": "Textbook",
+      "en": "general waste",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "음식물쓰레기",
-      "en": "Food waste",
-      "np": "खाद्य पदार्थको फोहोर",
-      "tag": "Textbook",
+      "en": "food waste",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "재활용품",
-      "en": "Recyclables",
-      "np": "पुनः प्रयोगमा आउने फोहोर",
-      "tag": "Textbook",
+      "en": "recyclable materials",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "유리/유리병",
+      "en": "glass / glass bottle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "종이",
+      "en": "paper",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "캔",
+      "en": "can",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "플라스틱",
+      "en": "plastic",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "비닐",
+      "en": "vinyl / plastic wrap",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "빈병",
+      "en": "empty bottle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "헌옷",
+      "en": "old clothes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰레기봉투",
+      "en": "trash bag",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "종량제 봉투",
-      "en": "Volume-based waste bag",
-      "np": "फोहोर फाल्ने तोकिएको झोला",
-      "tag": "Textbook",
+      "en": "standard volume-rate trash bag",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음식물 쓰레기봉투",
+      "en": "food waste bag",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음식물 쓰레기통",
+      "en": "food waste bin",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수거함",
+      "en": "collection bin",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의류 수거함",
+      "en": "clothing collection bin",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "따로 버리다",
+      "en": "to throw away separately",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓰레기를 버리다",
+      "en": "to throw away trash",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "대형 쓰레기",
+      "en": "bulky / large waste",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "폐기물 스티커",
+      "en": "waste disposal sticker",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "행정복지센터",
+      "en": "administrative welfare center",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "물기",
+      "en": "moisture / liquid",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "제거하다",
+      "en": "to remove",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "달걀 껍데기",
+      "en": "eggshell",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "닭뼈",
+      "en": "chicken bone",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "담요",
+      "en": "blanket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주택가",
+      "en": "residential area",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "골목",
+      "en": "alley",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "빨래",
+      "en": "laundry",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "세탁기를 돌리다",
-      "en": "To run the washing machine",
-      "np": "वासिङ मेसिन चलाउनु",
-      "tag": "Textbook",
+      "en": "to run the washing machine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "빨래를 널다",
-      "en": "To hang laundry",
-      "np": "कपडा झुन्डाउनु",
-      "tag": "Textbook",
+      "en": "to hang the laundry",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "빨래를 걷다",
-      "en": "To collect laundry",
-      "np": "सुकाएको कपडा उठाउनु",
-      "tag": "Textbook",
+      "en": "to take down the laundry",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "다리미",
+      "en": "iron",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "옷을 다리다",
-      "en": "To iron clothes",
-      "np": "आइरन लगाउनु",
-      "tag": "Textbook",
+      "en": "to iron clothes",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "옷을 개다",
-      "en": "To fold clothes",
-      "np": "कपडा पट्याउनु",
-      "tag": "Textbook",
+      "en": "to fold clothes",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "먼지를 털다",
-      "en": "To dust off",
-      "np": "धुलो झार्नु",
-      "tag": "Textbook",
+      "ko": "청소",
+      "en": "cleaning",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "빗자루",
+      "en": "broom",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "쓸다",
-      "en": "To sweep",
-      "np": "बढार्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "빗자루",
-      "en": "Broom",
-      "np": "कुचो",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "닦다",
-      "en": "To wipe",
-      "np": "पुछ्नु",
-      "tag": "Textbook",
+      "en": "to sweep",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "걸레",
-      "en": "Mop / cloth",
-      "np": "टालो",
-      "tag": "Textbook",
+      "en": "cleaning cloth / rag",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "설거지를 하다",
-      "en": "To wash dishes",
-      "np": "भाँडा माझ्नु",
-      "tag": "Textbook",
+      "ko": "닦다",
+      "en": "to wipe / mop",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "전기밥솥",
-      "en": "Electric rice cooker",
-      "np": "राइस कुकर",
-      "tag": "Textbook",
+      "ko": "먼지를 털다",
+      "en": "to dust off",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정리하다",
+      "en": "to organize / tidy up",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "청소기를 돌리다",
+      "en": "to run the vacuum cleaner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "밥솥/전기밥솥",
+      "en": "rice cooker / electric rice cooker",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "냄비",
+      "en": "pot",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "프라이팬",
-      "en": "Frying pan",
-      "np": "ताप्के",
-      "tag": "Textbook",
+      "en": "frying pan",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "밥을 하다/짓다",
+      "en": "to cook rice",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "음식을 만들다",
+      "en": "to make food",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "설거지를 하다",
+      "en": "to wash the dishes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "세탁 세제",
-      "en": "Laundry detergent",
-      "np": "कपडा धुने सर्फ",
-      "tag": "Textbook",
+      "en": "laundry detergent",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "주방 세제",
-      "en": "Kitchen detergent",
-      "np": "किचेन सफा गर्ने साबुन",
-      "tag": "Textbook",
+      "en": "dish soap",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "같이",
+      "en": "together",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일",
+      "en": "work / task",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시작하다",
+      "en": "to start",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "그래서",
+      "en": "so / therefore",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "갑자기",
+      "en": "suddenly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "왜",
+      "en": "why",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "도와주다",
+      "en": "to help",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "그러면",
+      "en": "then / in that case",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "천천히",
+      "en": "slowly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의무",
+      "en": "duty / obligation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조심해서 들어가세요",
+      "en": "Have a safe trip home",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "크기와 무게",
+      "en": "size and weight",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가구",
+      "en": "furniture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고기",
+      "en": "meat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가게",
+      "en": "store / shop",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아기",
+      "en": "baby",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배출하다",
+      "en": "to dispose of / emit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "분리하다",
+      "en": "to separate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "정해진 날짜",
+      "en": "designated date",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "골고루",
+      "en": "evenly / thoroughly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "헹구다",
+      "en": "to rinse",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건조대",
+      "en": "drying rack",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "세탁망",
+      "en": "laundry mesh bag",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "섬유유연제",
+      "en": "fabric softener",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "밀대걸레",
+      "en": "mop / stick mop",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "싱크대",
+      "en": "kitchen sink",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

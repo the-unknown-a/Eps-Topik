@@ -6,164 +6,563 @@
   "words": [
     {
       "ko": "병원",
-      "en": "Hospital",
-      "np": "हस्पिटल",
-      "tag": "Textbook",
+      "en": "hospital",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "접수를 하다",
-      "en": "To register",
-      "np": "दर्ता गर्नु",
-      "tag": "Textbook",
+      "en": "to register / check in",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기다리다",
+      "en": "to wait",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "체온을 재다",
-      "en": "To take temperature",
-      "np": "शरीरको तापक्रम नाप्नु",
-      "tag": "Textbook",
+      "en": "to take one's temperature",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "진료를 받다",
-      "en": "To get a medical exam",
-      "np": "जाँच पाउनु",
-      "tag": "Textbook",
+      "ko": "진료를 하다/받다",
+      "en": "to provide / receive a medical consultation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "치료를 받다",
-      "en": "To receive treatment",
-      "np": "उपचार पाउनु",
-      "tag": "Textbook",
+      "ko": "치료를 하다/받다",
+      "en": "to provide / receive treatment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "엑스레이를 찍다",
-      "en": "To take an X-ray",
-      "np": "एक्सरे लिनु",
-      "tag": "Textbook",
+      "en": "to take an X-ray",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "주사를 맞다",
-      "en": "To get a shot",
-      "np": "सुई लगाउनु",
-      "tag": "Textbook",
+      "ko": "주사를 놓다/맞다",
+      "en": "to give / get an injection",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "수술을 받다",
-      "en": "To undergo surgery",
-      "np": "अपरेसन गराउनु",
-      "tag": "Textbook",
+      "ko": "수술을 하다 / 받다",
+      "en": "to perform / undergo surgery",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "처방을 하다/받다",
+      "en": "to prescribe / receive a prescription",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "약",
+      "en": "medicine / medication",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신분증",
+      "en": "identification card",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "처방전",
-      "en": "Prescription",
-      "np": "प्रेस्क्रिप्सन",
-      "tag": "Textbook",
+      "en": "prescription",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저희",
+      "en": "we / our (humble)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "처음",
+      "en": "first time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전화번호",
+      "en": "phone number",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보호자",
+      "en": "guardian",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "진료실",
+      "en": "consultation room",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "부르다",
+      "en": "to call",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "간호사",
+      "en": "nurse",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "머리",
-      "en": "Head",
-      "np": "टाउको",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "눈",
-      "en": "Eye",
-      "np": "आँखा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "코",
-      "en": "Nose",
-      "np": "नाक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "입",
-      "en": "Mouth",
-      "np": "मुख",
-      "tag": "Textbook",
+      "en": "head",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "귀",
-      "en": "Ear",
-      "np": "कान",
-      "tag": "Textbook",
+      "en": "ear",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "눈",
+      "en": "eye",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "코",
+      "en": "nose",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "입",
+      "en": "mouth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "얼굴",
+      "en": "face",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이",
+      "en": "tooth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어깨",
+      "en": "shoulder",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "팔",
+      "en": "arm",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손",
+      "en": "hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손목",
+      "en": "wrist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손가락",
+      "en": "finger",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가슴",
+      "en": "chest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배",
+      "en": "stomach / belly",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "허리",
-      "en": "Waist",
-      "np": "कम्मर",
-      "tag": "Textbook",
+      "en": "waist / lower back",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "다리",
-      "en": "Leg",
-      "np": "खुट्टा",
-      "tag": "Textbook",
+      "en": "leg",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "무릎",
+      "en": "knee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "발목",
+      "en": "ankle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "발",
+      "en": "foot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "몸",
+      "en": "body",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "감기에 걸리다",
-      "en": "To catch a cold",
-      "np": "रुघा लाग्नु",
-      "tag": "Textbook",
+      "en": "to catch a cold",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "머리가 아프다",
+      "en": "to have a headache",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "배가 아프다",
+      "en": "to have a stomachache",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "다리를 다치다",
+      "en": "to injure one's leg",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "눈병이 나다",
+      "en": "to get an eye infection",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "환자",
+      "en": "patient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운전하다",
+      "en": "to drive",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "차다",
+      "en": "to be cold (to touch)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "푹 쉬세요",
+      "en": "Get plenty of rest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의료 체계",
+      "en": "medical system",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의료기관",
+      "en": "medical institution",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외래 환자",
+      "en": "outpatient",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "동네 의원",
+      "en": "local clinic",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보건소",
+      "en": "public health center",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "병상 수",
+      "en": "number of hospital beds",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정밀검사",
+      "en": "detailed / thorough examination",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상급종합병원",
+      "en": "tertiary general hospital",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "진료 의뢰서",
+      "en": "medical referral letter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의료비",
+      "en": "medical expenses / cost",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전문의",
+      "en": "medical specialist",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건강보험증",
+      "en": "health insurance card",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건강보험 급여",
+      "en": "health insurance benefit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "적용받다",
+      "en": "to receive coverage / be applied",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "내과",
-      "en": "Internal medicine",
-      "np": "अन्तरङ्ग विभाग",
-      "tag": "Textbook",
+      "en": "internal medicine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "정형외과",
-      "en": "Orthopedics",
-      "np": "हाडजोर्नी विभाग",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "치과",
-      "en": "Dental clinic",
-      "np": "दन्त विभाग",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "안과",
-      "en": "Ophthalmology",
-      "np": "आँखा विभाग",
-      "tag": "Textbook",
+      "en": "orthopedics",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "이비인후과",
-      "en": "ENT department",
-      "np": "नाक, कान, घाँटी विभाग",
-      "tag": "Textbook",
+      "en": "otorhinolaryngology (ENT)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "피부과",
-      "en": "Dermatology",
-      "np": "छाला विभाग",
-      "tag": "Textbook",
+      "en": "dermatology",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "치과",
+      "en": "dentistry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안과",
+      "en": "ophthalmology (eye clinic)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "산부인과",
+      "en": "obstetrics and gynecology",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "성형외과",
+      "en": "plastic surgery",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소아청소년과",
+      "en": "pediatrics",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "한의원",
+      "en": "Korean traditional medicine clinic",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "진료 예약",
+      "en": "medical appointment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예약 시간",
+      "en": "appointment time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "응급실",
+      "en": "emergency room (ER)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "입원하다/퇴원하다",
+      "en": "to be hospitalized / discharged",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "수술실",
+      "en": "operating room",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "눈물",
+      "en": "tears",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "붓다",
+      "en": "to swell up",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     }
   ]
 }

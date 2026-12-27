@@ -2,111 +2,566 @@
   "id": 54,
   "ko": "산업 안전 및 보건 수칙",
   "en": "Industrial Safety Regulations",
-  "np": "औद्योगिक सुरक्षा नियम",
+  "np": "",
   "words": [
     {
       "ko": "안전 및 보건 수칙",
-      "en": "Safety and health rules",
-      "np": "सुरक्षा र स्वास्थ्य नियम",
-      "tag": "Textbook",
+      "en": "safety and health regulations",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "산업 재해 예방",
-      "en": "Industrial accident prevention",
-      "np": "औद्योगिक क्षति रोकथाम",
-      "tag": "Textbook",
+      "ko": "산업 재해",
+      "en": "industrial accident",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "대피로 표지",
-      "en": "Evacuation route sign",
-      "np": "सुरक्षित निकास सङ्केत",
-      "tag": "Textbook",
+      "ko": "예방",
+      "en": "prevention",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "환기장치",
-      "en": "Ventilation device",
-      "np": "भेन्टिलेसन उपकरण",
-      "tag": "Textbook",
+      "ko": "준수사항",
+      "en": "compliance rules / requirements",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화학 물질",
+      "en": "chemical substances",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소음",
+      "en": "noise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀폐 공간",
+      "en": "confined space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "석면",
+      "en": "asbestos",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분진",
+      "en": "dust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유해 물질",
+      "en": "hazardous substance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "국소배기장치",
+      "en": "local exhaust ventilation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "산소 농도",
+      "en": "oxygen concentration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "측정하다",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "유독 가스",
+      "en": "toxic gas",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "질식하다",
+      "en": "to suffocate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "중독되다",
+      "en": "to be poisoned",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "청력 보호",
+      "en": "hearing protection",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "난청",
+      "en": "hearing loss",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정비/수리/교체",
+      "en": "maintenance / repair / replacement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전원을 차단하다",
+      "en": "to cut off power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작동 중지",
+      "en": "stop operation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "잠금장치",
+      "en": "locking device",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표지판을 걸다",
+      "en": "to hang a warning tag",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "끼임/협착",
+      "en": "entrapment / pinching",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "끼이다",
+      "en": "to get caught / trapped",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "회전체",
+      "en": "rotating part",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덮개/방호장치",
+      "en": "cover / safety guard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임의로",
+      "en": "arbitrarily / without permission",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "해체하다",
+      "en": "to remove / dismantle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "추락/떨어짐",
+      "en": "fall from height",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "추락 위험",
+      "en": "risk of falling",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "개구부",
+      "en": "floor/wall opening",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전난간",
+      "en": "safety guardrail",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전망",
+      "en": "safety net",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "개인 보호구",
-      "en": "Personal protective equipment",
-      "np": "व्यक्तिगत सुरक्षा उपकरण",
-      "tag": "Textbook",
+      "en": "personal protective equipment (PPE)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "귀마개",
-      "en": "Earplugs",
-      "np": "कानमा लगाउने ठेडी",
-      "tag": "Textbook",
+      "ko": "착용하다",
+      "en": "to wear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업 전",
+      "en": "before work",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "밀폐공간",
-      "en": "Confined space",
-      "np": "बन्द गरिएको ठाउँ",
-      "tag": "Textbook",
+      "ko": "작업 중",
+      "en": "during work",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "출입 금지",
-      "en": "No entry",
-      "np": "प्रवेश निषेध",
-      "tag": "Textbook",
+      "ko": "작업 후",
+      "en": "after work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정리 정돈",
+      "en": "tidiness / housekeeping",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "청결",
+      "en": "cleanliness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전 교육",
+      "en": "safety training",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정기 교육",
+      "en": "regular training",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "특별 교육",
+      "en": "special safety training",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근로자",
+      "en": "worker / employee",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사업주",
+      "en": "employer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의무",
+      "en": "duty / obligation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "책임",
+      "en": "responsibility",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "건강 검진",
+      "en": "health checkup",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직업병",
+      "en": "occupational disease",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "스트레스",
+      "en": "stress",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근골격계 질환",
+      "en": "musculoskeletal disorder",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "스트레칭",
+      "en": "stretching",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "올바른 자세",
+      "en": "correct posture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무거운 물건",
+      "en": "heavy object",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무릎을 굽히다",
+      "en": "to bend the knees",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "허리",
+      "en": "lower back / waist",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다치다",
+      "en": "to get injured",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "대피로 표지",
+      "en": "evacuation route sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비상구",
+      "en": "emergency exit",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "대피하다",
-      "en": "To evacuate",
-      "np": "सुरक्षित हुनु",
-      "tag": "Textbook",
+      "en": "to evacuate",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "전원 차단",
-      "en": "Power off / cut off",
-      "np": "पावर अफ गर्नु",
-      "tag": "Textbook",
+      "ko": "유도등",
+      "en": "exit sign / guide light",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "안전모",
-      "en": "Hard hat / safety helmet",
-      "np": "सुरक्षित हेल्मेट",
-      "tag": "Textbook",
+      "ko": "비상계단",
+      "en": "emergency stairs",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "안전대 착용",
-      "en": "Wearing a safety belt",
-      "np": "सुरक्षा बेल्ट लगाउनु",
-      "tag": "Textbook",
+      "ko": "좌측 / 우측",
+      "en": "left side / right side",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "안전화",
-      "en": "Safety shoes",
-      "np": "सुरक्षित जुत्ता",
-      "tag": "Textbook",
+      "ko": "비상벨",
+      "en": "emergency bell / alarm",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사고를 막다",
-      "en": "To prevent accidents",
-      "np": "दुर्घटना रोक्नु",
-      "tag": "Textbook",
+      "ko": "소화기",
+      "en": "fire extinguisher",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장애물",
+      "en": "obstacle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쌓아 두지 마세요",
+      "en": "do not pile up (goods)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확보하다",
+      "en": "to secure / keep clear",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "비상구",
-      "en": "Emergency exit",
-      "np": "आपतकालीन निकास",
-      "tag": "Textbook",
+      "ko": "잠그다",
+      "en": "to lock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "열어 두다",
+      "en": "to keep unlocked / open",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "침착하게",
+      "en": "calmly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이동하다",
+      "en": "to move",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "대피 훈련",
+      "en": "evacuation drill",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "물질안전보건자료(MSDS)",
+      "en": "Material Safety Data Sheet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비치하다",
+      "en": "to keep available / post",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "숙지하다",
+      "en": "to be fully aware of / know well",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전제일",
+      "en": "safety first",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

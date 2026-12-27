@@ -2,91 +2,567 @@
   "id": 59,
   "ko": "출입국관리법",
   "en": "Immigration Act",
-  "np": "अध्यागमन ऐन",
+  "np": "",
   "words": [
     {
       "ko": "출입국관리법",
-      "en": "Immigration Control Act",
-      "np": "अध्यागमन नियन्त्रण ऐन",
-      "tag": "Textbook",
+      "en": "Immigration Act",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "외국인 등록",
-      "en": "Alien registration",
-      "np": "विदेशी दर्ता",
-      "tag": "Textbook",
+      "en": "foreigner registration",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "체류 기간 연장",
-      "en": "Extension of stay",
-      "np": "बसाइ अवधि थप",
-      "tag": "Textbook",
+      "ko": "외국인등록증",
+      "en": "foreigner registration card (ARC)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출입국·외국인청",
+      "en": "Immigration Office",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방문 예약",
+      "en": "visit reservation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "하이코리아(HiKorea)",
+      "en": "HiKorea (immigration portal)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "통합신청서",
-      "en": "Integrated application form",
-      "np": "आवेदन फारम",
-      "tag": "Textbook",
+      "en": "integrated application form",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "제출하다",
-      "en": "To submit",
-      "np": "पेस गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "방문 예약을 신청하다",
-      "en": "To book a visit",
-      "np": "भिजिटको लागि बुकिङ गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "외국인 등록증을 발급받다",
-      "en": "To receive ARC",
-      "np": "विदेशी परिचयपत्र पाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "체류 만료일",
-      "en": "Stay expiration date",
-      "np": "बसाइ अवधि समाप्त हुने दिन",
-      "tag": "Textbook",
+      "ko": "여권",
+      "en": "passport",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "자진 출국 각서",
-      "en": "Voluntary departure form",
-      "np": "आफैँ देश छाड्ने फाराम",
-      "tag": "Textbook",
+      "ko": "여권 사본",
+      "en": "copy of passport",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "증명사진",
+      "en": "ID photo",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수수료",
+      "en": "fee",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "납부하다",
+      "en": "to pay (a fee)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지문 등록",
+      "en": "fingerprint registration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사업자등록증 사본",
+      "en": "copy of business registration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "마약 검사 확인서",
+      "en": "drug test certificate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체류지 입증 서류",
+      "en": "proof of residence",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임대차계약서",
+      "en": "lease contract",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "거주/숙소 제공 확인서",
+      "en": "confirmation of accommodation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신고하다",
+      "en": "to report / declare",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "발급받다",
+      "en": "to be issued",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재발급받다",
+      "en": "to get reissued",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분실하다",
+      "en": "to lose",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "훼손되다",
+      "en": "to be damaged",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기재 사항",
+      "en": "entered details",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "변경 신고",
+      "en": "report of change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체류지 변경",
+      "en": "change of address / residence",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전입 신고",
+      "en": "move-in report",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체류 기간",
+      "en": "period of stay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체류 기간 연장",
+      "en": "extension of stay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연장하다",
+      "en": "to extend",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     },
     {
       "ko": "만료되다",
-      "en": "To expire",
-      "np": "मिति सकिनु",
-      "tag": "Textbook",
+      "en": "to expire",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "불법 체류",
-      "en": "Illegal stay",
-      "np": "गैरकानुनी बसाइ",
-      "tag": "Textbook",
+      "ko": "만료일",
+      "en": "expiration date",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "임대차 계약서",
-      "en": "Lease agreement",
-      "np": "घरभाडा सम्झौता",
-      "tag": "Textbook",
+      "ko": "체류 자격",
+      "en": "status of stay (visa type)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "체류 자격 변경",
+      "en": "change of visa status",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "합법 체류",
+      "en": "legal stay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불법 체류",
+      "en": "illegal stay / overstay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "미등록 외국인",
+      "en": "undocumented foreigner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "강제 퇴거",
+      "en": "deportation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출국 명령",
+      "en": "departure order",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자진 출국",
+      "en": "voluntary departure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "범칙금/과태료",
+      "en": "penalty fine / administrative fine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부과되다",
+      "en": "to be imposed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "출국하다",
+      "en": "to depart the country",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "귀국하다",
+      "en": "to return to home country",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재입국 허가",
+      "en": "re-entry permit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "일시 출국",
+      "en": "temporary departure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "반납하다",
+      "en": "to return / turn in (ARC)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "휴대하다",
+      "en": "to carry on one's person",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제시하다",
+      "en": "to present / show",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / verify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제출하다",
+      "en": "to submit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구비 서류",
+      "en": "required documents",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용계약서",
+      "en": "employment contract",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용허가서",
+      "en": "employment permit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신원보증서",
+      "en": "letter of guarantee",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인등록 사실증명",
+      "en": "certificate of foreigner registration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관할",
+      "en": "jurisdiction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주민센터",
+      "en": "community service center",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기한/마감일",
+      "en": "deadline",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "90일 이내",
+      "en": "within 90 days",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "14일 이내",
+      "en": "within 14 days",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신청 가능하다",
+      "en": "to be eligible to apply",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "허가를 받다",
+      "en": "to obtain permission",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "심사하다",
+      "en": "to review / screen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "승인되다",
+      "en": "to be approved",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "거절되다",
+      "en": "to be rejected",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "연락처",
+      "en": "contact information",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국적",
+      "en": "nationality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성명",
+      "en": "full name",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생년월일",
+      "en": "date of birth",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성별",
+      "en": "gender / sex",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유효 기간",
+      "en": "validity period",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "등록번호",
+      "en": "registration number",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "발급일자",
+      "en": "date of issue",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수령하다",
+      "en": "to receive / pick up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "우편 수령",
+      "en": "receipt by mail",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방문 수령",
+      "en": "in-person pickup",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "온라인 신청",
+      "en": "online application",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "민원",
+      "en": "civil complaint / public service",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안내하다",
+      "en": "to guide / inform",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

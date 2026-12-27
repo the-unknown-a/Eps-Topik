@@ -2,175 +2,567 @@
   "id": 45,
   "ko": "농작물 재배",
   "en": "Crop Cultivation",
-  "np": "बाली खेती",
+  "np": "",
   "words": [
     {
-      "ko": "농작물 재배",
-      "en": "Crop cultivation",
-      "np": "बाली खेती",
-      "tag": "Textbook",
+      "ko": "농작물",
+      "en": "crops",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재배",
+      "en": "cultivation / growing",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "논",
-      "en": "Rice field",
-      "np": "खेत",
-      "tag": "Textbook",
+      "en": "rice paddy",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "밭",
-      "en": "Dry field",
-      "np": "बारी",
-      "tag": "Textbook",
+      "en": "dry field / farm field",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전작/밭농사",
+      "en": "field crop farming",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "과수원",
+      "en": "orchard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "과일",
+      "en": "fruit",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "비닐하우스",
-      "en": "Vinyl greenhouse",
-      "np": "प्लास्टिक हाउस",
-      "tag": "Textbook",
+      "en": "greenhouse / vinyl house",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "파종 상자",
-      "en": "Seedling tray",
-      "np": "बिउ उमाने ट्रे",
-      "tag": "Textbook",
+      "ko": "씨/씨앗",
+      "en": "seed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "모내기를 하다",
-      "en": "To plant rice seedlings",
-      "np": "धान रोप्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "곡괭이",
-      "en": "Pickaxe",
-      "np": "गैँटी",
-      "tag": "Textbook",
+      "ko": "모종",
+      "en": "seedling",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "호미",
-      "en": "Hoe",
-      "np": "कुटो",
-      "tag": "Textbook",
+      "ko": "뿌리다/파종하다",
+      "en": "to sow / scatter seeds",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "심다",
+      "en": "to plant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "가꾸다",
+      "en": "to cultivate / tend",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "물을 주다",
+      "en": "to water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "거름/비료",
+      "en": "fertilizer / compost",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "경운기",
-      "en": "Tiller",
-      "np": "जोत्ने ट्याक्टर",
-      "tag": "Textbook",
+      "ko": "비료를 주다",
+      "en": "to fertilize",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "농약",
+      "en": "pesticide / agricultural chemical",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "낫",
-      "en": "Sickle",
-      "np": "हँसिया",
-      "tag": "Textbook",
+      "ko": "농약을 치다",
+      "en": "to spray pesticide",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "잡초",
+      "en": "weed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "모종을 심다",
-      "en": "To plant seedlings",
-      "np": "बिरुवा रोप्नु",
-      "tag": "Textbook",
+      "ko": "잡초를 뽑다",
+      "en": "to pull weeds",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "씨앗을 뿌리다",
-      "en": "To sow seeds",
-      "np": "बिउ छर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "비료",
-      "en": "Fertilizer",
-      "np": "रासायनिक मल",
-      "tag": "Textbook",
+      "ko": "벌레",
+      "en": "bug / insect / pest",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "삽",
-      "en": "Shovel",
-      "np": "साबेल",
-      "tag": "Textbook",
+      "ko": "병해충",
+      "en": "blight and pests",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "벼를 베다",
-      "en": "To harvest rice",
-      "np": "धान काट्नु",
-      "tag": "Textbook",
+      "ko": "따다",
+      "en": "to pick / harvest (fruit)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "봉지를 씌우다",
-      "en": "To cover with a bag",
-      "np": "प्लास्टिकले ढाक्नु",
-      "tag": "Textbook",
+      "ko": "뽑다",
+      "en": "to pull out (radish/carrot)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "살짝 돌리다",
-      "en": "To twist slightly",
-      "np": "अलिकति घुमाउनु",
-      "tag": "Textbook",
+      "ko": "캐다",
+      "en": "to dig up (potato/sweet potato)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "손자국이 남다",
-      "en": "Handprint is left",
-      "np": "हातको छाप बस्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "잡초를 제거하다",
-      "en": "To remove weeds",
-      "np": "झार हटाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "농약을 뿌리다",
-      "en": "To spray pesticide",
-      "np": "विषादी छर्नु",
-      "tag": "Textbook",
+      "ko": "베다",
+      "en": "to cut / mow (rice/hay)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "수확하다",
-      "en": "To harvest",
-      "np": "बाली भित्र्याउनु",
-      "tag": "Textbook",
+      "en": "to harvest",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "수확량",
-      "en": "Harvest yield",
-      "np": "उत्पादनको मात्रा",
-      "tag": "Textbook",
+      "ko": "포장하다",
+      "en": "to pack",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상자",
+      "en": "box / crate",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "절감하다",
-      "en": "To save / reduce",
-      "np": "बचत गर्नु",
-      "tag": "Textbook",
+      "ko": "선별하다",
+      "en": "to sort / grade",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "향상시키다",
-      "en": "To improve",
-      "np": "सुधार गर्नु",
-      "tag": "Textbook",
+      "ko": "배추",
+      "en": "napa cabbage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무",
+      "en": "radish",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고추",
+      "en": "chili pepper",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "양파",
+      "en": "onion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "마늘",
+      "en": "garlic",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감자",
+      "en": "potato",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고구마",
+      "en": "sweet potato",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "오이",
+      "en": "cucumber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "토마토",
+      "en": "tomato",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "딸기",
+      "en": "strawberry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사과",
+      "en": "apple",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "배",
+      "en": "pear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "포도",
+      "en": "grape",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "복숭아",
+      "en": "peach",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귤",
+      "en": "tangerine / mandarin",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가지치기하다",
+      "en": "to prune branches",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "열매를 솎다",
+      "en": "to thin out fruit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "봉지를 씌우다",
+      "en": "to put bags over fruit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "익다",
+      "en": "to ripen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상하다/썩다",
+      "en": "to spoil / rot",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "삽",
+      "en": "shovel / spade",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "호미",
+      "en": "homi (Korean hand plow/hoe)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "괭이",
+      "en": "hoe / mattock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "낫",
+      "en": "sickle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전지가위",
+      "en": "pruning shears",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분무기",
+      "en": "sprayer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "물뿌리개",
+      "en": "watering can",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "경운기",
+      "en": "tiller / cultivator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "트랙터",
+      "en": "tractor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "콤바인",
+      "en": "combine harvester",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "스마트팜",
+      "en": "smart farm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정보통신기술(ICT)",
+      "en": "ICT (Information & Comm Tech)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원격으로",
+      "en": "remotely",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자동으로",
+      "en": "automatically",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "온실",
+      "en": "greenhouse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제어하다",
+      "en": "to control / regulate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "일조량",
+      "en": "amount of sunlight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이산화탄소",
+      "en": "carbon dioxide (CO2)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "노동력",
+      "en": "labor force",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "줄이다",
+      "en": "to reduce",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "생산성",
+      "en": "productivity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "높이다",
+      "en": "to increase / raise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "농가",
+      "en": "farming household",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소득",
+      "en": "income",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장화",
+      "en": "rubber boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고무장갑",
+      "en": "rubber gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방제복",
+      "en": "protective spraying suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "창고",
+      "en": "warehouse / barn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "저온 저장고",
+      "en": "cold storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

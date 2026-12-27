@@ -2,126 +2,567 @@
   "id": 43,
   "ko": "건축 시공",
   "en": "Building Construction",
-  "np": "भवन निर्माण",
+  "np": "",
   "words": [
     {
       "ko": "건축 시공",
-      "en": "Building construction",
-      "np": "भवन निर्माण",
-      "tag": "Textbook",
+      "en": "building construction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "건설 현장",
+      "en": "construction site",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "철근",
-      "en": "Rebar",
-      "np": "रड",
-      "tag": "Textbook",
+      "en": "rebar / reinforcing steel bar",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "배근하다",
-      "en": "To arrange rebar",
-      "np": "रड बिछ्याउनु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "철근 결속",
+      "en": "rebar tying / reinforcement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "결속선",
-      "en": "Binding wire",
-      "np": "बाँध्ने तार",
-      "tag": "Textbook",
+      "en": "tie wire",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "결속하다",
-      "en": "To tie / bind",
-      "np": "बाँध्नु / कस्नु",
-      "tag": "Textbook",
+      "ko": "결속하다/묶다",
+      "en": "to tie / bind rebar",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "시멘트",
-      "en": "Cement",
-      "np": "सिमेन्ट",
-      "tag": "Textbook",
+      "ko": "결속 핸들/해커",
+      "en": "rebar tying tool / hook",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "자갈",
-      "en": "Gravel",
-      "np": "गिट्टी",
-      "tag": "Textbook",
+      "ko": "철근 절단기",
+      "en": "rebar cutter",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "콘크리트",
-      "en": "Concrete",
-      "np": "कङ्क्रिट",
-      "tag": "Textbook",
+      "ko": "철근 절곡기",
+      "en": "rebar bender",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "타설하다",
-      "en": "To pour concrete",
-      "np": "खन्याउनु",
-      "tag": "Textbook",
+      "ko": "구부리다/절곡하다",
+      "en": "to bend",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "배근하다",
+      "en": "to arrange/place rebar",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "간격",
+      "en": "spacing / interval",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "규격",
+      "en": "standard / specification",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "굵기",
+      "en": "thickness / diameter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "길이",
+      "en": "length",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "겹치다",
+      "en": "to overlap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "교차하다",
+      "en": "to cross / intersect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "흔들리다",
+      "en": "to shake / wobble",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "튼튼하다",
+      "en": "to be sturdy / strong",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고정하다",
+      "en": "to fix / secure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "스페이서",
+      "en": "spacer (rebar)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "피복 두께",
+      "en": "concrete cover thickness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "거푸집",
-      "en": "Formwork",
-      "np": "ढलानको फ्रेम",
-      "tag": "Textbook",
+      "en": "formwork / concrete mold",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "거푸집을 설치하다",
-      "en": "To install formwork",
-      "np": "ढलानको फ्रेम बनाउनु",
-      "tag": "Textbook",
+      "ko": "거푸집 설치",
+      "en": "formwork assembly / installation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "거푸집 해체",
+      "en": "formwork removal / stripping",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조립하다",
+      "en": "to assemble",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "플랫타이",
-      "en": "Flat tie",
-      "np": "फ्ल्याट टाई",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "웨지핀",
-      "en": "Wedge pin",
-      "np": "अड्काउने पिन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "철거하다",
-      "en": "To demolish / remove",
-      "np": "हटाउनु",
-      "tag": "Textbook",
+      "ko": "해체하다",
+      "en": "to dismantle / disassemble",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "불도저",
-      "en": "Bulldozer",
-      "np": "बुलडोजर",
-      "tag": "Textbook",
+      "ko": "콘크리트",
+      "en": "concrete",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "타설하다/붓다",
+      "en": "to pour (concrete)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "양생하다",
+      "en": "to cure (concrete)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "굳다",
+      "en": "to harden / set",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지지대/동바리",
+      "en": "support prop / shore",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "받치다",
+      "en": "to support / prop up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수평",
+      "en": "horizontal / level",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수직",
+      "en": "vertical / plumb",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "맞추다",
+      "en": "to align / adjust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수준기",
+      "en": "spirit level",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "틈",
+      "en": "gap / crack",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "새다",
+      "en": "to leak out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "막다",
+      "en": "to block / seal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벽체",
+      "en": "wall structure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기둥",
+      "en": "pillar / column",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보",
+      "en": "beam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "바닥/슬래브",
+      "en": "floor / slab",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기초 공사",
+      "en": "foundation work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "골조 공사",
+      "en": "framing / structural work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비계",
+      "en": "scaffolding",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전난간",
+      "en": "safety guardrail",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "추락하다",
+      "en": "to fall from a height",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전대/안전벨트",
+      "en": "safety harness / belt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "중장비",
+      "en": "heavy machinery / equipment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "굴착기/포클레인",
+      "en": "excavator / backhoe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덤프트럭",
+      "en": "dump truck",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "크레인",
-      "en": "Crane",
-      "np": "क्रेन",
-      "tag": "Textbook",
+      "en": "crane",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "굴착기",
-      "en": "Excavator",
-      "np": "एक्जाभेटर",
-      "tag": "Textbook",
+      "ko": "불도저",
+      "en": "bulldozer",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "레미콘",
+      "en": "ready-mixed concrete truck",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "펌프카",
+      "en": "concrete pump truck",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지게차",
+      "en": "forklift",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "로더",
+      "en": "loader",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "롤러",
+      "en": "road roller",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파다",
+      "en": "to dig / excavate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다지다",
+      "en": "to compact / tamp down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "들어 올리다",
+      "en": "to lift up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "운반하다",
+      "en": "to transport",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "내리다",
+      "en": "to lower / unload",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업 반경",
+      "en": "working radius",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "접근 금지",
+      "en": "no entry / keep out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신호수",
+      "en": "signalperson / flagger",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지시",
+      "en": "instruction / signal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "따르다",
+      "en": "to follow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "충돌하다",
+      "en": "to collide",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "낙하물",
+      "en": "falling object",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전모",
+      "en": "hard hat / safety helmet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전화",
+      "en": "safety boots / shoes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "도면",
+      "en": "blueprint",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자재",
+      "en": "materials",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "옮기다",
+      "en": "to move",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정리하다",
+      "en": "to tidy up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "무리하다",
+      "en": "to overdo / push too hard",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

@@ -6,135 +6,492 @@
   "words": [
     {
       "ko": "취미",
-      "en": "Hobbies",
-      "np": "रुचि",
-      "tag": "Textbook",
+      "en": "hobby",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "여가 생활",
-      "en": "Leisure life",
-      "np": "फुर्सदको जीवनयापन",
-      "tag": "Textbook",
+      "ko": "실내/실외",
+      "en": "indoors / outdoors",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "독서하다",
-      "en": "To read books",
-      "np": "अध्ययन गर्नु",
-      "tag": "Textbook",
+      "en": "to read (books)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "외국어를 배우다",
+      "en": "to learn a foreign language",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "음악을 듣다",
-      "en": "To listen to music",
-      "np": "सङ्गीत सुन्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "영화를 보다",
-      "en": "To watch a movie",
-      "np": "फिल्म हेर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "그림을 그리다",
-      "en": "To draw a picture",
-      "np": "चित्र कोर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "기타를 치다",
-      "en": "To play guitar",
-      "np": "गितार बजाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "피아노를 치다",
-      "en": "To play piano",
-      "np": "पियानो बजाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "춤을 추다",
-      "en": "To dance",
-      "np": "नाच्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "낚시하다",
-      "en": "To fish",
-      "np": "माछा मार्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "여행하다",
-      "en": "To travel",
-      "np": "भ्रमण गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "등산하다",
-      "en": "To hike",
-      "np": "पहाड चढ्नु",
-      "tag": "Textbook",
+      "en": "to listen to music",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "사진을 찍다",
-      "en": "To take photos",
-      "np": "फोटो खिच्नु",
-      "tag": "Textbook",
+      "en": "to take photos",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "콘서트를 보다",
+      "en": "to go to a concert",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "낚시하다",
+      "en": "to fish",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "여행하다",
+      "en": "to travel",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "노래하다",
+      "en": "to sing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "영화를 보다",
+      "en": "to watch movies",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "그림을 그리다",
+      "en": "to draw / paint",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "등산하다",
+      "en": "to hike",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "기타를 치다",
+      "en": "to play the guitar",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피아노를 치다",
+      "en": "to play the piano",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "춤을 추다",
+      "en": "to dance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "운동 경기를 보다",
+      "en": "to watch sports",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "힘들다",
+      "en": "to be difficult / hard",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "살다",
+      "en": "to live",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "자주",
+      "en": "often",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인터넷",
+      "en": "internet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주로",
+      "en": "mainly / mostly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "축구",
+      "en": "soccer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "농구",
+      "en": "basketball",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "야구",
+      "en": "baseball",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "수영",
-      "en": "Swimming",
-      "np": "पौडी",
-      "tag": "Textbook",
+      "en": "swimming",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "배드민턴",
-      "en": "Badminton",
-      "np": "ब्याडमिन्टन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "볼링",
-      "en": "Bowling",
-      "np": "बलिङ",
-      "tag": "Textbook",
+      "ko": "조깅",
+      "en": "jogging",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "동호회",
-      "en": "Club / interest group",
-      "np": "क्लब / समूह",
-      "tag": "Textbook",
+      "en": "club / hobby group",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "주 52시간 근무제",
-      "en": "52-hour workweek system",
-      "np": "हप्ताको ५२ घण्टा कार्य प्रणाली",
-      "tag": "Textbook",
+      "ko": "테니스",
+      "en": "tennis",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배드민턴",
+      "en": "badminton",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "볼링",
+      "en": "bowling",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "골프",
+      "en": "golf",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스케이트",
+      "en": "skating",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스키",
+      "en": "skiing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자전거",
+      "en": "bicycle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "먼저 들어가세요",
+      "en": "You can leave first",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여가 생활",
+      "en": "leisure activities",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "여가 시간",
+      "en": "leisure time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "만족도",
+      "en": "satisfaction level",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "TV 시청",
+      "en": "watching TV",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "산책 및 걷기",
+      "en": "taking a walk / walking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모바일 콘텐츠",
+      "en": "mobile content",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잡담/통화하기",
+      "en": "chatting / phone calls",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영상 편집",
+      "en": "video editing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근무제",
+      "en": "work hour system",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "유연근무제",
-      "en": "Flexible work system",
-      "np": "लचिलो कार्य प्रणाली",
-      "tag": "Textbook",
+      "en": "flexible working hours system",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "확대되다",
+      "en": "to be expanded",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "평균",
+      "en": "average",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "만족하다",
+      "en": "to be satisfied",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "균형",
+      "en": "balance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "중시하다",
+      "en": "to emphasize / value",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "스포츠 시설",
+      "en": "sports facility",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "야외",
+      "en": "outdoors",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "물고기",
+      "en": "fish",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경기장",
+      "en": "stadium",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "등산화",
+      "en": "hiking boots",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "낚싯대",
+      "en": "fishing rod",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "악기",
+      "en": "musical instrument",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연주하다",
+      "en": "to play (an instrument)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "모바일 콘텐츠",
+      "en": "mobile content",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외식",
+      "en": "dining out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인터넷 검색",
+      "en": "internet browsing / search",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "확산하다",
+      "en": "to spread / expand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "전문 서적",
+      "en": "specialized books",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "출간되다",
+      "en": "to be published",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "개설되다",
+      "en": "to be established / opened",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "부담 없이",
+      "en": "without burden",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "증설되다",
+      "en": "to be expanded / added (facilities)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "동료",
+      "en": "colleague",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수영장",
+      "en": "swimming pool",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

@@ -2,112 +2,602 @@
   "id": 35,
   "ko": "작업장 관리",
   "en": "Workplace Management",
-  "np": "कार्यस्थल व्यवस्थापन",
+  "np": "",
   "words": [
     {
       "ko": "작업장 관리",
-      "en": "Workplace management",
-      "np": "कार्यस्थल व्यवस्थापन",
-      "tag": "Textbook",
+      "en": "workplace management",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환경 관리",
+      "en": "environment maintenance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "더럽다",
-      "en": "Dirty",
-      "np": "फोहोर हुनु",
-      "tag": "Textbook",
+      "en": "to be dirty",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "엉망이다",
-      "en": "Messy",
-      "np": "लथालिङ्ग हुनु",
-      "tag": "Textbook",
+      "en": "to be a mess",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "깨끗하다",
+      "en": "to be clean",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "정리하다",
-      "en": "To organize",
-      "np": "सामान मिलाउनु",
-      "tag": "Textbook",
+      "en": "to arrange / organize",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "냄새가 심하다",
+      "en": "to smell bad",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소음이 심하다",
+      "en": "to be very noisy",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "쾌적하다",
-      "en": "Pleasant",
-      "np": "शान्त / राम्रो हुनु",
-      "tag": "Textbook",
+      "en": "to be pleasant",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "치우다",
-      "en": "To clear up",
-      "np": "हटाउनु",
-      "tag": "Textbook",
+      "en": "to clear up / tidy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓸다",
+      "en": "to sweep",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "닦다",
+      "en": "to wipe / mop",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "환기하다",
-      "en": "To ventilate",
-      "np": "हावा आवातजावत गराउनु",
-      "tag": "Textbook",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "버리다",
+      "en": "to throw away",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업장",
+      "en": "workplace / workshop",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "작업대",
-      "en": "Workbench",
-      "np": "कामको टेबुल",
-      "tag": "Textbook",
+      "en": "workbench",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "열다",
+      "en": "to open",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "먼저",
+      "en": "first",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도구",
+      "en": "tool",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환풍기",
+      "en": "ventilator / exhaust fan",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고장 나다",
+      "en": "to break down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "걸레",
+      "en": "cleaning cloth / rag",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "빗자루",
+      "en": "broom",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰레받기",
+      "en": "dustpan",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "창고",
+      "en": "warehouse / storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자재 창고",
+      "en": "materials warehouse",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "물류 창고",
-      "en": "Logistics warehouse",
-      "np": "वितरण गोदाम",
-      "tag": "Textbook",
+      "en": "logistics warehouse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냉장 창고",
+      "en": "refrigerated warehouse",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "냉동 창고",
-      "en": "Cold warehouse",
-      "np": "चिसो गोदाम",
-      "tag": "Textbook",
+      "en": "freezer warehouse",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "재고를 파악하다",
-      "en": "To check inventory",
-      "np": "स्टक चेक गर्नु",
-      "tag": "Textbook",
+      "ko": "컨테이너",
+      "en": "container",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자재",
+      "en": "materials",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관리하다",
+      "en": "to manage",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "보관하다",
-      "en": "To store",
-      "np": "भण्डारण गर्नु",
-      "tag": "Textbook",
+      "ko": "재고를 파악하다",
+      "en": "to check inventory",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관하다/저장하다",
+      "en": "to store / keep",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "온도를 유지하다",
-      "en": "To maintain temperature",
-      "np": "तापक्रम कायम राख्नु",
-      "tag": "Textbook",
+      "en": "to maintain the temperature",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "덮개를 덮다",
-      "en": "To cover",
-      "np": "छोप्नु",
-      "tag": "Textbook",
+      "en": "to cover with a cover/tarp",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "중요하다",
+      "en": "to be important",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "두다",
+      "en": "to place / leave",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "담당자",
+      "en": "person in charge",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "옮기다",
+      "en": "to move / relocate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "특히",
+      "en": "especially",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "적정 온도",
+      "en": "proper temperature",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "곧",
+      "en": "soon",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유리창",
+      "en": "glass window",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제 생각에도 그래요",
+      "en": "I think so too",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "산업 구조",
+      "en": "industrial structure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기술 혁신",
+      "en": "technological innovation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "글로벌화",
+      "en": "globalization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지속적으로",
+      "en": "continuously",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "과거",
+      "en": "the past",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "농업",
+      "en": "agriculture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "경공업",
+      "en": "light industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제조업",
+      "en": "manufacturing industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "서비스업",
+      "en": "service industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고부가가치 산업",
+      "en": "high value-added industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비중",
+      "en": "proportion / share",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "어업/임업",
+      "en": "fishing / forestry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "농산물/수산물/임산물",
+      "en": "agricultural / marine / forest products",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생산",
+      "en": "production",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "역할",
+      "en": "role",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전자/자동차/조선/화학",
+      "en": "electronics / auto / shipbuilding / chemical",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "경쟁력",
+      "en": "competitiveness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대기업",
+      "en": "large corporation / conglomerate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "금융/교육/의료/관광",
+      "en": "finance / education / healthcare / tourism",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "디지털 경제",
+      "en": "digital economy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "문화 콘텐츠",
+      "en": "cultural content",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인공지능",
+      "en": "artificial intelligence (AI)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "빅데이터",
+      "en": "big data",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자율주행차",
+      "en": "autonomous vehicle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "로봇",
+      "en": "robot",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "투자",
+      "en": "investment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성장 동력",
+      "en": "growth engine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기여하다",
+      "en": "to contribute",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "오염되다",
+      "en": "to be contaminated / polluted",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "페인트 작업",
+      "en": "painting work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "세다",
+      "en": "to count",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "운반하다",
+      "en": "to transport / carry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분류하다",
+      "en": "to classify / sort",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "포장하다",
+      "en": "to pack / wrap",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "점검하다",
-      "en": "To inspect",
-      "np": "निरीक्षण गर्नु",
-      "tag": "Textbook",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "작동",
+      "en": "operation / functioning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업무 변경",
+      "en": "change of duty / task",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정리 정돈",
+      "en": "tidiness / organization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유지",
+      "en": "maintenance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덮밥/옆집/앞뒤",
+      "en": "rice bowl / next door / front and back",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

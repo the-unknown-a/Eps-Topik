@@ -5,129 +5,528 @@
   "np": "कोरियाका विशेष दिनहरू",
   "words": [
     {
-      "ko": "한국의 기념일",
-      "en": "Korean commemorative days",
-      "np": "कोरियाका स्मरणीय दिनहरू",
-      "tag": "Textbook",
+      "ko": "국경일",
+      "en": "national holiday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "어버이날",
-      "en": "Parents' Day",
-      "np": "अभिभावक दिवस",
-      "tag": "Textbook",
+      "ko": "기념일",
+      "en": "commemorative day",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "삼일절",
-      "en": "Independence Movement Day",
-      "np": "स्वतन्त्रता आन्दोलन दिवस",
-      "tag": "Textbook",
+      "en": "Independence Movement Day (Mar 1)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "광복절",
-      "en": "Liberation Day",
-      "np": "राष्ट्रिय स्वतन्त्रता दिवस",
-      "tag": "Textbook",
+      "en": "National Liberation Day (Aug 15)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "개천절",
-      "en": "National Foundation Day",
-      "np": "राष्ट्र स्थापना दिवस",
-      "tag": "Textbook",
+      "en": "National Foundation Day (Oct 3)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "한글날",
-      "en": "Hangeul Day",
-      "np": "कोरियन लिपि दिवस",
-      "tag": "Textbook",
+      "en": "Hangeul Day (Oct 9)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "제헌절",
+      "en": "Constitution Day (Jul 17)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근로자의 날",
+      "en": "Labor Day (May 1)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "어린이날",
-      "en": "Children's Day",
-      "np": "बाल दिवस",
-      "tag": "Textbook",
+      "en": "Children's Day (May 5)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어버이날",
+      "en": "Parents' Day (May 8)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "스승의 날",
-      "en": "Teachers' Day",
-      "np": "गुरु दिवस",
-      "tag": "Textbook",
+      "en": "Teachers' Day (May 15)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "국기를 달다",
-      "en": "To hang the flag",
-      "np": "झन्डा झुन्ड्याउनु",
-      "tag": "Textbook",
+      "ko": "기념하다",
+      "en": "to commemorate",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "국기를 달다/게양하다",
+      "en": "to raise/hang the national flag",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "행사를 하다",
+      "en": "to hold an event",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "꽃을 달아 드리다",
+      "en": "to pin a flower on (parents/teachers)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "마음을 전하다",
+      "en": "to express one's heart/feelings",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "선물을 주다 / 드리다",
+      "en": "to give a gift",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "이날",
+      "en": "this day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "감사",
+      "en": "gratitude / thanks",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어리다",
+      "en": "to be young",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조카",
+      "en": "niece / nephew",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "독립",
+      "en": "independence",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "특별한 날",
+      "en": "special day",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "돌",
-      "en": "First birthday",
-      "np": "पहिलो जन्मदिन",
-      "tag": "Textbook",
+      "en": "baby's first birthday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "돌잔치",
+      "en": "first birthday party",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "환갑/회갑",
       "en": "60th birthday",
-      "np": "६०औँ जन्मदिन",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "칠순",
+      "en": "70th birthday",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "결혼식",
-      "en": "Wedding",
-      "np": "विवाहको पार्टी",
-      "tag": "Textbook",
+      "en": "wedding ceremony",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "축의금",
-      "en": "Wedding gift money",
-      "np": "विवाहमा दिइने दक्षिणा",
-      "tag": "Textbook",
+      "en": "congratulatory money (weddings)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "장례식",
-      "en": "Funeral",
-      "np": "अन्त्येष्टि समारोह",
-      "tag": "Textbook",
+      "en": "funeral",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "조의금",
-      "en": "Condolence money",
-      "np": "शोकमा दिइने पैसा",
-      "tag": "Textbook",
+      "en": "condolence money (funerals)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "초대하다",
-      "en": "To invite",
-      "np": "निमन्त्रणा गर्नु",
-      "tag": "Textbook",
+      "en": "to invite",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "초대를 받다",
+      "en": "to be invited",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "참석하다",
-      "en": "To attend",
-      "np": "सहभागी हुनु",
-      "tag": "Textbook",
+      "en": "to attend",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "축하하다",
+      "en": "to congratulate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "동료",
+      "en": "colleague",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잔치",
+      "en": "party / feast",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아기",
+      "en": "baby",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "첫 번째",
+      "en": "first",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "장난감",
+      "en": "toy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "금반지",
+      "en": "gold ring",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아직",
+      "en": "not yet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "집들이",
-      "en": "Housewarming party",
-      "np": "घर सरेको पार्टी",
-      "tag": "Textbook",
+      "en": "housewarming party",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "입에 잘 맞아요",
+      "en": "It suits my taste",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경축하다",
+      "en": "to celebrate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "식민 지배",
+      "en": "colonial rule",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "해방되다",
+      "en": "to be liberated",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "창제하다",
+      "en": "to create / invent (Hangeul)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "법정공휴일",
+      "en": "legal public holiday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기념식",
+      "en": "commemorative ceremony",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "애도하다",
+      "en": "to mourn",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "염원하다",
+      "en": "to wish earnestly / hope for",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "폐백",
+      "en": "paebaek (traditional wedding bow)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "풍습",
+      "en": "custom / tradition",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "돌아가시다",
+      "en": "to pass away (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "장례를 치르다",
+      "en": "to hold a funeral",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조문객",
+      "en": "mourner / funeral guest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "묵념",
+      "en": "silent prayer / moment of silence",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "위로하다",
+      "en": "to console / comfort",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "조상",
+      "en": "ancestor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기일",
+      "en": "death anniversary",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "제사를 지내다",
+      "en": "to hold a memorial service",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "용돈",
+      "en": "pocket money / allowance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "만세를 부르다",
+      "en": "to shout hooray (independence cheer)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "건국/개국",
+      "en": "founding of a nation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "뜻깊다",
+      "en": "to be meaningful",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "일생의례",
+      "en": "life-cycle rites / ceremonies",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "전통 혼례",
+      "en": "traditional wedding ceremony",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "친지/친척",
+      "en": "relatives",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지인",
+      "en": "acquaintance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "추모 기도",
+      "en": "memorial prayer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다양화되다",
+      "en": "to become diversified",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "중요하게 여기다",
+      "en": "to consider important",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "제외하다",
+      "en": "to exclude",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "돌잡이",
+      "en": "doljabi (baby's fortune-telling ritual)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

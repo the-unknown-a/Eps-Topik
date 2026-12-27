@@ -6,157 +6,549 @@
   "words": [
     {
       "ko": "대중교통",
-      "en": "Public transportation",
-      "np": "सार्वजनिक यातायात",
-      "tag": "Textbook",
+      "en": "public transportation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "교통수단",
-      "en": "Means of transport",
-      "np": "यातायातको साधन",
-      "tag": "Textbook",
+      "en": "means of transportation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "타다",
-      "en": "To ride",
-      "np": "चढ्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "내리다",
-      "en": "To get off",
-      "np": "झर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "갈아타다/환승하다",
-      "en": "To transfer",
-      "np": "यातायात परिवर्तन गर्नु",
-      "tag": "Textbook",
+      "en": "to ride / take (transport)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "마을버스",
-      "en": "Village bus",
-      "np": "गाउँले बस",
-      "tag": "Textbook",
+      "en": "local / neighborhood bus",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "시내버스",
-      "en": "City bus",
-      "np": "सिटी बस",
-      "tag": "Textbook",
+      "en": "city bus",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시외버스",
+      "en": "intercity bus",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "고속버스",
-      "en": "Express bus",
-      "np": "एक्सप्रेस बस",
-      "tag": "Textbook",
+      "en": "express bus",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "택시",
-      "en": "Taxi",
-      "np": "ट्याक्सी",
-      "tag": "Textbook",
+      "en": "taxi",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "기차",
-      "en": "Train",
-      "np": "रेल",
-      "tag": "Textbook",
+      "en": "train",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "고속 열차",
-      "en": "High-speed train",
-      "np": "द्रुत रेल",
-      "tag": "Textbook",
+      "ko": "KTX (고속 열차)",
+      "en": "KTX (high-speed train)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "일반 열차",
+      "en": "regular train",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지하철",
-      "en": "Subway",
-      "np": "सब-वे",
-      "tag": "Textbook",
+      "en": "subway / metro",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "비행기",
-      "en": "Airplane",
-      "np": "हवाईजहाज",
-      "tag": "Textbook",
+      "en": "airplane",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "배",
-      "en": "Ship",
-      "np": "पानीजहाज",
-      "tag": "Textbook",
+      "en": "ship / boat",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "자전거",
-      "en": "Bicycle",
-      "np": "साइकल",
-      "tag": "Textbook",
+      "en": "bicycle",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오토바이",
-      "en": "Motorcycle",
-      "np": "मोटरबाइक",
-      "tag": "Textbook",
+      "en": "motorcycle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "트럭",
+      "en": "truck",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "버스 정류장",
-      "en": "Bus stop",
-      "np": "बस स्टप",
-      "tag": "Textbook",
+      "en": "bus stop",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "버스 터미널",
+      "en": "bus terminal",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기차역",
+      "en": "train station",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지하철역",
-      "en": "Subway station",
-      "np": "सब-वे स्टेसन",
-      "tag": "Textbook",
+      "en": "subway station",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "공항",
-      "en": "Airport",
-      "np": "विमानस्थल",
-      "tag": "Textbook",
+      "en": "airport",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어떻게",
+      "en": "how",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "번",
+      "en": "number / times",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "얼마나",
+      "en": "how much / how long",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "걸리다",
+      "en": "to take (time)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "쯤",
+      "en": "about / approximately",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "타고 가다",
+      "en": "to go by (transport)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "타고 오다",
+      "en": "to come by (transport)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "걸어가다",
+      "en": "to go on foot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "걸어오다",
+      "en": "to come on foot",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "내리다",
+      "en": "to get off",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "갈아타다/환승하다",
+      "en": "to transfer (bus/train/subway)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "지나다",
+      "en": "to pass",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "걷다",
+      "en": "to walk",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "출근 시간",
+      "en": "work start time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "퇴근 시간",
+      "en": "work end time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "출퇴근 시간",
+      "en": "rush hour",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "차가 막히다",
-      "en": "Traffic jam",
-      "np": "गाडी जाम हुनु",
-      "tag": "Textbook",
+      "en": "to have a traffic jam",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가깝다",
+      "en": "to be close / near",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "멀다",
+      "en": "to be far",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "늦다",
+      "en": "to be late",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "미안하다",
+      "en": "to be sorry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "좀 천천히 말씀해 주세요",
+      "en": "Please speak slowly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "노선",
+      "en": "route / line",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "심야 시간",
+      "en": "late-night hours",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운행되다",
+      "en": "to be operated / run",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "거리",
+      "en": "distance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "철도",
+      "en": "railway / railroad",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "요금",
-      "en": "Fare / charge",
-      "np": "गाडी भाडा",
-      "tag": "Textbook",
+      "en": "fare / fee",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "편리하다",
-      "en": "Convenient",
-      "np": "सुविधा हुनु",
-      "tag": "Textbook",
+      "ko": "최남단",
+      "en": "southernmost tip",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "장거리",
+      "en": "long-distance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예매하다",
+      "en": "to book / reserve tickets",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "빈 택시",
+      "en": "empty taxi",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잡다",
+      "en": "to catch / hail (a taxi)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "부르다",
+      "en": "to call",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "승차권",
+      "en": "boarding ticket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "출발하다",
+      "en": "to depart",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "도착하다",
+      "en": "to arrive",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "목적지",
+      "en": "destination",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "호차 번호",
+      "en": "car number (train)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "좌석 번호",
+      "en": "seat number",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다리",
+      "en": "bridge / leg",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "또래",
+      "en": "peer / same age",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "타조",
+      "en": "ostrich",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시내",
+      "en": "downtown / city center",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "교통카드",
+      "en": "transportation card",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "충전하다",
+      "en": "to recharge / top up",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "노선도",
+      "en": "route map",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "막차/첫차",
+      "en": "last train/bus / first train/bus",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배차 간격",
+      "en": "interval between buses/trains",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "환승 할인",
+      "en": "transfer discount",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "승강장",
+      "en": "platform",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "매표소",
+      "en": "ticket booth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "타는 곳",
+      "en": "boarding area / track",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "내리는 곳",
+      "en": "alighting / exit area",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정차하다",
+      "en": "to stop (at a station)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "출퇴근길",
+      "en": "commute route",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     }
   ]
 }

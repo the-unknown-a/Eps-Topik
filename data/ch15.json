@@ -6,170 +6,492 @@
   "words": [
     {
       "ko": "옷차림",
-      "en": "Clothing / attire",
-      "np": "पहिरन",
-      "tag": "Textbook",
+      "en": "clothing / attire",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "입다",
-      "en": "To wear (clothes)",
-      "np": "पहिरनु",
-      "tag": "Textbook",
+      "en": "to wear (clothes)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "신다",
-      "en": "To wear (shoes/socks)",
-      "np": "लगाउनु (जुत्ता/मोजा)",
-      "tag": "Textbook",
+      "en": "to wear (shoes / socks)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "쓰다",
-      "en": "To wear (hat/glasses)",
-      "np": "लगाउनु (टोपी/चश्मा)",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "벗다",
-      "en": "To take off",
-      "np": "फुकाल्नु",
-      "tag": "Textbook",
+      "en": "to wear (on the head / glasses)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "청바지",
-      "en": "Jeans",
-      "np": "जिन्स पाइन्ट",
-      "tag": "Textbook",
+      "en": "jeans",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "티셔츠",
-      "en": "T-shirt",
-      "np": "टिसर्ट",
-      "tag": "Textbook",
+      "en": "t-shirt",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "잠바(점퍼)",
-      "en": "Jacket",
-      "np": "ज्याकेट",
-      "tag": "Textbook",
+      "ko": "잠바 (점퍼)",
+      "en": "jacket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "원피스",
+      "en": "dress / one-piece",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "치마",
-      "en": "Skirt",
-      "np": "स्कर्ट",
-      "tag": "Textbook",
+      "en": "skirt",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "반바지",
-      "en": "Shorts",
-      "np": "हाफपाइन्ट",
-      "tag": "Textbook",
+      "en": "shorts",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "셔츠",
+      "en": "shirt",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "운동화",
-      "en": "Sneakers",
-      "np": "स्पोर्ट जुत्ता",
-      "tag": "Textbook",
+      "en": "sneakers",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "슬리퍼",
+      "en": "slippers",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "구두",
-      "en": "Dress shoes",
-      "np": "छालाको जुत्ता",
-      "tag": "Textbook",
+      "en": "dress / formal shoes",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "양말",
-      "en": "Socks",
-      "np": "मोजा",
-      "tag": "Textbook",
+      "en": "socks",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "장화",
-      "en": "Boots",
-      "np": "बुट",
-      "tag": "Textbook",
+      "en": "rain boots",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안경",
+      "en": "glasses",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "선글라스",
-      "en": "Sunglasses",
-      "np": "घाममा लगाउने चश्मा",
-      "tag": "Textbook",
+      "en": "sunglasses",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "모자",
-      "en": "Hat / cap",
-      "np": "टोपी",
-      "tag": "Textbook",
+      "en": "cap / hat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "색깔",
+      "en": "color",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "빨간색",
-      "en": "Red",
-      "np": "रातो रङ्ग",
-      "tag": "Textbook",
+      "en": "red",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주황색",
+      "en": "orange",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "노란색",
-      "en": "Yellow",
-      "np": "पहेँलो रङ्ग",
-      "tag": "Textbook",
+      "en": "yellow",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "초록색",
-      "en": "Green",
-      "np": "हरियो रङ्ग",
-      "tag": "Textbook",
+      "en": "green",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "하늘색",
+      "en": "sky blue",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "파란색",
-      "en": "Blue",
-      "np": "निलो रङ्ग",
-      "tag": "Textbook",
+      "en": "blue",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보라색",
+      "en": "violet / purple",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "분홍색",
+      "en": "pink",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "회색",
+      "en": "gray",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "까만색",
-      "en": "Black",
-      "np": "कालो रङ्ग",
-      "tag": "Textbook",
+      "en": "black",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "하얀색",
-      "en": "White",
-      "np": "सेतो रङ्ग",
-      "tag": "Textbook",
+      "en": "white",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "갈색",
+      "en": "brown",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "쇼핑몰",
+      "en": "shopping mall",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "결혼식",
+      "en": "wedding ceremony",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "밝다",
+      "en": "to be bright",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어둡다",
+      "en": "to be dark",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "마음에 들어요",
+      "en": "I like it",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "한복",
-      "en": "Hanbok",
-      "np": "परम्परागत पोसाक",
-      "tag": "Textbook",
+      "en": "hanbok (traditional Korean clothing)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "전통 의상",
+      "en": "traditional attire",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화려하다",
+      "en": "to be colorful / splendid",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "우아하다",
+      "en": "to be elegant",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "저고리",
+      "en": "jeogori (hanbok jacket)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조끼",
+      "en": "vest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주름",
+      "en": "pleats / wrinkles",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "체형",
+      "en": "body shape",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "평상복",
+      "en": "everyday clothes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "개량하다",
+      "en": "to modify / improve",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "생활한복",
-      "en": "Daily hanbok",
-      "np": "आधुनिक हान्बोक",
-      "tag": "Textbook",
+      "en": "modernized hanbok",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "단순하다",
+      "en": "to be simple",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "실용적이다",
+      "en": "to be practical",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "대중화",
+      "en": "popularization",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신랑/신부",
+      "en": "groom / bride",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "단아하다",
+      "en": "to be modest / graceful",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "사자/쌀",
+      "en": "lion / rice",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소리/소금",
+      "en": "sound / salt",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "양복/정장",
+      "en": "business suit / formal wear",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "코트",
+      "en": "coat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스웨터",
+      "en": "sweater",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "목도리",
+      "en": "scarf",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "장갑",
+      "en": "gloves",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "넥타이",
+      "en": "necktie",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "귀걸이/목걸이",
+      "en": "earrings / necklace",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반지/팔찌",
+      "en": "ring / bracelet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시계",
+      "en": "watch / clock",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "벨트/허리띠",
+      "en": "belt",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "갈아입다",
+      "en": "to change clothes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어울리다",
+      "en": "to suit / look good on",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "연령/역할",
+      "en": "age / role",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "점잖다",
+      "en": "to be dignified / modest",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "패션쇼",
+      "en": "fashion show",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

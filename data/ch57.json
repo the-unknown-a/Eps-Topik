@@ -2,104 +2,566 @@
   "id": 57,
   "ko": "고용허가제",
   "en": "Employment Permit System",
-  "np": "रोजगार अनुमति प्रणाली (EPS)",
+  "np": "",
   "words": [
     {
-      "ko": "고용허가제",
-      "en": "Employment Permit System",
-      "np": "रोजगार अनुमति प्रणाली",
-      "tag": "Textbook",
+      "ko": "고용허가제(EPS)",
+      "en": "Employment Permit System (EPS)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인 근로자",
+      "en": "foreign worker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사업주",
+      "en": "employer / business owner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업종",
+      "en": "industry / business sector",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "제조업",
-      "en": "Manufacturing",
-      "np": "उत्पादन क्षेत्र",
-      "tag": "Textbook",
+      "en": "manufacturing",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "건설업",
-      "en": "Construction",
-      "np": "निर्माण क्षेत्र",
-      "tag": "Textbook",
+      "en": "construction",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "농업",
-      "en": "Agriculture",
-      "np": "कृषि क्षेत्र",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "축산업",
-      "en": "Livestock",
-      "np": "पशुपालन क्षेत्र",
-      "tag": "Textbook",
+      "ko": "농축산업",
+      "en": "agriculture and livestock",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "어업",
-      "en": "Fishing",
-      "np": "मत्स्यपालन क्षेत्र",
-      "tag": "Textbook",
+      "en": "fishery",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "조선업",
-      "en": "Shipbuilding",
-      "np": "सिपबिल्डिङ क्षेत्र",
-      "tag": "Textbook",
+      "ko": "임업",
+      "en": "forestry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "광업",
+      "en": "mining",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "서비스업",
+      "en": "service industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "음식점업",
+      "en": "restaurant industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "호텔·콘도업",
+      "en": "hotel and condo industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "취업 절차",
+      "en": "employment procedure",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "한국어능력시험",
-      "en": "Korean proficiency test",
-      "np": "कोरियन भाषा परीक्षा",
-      "tag": "Textbook",
+      "en": "Korean proficiency test (EPS-TOPIK)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "표준근로계약 체결",
-      "en": "Standard employment contract",
-      "np": "स्तरीय श्रम सम्झौता",
-      "tag": "Textbook",
+      "ko": "응시하다",
+      "en": "to take an exam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "합격하다",
+      "en": "to pass an exam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "불합격하다",
+      "en": "to fail an exam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기능 시험",
+      "en": "skills test",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사업장 배치",
-      "en": "Workplace placement",
-      "np": "कार्यस्थलमा पठाइनु",
-      "tag": "Textbook",
+      "ko": "면접",
+      "en": "interview",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "비자",
-      "en": "Visa",
-      "np": "भिसा",
-      "tag": "Textbook",
+      "ko": "건강 검진",
+      "en": "medical checkup",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "재고용",
-      "en": "Reemployment",
-      "np": "पुनः रोजगार",
-      "tag": "Textbook",
+      "ko": "구직 신청",
+      "en": "job application",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "임금 체불",
-      "en": "Wage arrears",
-      "np": "तलबमा ढिलाइ",
-      "tag": "Textbook",
+      "ko": "구직자 명부",
+      "en": "job seeker roster",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "등록되다",
+      "en": "to be registered",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고용 허가",
+      "en": "employment permit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "알선",
+      "en": "job placement / referral",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "표준근로계약서",
+      "en": "standard labor contract",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체결하다",
+      "en": "to sign / conclude (a contract)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사전 취업 교육",
+      "en": "pre-departure employment training",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사증발급인정서",
+      "en": "certificate for visa issuance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비자 / 사증",
+      "en": "visa",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신청하다",
+      "en": "to apply",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "발급받다",
+      "en": "to be issued",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "입국하다",
+      "en": "to enter the country",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "취업 교육",
+      "en": "employment training (in Korea)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "배치되다",
+      "en": "to be assigned / placed (at workplace)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "근무하다",
+      "en": "to work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사업장",
+      "en": "workplace / business site",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "사업장 변경",
-      "en": "Change of workplace",
-      "np": "कार्यस्थल परिवर्तन",
-      "tag": "Textbook",
+      "en": "change of workplace",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "허용하다",
+      "en": "to permit / allow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사유",
+      "en": "reason / ground",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "폐업/휴업",
+      "en": "business closure / suspension",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계약 해지",
+      "en": "contract termination",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "갱신하다",
+      "en": "to renew (a contract)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "만료되다",
+      "en": "to expire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재고용",
+      "en": "re-employment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성실 근로자",
+      "en": "sincere / diligent worker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재입국",
+      "en": "re-entry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비전문취업(E-9)",
+      "en": "non-professional employment visa (E-9)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방문취업(H-2)",
+      "en": "working visit visa (H-2)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "체류 기간",
+      "en": "period of stay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용노동부",
+      "en": "Ministry of Employment and Labor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "한국산업인력공단",
+      "en": "HRD Korea",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용센터",
+      "en": "employment center",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인력 부족",
+      "en": "labor shortage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "중소기업",
+      "en": "small and medium enterprise (SME)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "합법적으로",
+      "en": "legally",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "채용하다",
+      "en": "to hire / recruit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제도",
+      "en": "system / institution",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도입하다",
+      "en": "to introduce / adopt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "권익 보호",
+      "en": "protection of rights and interests",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "차별 금지",
+      "en": "prohibition of discrimination",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "동등하게",
+      "en": "equally",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대우하다",
+      "en": "to treat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "내국인",
+      "en": "domestic citizen / Korean national",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "공정하다",
+      "en": "to be fair",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "투명하다",
+      "en": "to be transparent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "송출국",
+      "en": "sending country",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "송출 기관",
+      "en": "sending agency",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업무 협약(MOU)",
+      "en": "memorandum of understanding (MOU)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수수료",
+      "en": "fee / commission",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자격 요건",
+      "en": "qualification requirements",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유효 기간",
+      "en": "validity period",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제출하다",
+      "en": "to submit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "서류",
+      "en": "documents",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "준비하다",
+      "en": "to prepare",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기다리다",
+      "en": "to wait",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "통지받다",
+      "en": "to be notified",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "적응하다",
+      "en": "to adapt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "성실하게",
+      "en": "diligently / sincerely",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

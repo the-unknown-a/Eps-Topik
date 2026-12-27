@@ -6,184 +6,534 @@
   "words": [
     {
       "ko": "하루 일과",
-      "en": "Daily routine",
-      "np": "दैनिक तालिका",
-      "tag": "Textbook",
+      "en": "daily routine",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오전",
-      "en": "A.M.",
-      "np": "बिहानको समय",
-      "tag": "Textbook",
+      "en": "AM / morning",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "오후",
-      "en": "P.M.",
-      "np": "दिउँसोको समय",
-      "tag": "Textbook",
+      "en": "PM / afternoon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "시",
+      "en": "hour / o'clock",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "분",
+      "en": "minute",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "반",
+      "en": "half (30 minutes)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "아침",
-      "en": "Morning",
-      "np": "बिहान",
-      "tag": "Textbook",
+      "en": "morning / breakfast",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "점심",
-      "en": "Afternoon / Lunch",
-      "np": "दिउँसो",
-      "tag": "Textbook",
+      "en": "afternoon / lunch",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "저녁",
-      "en": "Evening / Dinner",
-      "np": "साँझ",
-      "tag": "Textbook",
+      "en": "evening / dinner",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "새벽",
-      "en": "Dawn",
-      "np": "सबेरै",
-      "tag": "Textbook",
+      "en": "dawn / early morning",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "낮",
-      "en": "Daytime",
-      "np": "दिन",
-      "tag": "Textbook",
+      "en": "daytime",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "밤",
-      "en": "Night",
-      "np": "रात",
-      "tag": "Textbook",
+      "en": "night",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "몇 시",
+      "en": "what time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "보통",
+      "en": "usually / normally",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "요즘",
+      "en": "these days / recently",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "일어나다",
-      "en": "To get up",
-      "np": "उठ्नु",
-      "tag": "Textbook",
+      "en": "to get up / wake up",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "씻다",
-      "en": "To wash",
-      "np": "धुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "이를 닦다",
-      "en": "To brush teeth",
-      "np": "दाँत माझ्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "식사하다",
-      "en": "To eat a meal",
-      "np": "खाना खानु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "출근하다",
-      "en": "To go to work",
-      "np": "काममा जानु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "퇴근하다",
-      "en": "To leave work",
-      "np": "कामबाट फर्किनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "장을 보다",
-      "en": "To buy groceries",
-      "np": "किराना सामान किन्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "산책하다",
-      "en": "To take a walk",
-      "np": "टहलिनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "샤워하다",
-      "en": "To take a shower",
-      "np": "नुहाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "친구를 만나다",
-      "en": "To meet a friend",
-      "np": "साथीलाई भेट्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "야근",
-      "en": "Overtime work",
-      "np": "साँझमा गरिने थप काम",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "스트레스를 풀다",
-      "en": "To relieve stress",
-      "np": "तनाव हटाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "회식",
-      "en": "Company dinner",
-      "np": "कम्पनीको पार्टी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "구내식당",
-      "en": "Cafeteria",
-      "np": "कम्पनीको क्यान्टिन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "자기 계발",
-      "en": "Self-development",
-      "np": "आत्म विकास",
-      "tag": "Textbook",
+      "ko": "기상",
+      "en": "waking up (official)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "취침",
-      "en": "Sleep / bedtime",
-      "np": "सुत्नु",
-      "tag": "Textbook",
+      "en": "going to bed / sleep",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "기상",
-      "en": "Wake up",
-      "np": "उठ्नु",
-      "tag": "Textbook",
+      "ko": "씻다",
+      "en": "to wash",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "이를 닦다",
+      "en": "to brush one's teeth",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "식사하다",
+      "en": "to have a meal",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "출근하다",
+      "en": "to go to work",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "퇴근하다",
+      "en": "to leave work",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "게임하다",
+      "en": "to play a game",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "청소하다",
+      "en": "to clean",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "장을 보다",
+      "en": "to go grocery shopping",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "산책하다",
+      "en": "to take a walk",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "샤워하다",
+      "en": "to take a shower",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "친구를 만나다",
+      "en": "to meet a friend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "휴게실",
+      "en": "lounge / break room",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "매점",
+      "en": "snack bar / canteen",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공원",
+      "en": "park",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사다",
+      "en": "to buy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "카페",
+      "en": "cafe",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "영화관",
+      "en": "movie theater / cinema",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잘 먹겠습니다",
+      "en": "I will enjoy the meal",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "직장인",
+      "en": "office worker / employee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대부분",
+      "en": "mostly / the majority",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대중교통",
+      "en": "public transportation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "개인 승용차",
+      "en": "personal car / private vehicle",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이용하다",
+      "en": "to use / utilize",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "출퇴근 시간",
+      "en": "rush hour / commuting time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "혼잡하다",
+      "en": "to be congested / crowded",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "예기치 않은 일",
+      "en": "unexpected event",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어려움을 겪다",
+      "en": "to experience difficulties",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "구내식당",
+      "en": "company cafeteria",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근처",
+      "en": "nearby / vicinity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "부서",
+      "en": "department",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "업무",
+      "en": "work / business / task",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이야기하다",
+      "en": "to talk / discuss",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "취미 활동",
+      "en": "hobby activity",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "즐기다",
+      "en": "to enjoy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "끝내다",
+      "en": "to finish / complete",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "야근하다",
+      "en": "to work overtime",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "쌓이다",
+      "en": "to pile up / accumulate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "피로",
+      "en": "fatigue / tiredness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "스트레스를 풀다",
+      "en": "to relieve stress",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "팀워크를 다지다",
+      "en": "to strengthen teamwork",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "상사",
+      "en": "superior / boss",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "동료",
+      "en": "colleague / coworker",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "회식",
+      "en": "company / team dinner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "건강",
+      "en": "health",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자기 계발",
+      "en": "self-improvement / development",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외국어 학원",
+      "en": "foreign language academy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다니다",
+      "en": "to attend / go regularly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "개인 시간",
+      "en": "free time / personal time",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정중하게",
+      "en": "politely / formally",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "서술하다",
+      "en": "to describe / state",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "완성",
+      "en": "completion",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화장",
+      "en": "makeup",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "체육관",
+      "en": "gymnasium",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "원인",
+      "en": "cause / reason",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정원",
+      "en": "garden",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "권투",
+      "en": "boxing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자유롭다",
+      "en": "to be free / flexible",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근무 시간",
+      "en": "working hours",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

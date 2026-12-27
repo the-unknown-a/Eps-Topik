@@ -2,112 +2,567 @@
   "id": 40,
   "ko": "플라스틱 고무 성형",
   "en": "Plastic and Rubber Molding",
-  "np": "प्लास्टिक र रबर मोल्डिङ",
+  "np": "",
   "words": [
     {
-      "ko": "플라스틱 고무 성형",
-      "en": "Plastic and rubber molding",
-      "np": "प्लास्टिक र रबर मोल्डिङ",
-      "tag": "Textbook",
+      "ko": "플라스틱",
+      "en": "plastic",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고무",
+      "en": "rubber",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "성형",
+      "en": "molding / forming",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "혼합",
+      "en": "mixing / blending",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "혼합하다",
-      "en": "To mix",
-      "np": "मिसाउनु",
-      "tag": "Textbook",
+      "en": "to mix",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "측정",
+      "en": "measuring",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "측정하다",
-      "en": "To measure",
-      "np": "नाप्नु",
-      "tag": "Textbook",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "원재료",
-      "en": "Raw materials",
-      "np": "कच्चा पदार्थ",
-      "tag": "Textbook",
+      "ko": "원료",
+      "en": "raw material",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "첨가제",
-      "en": "Additives",
-      "np": "थप सामग्री",
-      "tag": "Textbook",
+      "en": "additive",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "혼합기",
-      "en": "Mixer",
-      "np": "मिक्सर",
-      "tag": "Textbook",
+      "ko": "비율",
+      "en": "ratio / proportion",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "전자 저울",
-      "en": "Electronic scale",
-      "np": "विद्युतीय तराजु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "중량을 측정하다",
-      "en": "To measure weight",
-      "np": "तौल नाप्नु",
-      "tag": "Textbook",
+      "ko": "계량하다",
+      "en": "to weigh out / measure quantity",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "줄자",
-      "en": "Measuring tape",
-      "np": "टेप",
-      "tag": "Textbook",
+      "ko": "투입하다",
+      "en": "to put in / feed (into machine)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "배합하다",
+      "en": "to compound / formulate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "혼합기",
+      "en": "mixer / blender",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "버니어 캘리퍼스",
-      "en": "Vernier caliper",
-      "np": "भर्नियर क्यालिपर्स",
-      "tag": "Textbook",
+      "ko": "금형",
+      "en": "mold / die",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사출 성형",
+      "en": "injection molding",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가열하다",
+      "en": "to heat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "녹이다",
+      "en": "to melt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "식히다",
+      "en": "to cool down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "굳다",
+      "en": "to harden / solidify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "온도",
+      "en": "temperature",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "압력",
+      "en": "pressure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "시간을 맞추다",
+      "en": "to set the time",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "저울",
+      "en": "scale",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무게를 재다",
+      "en": "to weigh",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제품 불량",
+      "en": "product defect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "불량품",
-      "en": "Defective product",
-      "np": "बिग्रिएको सामान",
-      "tag": "Textbook",
+      "en": "defective product",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
+      "ko": "양품/정상품",
+      "en": "good / normal product",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조치하다",
+      "en": "to take action / measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
       "ko": "검사하다",
-      "en": "To inspect",
-      "np": "परीक्षण गर्नु",
-      "tag": "Textbook",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "압력을 낮추다",
-      "en": "To lower pressure",
-      "np": "चाप घटाउनु",
-      "tag": "Textbook",
+      "ko": "확인하다",
+      "en": "to check / verify",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "압력을 높이다",
-      "en": "To raise pressure",
-      "np": "चाप बढाउनु",
-      "tag": "Textbook",
+      "ko": "선별하다",
+      "en": "to sort out / screen",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "온도를 조절하다",
-      "en": "To adjust temperature",
-      "np": "तापमान मिलाउनु",
-      "tag": "Textbook",
+      "ko": "폐기하다",
+      "en": "to discard / scrap",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "수정하다",
+      "en": "to modify / fix",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재활용하다",
+      "en": "to recycle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기포가 생기다",
+      "en": "air bubbles form",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "변색되다",
+      "en": "to be discolored",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "변형되다",
+      "en": "to be deformed",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "균열이 생기다",
+      "en": "cracks form",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "긁히다",
+      "en": "to be scratched",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "찍히다",
+      "en": "to be dented / stamped",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덜 채워지다",
+      "en": "to be underfilled",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "넘치다",
+      "en": "to overflow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "원인",
+      "en": "cause / reason",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파악하다",
+      "en": "to identify / grasp",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보고하다",
+      "en": "to report",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "해결하다",
+      "en": "to resolve / solve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조절하다",
+      "en": "to adjust / regulate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "온도가 낮다 / 높다",
+      "en": "temperature is low / high",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "시간이 부족하다",
+      "en": "time is insufficient",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업 조건",
+      "en": "working conditions",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "품질",
+      "en": "quality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "품질 관리",
+      "en": "quality control (QC)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생산량",
+      "en": "production volume",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "중지하다",
+      "en": "to stop / halt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "재가동하다",
+      "en": "to restart operation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "친환경 에너지",
+      "en": "eco-friendly energy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신재생 에너지",
+      "en": "renewable energy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "태양광 에너지",
+      "en": "solar energy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "풍력 에너지",
+      "en": "wind energy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수력 에너지",
+      "en": "hydroelectric energy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화석 연료",
+      "en": "fossil fuel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "탄소 배출",
+      "en": "carbon emission",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환경 오염",
+      "en": "environmental pollution",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "줄이다",
+      "en": "to reduce",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지속 가능하다",
+      "en": "to be sustainable",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "자원",
+      "en": "resource",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고갈되다",
+      "en": "to be depleted",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "전력",
+      "en": "electric power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대체하다",
+      "en": "to replace / substitute",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "발전소",
+      "en": "power plant",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "설비",
+      "en": "facility / equipment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확대하다",
+      "en": "to expand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "절약하다",
+      "en": "to save / conserve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관",
+      "en": "storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "습기",
+      "en": "moisture / humidity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀폐하다",
+      "en": "to seal tightly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정확히",
+      "en": "accurately",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대신에",
+      "en": "instead of",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불량률",
+      "en": "defect rate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

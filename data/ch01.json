@@ -5,367 +5,773 @@
   "np": "आत्मपरिचय",
   "words": [
     {
-      "ko": "안녕하세요?",
-      "en": "Hello / Good morning, afternoon, evening",
-      "np": "नमस्कार",
-      "tag": "Textbook",
+      "ko": "자기소개",
+      "en": "self-introduction",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "안녕히 계세요",
-      "en": "Goodbye (to one staying)",
-      "np": "राम्रोसँग बस्नुहोस्",
-      "tag": "Textbook",
+      "ko": "나라/국가",
+      "en": "country / nation",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "안녕히 가세요",
-      "en": "Goodbye (to one leaving)",
-      "np": "राम्रोसँग जानुहोस्",
-      "tag": "Textbook",
+      "ko": "한국 (대한민국)",
+      "en": "South Korea (Republic of Korea)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "죄송합니다",
-      "en": "I am sorry",
-      "np": "माफ गर्नुहोस्",
-      "tag": "Textbook",
+      "ko": "네팔",
+      "en": "Nepal",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "괜찮습니다",
-      "en": "It's okay / No problem",
-      "np": "ठीकै छ",
-      "tag": "Textbook",
+      "ko": "동티모르",
+      "en": "East Timor",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "감사합니다",
-      "en": "Thank you",
-      "np": "धन्यवाद",
-      "tag": "Textbook",
+      "ko": "라오스",
+      "en": "Laos",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "고맙습니다",
-      "en": "Thank you",
-      "np": "धन्यवाद",
-      "tag": "Textbook",
+      "ko": "몽골",
+      "en": "Mongolia",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "처음 뵙겠습니다",
-      "en": "Nice to meet you (for the first time)",
-      "np": "पहिलो पटक भेट्दैछु",
-      "tag": "Textbook",
+      "ko": "미얀마",
+      "en": "Myanmar",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "만나서 반갑습니다",
-      "en": "Nice to see you",
-      "np": "भेटेर खुसी लाग्यो",
-      "tag": "Textbook",
+      "ko": "방글라데시",
+      "en": "Bangladesh",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "주말 잘 보내세요",
-      "en": "Have a good weekend",
-      "np": "सप्तान्त राम्रोसँग बिताउनुहोस्",
-      "tag": "Textbook",
+      "ko": "베트남",
+      "en": "Vietnam",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "실례합니다",
-      "en": "Excuse me",
-      "np": "माफ गर्नुहोस्",
-      "tag": "Textbook",
+      "ko": "스리랑카",
+      "en": "Sri Lanka",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "자기 소개",
-      "en": "Self introduction",
-      "np": "आफ्नो परिचय",
-      "tag": "Textbook",
+      "ko": "우즈베키스탄",
+      "en": "Uzbekistan",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "어느",
-      "en": "Which",
-      "np": "कुन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "나라",
-      "en": "Country",
-      "np": "देश",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "문법",
-      "en": "Grammar",
-      "np": "व्याकरण",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "어휘",
-      "en": "Vocabulary",
-      "np": "शब्द",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "직업명",
-      "en": "Occupation name",
-      "np": "पेशा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "정보",
-      "en": "Information",
-      "np": "जानकारी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "문화",
-      "en": "Culture",
-      "np": "संस्कृति",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "인사",
-      "en": "Greeting",
-      "np": "अभिवादन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "예절",
-      "en": "Etiquette / Manners",
-      "np": "मर्यादा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "학습 목표",
-      "en": "Learning objective",
-      "np": "सिकाइ उद्देश्य",
-      "tag": "Textbook",
+      "ko": "인도네시아",
+      "en": "Indonesia",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "중국",
       "en": "China",
-      "np": "चीन",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "캄보디아",
+      "en": "Cambodia",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "키르기스스탄",
+      "en": "Kyrgyzstan",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "타지키스탄",
+      "en": "Tajikistan",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "태국",
       "en": "Thailand",
-      "np": "थाइल्यान्ड",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "파키스탄",
+      "en": "Pakistan",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "필리핀",
+      "en": "The Philippines",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "국적",
-      "en": "Nationality",
-      "np": "राष्ट्रियता",
-      "tag": "Textbook",
+      "en": "nationality",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "누구",
-      "en": "Who",
-      "np": "को",
-      "tag": "Textbook",
+      "ko": "어느",
+      "en": "which",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "연결하다",
-      "en": "To match / connect",
-      "np": "जोडा मिलाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "학생",
-      "en": "Student",
-      "np": "विद्यार्थी",
-      "tag": "Textbook",
+      "ko": "사람",
+      "en": "person",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "선생님",
-      "en": "Teacher",
-      "np": "शिक्षक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "회사원",
-      "en": "Company employee",
-      "np": "कम्पनीको कर्मचारी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "근로자",
-      "en": "Worker",
-      "np": "कामदार",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "경찰관",
-      "en": "Police officer",
-      "np": "प्रहरी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "소방관",
-      "en": "Firefighter",
-      "np": "अग्नि नियन्त्रक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "공무원",
-      "en": "Government officer",
-      "np": "सरकारी कर्मचारी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "점원",
-      "en": "Shop assistant",
-      "np": "पसल सहायक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "의사",
-      "en": "Doctor",
-      "np": "चिकित्सक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "간호사",
-      "en": "Nurse",
-      "np": "नर्स",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "요리사",
-      "en": "Cook / Chef",
-      "np": "भान्से",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "운전기사",
-      "en": "Driver",
-      "np": "चालक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "기술자",
-      "en": "Technician",
-      "np": "प्राविधिक",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "목수",
-      "en": "Carpenter",
-      "np": "सिकर्मी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "농부",
-      "en": "Farmer",
-      "np": "किसान",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "어부",
-      "en": "Fisherman",
-      "np": "माझी",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "고개를 숙이다",
-      "en": "To bow one's head",
-      "np": "शिर झुकाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "허리를 굽히다",
-      "en": "To bend one's waist",
-      "np": "कम्मर झुकाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "악수하다",
-      "en": "To shake hands",
-      "np": "हात मिलाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "존경",
-      "en": "Respect",
-      "np": "सम्मान",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "외국인 등록증",
-      "en": "Alien registration card",
-      "np": "विदेशी परिचय पत्र",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "등록번호",
-      "en": "Registration number",
-      "np": "दर्ता नम्बर",
-      "tag": "Textbook",
+      "ko": "이름",
+      "en": "name",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "성명",
-      "en": "Full name",
-      "np": "पूरा नाम",
-      "tag": "Textbook",
+      "en": "full name (official)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "누구",
+      "en": "who",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "직업",
+      "en": "occupation / job",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "학생",
+      "en": "student",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "선생님",
+      "en": "teacher (honorific)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "회사원",
+      "en": "company employee",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "근로자",
+      "en": "worker",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "경찰관",
+      "en": "police officer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소방관",
+      "en": "firefighter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공무원",
+      "en": "public official",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "점원",
+      "en": "clerk / shop assistant",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의사",
+      "en": "doctor",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "간호사",
+      "en": "nurse",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "요리사",
+      "en": "cook / chef",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운전기사",
+      "en": "driver",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "기술자",
+      "en": "technician",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "목수",
+      "en": "carpenter",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "농부",
+      "en": "farmer",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "어부",
+      "en": "fisherperson",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "씨",
+      "en": "Mr./Ms.",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저",
+      "en": "I (humble)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "네/예",
+      "en": "yes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아니요",
+      "en": "no",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인사",
+      "en": "greeting",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "예절",
+      "en": "etiquette / manners",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상대(방)",
+      "en": "the other person / counterpart",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "방식",
+      "en": "way / method / manner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다르다",
+      "en": "to be different",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "자신",
+      "en": "oneself",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "나이",
+      "en": "age",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "많다",
+      "en": "to be many / old (in age)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어리다",
+      "en": "to be young",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "지위",
+      "en": "status / position / rank",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "높다",
+      "en": "to be high",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "고개를 숙이다",
+      "en": "to bow one's head",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "허리를 굽히다",
+      "en": "to bend at the waist (bow)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "존경",
+      "en": "respect",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "나타내다",
+      "en": "to express / show / indicate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "친하다",
+      "en": "to be close (friendly)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "가볍게",
+      "en": "lightly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "손을 들다",
+      "en": "to raise one's hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "손을 흔들다",
+      "en": "to wave one's hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "반가움",
+      "en": "gladness / friendliness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상관없이",
+      "en": "regardless of",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "언제든지",
+      "en": "anytime / whenever",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사용하다",
+      "en": "to use",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "공적인 상황",
+      "en": "formal / official situation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주로",
+      "en": "mainly / mostly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "악수하다",
+      "en": "to shake hands",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "다만",
+      "en": "however / only",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "훨씬",
+      "en": "much / far (more)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "왼손/오른손",
+      "en": "left hand / right hand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "오른팔",
+      "en": "right arm",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "받치다",
+      "en": "to support (underneath)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "예의",
+      "en": "courtesy / politeness",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인 등록증",
+      "en": "foreigner registration card",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "등록번호",
+      "en": "registration number",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "체류자격",
-      "en": "Residence qualification",
-      "np": "बसाइको योग्यता",
-      "tag": "Textbook",
+      "en": "status of stay (visa type)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "비전문취업(E-9)",
+      "en": "non-professional employment (E-9)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "발급일자",
-      "en": "Issuance date",
-      "np": "जारी मिति",
-      "tag": "Textbook",
+      "en": "date of issue",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "출입국·외국인청",
+      "en": "Immigration Office",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "성별",
+      "en": "gender / sex",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "남자/여자",
+      "en": "man/woman",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "생일",
+      "en": "birthday",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "고향",
+      "en": "hometown",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "격식적 상황",
+      "en": "formal situation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "속성",
+      "en": "attribute / property",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "서술어",
+      "en": "predicate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "의문형",
+      "en": "interrogative / question form",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주제/화제",
+      "en": "topic / subject",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "처음 뵙겠습니다",
+      "en": "Nice to meet you (first time, formal)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "만나서 반갑습니다",
+      "en": "Nice to meet you",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "잘 부탁드립니다",
+      "en": "I look forward to working with you",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "실례합니다",
+      "en": "Excuse me",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주말 잘 보내세요",
+      "en": "Have a great weekend",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "죄송합니다",
+      "en": "I am sorry (formal)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "괜찮습니다",
+      "en": "It is okay (formal)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "감사합니다/고맙습니다",
+      "en": "Thank you (formal)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안녕히 계세요",
+      "en": "Goodbye (to one staying)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "안녕히 가세요",
+      "en": "Goodbye (to one leaving)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "입술",
+      "en": "lips",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "발음하다",
+      "en": "to pronounce",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "둥글다",
+      "en": "to be round",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "앞으로 내밀다",
+      "en": "to push/stick forward",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "벌리다",
+      "en": "to open wide (mouth)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "서른 살",
+      "en": "thirty years old",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

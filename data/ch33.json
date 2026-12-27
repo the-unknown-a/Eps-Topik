@@ -2,118 +2,622 @@
   "id": 33,
   "ko": "동료와의 관계",
   "en": "Colleague Relationships",
-  "np": "सहकर्मीसँगको सम्बन्ध",
+  "np": "",
   "words": [
     {
-      "ko": "동료와의 관계",
-      "en": "Relationships with colleagues",
-      "np": "सहपाठीसँगको सम्बन्ध",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "직장의 분위기",
-      "en": "Workplace atmosphere",
-      "np": "कार्यस्थलको वातावरण",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
       "ko": "동료",
-      "en": "Colleague",
-      "np": "सहकर्मी",
-      "tag": "Textbook",
+      "en": "colleague / coworker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관계",
+      "en": "relationship",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "상사",
-      "en": "Senior / boss",
-      "np": "उच्च कर्मचारी",
-      "tag": "Textbook",
+      "en": "boss / superior",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "부하",
-      "en": "Subordinate",
-      "np": "तलको कर्मचारी",
-      "tag": "Textbook",
+      "en": "subordinate",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "사이가 좋다",
-      "en": "Good relationship",
-      "np": "सम्बन्ध राम्रो हुनु",
-      "tag": "Textbook",
+      "en": "to have a good relationship",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "사이가 나쁘다",
-      "en": "Bad relationship",
-      "np": "सम्बन्ध नराम्रो हुनु",
-      "tag": "Textbook",
+      "en": "to have a bad relationship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "가깝다",
+      "en": "to be close",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "친하다",
+      "en": "to be close (friends)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "격려하다",
-      "en": "To encourage",
-      "np": "हौसला दिनु",
-      "tag": "Textbook",
+      "en": "to encourage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "서로 위해 주다",
+      "en": "to care for each other",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분위기가 좋다",
+      "en": "to have a good atmosphere",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분위기가 나쁘다",
+      "en": "to have a bad atmosphere",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "자유롭다",
+      "en": "to be free / lenient",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "규율이 엄격하다",
+      "en": "to have strict rules",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "잘하다",
+      "en": "to do well",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "힘내다",
+      "en": "to stay strong / cheer up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정도",
+      "en": "degree / extent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지내다",
+      "en": "to spend time / get along",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "모두",
+      "en": "everyone / all",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "윗분",
+      "en": "superior (honorific)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "믿다",
+      "en": "to trust / believe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "의지하다",
+      "en": "to rely on / depend on",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "아끼다",
+      "en": "to cherish / care for",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "따르다",
+      "en": "to follow / respect",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "화를 내다",
-      "en": "To lose one's temper",
-      "np": "रिस पोख्नु",
-      "tag": "Textbook",
+      "en": "to get angry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "짜증을 내다",
-      "en": "To get irritated",
-      "np": "दिक्क लाग्नु",
-      "tag": "Textbook",
+      "en": "to get irritated / annoyed",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "말다툼을 하다",
-      "en": "To argue",
-      "np": "भनाभन गर्नु",
-      "tag": "Textbook",
+      "en": "to argue / quarrel",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "소리를 지르다",
+      "en": "to yell / shout",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "오해하다",
-      "en": "To misunderstand",
-      "np": "गलत बुझ्नु",
-      "tag": "Textbook",
+      "en": "to misunderstand",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "사과하다",
-      "en": "To apologize",
-      "np": "माफी माग्नु",
-      "tag": "Textbook",
+      "en": "to apologize",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "화해하다",
-      "en": "To reconcile",
-      "np": "मेलमिलाप गर्नु",
-      "tag": "Textbook",
+      "en": "to reconcile / make up",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "팀워크를 다지다",
-      "en": "To build teamwork",
-      "np": "टिमवर्क बलियो बनाउनु",
-      "tag": "Textbook",
+      "ko": "자꾸",
+      "en": "repeatedly / constantly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부장",
+      "en": "department head",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생각하다",
+      "en": "to think",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "놀리다",
+      "en": "to tease",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "잔소리하다",
+      "en": "to nag",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "그래도",
+      "en": "still / even then",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가끔",
+      "en": "sometimes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무섭다",
+      "en": "to be scary",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사고가 나다",
+      "en": "to have an accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "챙겨 주다",
+      "en": "to look after / celebrate for",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "모임",
+      "en": "gathering / meeting",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "별로 없다",
+      "en": "not many / few",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "친절하다",
+      "en": "to be kind",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "실수하다",
+      "en": "to make a mistake",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "성실하다",
+      "en": "to be diligent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "회식 문화",
+      "en": "company dinner culture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유대감",
+      "en": "sense of camaraderie / bond",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "형성하다",
+      "en": "to form / build",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "친목",
+      "en": "friendship / fellowship",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도모하다",
+      "en": "to promote / foster",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "식사 모임",
+      "en": "dining gathering",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진행되다",
+      "en": "to proceed / be held",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "참석하다",
+      "en": "to attend",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "개인적인 이야기",
+      "en": "personal talk",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "일상생활",
+      "en": "everyday life",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구성원",
+      "en": "member",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "강화하다",
+      "en": "to strengthen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "팀워크",
+      "en": "teamwork",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다지다",
+      "en": "to solidify / strengthen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사회적 활동",
+      "en": "social activity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제공되다",
+      "en": "to be provided",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "권유",
+      "en": "offer / recommendation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "술잔을 나누다",
+      "en": "to share a drink",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "여기다",
+      "en": "to consider / regard as",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "종교적인 이유",
+      "en": "religious reason",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "거절하다",
-      "en": "To reject",
-      "np": "अस्वीकार गर्नु",
-      "tag": "Textbook",
+      "en": "to decline / refuse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "음주",
+      "en": "drinking alcohol",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "중심",
+      "en": "focus / center",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "변화하다",
+      "en": "to change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "추세",
+      "en": "trend",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선호도",
+      "en": "preference",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "참여하다",
+      "en": "to participate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "익숙하지 않다",
+      "en": "to be unfamiliar / not used to",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "문화권",
+      "en": "cultural sphere / background",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "별도의 모임",
+      "en": "separate gathering",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "딱딱하다",
+      "en": "to be stiff / rigid",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "까다롭다",
+      "en": "to be picky / strict",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "노력",
+      "en": "effort",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "웃는 얼굴",
+      "en": "smiling face",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대답하다",
+      "en": "to answer / reply",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "싸우다",
+      "en": "to fight / argue",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기계 소리",
+      "en": "machine noise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국립 / 국력",
+      "en": "national / national power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확률",
+      "en": "probability",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "협력",
+      "en": "cooperation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "입력/압력",
+      "en": "input / pressure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "미안하다고 말하다",
+      "en": "to say sorry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     }
   ]

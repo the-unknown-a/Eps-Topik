@@ -6,163 +6,443 @@
   "words": [
     {
       "ko": "물건 구입",
-      "en": "Shopping",
-      "np": "सामान खरिद",
-      "tag": "Textbook",
+      "en": "shopping / purchasing items",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
-    },
-    {
-      "ko": "과일",
-      "en": "Fruit",
-      "np": "फलफूल",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "싱싱하다",
-      "en": "Fresh",
-      "np": "ताजा हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
     },
     {
       "ko": "크다",
-      "en": "Big",
-      "np": "ठूलो हुनु",
-      "tag": "Textbook",
+      "en": "to be big",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "작다",
-      "en": "Small",
-      "np": "सानो हुनु",
-      "tag": "Textbook",
+      "en": "to be small",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "싱싱하다",
+      "en": "to be fresh",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "상하다",
+      "en": "to be spoiled / rotten",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "적다",
+      "en": "to be few / little",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "싸다",
-      "en": "Cheap",
-      "np": "सस्तो हुनु",
-      "tag": "Textbook",
+      "en": "to be cheap / to wrap",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "비싸다",
-      "en": "Expensive",
-      "np": "महँगो हुनु",
-      "tag": "Textbook",
+      "en": "to be expensive",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가볍다",
-      "en": "Light",
-      "np": "हलुका हुनु",
-      "tag": "Textbook",
+      "en": "to be light (weight)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "무겁다",
-      "en": "Heavy",
-      "np": "भारी हुनु",
-      "tag": "Textbook",
+      "en": "to be heavy",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "길다",
-      "en": "Long",
-      "np": "लामो हुनु",
-      "tag": "Textbook",
+      "en": "to be long",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "짧다",
-      "en": "Short",
-      "np": "छोटो हुनु",
-      "tag": "Textbook",
+      "en": "to be short (length)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "동전",
-      "en": "Coins",
-      "np": "सिक्का",
-      "tag": "Textbook",
+      "ko": "과일",
+      "en": "fruit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "수박",
+      "en": "watermelon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "딸기",
+      "en": "strawberry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "오렌지",
+      "en": "orange",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "포도",
+      "en": "grape",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상자",
+      "en": "box",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "원",
+      "en": "won (Korean currency)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지폐",
-      "en": "Bills / notes",
-      "np": "नोट",
-      "tag": "Textbook",
+      "en": "banknote / paper money",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "동전",
+      "en": "coin",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "돈",
+      "en": "money",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "백",
+      "en": "hundred",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "천",
+      "en": "thousand",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "만",
+      "en": "ten thousand",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "현금",
-      "en": "Cash",
-      "np": "नगद",
-      "tag": "Textbook",
+      "en": "cash",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "신용카드",
-      "en": "Credit card",
-      "np": "क्रेडिट कार्ड",
-      "tag": "Textbook",
+      "en": "credit card",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "상품권",
-      "en": "Gift coupon",
-      "np": "उपहार कुपन",
-      "tag": "Textbook",
+      "en": "gift certificate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "값",
+      "en": "price / cost",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "값을 깎다",
-      "en": "To discount",
-      "np": "मूल्य घटाउनु",
-      "tag": "Textbook",
+      "en": "to bargain / give a discount",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "계산하다",
-      "en": "To calculate / pay",
-      "np": "हिसाब गर्नु",
-      "tag": "Textbook",
+      "en": "to pay / calculate",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "넣다",
+      "en": "to put in",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "포장하다",
-      "en": "To pack / wrap",
-      "np": "प्याकिङ गर्नु",
-      "tag": "Textbook",
+      "en": "to wrap up / package",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "교환하다",
-      "en": "To exchange",
-      "np": "परिवर्तन गर्नु",
-      "tag": "Textbook",
+      "ko": "바꾸다/교환하다",
+      "en": "to exchange",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "환불하다",
-      "en": "To refund",
-      "np": "पैसा फिर्ता गर्नु",
-      "tag": "Textbook",
+      "en": "to refund",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "무인 판매점",
-      "en": "Unmanned store",
-      "np": "मानवरहित पसल",
-      "tag": "Textbook",
+      "ko": "바지",
+      "en": "pants / trousers",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "생필품",
-      "en": "Daily necessities",
-      "np": "दैनिक आवश्यकताका सामान",
-      "tag": "Textbook",
+      "ko": "들다",
+      "en": "to hold / carry",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "어지럽다",
+      "en": "to be messy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "함께",
+      "en": "together",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "신발",
+      "en": "shoes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "닫다",
+      "en": "to close",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "종이 가방",
+      "en": "paper bag",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운동화",
+      "en": "sneakers",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "티셔츠",
+      "en": "t-shirt",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "색깔",
+      "en": "color",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이건 한국말로 뭐예요?",
+      "en": "What is this in Korean?",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "무인 판매점",
+      "en": "unmanned store",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자동화되다",
+      "en": "to be automated",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "시스템",
+      "en": "system",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "운영되다",
+      "en": "to be operated",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "사전 결제",
+      "en": "prepayment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "컵라면",
+      "en": "cup ramen",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "음료수",
+      "en": "beverage / drink",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "취급하다",
+      "en": "to handle / sell (items)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "무인 세탁소",
+      "en": "unmanned laundromat",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "장점",
+      "en": "advantage / merit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "언어 장벽",
+      "en": "language barrier",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "자유롭게",
+      "en": "freely",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가위",
+      "en": "scissors",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "까치",
+      "en": "magpie",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "카드",
+      "en": "card",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "콜라",
+      "en": "cola",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "휴지",
+      "en": "toilet paper / tissue",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]

@@ -2,119 +2,637 @@
   "id": 32,
   "ko": "회사 시설 이용",
   "en": "Use of Company Facilities",
-  "np": "कम्पनीको सुविधा प्रयोग",
+  "np": "",
   "words": [
     {
-      "ko": "회사 시설 이용",
-      "en": "Use of company facilities",
-      "np": "कम्पनीका सुविधाहरूको प्रयोग",
-      "tag": "Textbook",
+      "ko": "회사 시설",
+      "en": "company facilities",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "구내식당",
-      "en": "Cafeteria",
-      "np": "कम्पनीको क्यान्टिन",
-      "tag": "Textbook",
+      "ko": "기숙사",
+      "en": "dormitory",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방",
+      "en": "room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "복도",
-      "en": "Corridor",
-      "np": "प्यासेज",
-      "tag": "Textbook",
+      "en": "hallway / corridor",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "계단",
-      "en": "Stairs",
-      "np": "सिँढी",
-      "tag": "Textbook",
+      "en": "stairs",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "출입문",
-      "en": "Entrance gate",
-      "np": "प्रवेशद्वार",
-      "tag": "Textbook",
+      "en": "entrance door",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "세탁실",
-      "en": "Laundry room",
-      "np": "वासरुम",
-      "tag": "Textbook",
+      "en": "laundry room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "샤워실",
-      "en": "Shower room",
-      "np": "बाथरुम",
-      "tag": "Textbook",
+      "en": "shower room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "조리실",
-      "en": "Kitchen",
-      "np": "भान्साकोठा",
-      "tag": "Textbook",
+      "en": "kitchen / cooking room",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "공용",
+      "en": "communal / shared",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관리실",
+      "en": "management office",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관리인",
+      "en": "caretaker / manager",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "규칙을 지키다",
-      "en": "To follow rules",
-      "np": "नियम पालना गर्नु",
-      "tag": "Textbook",
+      "en": "to follow rules and regulations",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "규칙을 어기다",
-      "en": "To break rules",
-      "np": "नियम तोड्नु",
-      "tag": "Textbook",
+      "en": "to break rules and regulations",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "다른",
+      "en": "other / different",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "데려오다",
+      "en": "to bring (someone)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "혼자",
+      "en": "alone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "떠들다",
+      "en": "to make noise / chatter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "담배를 피우다",
+      "en": "to smoke",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "금연",
+      "en": "no smoking",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "시끄럽다",
+      "en": "to be noisy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "깨끗하게",
+      "en": "cleanly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정리하다",
+      "en": "to organize / tidy up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구내식당",
+      "en": "company cafeteria",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "배식대",
-      "en": "Serving table",
-      "np": "खाना सर्भ गर्ने टेबुल",
-      "tag": "Textbook",
+      "en": "serving station",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "식수대",
-      "en": "Water station",
-      "np": "खानेपानी राखेको ठाउँ",
-      "tag": "Textbook",
+      "en": "water station / fountain",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "퇴식구",
-      "en": "Tray return area",
-      "np": "जुठा भाँडा राख्ने ठाउँ",
-      "tag": "Textbook",
+      "en": "tray return area",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "식단표",
+      "en": "menu board",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "식권",
-      "en": "Meal ticket",
-      "np": "खानाको कुपन",
-      "tag": "Textbook",
+      "en": "meal ticket",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "식판",
-      "en": "Food tray",
-      "np": "खानाको ट्रे",
-      "tag": "Textbook",
+      "en": "food tray",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "담다",
+      "en": "to put on (a plate/tray)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "놓다",
+      "en": "to place / put down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "도시락",
+      "en": "lunchbox",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "미리",
+      "en": "in advance / beforehand",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "할인되다",
+      "en": "to be discounted",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "나오다",
+      "en": "to come out / be served",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "끼리",
+      "en": "together (among group members)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가지다",
+      "en": "to have / take",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "게시판",
+      "en": "bulletin board",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "붙이다",
+      "en": "to stick / post (on a board)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "준비하다",
+      "en": "to prepare",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "치우다",
+      "en": "to clear away / clean up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "식탁",
+      "en": "dining table",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "닦다",
+      "en": "to wipe",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "반찬",
+      "en": "side dish",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / confirm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "메뉴",
+      "en": "menu",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "여러 장",
+      "en": "several sheets/tickets",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "싸 오다",
+      "en": "to pack and bring (food)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고향 음식",
+      "en": "hometown food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "삼계탕",
+      "en": "ginseng chicken soup",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "속이 시원해요",
+      "en": "I feel relieved",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "바쁜 일",
+      "en": "pressing / busy task",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사내 공용 시설",
+      "en": "in-house shared facilities",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사용 수칙",
+      "en": "rules of use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휴게실",
+      "en": "lounge / break room",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "체력단련실",
-      "en": "Fitness room",
-      "np": "फिटनेस हल",
-      "tag": "Textbook",
+      "en": "fitness room / gym",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "편의 시설",
+      "en": "convenience facilities",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불쾌감",
+      "en": "discomfort / displeasure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to be careful / pay attention",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "차지하다",
+      "en": "to occupy / take up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "눕다",
+      "en": "to lie down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "올려놓다",
+      "en": "to put up on",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "이어폰을 끼다",
+      "en": "to wear earphones",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "예의에 어긋나다",
+      "en": "to be against etiquette",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "냄새가 많이 나다",
+      "en": "to have a strong smell",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "음식물",
+      "en": "food item",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전등",
+      "en": "light / lamp",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냉·난방기",
+      "en": "air conditioning / heating system",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "켜 두다",
+      "en": "to leave turned on",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "개인 공간",
+      "en": "private space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생활 공간",
+      "en": "living space",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주방",
+      "en": "kitchen",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "청결하게",
+      "en": "hygienically / cleanly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "늦은 시간",
+      "en": "late hours",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소리",
+      "en": "sound / volume",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작게 하다",
+      "en": "to turn down (volume)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "문화적 배경",
+      "en": "cultural background",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "어울려 살다",
+      "en": "to live together in harmony",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세탁기",
+      "en": "washing machine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰레기통",
+      "en": "trash bin",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "월세",
+      "en": "monthly rent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원룸",
+      "en": "studio apartment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "함께 사용하다",
+      "en": "to share / use together",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조심하다",
+      "en": "to be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "이용 방법",
+      "en": "how to use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "현금",
+      "en": "cash",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계산하다",
+      "en": "to pay / calculate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "알려 주다",
+      "en": "to let someone know / inform",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

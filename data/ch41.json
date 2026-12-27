@@ -2,97 +2,566 @@
   "id": 41,
   "ko": "섬유 제조",
   "en": "Textile Manufacturing",
-  "np": "कपडा उत्पादन",
+  "np": "",
   "words": [
     {
       "ko": "섬유 제조",
-      "en": "Textile manufacturing",
-      "np": "कपडा उत्पादन",
-      "tag": "Textbook",
+      "en": "textile manufacturing",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "원사",
-      "en": "Yarn",
-      "np": "धागो",
-      "tag": "Textbook",
+      "en": "yarn / raw thread",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원단",
+      "en": "fabric / cloth",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "실",
+      "en": "thread",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보관",
+      "en": "storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "관리",
+      "en": "management",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "온도",
+      "en": "temperature",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "습도",
-      "en": "Humidity",
-      "np": "आर्द्रता",
-      "tag": "Textbook",
+      "en": "humidity",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "변색되다",
-      "en": "To be discolored",
-      "np": "रङ्ग खुइलिने हुनु",
-      "tag": "Textbook",
+      "ko": "유지하다",
+      "en": "to maintain",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "오염되다",
-      "en": "To be contaminated",
-      "np": "दूषित हुनु",
-      "tag": "Textbook",
+      "ko": "습기",
+      "en": "moisture",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "곰팡이",
+      "en": "mold / mildew",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "직사광선",
+      "en": "direct sunlight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "피하다",
+      "en": "to avoid",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "온습도계",
-      "en": "Hygrothermograph",
-      "np": "तापक्रम र आर्द्रता मेसिन",
-      "tag": "Textbook",
+      "ko": "통풍",
+      "en": "ventilation / airflow",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환기하다",
+      "en": "to ventilate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분류하다",
+      "en": "to sort / classify",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "종류별",
+      "en": "by type",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "색상별",
+      "en": "by color",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "굵기별",
+      "en": "by thickness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파렛트",
+      "en": "pallet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선반",
+      "en": "shelf / rack",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쌓다",
+      "en": "to stack",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "엉키다",
+      "en": "to get tangled",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "풀다",
+      "en": "to untangle / unwind",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "감다",
+      "en": "to wind / roll up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "끊어지다",
+      "en": "to snap / break (thread)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "잇다",
+      "en": "to connect / join (thread)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "염색 가공",
+      "en": "dyeing process",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "천연 섬유",
-      "en": "Natural fibers",
-      "np": "प्राकृतिक फाइबर",
-      "tag": "Textbook",
+      "en": "natural fibers",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "합성 섬유",
-      "en": "Synthetic fibers",
-      "np": "कृत्रिम फाइबर",
-      "tag": "Textbook",
+      "en": "synthetic fibers",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "표백하다",
-      "en": "To bleach",
-      "np": "उज्यालो बनाउनु",
-      "tag": "Textbook",
-      "pos": "verb"
+      "ko": "면",
+      "en": "cotton",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "모/양모",
+      "en": "wool",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비단/실크",
+      "en": "silk",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "폴리에스테르",
+      "en": "polyester",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "나일론",
+      "en": "nylon",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "염료",
+      "en": "dye / dyestuff",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     },
     {
       "ko": "염색하다",
-      "en": "To dye",
-      "np": "रङ्ग लगाउनु",
-      "tag": "Textbook",
+      "en": "to dye",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "세척하다",
-      "en": "To wash / clean",
-      "np": "धुनु",
-      "tag": "Textbook",
+      "ko": "표백하다",
+      "en": "to bleach",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "정련하다",
+      "en": "to scour / refine (fabric)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수세하다",
+      "en": "to wash / rinse with water",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "탈수하다",
+      "en": "to dehydrate / spin-dry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "건조하다",
-      "en": "To dry",
-      "np": "सुकाउनु",
-      "tag": "Textbook",
+      "en": "to dry",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "탈수",
-      "en": "Dehydrate / spin dry",
-      "np": "पानी निचोर्नु",
-      "tag": "Textbook",
+      "ko": "열처리하다",
+      "en": "to heat-treat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "가공하다",
+      "en": "to process / finish",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "공정",
+      "en": "process / stage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "혼합하다",
+      "en": "to mix",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "배합 비율",
+      "en": "mixing ratio",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "담그다",
+      "en": "to soak / immerse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "건지다",
+      "en": "to take out (from liquid)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "색이 빠지다",
+      "en": "color fades / bleeds",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "얼룩이 생기다",
+      "en": "stains form",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "변색되다",
+      "en": "to be discolored",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "줄어들다",
+      "en": "to shrink",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "늘어나다",
+      "en": "to stretch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구겨지다",
+      "en": "to get wrinkled",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "펴다",
+      "en": "to flatten / smooth out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "직물",
+      "en": "woven fabric",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "편물",
+      "en": "knitted fabric",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방적",
+      "en": "spinning (yarn)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제직",
+      "en": "weaving (fabric)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "패션 산업",
+      "en": "fashion industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의류",
+      "en": "clothing / apparel",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유행",
+      "en": "trend / fashion",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "디자이너",
+      "en": "designer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원자재",
+      "en": "raw materials",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "기능성 섬유",
+      "en": "functional textiles",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "친환경 소재",
+      "en": "eco-friendly material",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통기성",
+      "en": "breathability",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방수",
+      "en": "waterproof",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "흡수하다",
+      "en": "to absorb",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "배출하다",
+      "en": "to release / discharge",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "검사하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "측정하다",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "불량",
+      "en": "defect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "품질",
+      "en": "quality",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대량 생산",
+      "en": "mass production",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수출하다",
+      "en": "to export",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "경쟁력",
+      "en": "competitiveness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "주의하다",
+      "en": "to be careful",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보안경",
+      "en": "safety goggles",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

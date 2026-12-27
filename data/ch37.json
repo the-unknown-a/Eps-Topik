@@ -2,112 +2,567 @@
   "id": 37,
   "ko": "기계 가공",
   "en": "Machine Processing",
-  "np": "मेसिन प्रशोधन",
+  "np": "",
   "words": [
     {
       "ko": "기계 가공",
-      "en": "Machine processing",
-      "np": "मेसिन प्रशोधन",
-      "tag": "Textbook",
+      "en": "machine processing / machining",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "작동하다",
-      "en": "To operate",
-      "np": "सञ्चालन हुनु",
-      "tag": "Textbook",
+      "en": "to operate / run",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "멈추다",
-      "en": "To stop",
-      "np": "रोकिनु",
-      "tag": "Textbook",
+      "en": "to stop",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "전원을 켜다",
-      "en": "To turn on power",
-      "np": "पावर अन गर्नु",
-      "tag": "Textbook",
+      "en": "to turn on the power",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "전원을 끄다",
-      "en": "To turn off power",
-      "np": "पावर अफ गर्नु",
-      "tag": "Textbook",
+      "en": "to turn off the power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "스위치를 올리다",
+      "en": "to turn on / flip up the switch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "스위치를 내리다",
+      "en": "to turn off / flip down the switch",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "레버를 당기다",
-      "en": "To pull a lever",
-      "np": "लेभर तान्नु",
-      "tag": "Textbook",
+      "en": "to pull the lever",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "레버를 밀다",
-      "en": "To push a lever",
-      "np": "लेभर धकेल्नु",
-      "tag": "Textbook",
+      "en": "to push the lever",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "부품을 장착하다",
-      "en": "To install a part",
-      "np": "पार्टपुर्जा राख्नु",
-      "tag": "Textbook",
+      "ko": "부품을 장착하다/끼우다",
+      "en": "to install / insert a part",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "부품을 해체하다",
-      "en": "To remove parts",
-      "np": "पार्टपुर्जा निकाल्नु",
-      "tag": "Textbook",
+      "ko": "부품을 해체하다/빼다",
+      "en": "to disassemble / remove a part",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "버튼을 누르다",
-      "en": "To press a button",
-      "np": "बटन थिच्नु",
-      "tag": "Textbook",
+      "en": "to press a button",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "핸들을 돌리다",
-      "en": "To turn the handle",
-      "np": "ह्यान्डल घुमाउनु",
-      "tag": "Textbook",
+      "en": "to turn a handle / wheel",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "프레스 기계",
-      "en": "Press machine",
-      "np": "प्रेस मेसिन",
-      "tag": "Textbook",
+      "ko": "좌/우",
+      "en": "left / right",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "상/하",
+      "en": "up / down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "회전",
+      "en": "rotation",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀리다",
+      "en": "to be delayed / backed up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "우선",
+      "en": "first of all",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "이물질",
+      "en": "foreign substance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "끼다",
+      "en": "to get stuck / caught",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제대로",
+      "en": "properly / correctly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect / check",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "아무리",
+      "en": "no matter how",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "환풍기",
+      "en": "ventilator / exhaust fan",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수리를 맡기다",
+      "en": "to send for repair",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "설명서",
+      "en": "instruction manual",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "실력이 부족하다",
+      "en": "to lack skill / ability",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "문제가 생기다",
+      "en": "a problem occurs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "없애다",
+      "en": "to remove / eliminate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "공작물을 갈다",
+      "en": "to grind a workpiece",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "도려내다",
+      "en": "to carve / cut out",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "철판을 구부리다",
+      "en": "to bend a metal plate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "철판을 찍어 내다",
+      "en": "to stamp a metal plate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "밀링 머신",
+      "en": "milling machine",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "선반 기계",
-      "en": "Lathe machine",
-      "np": "लेथ मेसिन",
-      "tag": "Textbook",
+      "en": "lathe machine",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "밀링 머신",
-      "en": "Milling machine",
-      "np": "मिलिङ मेसिन",
-      "tag": "Textbook",
+      "ko": "프레스 기계",
+      "en": "press machine",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "구멍을 뚫다",
-      "en": "To drill a hole",
-      "np": "प्वाल पार्नु",
-      "tag": "Textbook",
+      "ko": "깎다",
+      "en": "to trim / shave off",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "압축하다",
+      "en": "to compress",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "자르다",
+      "en": "to cut",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구멍을 내다/뚫다",
+      "en": "to drill holes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "드릴링머신",
+      "en": "drilling machine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전동커터기",
+      "en": "electric cutter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "에어컴프레서",
+      "en": "air compressor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "먼지를 떨다",
+      "en": "to dust off",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "칩",
+      "en": "chip / metal shavings",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "도면",
+      "en": "blueprint / technical drawing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정확하다",
+      "en": "to be accurate / precise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "양",
+      "en": "quantity / amount",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "낫다",
+      "en": "to be better",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제자리에 두다",
+      "en": "to put back in its place",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조사하다",
+      "en": "to check / investigate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부족한 게 많습니다",
+      "en": "I still have much to learn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가전제품",
+      "en": "home appliances",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "최신 기능",
+      "en": "latest features / functions",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "세련된 디자인",
+      "en": "sophisticated design",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "시장 점유율",
+      "en": "market share",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "차지하다",
+      "en": "to account for / occupy",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "사물인터넷(IoT)",
+      "en": "Internet of Things (IoT)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "첨단 기술",
+      "en": "cutting-edge technology",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원격 제어 기능",
+      "en": "remote control function",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유통 기한",
+      "en": "expiration date",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "탑재되다",
+      "en": "to be equipped / built-in",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "취향",
+      "en": "taste / preference",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출시되다",
+      "en": "to be released / launched",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "인지도",
+      "en": "recognition / awareness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제균/탈취",
+      "en": "sterilization / deodorization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "교체하다",
+      "en": "to replace / change",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "깜빡하다",
+      "en": "to forget momentarily",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "튀다",
+      "en": "to splash / fly out (sparks/chips)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "방심하다",
+      "en": "to be careless / let one's guard down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "딴생각을 하다",
+      "en": "to be distracted",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다칠 뻔하다",
+      "en": "to almost get hurt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "높이를 맞추다",
+      "en": "to adjust the height",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "전기 절단기",
+      "en": "electric cutter / saw",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작업 수칙",
+      "en": "work rules / safety guidelines",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소재",
+      "en": "material",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냉동실/냉장실",
+      "en": "freezer / fridge compartment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자동으로",
+      "en": "automatically",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "땀을 식히다",
+      "en": "to cool down from sweat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "혼합",
+      "en": "mixing / blending",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

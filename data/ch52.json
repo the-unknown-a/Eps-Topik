@@ -2,111 +2,566 @@
   "id": 52,
   "ko": "음식 조리",
   "en": "Food Preparation",
-  "np": "खाना तयारी",
+  "np": "",
   "words": [
     {
       "ko": "음식 조리",
-      "en": "Food preparation",
-      "np": "खाना तयारी",
-      "tag": "Textbook",
+      "en": "food preparation / cooking",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "식재료 관리",
-      "en": "Ingredient management",
-      "np": "खाद्य व्यवस्थापन",
-      "tag": "Textbook",
+      "ko": "식자재/식재료",
+      "en": "food ingredients",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "냉장 보관",
-      "en": "Refrigerated storage",
-      "np": "फ्रिज स्टोर",
-      "tag": "Textbook",
+      "ko": "주방 용품",
+      "en": "kitchen supplies / utensils",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "검수하다",
-      "en": "To inspect",
-      "np": "निरीक्षण गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "소비 기한",
-      "en": "Expiration date",
-      "np": "म्याद सकिने मिति",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "실온",
-      "en": "Room temperature",
-      "np": "कोठाको तापक्रम",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "부패하다/상하다",
-      "en": "To rot / spoil",
-      "np": "सड्नु / बिग्रनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "곰팡이가 피다",
-      "en": "Mold grows",
-      "np": "ढुसी लाग्नु",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "식중독에 걸리다",
-      "en": "To get food poisoning",
-      "np": "खाना विषाक्त हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "식칼",
-      "en": "Kitchen knife",
-      "np": "चक्कु",
-      "tag": "Textbook",
+      "ko": "조리 기구",
+      "en": "cooking utensils / equipment",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "도마",
-      "en": "Cutting board",
-      "np": "चपिङ बोर्ड",
-      "tag": "Textbook",
+      "en": "cutting board",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "칼/식칼",
+      "en": "kitchen knife",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냄비",
+      "en": "pot",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "프라이팬",
+      "en": "frying pan",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "국자",
-      "en": "Ladle",
-      "np": "डाडु",
-      "tag": "Textbook",
+      "en": "ladle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "집게",
+      "en": "tongs",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "뒤집개",
-      "en": "Spatula",
-      "np": "पन्यु",
-      "tag": "Textbook",
+      "en": "spatula / turner",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "해동하다/녹이다",
-      "en": "To defrost / melt",
-      "np": "पगाल्नु",
-      "tag": "Textbook",
+      "ko": "체/거름망",
+      "en": "strainer / sieve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "믹싱볼",
+      "en": "mixing bowl",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "계량컵/계량스푼",
+      "en": "measuring cup / spoon",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "저울",
+      "en": "kitchen scale",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "검수하다",
+      "en": "to inspect incoming goods",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "냉동실",
-      "en": "Freezer",
-      "np": "चिसो कोठा",
-      "tag": "Textbook",
+      "ko": "신선도",
+      "en": "freshness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유통기한/소비기한",
+      "en": "expiration / use-by date",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "제조일자",
+      "en": "manufacturing date",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선입선출",
+      "en": "first in, first out (FIFO)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보관하다",
+      "en": "to store",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "냉장 보관",
+      "en": "refrigerated storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "냉동 보관",
+      "en": "frozen storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "상온 보관",
+      "en": "room temperature storage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "밀폐 용기",
+      "en": "airtight container",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "랩을 씌우다",
+      "en": "to cover with plastic wrap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "라벨을 붙이다",
+      "en": "to attach a label",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "해동하다",
+      "en": "to thaw / defrost",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "손질하다",
+      "en": "to prep / trim ingredients",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세척하다/씻다",
+      "en": "to wash / rinse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "껍질을 벗기다",
+      "en": "to peel skin",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "썰다",
+      "en": "to slice / chop",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "다지다",
+      "en": "to mince",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "채 썰다",
+      "en": "to julienne / shred",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "깍둑썰기",
+      "en": "to dice / cube",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "데치다",
+      "en": "to blanch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "삶다",
+      "en": "to boil (in water)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "끓이다",
+      "en": "to boil (soup/stew)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "볶다",
+      "en": "to stir-fry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "튀기다",
+      "en": "to deep-fry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "굽다",
+      "en": "to grill / bake / roast",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "찌다",
+      "en": "to steam",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조리다",
+      "en": "to braise / simmer down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "무치다",
+      "en": "to season / dress (vegetables)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "음식 안전 관리",
+      "en": "food safety management",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "식중독",
+      "en": "food poisoning",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "교차 오염",
+      "en": "cross-contamination",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "예방하다",
+      "en": "to prevent",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "구분 사용하다",
+      "en": "to use separately",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "날음식/생식",
+      "en": "raw food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "익힌 음식",
+      "en": "cooked food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "육류/어패류/채소류",
+      "en": "meat / seafood / vegetables",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "살균하다",
+      "en": "to sterilize",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소독하다",
+      "en": "to sanitize / disinfect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "열탕 소독",
+      "en": "boiling water sterilization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자외선 소독기",
+      "en": "UV sterilizer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위생모/위생복",
+      "en": "sanitary cap / uniform",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "위생 마스크",
+      "en": "sanitary mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "앞치마",
+      "en": "apron",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "일회용 장갑",
+      "en": "disposable gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "손을 씻다",
+      "en": "to wash hands",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상하다/부패하다",
+      "en": "to spoil / rot",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "변질되다",
+      "en": "to go bad / deteriorate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "폐기하다",
+      "en": "to discard / throw away",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "온도계",
+      "en": "thermometer",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "적정 온도",
+      "en": "proper temperature",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가열하다",
+      "en": "to heat up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "식히다",
+      "en": "to cool down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "K-푸드 산업",
+      "en": "K-food industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "한식",
+      "en": "Korean cuisine",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "발효 식품",
+      "en": "fermented food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "김치/된장/고추장",
+      "en": "kimchi / soybean paste / chili paste",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "간편식(HMR)",
+      "en": "convenience / ready-to-eat meal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수출",
+      "en": "export",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "인기",
+      "en": "popularity",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "건강식",
+      "en": "healthy food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조미료/양념",
+      "en": "seasoning / condiment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "맛을 보다",
+      "en": "to taste",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "배식하다",
+      "en": "to serve food",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "잔반",
+      "en": "leftover food / food waste",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

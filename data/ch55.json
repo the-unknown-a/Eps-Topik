@@ -2,104 +2,566 @@
   "id": 55,
   "ko": "산업 안전 및 위생 장비",
   "en": "Safety and Hygiene Equipment",
-  "np": "सुरक्षा र सरसफाइ उपकरण",
+  "np": "",
   "words": [
     {
       "ko": "안전 장비",
-      "en": "Safety equipment",
-      "np": "सुरक्षित उपकरण",
-      "tag": "Textbook",
+      "en": "safety equipment",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "위생 장비",
-      "en": "Hygiene equipment",
-      "np": "सरसफाइ उपकरण",
-      "tag": "Textbook",
+      "en": "hygiene equipment",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "작업복",
-      "en": "Work clothes",
-      "np": "कामको पोसाक",
-      "tag": "Textbook",
+      "ko": "보호구",
+      "en": "protective gear / equipment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전모",
+      "en": "safety helmet / hard hat",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "턱끈",
+      "en": "chin strap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조이다",
+      "en": "to tighten / fasten",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전화",
+      "en": "safety shoes / boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "절연화",
+      "en": "insulating safety boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전장화",
+      "en": "safety rubber boots",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "안전장갑",
-      "en": "Safety gloves",
-      "np": "सुरक्षित पञ्जा",
-      "tag": "Textbook",
+      "en": "safety gloves",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "용접면",
-      "en": "Welding mask",
-      "np": "वेल्डिङ मास्क",
-      "tag": "Textbook",
+      "ko": "절연장갑",
+      "en": "insulating rubber gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "내화학장갑",
+      "en": "chemical-resistant gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "용접장갑/가죽장갑",
+      "en": "welding / leather gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "면장갑/목장갑",
+      "en": "cotton work gloves",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "보안경",
-      "en": "Safety glasses",
-      "np": "सुरक्षित चश्मा",
-      "tag": "Textbook",
+      "en": "safety goggles / glasses",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "방진 마스크",
-      "en": "Dust mask",
-      "np": "धुलो रोक्ने मास्क",
-      "tag": "Textbook",
+      "ko": "차광 보안경",
+      "en": "welding goggles (shaded)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "방독 마스크",
-      "en": "Gas mask",
-      "np": "ग्याँस मास्क",
-      "tag": "Textbook",
+      "ko": "보안면",
+      "en": "face shield",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "용접면",
+      "en": "welding helmet / mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방진마스크",
+      "en": "dust mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방독마스크",
+      "en": "gas mask / respirator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "송기마스크",
+      "en": "air-supplied respirator",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "정화통",
+      "en": "filter cartridge / canister",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "교체하다",
+      "en": "to replace",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "귀마개",
+      "en": "earplugs",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "귀덮개",
-      "en": "Earmuffs",
-      "np": "कान छोप्ने उपकरण",
-      "tag": "Textbook",
+      "en": "earmuffs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전대/안전벨트",
+      "en": "safety harness / belt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생명줄",
+      "en": "lifeline",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전고리",
+      "en": "safety hook / carabiner",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보호복",
+      "en": "protective clothing / suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방열복",
+      "en": "heat-resistant suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방사선 보호복",
+      "en": "radiation protection suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화학물질 보호복",
+      "en": "chemical protective suit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전 조끼",
+      "en": "safety vest / reflective vest",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "무릎 보호대",
+      "en": "knee pads",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "각반",
+      "en": "leg guards / gaiters",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "구명조끼",
-      "en": "Life jacket",
-      "np": "लाइफ ज्याकेट",
-      "tag": "Textbook",
+      "en": "life jacket",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "절단방지 장갑",
-      "en": "Cut-resistant gloves",
-      "np": "कटिङ प्रतिरोधी पञ्जा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "절연 장갑",
-      "en": "Insulating gloves",
-      "np": "कुचालक रबर पञ्जा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "방열 보호구",
-      "en": "Heat-resistant gear",
-      "np": "तातो छेक्ने उपकरण",
-      "tag": "Textbook",
+      "ko": "위생모",
+      "en": "hairnet / sanitary cap",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "위생복",
-      "en": "Hygienic clothing",
-      "np": "सेनेटरी पोसाक",
-      "tag": "Textbook",
+      "en": "sanitary workwear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "앞치마",
+      "en": "apron",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장화",
+      "en": "rubber boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to wear (hat/helmet/glasses/mask)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "끼다",
+      "en": "to wear (gloves/earplugs)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "신다",
+      "en": "to wear (shoes/boots)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "입다",
+      "en": "to wear (clothing/suit)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "매다/차다",
+      "en": "to fasten (belt/harness)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "벗다",
+      "en": "to take off",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보호하다",
+      "en": "to protect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "기능",
+      "en": "function",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "머리/눈/얼굴",
+      "en": "head / eyes / face",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귀/호흡기",
+      "en": "ears / respiratory system",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "손/발/몸",
+      "en": "hands / feet / body",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파편",
+      "en": "debris / fragments",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "불꽃/자외선",
+      "en": "sparks / UV rays",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "낙하물",
+      "en": "falling object",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감전",
+      "en": "electric shock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "화상",
+      "en": "burn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "동상",
+      "en": "frostbite",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지시 표지",
+      "en": "directive / mandatory action sign",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전모 착용",
+      "en": "wear safety helmet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보안경 착용",
+      "en": "wear safety goggles",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보안면 착용",
+      "en": "wear face shield",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방독마스크 착용",
+      "en": "wear gas mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방진마스크 착용",
+      "en": "wear dust mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귀마개 착용",
+      "en": "wear earplugs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전화 착용",
+      "en": "wear safety shoes",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전장갑 착용",
+      "en": "wear safety gloves",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전대 착용",
+      "en": "wear safety harness",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전복 착용",
+      "en": "wear safety clothing",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파손 여부",
+      "en": "whether damaged or not",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "세척하다",
+      "en": "to clean / wash",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "건조하다",
+      "en": "to dry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보관함",
+      "en": "storage locker / cabinet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "개인용",
+      "en": "for personal use",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "맞는 크기",
+      "en": "proper / right size",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "헐겁다",
+      "en": "to be loose",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "조이다/끼다",
+      "en": "to be tight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "인증 마크",
+      "en": "certification mark (KCs)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지급하다",
+      "en": "to issue / provide",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "교체 주기",
+      "en": "replacement cycle",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

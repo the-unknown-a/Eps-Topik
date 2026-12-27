@@ -2,133 +2,567 @@
   "id": 38,
   "ko": "기계 조립",
   "en": "Machine Assembly",
-  "np": "मेसिन जडान",
+  "np": "",
   "words": [
     {
       "ko": "기계 조립",
-      "en": "Machine assembly",
-      "np": "मेसिन जडान",
-      "tag": "Textbook",
+      "en": "machine assembly",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "플라이어",
-      "en": "Pliers",
-      "np": "पेन्चिस",
-      "tag": "Textbook",
+      "en": "pliers",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "롱 노즈 플라이어",
-      "en": "Long nose pliers",
-      "np": "लामो चुच्चे पेन्चिस",
-      "tag": "Textbook",
+      "ko": "롱노즈 플라이어",
+      "en": "long-nosed pliers",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "펜치",
+      "en": "pincers / lineman's pliers",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "니퍼",
-      "en": "Nippers",
-      "np": "तार काट्ने पेन्चिस",
-      "tag": "Textbook",
+      "en": "nippers / wire cutters",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "스패너",
-      "en": "Spanner / wrench",
-      "np": "रेन्ची",
-      "tag": "Textbook",
+      "en": "wrench / spanner",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "몽키스패너",
-      "en": "Monkey wrench",
-      "np": "मङ्की रेन्ची",
-      "tag": "Textbook",
+      "ko": "멍키 스패너",
+      "en": "adjustable wrench",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "토크 렌치",
-      "en": "Torque wrench",
-      "np": "टर्क रेन्ची",
-      "tag": "Textbook",
+      "en": "torque wrench",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "육각렌치",
-      "en": "Hex wrench / Allen key",
-      "np": "हेक्स रेन्ची",
-      "tag": "Textbook",
+      "ko": "육각 렌치",
+      "en": "hex key / Allen wrench",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파이프 렌치",
+      "en": "pipe wrench",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "볼트",
-      "en": "Bolt",
-      "np": "बोल्ट",
-      "tag": "Textbook",
+      "en": "bolt",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "너트",
-      "en": "Nut",
-      "np": "नट",
-      "tag": "Textbook",
+      "en": "nut",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "나사못",
-      "en": "Screw",
-      "np": "पेचकिला",
-      "tag": "Textbook",
+      "en": "screw",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "조이다",
-      "en": "To tighten",
-      "np": "कस्नु",
-      "tag": "Textbook",
+      "en": "to tighten",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "풀다",
-      "en": "To loosen",
-      "np": "खोल्नु",
-      "tag": "Textbook",
+      "en": "to loosen / untighten",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상태",
+      "en": "condition / state",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to confirm / check",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "조립하다",
-      "en": "To assemble",
-      "np": "जडान गर्नु",
-      "tag": "Textbook",
+      "en": "to assemble",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
+      "ko": "단단하다",
+      "en": "to be solid / tight",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "파손되다",
+      "en": "to be damaged / broken",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "느슨하다",
+      "en": "to be loose",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고정하다",
+      "en": "to fix / fasten securely",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "조절하다",
+      "en": "to control / adjust",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "철사",
+      "en": "wire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "힘",
+      "en": "strength / force",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
       "ko": "분해하다",
-      "en": "To disassemble",
-      "np": "छुट्टाउनु",
-      "tag": "Textbook",
+      "en": "to disassemble",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "공구함",
+      "en": "toolbox",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "재작업",
+      "en": "rework / redoing work",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고정 상태",
+      "en": "fastening / fixed state",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "토크 값",
+      "en": "torque value",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "미리 설정하다",
+      "en": "to set in advance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "일자 드라이버",
-      "en": "Flathead screwdriver",
-      "np": "फ्ल्याट हेड पेचकस",
-      "tag": "Textbook",
+      "en": "flat-head screwdriver",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "십자드라이버",
       "en": "Phillips screwdriver",
-      "np": "फिलिप्स पेचकस",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "베어링",
-      "en": "Bearing",
-      "np": "बेरिङ",
-      "tag": "Textbook",
+      "en": "bearing",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
+    },
+    {
+      "ko": "기어",
+      "en": "gear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "코일 스프링",
+      "en": "coil spring",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "풀러",
+      "en": "puller",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수준기",
+      "en": "level instrument",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "육각형",
+      "en": "hexagon",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사각형",
+      "en": "quadrilateral / square",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원형",
+      "en": "circle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "마모되다",
+      "en": "to be worn down",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "교체하다",
+      "en": "to substitute / replace",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "생기다",
+      "en": "to be formed / occur",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "없어지다",
+      "en": "to disappear",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "경사",
+      "en": "slope / incline",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "해결",
+      "en": "solution",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자석",
+      "en": "magnet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가져오다",
+      "en": "to bring",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "평평하다",
+      "en": "to be flat / level",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "축",
+      "en": "shaft / axis",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "돌아가다",
+      "en": "to rotate / turn",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "측정하다",
+      "en": "to measure",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "설치하다",
+      "en": "to install",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "분리하다",
+      "en": "to separate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부드럽게",
+      "en": "smoothly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자석식 드라이버",
+      "en": "magnetic screwdriver",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "다루다",
+      "en": "to handle / operate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제거하다",
+      "en": "to remove",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "금속 이물질",
+      "en": "metal debris",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "지금 통화 괜찮으세요?",
+      "en": "is it okay to talk right now?",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자동차 산업",
+      "en": "automobile industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생산국",
+      "en": "producing country",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선도적인 역할",
+      "en": "leading role",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "판매량",
+      "en": "sales volume",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전기차(EV)",
+      "en": "electric vehicle (EV)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수소차",
+      "en": "hydrogen vehicle",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "친환경",
+      "en": "eco-friendly",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "판매 실적",
+      "en": "sales performance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자율주행 기술",
+      "en": "autonomous driving technology",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "연구/개발",
+      "en": "research / development (R&D)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부러지다",
+      "en": "to break / snap",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "치수",
+      "en": "dimension / size / measurement",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "잃어버리다",
+      "en": "to lose",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "고장 원인",
+      "en": "cause of malfunction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소음",
+      "en": "noise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "요청하다",
+      "en": "to request",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "작업 순서",
+      "en": "work order / sequence",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부품",
+      "en": "part / component",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "수리하다",
+      "en": "to repair",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
     }
   ]
 }

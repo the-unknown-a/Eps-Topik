@@ -2,168 +2,567 @@
   "id": 49,
   "ko": "광물 자원 개발 생산",
   "en": "Mineral Resource Production",
-  "np": "खनिज स्रोत उत्पादन",
+  "np": "",
   "words": [
     {
-      "ko": "광물 자원 개발 생산",
-      "en": "Mineral resource production",
-      "np": "खनिज स्रोत विकास र उत्पादन",
-      "tag": "Textbook",
+      "ko": "광물 자원",
+      "en": "mineral resources",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "개발",
+      "en": "development",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "생산",
+      "en": "production",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "광업",
+      "en": "mining industry",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "광산",
+      "en": "mine",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "갱도",
-      "en": "Tunnel",
-      "np": "सुरुङ",
-      "tag": "Textbook",
+      "en": "mine tunnel / gallery",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "갱구",
-      "en": "Tunnel entrance",
-      "np": "सुरुङको प्रवेशद्वार",
-      "tag": "Textbook",
+      "ko": "갱도 시설",
+      "en": "tunnel facilities",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "선탄장",
-      "en": "Coal washery",
-      "np": "कोइला प्रशोधन / धुलाइ गर्ने ठाउँ",
-      "tag": "Textbook",
+      "ko": "수직갱/수평갱",
+      "en": "vertical shaft / horizontal drift",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "막장/채광장",
-      "en": "Mining site",
-      "np": "खानी स्थल",
-      "tag": "Textbook",
+      "ko": "막장",
+      "en": "working face (of a mine)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "수갱",
-      "en": "Drainage / vertical shaft",
-      "np": "ठाडो सुरुङ",
-      "tag": "Textbook",
+      "ko": "지보/지주",
+      "en": "support / prop",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "사갱",
-      "en": "Side shaft",
-      "np": "ढल्के सुरुङ",
-      "tag": "Textbook",
+      "ko": "록볼트",
+      "en": "rock bolt",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "수평갱",
-      "en": "Horizontal shaft",
-      "np": "तेर्सो सुरुङ",
-      "tag": "Textbook",
+      "ko": "숏크리트",
+      "en": "shotcrete",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "인차",
-      "en": "Mantrip",
-      "np": "कामदार सार्ने सवारी साधन",
-      "tag": "Textbook",
+      "ko": "환기 시설",
+      "en": "ventilation facility",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "광부",
-      "en": "Miner",
-      "np": "खानी कामदार",
-      "tag": "Textbook",
+      "ko": "배수 시설",
+      "en": "drainage facility",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "권양기",
-      "en": "Winch",
-      "np": "सामान तलमाथि गर्ने उपकरण",
-      "tag": "Textbook",
+      "ko": "조명 시설",
+      "en": "lighting facility",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "광차",
-      "en": "Mine cart",
-      "np": "खानीको गाडा",
-      "tag": "Textbook",
+      "ko": "통신 시설",
+      "en": "communication facility",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "탄광",
-      "en": "Coal mine",
-      "np": "कोइला खानी",
-      "tag": "Textbook",
+      "ko": "대피소",
+      "en": "shelter / refuge",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "석탄",
-      "en": "Coal",
-      "np": "कोइला",
-      "tag": "Textbook",
+      "ko": "안전등/헤드램프",
+      "en": "safety lamp / headlamp",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "석회석",
-      "en": "Limestone",
-      "np": "चुनढुङ्गा",
-      "tag": "Textbook",
+      "ko": "가스 감지기",
+      "en": "gas detector",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "발파하다/폭파하다",
-      "en": "To blast",
-      "np": "विस्फोट गराउनु",
-      "tag": "Textbook",
+      "ko": "채광",
+      "en": "mining / extraction",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "채굴하다",
+      "en": "to excavate / extract ore",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
-      "ko": "버력을 골라내다",
-      "en": "To pick out waste rock",
-      "np": "अशुद्ध पदार्थ निकाल्नु",
-      "tag": "Textbook",
+      "ko": "광석",
+      "en": "ore",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "원석",
+      "en": "rough / raw stone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "암반",
+      "en": "rock mass / bedrock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "천공하다",
+      "en": "to drill holes (in rock)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
     },
     {
       "ko": "착암기",
-      "en": "Rock drill",
-      "np": "चट्टान फुटाउने औजार",
-      "tag": "Textbook",
+      "en": "rock drill",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "감전 사고",
-      "en": "Electrical shock accident",
-      "np": "करेन्ट लागेर हुने दुर्घटना",
-      "tag": "Textbook",
+      "ko": "발파하다",
+      "en": "to blast (with explosives)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "폭약",
+      "en": "explosives",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대피하다",
+      "en": "to evacuate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부석",
+      "en": "loose rock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "부석을 제거하다",
+      "en": "to scale / remove loose rock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "낙반",
+      "en": "rockfall / cave-in",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "파쇄하다",
+      "en": "to crush (rock/ore)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "파쇄기",
+      "en": "crusher",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "선별하다",
+      "en": "to sort / separate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "운반하다",
+      "en": "to transport / haul",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "광차",
+      "en": "mine cart",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "벨트 컨베이어",
+      "en": "belt conveyor",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "로더",
+      "en": "loader",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "덤프트럭",
+      "en": "dump truck",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "권양기",
+      "en": "hoist / winch",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "싣다/적재하다",
+      "en": "to load",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부리다/하역하다",
+      "en": "to unload",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "석탄",
+      "en": "coal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "철광석",
+      "en": "iron ore",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "석회석",
+      "en": "limestone",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구리/아연",
+      "en": "copper / zinc",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "금/은",
+      "en": "gold / silver",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "분진",
+      "en": "dust / particulate matter",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "방진마스크",
+      "en": "dust mask",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귀마개",
+      "en": "earplugs",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보안경",
+      "en": "safety goggles",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "소음",
+      "en": "noise",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진동",
+      "en": "vibration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유해 가스",
+      "en": "harmful gas",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "산소 부족",
+      "en": "oxygen deficiency",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "질식하다",
+      "en": "to suffocate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "침수되다",
+      "en": "to be flooded",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "붕괴되다",
+      "en": "to collapse",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "전선",
+      "en": "electric wire / cable",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "전선 접속",
+      "en": "wire connection / splicing",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "피복",
-      "en": "Wire insulation cover",
-      "np": "तारको बाहिरको खोल",
-      "tag": "Textbook",
+      "en": "insulation coating",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "벗기다",
-      "en": "To strip",
-      "np": "खोल्साउनु",
-      "tag": "Textbook",
+      "ko": "피복을 벗기다",
+      "en": "to strip wire insulation",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "구리선",
-      "en": "Copper wire",
-      "np": "तामाको तार",
-      "tag": "Textbook",
+      "ko": "절연 테이프",
+      "en": "insulating / electrical tape",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "고정시키다",
-      "en": "To fix / secure",
-      "np": "फिक्स गर्नु",
-      "tag": "Textbook",
+      "ko": "감다",
+      "en": "to wrap around",
+      "np": "",
+      "tag": "Vol2",
       "pos": "verb"
+    },
+    {
+      "ko": "꼬다",
+      "en": "to twist together",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "압착하다",
+      "en": "to crimp",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "단자",
+      "en": "terminal",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "커넥터",
+      "en": "connector",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "감전",
+      "en": "electric shock",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "누전",
+      "en": "electrical leakage",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "합선/쇼트",
+      "en": "short circuit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "차단기",
+      "en": "circuit breaker",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "접지하다",
+      "en": "to ground / earth",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "전원을 끄다",
+      "en": "to turn off power",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "점검하다",
+      "en": "to inspect",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보수하다",
+      "en": "to repair",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안전모",
+      "en": "safety helmet",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "안전화",
+      "en": "safety boots",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "비상구",
+      "en": "emergency exit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
     }
   ]
 }

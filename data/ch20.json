@@ -5,123 +5,459 @@
   "np": "इन्टरनेट र स्मार्टफोन",
   "words": [
     {
-      "ko": "인터넷과 스마트폰",
-      "en": "Internet and smartphones",
-      "np": "इन्टरनेट र स्मार्टफोन",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "배달 앱",
-      "en": "Delivery app",
-      "np": "डेलिभरी एप",
-      "tag": "Textbook",
+      "ko": "인터넷",
+      "en": "internet",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "웹사이트",
-      "en": "Website",
-      "np": "वेबसाइट",
-      "tag": "Textbook",
+      "en": "website",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "홈페이지",
+      "en": "homepage",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "블로그",
+      "en": "blog",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "이메일",
-      "en": "Email",
-      "np": "इमेल",
-      "tag": "Textbook",
+      "en": "email",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "검색",
-      "en": "Search",
-      "np": "सर्च",
-      "tag": "Textbook",
+      "en": "search",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "채팅",
+      "en": "chatting",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "화상 채팅",
-      "en": "Video chat",
-      "np": "भिडियो च्याटिङ",
-      "tag": "Textbook",
+      "en": "video chat",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "회원 가입",
-      "en": "Member registration",
-      "np": "सदस्यता दर्ता",
-      "tag": "Textbook",
+      "en": "sign up / register",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "회원 탈퇴",
-      "en": "Member withdrawal",
-      "np": "सदस्यता रद्द",
-      "tag": "Textbook",
+      "en": "delete account / withdraw",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "아이디",
+      "en": "ID / username",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "비밀번호",
-      "en": "Password",
-      "np": "पासवर्ड",
-      "tag": "Textbook",
+      "en": "password",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "로그인/로그아웃",
+      "en": "log in / log out",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "인터넷 카페",
+      "en": "internet cafe / online community",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "글",
+      "en": "post / writing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "쓰다",
+      "en": "to write",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "보내다",
+      "en": "to send",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "스마트폰",
+      "en": "smartphone",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "애플리케이션(앱)",
+      "en": "phone application (app)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "에스엔에스(SNS)",
+      "en": "social media (SNS)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "모바일 메신저",
+      "en": "mobile messenger",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이모티콘",
+      "en": "emoticon / emoji",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "와이파이",
       "en": "Wi-Fi",
-      "np": "वाइफाइ",
-      "tag": "Textbook",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "메시지를 보내다",
-      "en": "To send a message",
-      "np": "म्यासेज पठाउनु",
-      "tag": "Textbook",
+      "en": "to send a message",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "메시지를 확인하다",
+      "en": "to check a message",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "댓글을 달다",
-      "en": "To post a comment",
-      "np": "कमेन्ट गर्नु",
-      "tag": "Textbook",
+      "en": "to post a comment",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "업로드하다",
-      "en": "To upload",
-      "np": "अपलोड गर्नु",
-      "tag": "Textbook",
+      "ko": "올리다/업로드하다",
+      "en": "to upload",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "다운로드하다",
-      "en": "To download",
-      "np": "डाउनलोड गर्नु",
-      "tag": "Textbook",
+      "ko": "내려받다/다운로드하다",
+      "en": "to download",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
       "ko": "저장하다",
-      "en": "To save / store",
-      "np": "भण्डारण गर्नु",
-      "tag": "Textbook",
+      "en": "to save",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
+      "ko": "맛집",
+      "en": "famous / popular restaurant",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가르치다",
+      "en": "to teach / tell",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "보이다",
+      "en": "to show / be seen",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "이야기하다",
+      "en": "to talk",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "여기 있습니다",
+      "en": "Here it is",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배달 앱",
+      "en": "delivery app",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배달시키다",
+      "en": "to order delivery",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "한식/중식/양식/분식",
+      "en": "Korean / Chinese / Western / snack food",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "평점",
+      "en": "rating / score",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "리뷰",
+      "en": "review",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "결제 수단",
+      "en": "payment method",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
       "ko": "간편 결제",
-      "en": "Easy payment",
-      "np": "सजिलो भुक्तानी",
-      "tag": "Textbook",
+      "en": "quick / easy payment",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "쿠폰",
+      "en": "coupon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "혜택",
+      "en": "benefit",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조리 중",
+      "en": "being cooked / prepared",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배달 중",
+      "en": "out for delivery",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "실시간",
-      "en": "Real-time",
-      "np": "वास्तविक समय",
-      "tag": "Textbook",
+      "en": "real-time",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
+    },
+    {
+      "ko": "접속하다",
+      "en": "to connect / access (a site)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "문자 메시지",
+      "en": "text message",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "검색어",
+      "en": "search keyword",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "알림",
+      "en": "notification / alert",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "무선 인터넷",
+      "en": "wireless internet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "충전하다",
+      "en": "to charge (battery)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "충전기",
+      "en": "charger",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "배터리",
+      "en": "battery",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "데이터",
+      "en": "mobile data",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "화면/스크린",
+      "en": "screen / display",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공유하다",
+      "en": "to share",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "삭제하다",
+      "en": "to delete",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "참고하다",
+      "en": "to refer to",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "지원하다",
+      "en": "to support",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "할인 쿠폰",
+      "en": "discount coupon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "실시간 확인",
+      "en": "real-time tracking",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "등장",
+      "en": "emergence / appearance",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "생활 소개",
+      "en": "life introduction",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가르쳐 드리다",
+      "en": "to tell/teach (polite)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
     }
   ]
 }

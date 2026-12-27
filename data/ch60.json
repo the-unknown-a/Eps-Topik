@@ -2,104 +2,566 @@
   "id": 60,
   "ko": "근로자 보험",
   "en": "Employment Insurance",
-  "np": "श्रमिक बीमा",
+  "np": "",
   "words": [
     {
       "ko": "근로자 보험",
-      "en": "Worker insurance",
-      "np": "कामदारको बिमा",
-      "tag": "Textbook",
+      "en": "worker / employment insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "보험에 가입하다",
-      "en": "To subscribe to insurance",
-      "np": "बिमामा दर्ता हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "보험료를 납입하다",
-      "en": "To pay premiums",
-      "np": "बिमा रकम भुक्तानी गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "보험금을 청구하다",
-      "en": "To claim benefits",
-      "np": "बिमा रकम दाबी गर्नु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "산재보험",
-      "en": "Industrial accident insurance",
-      "np": "औद्योगिक दुर्घटना बिमा",
-      "tag": "Textbook",
+      "ko": "보험",
+      "en": "insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "고용보험",
-      "en": "Employment insurance",
-      "np": "रोजगार बिमा",
-      "tag": "Textbook",
+      "ko": "보험금",
+      "en": "insurance payout / benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보험료",
+      "en": "insurance premium",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "4대 사회보험",
-      "en": "4 major social insurances",
-      "np": "४ ठूला सामाजिक बिमा",
-      "tag": "Textbook",
+      "en": "four major social insurances",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
-      "ko": "장해 보상금",
-      "en": "Disability compensation",
-      "np": "अपाङ्गता क्षतिपूर्ति रकम",
-      "tag": "Textbook",
+      "ko": "산재보험",
+      "en": "industrial accident comp. insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "건강보험",
+      "en": "national health insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "고용보험",
+      "en": "employment insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국민연금",
+      "en": "national pension",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "가입하다",
+      "en": "to enroll / sign up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "납입하다/내다",
+      "en": "to pay (premiums)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "청구하다",
+      "en": "to claim (insurance payout)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "지급받다/수령하다",
+      "en": "to receive payout",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "보상받다",
+      "en": "to be compensated",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "혜택을 받다",
+      "en": "to receive benefits",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "요양 급여",
+      "en": "medical care benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "휴업 급여",
+      "en": "temporary disability benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장해 급여",
+      "en": "disability benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "유족급여",
+      "en": "survivor's benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "실업 급여",
+      "en": "unemployment benefit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "반환일시금",
+      "en": "lump-sum refund (pension)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "외국인 근로자 전용 보험",
+      "en": "insurance exclusive to foreign workers",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "출국만기보험",
-      "en": "Departure maturity insurance",
-      "np": "देश छाड्ने बिमा",
-      "tag": "Textbook",
+      "en": "departure guarantee insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보증보험",
+      "en": "guarantee insurance (overdue wages)",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "귀국비용보험",
-      "en": "Repatriation cost insurance",
-      "np": "स्वदेश फर्कने खर्च बिमा",
-      "tag": "Textbook",
+      "en": "return cost insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "상해보험",
-      "en": "Injury insurance",
-      "np": "चोटपटक बिमा",
-      "tag": "Textbook",
-      "pos": "other"
-    },
-    {
-      "ko": "임금체불보증보험",
-      "en": "Wage arrears guarantee",
-      "np": "तलब नपाएको ग्यारेन्टी बिमा",
-      "tag": "Textbook",
+      "en": "casualty / accident insurance",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "퇴직금",
-      "en": "Severance pay",
-      "np": "अवकाश तलब",
-      "tag": "Textbook",
+      "en": "severance pay",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임금 체불",
+      "en": "unpaid / overdue wages",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "항공료",
+      "en": "airfare",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "귀국 비용",
+      "en": "return travel expenses",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업무상 재해",
+      "en": "work-related accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "업무 외 재해",
+      "en": "non-work-related accident",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "질병",
+      "en": "illness / disease",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "사망",
+      "en": "death",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "장해",
+      "en": "disability / impairment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "치료비/병원비",
+      "en": "medical treatment / hospital bill",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     },
     {
       "ko": "진단서",
-      "en": "Medical certificate",
-      "np": "मेडिकल रिपोर्ट",
-      "tag": "Textbook",
+      "en": "medical certificate / diagnosis",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "영수증",
+      "en": "receipt",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "진료비 세부내역서",
+      "en": "itemized medical bill",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "입원",
+      "en": "hospitalization",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통원",
+      "en": "outpatient treatment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "청구서",
+      "en": "claim form",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "구비 서류",
+      "en": "required documents",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "작성하다",
+      "en": "to fill out (a form)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "제출하다",
+      "en": "to submit",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "팩스/우편",
+      "en": "fax / mail",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "심사하다",
+      "en": "to review / evaluate",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "승인하다",
+      "en": "to approve",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "입금되다",
+      "en": "to be deposited",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "본인 계좌",
+      "en": "one's own bank account",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통장 사본",
+      "en": "copy of bankbook",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "신분증",
+      "en": "identification card",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "출국 예정 신고서",
+      "en": "scheduled departure notice",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "항공권",
+      "en": "plane ticket",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보험사",
+      "en": "insurance company",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "삼성화재",
+      "en": "Samsung Fire & Marine Insurance",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "근로복지공단",
+      "en": "Korea Workers' Comp. & Welfare Service",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국민건강보험공단",
+      "en": "National Health Insurance Service",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "국민연금공단",
+      "en": "National Pension Service",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "의무 가입",
+      "en": "mandatory enrollment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "임의 가입",
+      "en": "voluntary enrollment",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "자격",
+      "en": "eligibility / qualification",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대상자",
+      "en": "eligible person",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "만기",
+      "en": "maturity / expiration",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "해지하다",
+      "en": "to cancel / terminate (insurance)",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "환급받다",
+      "en": "to get a refund",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "소멸 시효",
+      "en": "statute of limitations",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "청구 기한",
+      "en": "claim deadline",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "3년 이내",
+      "en": "within 3 years",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "확인하다",
+      "en": "to check / confirm",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "문의하다",
+      "en": "to inquire",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "상담 센터",
+      "en": "counseling center",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "통역 서비스",
+      "en": "interpretation service",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "보장하다",
+      "en": "to guarantee / cover",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "위험",
+      "en": "risk / danger",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "other"
+    },
+    {
+      "ko": "대비하다",
+      "en": "to prepare for",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "안심하다",
+      "en": "to feel relieved / assured",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "부담을 줄이다",
+      "en": "to reduce the burden",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "적립하다",
+      "en": "to accumulate / save up",
+      "np": "",
+      "tag": "Vol2",
+      "pos": "verb"
+    },
+    {
+      "ko": "수령 방법",
+      "en": "method of receipt",
+      "np": "",
+      "tag": "Vol2",
       "pos": "other"
     }
   ]

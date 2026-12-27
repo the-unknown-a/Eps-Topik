@@ -6,261 +6,597 @@
   "words": [
     {
       "ko": "생활용품",
-      "en": "Daily necessities",
-      "np": "दैनिक आवश्यकताका सामानहरू",
-      "tag": "Textbook",
+      "en": "daily necessities",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "생필품",
+      "en": "everyday essentials (shortened)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "사무실",
-      "en": "Office",
-      "np": "कार्यालय",
-      "tag": "Textbook",
+      "en": "office",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "알뜰하다",
-      "en": "Economical / thrifty",
-      "np": "मितव्ययी हुनु",
-      "tag": "Textbook",
-      "pos": "verb"
-    },
-    {
-      "ko": "저것",
-      "en": "That (over there)",
-      "np": "उ त्यो",
-      "tag": "Textbook",
+      "ko": "물건",
+      "en": "thing/item/object",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "그것",
-      "en": "That",
-      "np": "त्यो",
-      "tag": "Textbook",
+      "ko": "이것/이건",
+      "en": "this (thing)",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "무엇",
-      "en": "What",
-      "np": "के",
-      "tag": "Textbook",
+      "ko": "그것/그건",
+      "en": "that (thing, near listener)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "저것/저건",
+      "en": "that (thing over there)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "무엇/뭐",
+      "en": "what",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "연필",
-      "en": "Pencil",
-      "np": "पेन्सिल",
-      "tag": "Textbook",
+      "en": "pencil",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "볼펜",
-      "en": "Pen",
-      "np": "बलपेन",
-      "tag": "Textbook",
+      "en": "ballpoint pen",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가위",
-      "en": "Scissors",
-      "np": "कैँची",
-      "tag": "Textbook",
+      "en": "scissors",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "칼",
-      "en": "Knife",
-      "np": "चक्कु",
-      "tag": "Textbook",
+      "en": "knife / boxcutter",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "시계",
-      "en": "Watch / Clock",
-      "np": "घडी",
-      "tag": "Textbook",
+      "en": "clock / watch",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "달력",
-      "en": "Calendar",
-      "np": "पात्रो",
-      "tag": "Textbook",
+      "en": "calendar",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "컴퓨터",
-      "en": "Computer",
-      "np": "कम्प्युटर",
-      "tag": "Textbook",
+      "en": "computer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "안경",
-      "en": "Glasses",
-      "np": "चश्मा",
-      "tag": "Textbook",
+      "en": "glasses",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
-      "ko": "휴대폰",
-      "en": "Cellphone",
-      "np": "मोबाइल",
-      "tag": "Textbook",
+      "ko": "휴대폰/휴대 전화",
+      "en": "cell phone / mobile phone",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "계산기",
-      "en": "Calculator",
-      "np": "क्याल्कुलेटर",
-      "tag": "Textbook",
+      "en": "calculator",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "컵",
-      "en": "Cup",
-      "np": "कप",
-      "tag": "Textbook",
+      "en": "cup",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "휴지",
-      "en": "Tissue paper",
-      "np": "टिस्यु पेपर",
-      "tag": "Textbook",
+      "en": "toilet paper / tissue",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가족사진",
-      "en": "Family photo",
-      "np": "परिवारको फोटो",
-      "tag": "Textbook",
+      "en": "family picture / photo",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "여권",
-      "en": "Passport",
-      "np": "पासपोर्ट",
-      "tag": "Textbook",
+      "en": "passport",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "지갑",
-      "en": "Wallet",
-      "np": "पर्स",
-      "tag": "Textbook",
+      "en": "wallet",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "열쇠",
-      "en": "Keys",
-      "np": "साँचो",
-      "tag": "Textbook",
+      "en": "key",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가방",
-      "en": "Bag",
-      "np": "झोला",
-      "tag": "Textbook",
+      "en": "bag",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "우산",
-      "en": "Umbrella",
-      "np": "छाता",
-      "tag": "Textbook",
+      "en": "umbrella",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "화장품",
-      "en": "Cosmetics",
-      "np": "शृङ्गारका सामान",
-      "tag": "Textbook",
+      "en": "cosmetics / skin care",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "거울",
-      "en": "Mirror",
-      "np": "ऐना",
-      "tag": "Textbook",
+      "en": "mirror",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "빗",
-      "en": "Comb",
-      "np": "काइँयो",
-      "tag": "Textbook",
+      "en": "comb / brush",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "베개",
-      "en": "Pillow",
-      "np": "सिरानी",
-      "tag": "Textbook",
+      "en": "pillow",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "이불",
-      "en": "Blanket",
-      "np": "सिरक",
-      "tag": "Textbook",
+      "en": "blanket / quilt",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
+      "ko": "지시어",
+      "en": "demonstrative word",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "비격식적",
+      "en": "informal",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "친근하게",
+      "en": "in a friendly manner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "공식적인 자리",
+      "en": "official / formal setting",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "줄임말",
+      "en": "shortened form / abbreviation",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소유주",
+      "en": "owner",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "소속 기관",
+      "en": "affiliated organization",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "대명사",
+      "en": "pronoun",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "알뜰하게",
+      "en": "thriftily / economically",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구입하다/구매하다",
+      "en": "to purchase / buy",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
       "ko": "대형 마트",
-      "en": "Big mart / hypermarket",
-      "np": "बृहत् मार्ट",
-      "tag": "Textbook",
+      "en": "large supermarket / hypermarket",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "종종",
+      "en": "often / occasionally",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "주말 특가",
+      "en": "weekend special price",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "할인 행사",
-      "en": "Discount event",
-      "np": "छुट कार्यक्रम",
-      "tag": "Textbook",
+      "en": "discount event / sale",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "식료품",
-      "en": "Foodstuffs",
-      "np": "खाद्यपदार्थ",
-      "tag": "Textbook",
+      "en": "groceries / food items",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "다양한",
+      "en": "various / diverse",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "상품",
+      "en": "product / merchandise",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "싸게",
+      "en": "cheaply",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "판매하다",
-      "en": "To sell",
-      "np": "बिक्री गर्नु",
-      "tag": "Textbook",
+      "en": "to sell",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
     },
     {
-      "ko": "구매하다",
-      "en": "To purchase",
-      "np": "खरिद गर्नु",
-      "tag": "Textbook",
+      "ko": "전단지",
+      "en": "flyer / leaflet",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "할인 금액",
+      "en": "discount amount",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "추천 상품",
+      "en": "recommended product",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정보",
+      "en": "information",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "온라인 쇼핑몰",
+      "en": "online shopping mall",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "정기적으로",
+      "en": "regularly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "할인 쿠폰",
+      "en": "discount coupon",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "제공하다",
+      "en": "to provide / offer",
+      "np": "",
+      "tag": "Vol1",
       "pos": "verb"
+    },
+    {
+      "ko": "활용하다",
+      "en": "to utilize / make use of",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "특정",
+      "en": "specific / particular",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "추가 할인",
+      "en": "additional discount",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
     },
     {
       "ko": "중고 거래",
-      "en": "Second-hand trading",
-      "np": "सेकेन्ड ह्यान्ड कारोबार",
-      "tag": "Textbook",
+      "en": "second-hand transaction",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "플랫폼",
+      "en": "platform",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구하다",
+      "en": "to obtain / find / get",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "더 이상",
+      "en": "no longer / anymore",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "가전제품",
-      "en": "Home appliances",
-      "np": "घरायसी उपकरणहरू",
-      "tag": "Textbook",
+      "en": "home appliances",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가구",
+      "en": "furniture",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이르다",
+      "en": "to reach / extend to",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "사고팔다",
+      "en": "to buy and sell",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "같은 지역",
+      "en": "the same area / region",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     },
     {
       "ko": "직거래",
-      "en": "Direct transaction",
-      "np": "प्रत्यक्ष कारोबार",
-      "tag": "Textbook",
+      "en": "direct (face-to-face) trade",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "이루어지다",
+      "en": "to be carried out / take place",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "새 물건",
+      "en": "new item",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "가격",
+      "en": "price",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "책상 위",
+      "en": "on the desk",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "내일 뵙겠습니다",
+      "en": "See you tomorrow (formal)",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "조심해서 가요",
+      "en": "Go safely / get home safely",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구름",
+      "en": "cloud",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그네",
+      "en": "swing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "구두",
+      "en": "dress shoes",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "그림",
+      "en": "picture / drawing",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "평평하게",
+      "en": "flat / evenly",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "펴다",
+      "en": "to spread out / flatten",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "verb"
+    },
+    {
+      "ko": "지폐",
+      "en": "banknote / paper money",
+      "np": "",
+      "tag": "Vol1",
+      "pos": "other"
+    },
+    {
+      "ko": "창문",
+      "en": "window",
+      "np": "",
+      "tag": "Vol1",
       "pos": "other"
     }
   ]
