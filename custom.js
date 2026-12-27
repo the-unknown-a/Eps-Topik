@@ -167,9 +167,9 @@
   }
 
   function mapNaturalRate(uiSpeed) {
-    if (uiSpeed <= 0.5) return 0.80;
-    if (uiSpeed <= 0.65) return 0.92;
-    return 1.02;
+    if (uiSpeed <= 0.5) return 0.72;
+    if (uiSpeed <= 0.65) return 0.88;
+    return 1.05;
   }
 
   function playRepoMp3(relUrl, rate) {
@@ -327,25 +327,27 @@
 
   let lastCultureIdx = 0;
 
-  function splitClausePauses(text) {
-    return String(text || '')
-      .split(/([,،·…]+|[.!?]+["”’']?)/)
-      .reduce((acc, part) => {
-        if (!part) return acc;
-        if (/^([,،·…]+|[.!?]+["”’']?)$/.test(part) && acc.length) {
-          acc[acc.length - 1].text += part;
-          acc[acc.length - 1].pauseMs = /[.!?]/.test(part) ? 650 : 360;
-        } else if (part.trim()) {
-          acc.push({ text: part.trim(), pauseMs: 180 });
-        }
-        return acc;
-      }, []);
+  function getWordPauseMs(uiSpeed) {
+    if (uiSpeed <= 0.5) return 520;
+    if (uiSpeed <= 0.65) return 380;
+    return 260;
+  }
+
+  function getClausePauseMs(uiSpeed, isSentenceEnd) {
+    if (isSentenceEnd) {
+      if (uiSpeed <= 0.5) return 460;
+      if (uiSpeed <= 0.65) return 340;
+      return 240;
+    }
+    if (uiSpeed <= 0.5) return 360;
+    if (uiSpeed <= 0.65) return 260;
+    return 180;
   }
 
   function mapPacedDeviceRate(uiSpeed) {
-    if (uiSpeed <= 0.5) return 0.72;
+    if (uiSpeed <= 0.5) return 0.68;
     if (uiSpeed <= 0.65) return 0.82;
-    return 0.92;
+    return 0.98;
   }
 
   window.speakCulturePassage = async function (overrideRate) {
@@ -404,23 +406,48 @@
         played = await playRepoMp3(mp3Path, rate);
       }
       if (!played && !isAudioStopped() && sentenceText) {
-        const clauses = splitClausePauses(sentenceText);
+        const sentences = sentenceText.match(/[^.!?]+[.!?]+["”’']?|[^.!?]+$/g) || [sentenceText];
         const devRate = mapPacedDeviceRate(rate);
-        for (let c = 0; c < clauses.length; c++) {
+        const wordPause = getWordPauseMs(rate);
+        for (let s = 0; s < sentences.length; s++) {
           if (isAudioStopped() || token !== culturePlayToken) break;
-          const cl = clauses[c];
-          let ok = await speakKoreanDeviceFallback(cl.text, devRate);
-          if (!ok && !isAudioStopped()) {
-            await speakFullKoreanSentence(cl.text, '', '', rate);
+          const sent = sentences[s].trim();
+          if (!sent) continue;
+          const parts = sent.split(/([,،·…]+)/).filter(p => p && p.trim());
+          for (let p = 0; p < parts.length; p++) {
+            if (isAudioStopped() || token !== culturePlayToken) break;
+            const part = parts[p].trim();
+            if (/^[,،·…]+$/.test(part)) {
+              if (typeof waitMs === 'function') await waitMs(getClausePauseMs(rate, false));
+              continue;
+            }
+            const words = part.split(/\s+/).map(w => w.trim()).filter(Boolean);
+            for (let w = 0; w < words.length; w++) {
+              if (isAudioStopped() || token !== culturePlayToken) break;
+              const word = words[w];
+              let ok = await speakKoreanDeviceFallback(word, devRate);
+              if (!ok && !isAudioStopped()) {
+                await playTimedExternalTts(word, devRate);
+              }
+              if (isAudioStopped() || token !== culturePlayToken) break;
+              if (w < words.length - 1 && typeof waitMs === 'function') {
+                await waitMs(wordPause);
+              }
+            }
+            const nextPart = parts[p + 1] ? parts[p + 1].trim() : '';
+            if (/^[,،·…]+$/.test(nextPart)) {
+              if (typeof waitMs === 'function') await waitMs(getClausePauseMs(rate, false));
+            }
           }
-          if (isAudioStopped() || token !== culturePlayToken) break;
-          if (typeof waitMs === 'function') await waitMs(cl.pauseMs || 260);
+          if (s < sentences.length - 1 && typeof waitMs === 'function') {
+            await waitMs(getClausePauseMs(rate, true));
+          }
         }
         played = true;
       }
 
       if (isAudioStopped() || token !== culturePlayToken) break;
-      if (typeof waitMs === 'function') await waitMs(520);
+      if (typeof waitMs === 'function') await waitMs(380);
     }
 
     if (token === culturePlayToken && !isAudioStopped()) {
